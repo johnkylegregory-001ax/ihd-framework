@@ -1,11 +1,15 @@
 
-"""IHD at L_hbar on SDSS or DESI BAO with the DESI DR2 compressed CMB prior (theta_*, omega_b, omega_bc).
+"""IHD-CAL-017: IHD at L_hbar on SDSS or DESI BAO with the DESI DR2 compressed CMB prior (theta_*, omega_b, omega_bc).
 
-Needs camb, de_fit.py and ihd_sdss_desi_calib.py in this folder. Takes about 4 minutes on two cores.
-    BAO_DATA=/path/to/bao_data python ihd_sdss_desi_cmb.py
+Needs camb, ihd_cal_017_bao.py, and de_fit.py from the DESI fits. Takes about 4 minutes on two cores.
+    BAO_DATA=/path/to/bao_data python ihd_cal_017_cmb.py
 """
-import sys, json, time, numpy as np, os
-import de_fit as DE, ihd_sdss_desi_calib as K
+import sys, json, time, numpy as np
+import os
+from pathlib import Path
+# de_fit.py lives with the earlier DESI fits
+for _p in ("../desi", "../revision-analysis/desi", "../../analysis/desi"): sys.path.append(str((Path(__file__).resolve().parent / _p).resolve()))
+import de_fit as DE, ihd_cal_017_bao as K
 from scipy.optimize import minimize
 S={n:K.Survey(n) for n in ("SDSS","DESI DR2")}
 def total(model,x,s,L=K.L_HBAR,parts=False):
@@ -49,4 +53,4 @@ if __name__=="__main__":
         for a in r:
             if a[0]=="best" and a[2]==n: out[n]["chi2_"+a[1]]=a[5]
         print(n,{k:np.round(v,4).tolist() for k,v in out[n].items()})
-    json.dump(out,open("sdss_desi_cmb.json","w"),indent=1)
+    json.dump(out,open("IHD-CAL-017_cmb.json","w"),indent=1)

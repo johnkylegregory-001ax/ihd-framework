@@ -11,22 +11,22 @@
 \usepackage{fancyhdr}
 \usepackage{microtype}
 \usepackage{hyperref}
-\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD calibration on SDSS and DESI DR2},pdfauthor={John Kyle Gregory}}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-017: SDSS and DESI consistency check},pdfauthor={John Kyle Gregory}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
 \setlist{nosep,leftmargin=*}
-\pagestyle{fancy}\fancyhf{}\lhead{IHD calibration on SDSS and DESI DR2}\rhead{25 December 2026}\cfoot{\thepage}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-017}\rhead{25 December 2026}\cfoot{\thepage}
 \newcommand{\LCDM}{\Lambda\mathrm{CDM}}
 \begin{document}
 \begin{center}
-{\LARGE\bfseries Calibrating the IHD Background on SDSS and DESI\par}\vspace{5pt}
-Research framework of John Kyle Gregory \quad|\quad Companion to Addendum A of Revision 17.3
+{\LARGE\bfseries IHD-CAL-017\par}\vspace{3pt}{\large Calibrating the IHD Background on SDSS and DESI\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
 \end{center}
 
 \section{Result}
 \begin{itemize}
 \item SDSS and DESI DR2 each fit the IHD background well: $\chi^2=11.46$ for 14 SDSS points and $10.20$ for 13 DESI points, with two free parameters.
 \item The two surveys give the same floor amplitude: $\alpha_I=0.716\pm0.017$ (SDSS) and $0.716\pm0.009$ (DESI).
-\item The frozen background of Addendum A is consistent with both. The frozen floor, $\epsilon_I=5.474\times10^{-10}$ J\,m$^{-3}$, lies $0.1\sigma$ from SDSS and $1.8\sigma$ below DESI.
+\item The frozen background of IHD-CAL-016 is consistent with both. The frozen floor, $\epsilon_I=5.474\times10^{-10}$ J\,m$^{-3}$, lies $0.1\sigma$ from SDSS and $1.8\sigma$ below DESI.
 \item IHD and flat $\LCDM$ fit equally well: their $\chi^2$ differ by less than $0.2$ in every combination here.
 \end{itemize}
 
@@ -46,7 +46,7 @@ Table~\ref{tab:cal} gives the calibration from each survey on its own. The two a
 
 \begin{table}[!ht]
 \centering\small
-\caption{IHD calibration, mean and 68\% error. The last column is the frozen Addendum A background.}
+\caption{IHD calibration, mean and 68\% error. The last column is the frozen IHD-CAL-016 background.}
 \label{tab:cal}
 \begin{tabular}{@{}lcccc@{}}
 \toprule
@@ -74,14 +74,14 @@ $\epsilon_I$ ($10^{-10}$ J\,m$^{-3}$) & $5.37\pm0.12$ & $5.606\pm0.082$ & & 5.47
 \end{table}
 
 \begin{figure}[!ht]
-\centering\includegraphics[width=\textwidth]{ihd_sdss_desi_calibration.png}
+\centering\includegraphics[width=\textwidth]{IHD-CAL-017_fig1.png}
 \caption{(a) Floor amplitude and ruler scale from BAO alone: 68\% (thick) and 95\% (thin) regions. The star is the frozen background, drawn with $r_d=147.58$ Mpc. (b) The Gamma Energy Floor with the nucleosynthesis prior. The vertical line is the 17.3 value.}
 \end{figure}
 
 \section{Tests}
 \begin{table}[!ht]
 \centering\small
-\caption{Frozen Addendum A background against each survey. Nothing in the background is refitted.}
+\caption{Frozen IHD-CAL-016 background against each survey. Nothing in the background is refitted.}
 \begin{tabular}{@{}lccc@{}}
 \toprule
 Survey & $\chi^2$, frozen, ruler free & $\chi^2$, best IHD fit & Increase\\
@@ -110,5 +110,5 @@ DESI DR2 (13 points) & 11.66 & 10.20 & 1.46\\
 
 The fitted values in Table~\ref{tab:cal} are therefore comparison values and do not replace the frozen ones. For reference, the tightest of them is DESI DR2 with the CMB prior: $\alpha_I=0.7124\pm0.0041$, $H_0=68.27\pm0.31$, $\epsilon_I=(5.606\pm0.082)\times10^{-10}$ J\,m$^{-3}$, which places the frozen floor $1.6\sigma$ below it. This is a consistency check and not an independent test, because the frozen values carry earlier calibration ancestry (Revision 15.1).
 
-{\small\textbf{Sources and code.} DESI DR2: \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}. SDSS/eBOSS: \href{https://arxiv.org/abs/2007.08991}{arXiv:2007.08991}. Likelihood files: \url{https://github.com/CobayaSampler/bao_data}, commit \texttt{bb0c1c9}. The script \texttt{ihd\_sdss\_desi\_calib.py} regenerates the BAO results; \texttt{ihd\_sdss\_desi\_cmb.py} adds the CMB prior through \texttt{analysis/desi/de\_fit.py}.\par}
+{\small\textbf{Sources and code.} DESI DR2: \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}. SDSS/eBOSS: \href{https://arxiv.org/abs/2007.08991}{arXiv:2007.08991}. Likelihood files: \url{https://github.com/CobayaSampler/bao_data}, commit \texttt{bb0c1c9}. The script \texttt{ihd\_cal\_017\_bao.py} regenerates the BAO results; \texttt{ihd\_cal\_017\_cmb.py} adds the CMB prior through \texttt{analysis/desi/de\_fit.py}.\par}
 \end{document}

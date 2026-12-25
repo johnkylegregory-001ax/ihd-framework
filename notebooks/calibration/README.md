@@ -1,0 +1,43 @@
+# IHD-CAL: calibration series
+
+Names follow `IHD-SSS-NNN`: IHD, a three-letter series, and a permanent number. Only Revisions are named "Revision". Numbers are never reused. IHD-CAL-001 to 015 belong to the author's earlier calibration notebooks, which are not in this folder.
+
+| ID | Document | Script | Status |
+|---|---|---|---|
+| IHD-CAL-016 | [Band migration and ΛCDM precision](../../framework/calibration/IHD-CAL-016_Band_Migration_and_LCDM_Precision.pdf) | `ihd_cal_016_background.py` | Amends the background values of Revision 17.3. First issued as "Addendum A" |
+| IHD-CAL-017 | [SDSS and DESI consistency check](../../framework/calibration/IHD-CAL-017_SDSS_and_DESI_Consistency_Check.pdf) | `ihd_cal_017_bao.py`, `ihd_cal_017_cmb.py` | Comparison. Frozen values kept |
+| IHD-CAL-018 | [Odd-integer series](../../framework/calibration/IHD-CAL-018_Odd_Integer_Series_Registered_Prediction.pdf) | `ihd_cal_018_series.py` | **Registered prediction**: complete series, H₀ = 67.85 ± 0.03, Ω_m0 = 0.3066 |
+| IHD-CAL-019 | [Growth and σ₈](../../framework/calibration/IHD-CAL-019_Growth_and_sigma8.pdf) | `ihd_cal_019_growth.py` | Calibration: σ₈ = 0.851 (+0.035, −0.032) |
+| IHD-CAL-020 | [Convergence on the theory branch](../../framework/calibration/IHD-CAL-020_Convergence_on_the_Theory_Branch.pdf) | `ihd_cal_020_convergence.py` | Comparison: all 15 data combinations within 1.9σ of π²/4, not yet converged |
+
+## Frozen background
+
+`L = 73.028468`, `alpha_I = 0.7058279389`, `H_0 = 67.777941`, `Omega_r0 = 9e-5`, which give `Omega_m0 = 0.307680442`.
+
+## Branches
+
+| Branch | Floor | Set by |
+|---|---|---|
+| Theory | `eps_I = (pi^2/4) L^2 u_gamma = 5.4935e-10 J/m^3` | IHD: the complete odd-integer series (IHD-CAL-018) |
+| Frozen | `eps_I = 5.474e-10 J/m^3` | D17.3A-6 |
+| Series approximation | `c_N = 2 sum_{n<N} 1/(2n+1)^2` | A stated number of terms, `N` |
+
+## Decisions
+
+| ID | Decision (author, 25 December 2026) |
+|---|---|
+| D17.3A-1 to 5 | See IHD-CAL-016, section A8 |
+| D17.3A-6 | Keep the frozen `alpha_I` and `H_0`. DESI DR2 is for comparison and a consistency check |
+| D17.3A-7 | The complete odd-integer series is the IHD theory branch and a registered prediction, kept separate from the frozen branch. Partial sums are a separate approximation. Surveys are comparison data for IHD and ΛCDM. The number of terms is part of the registration |
+
+## Running the scripts
+
+The scripts need `numpy`, `scipy` and, for the CMB, series and growth fits, `camb`. They read [CobayaSampler/bao_data](https://github.com/CobayaSampler/bao_data) at commit `bb0c1c9`:
+
+```bash
+git clone https://github.com/CobayaSampler/bao_data
+export BAO_DATA=$PWD/bao_data
+python ihd_cal_017_bao.py
+```
+
+`ihd_cal_018_series.py` also needs the supernova files, fetched by `data/fetch_sn.sh` in [`../revision-analysis/desi`](../revision-analysis/desi/), where `de_fit.py` is kept.

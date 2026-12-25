@@ -12,13 +12,13 @@
 \usepackage{titlesec}
 \usepackage{microtype}
 \usepackage{hyperref}
-\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,citecolor=blue!55!black,pdftitle={IHD Revision 17.3, Addendum A},pdfauthor={John Kyle Gregory}}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,citecolor=blue!55!black,pdftitle={IHD-CAL-016: Band migration and LCDM precision},pdfauthor={John Kyle Gregory}}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.55em}
 \setlength{\headheight}{14pt}
 \setlist{nosep,leftmargin=*}
 \pagestyle{fancy}\fancyhf{}
-\lhead{IHD Revision 17.3, Addendum A}\rhead{25 December 2026}\cfoot{\thepage}
+\lhead{IHD-CAL-016}\rhead{25 December 2026}\cfoot{\thepage}
 \titleformat{\section}{\Large\bfseries}{\thesection}{0.7em}{}
 \newcommand{\Lh}{L_{\hbar}}
 \newcommand{\artanh}{\operatorname{artanh}}
@@ -30,14 +30,14 @@
 \begin{document}
 
 \begin{center}
-{\LARGE\bfseries Information-Horizon Dynamics (IHD)\\[2pt] Revision 17.3, Addendum A\par}
+{\LARGE\bfseries IHD-CAL-016\par}
 \vspace{6pt}
-{\large Band-Length Migration and the $\LCDM$ Precision of the Background\par}
+{\large Band-Length Migration and the $\LCDM$ Precision of the Background\par}\vspace{4pt}{\small Amends the background values of Revision 17.3. First issued as ``Addendum A''.\par}
 \vspace{6pt}
 Research framework of John Kyle Gregory \quad|\quad 25 December 2026
 \end{center}
 
-\textbf{Scope.} This addendum moves the homogeneous background of Revision 17.3 to the band length adopted in D16.1-1, reports how closely that background follows flat $\LCDM$, restores four open inputs from Revision 16.3, and corrects two author names. It adds no new postulate and is not a new revision. Revision 17.3 stays as issued; where a number appears in Table~\ref{tab:mig}, the migrated value is the one to use.
+\textbf{Scope.} This document moves the homogeneous background of Revision 17.3 to the band length adopted in D16.1-1, reports how closely that background follows flat $\LCDM$, restores four open inputs from Revision 16.3, and corrects two author names. It adds no new postulate and is not a new revision. Revision 17.3 stays as issued; where a number appears in Table~\ref{tab:mig}, the migrated value is the one to use.
 
 \section{Results}
 \begin{enumerate}
@@ -72,7 +72,7 @@ Holding $\Omega_{m0}=0.307511457$ instead would give $\alpha_I=0.7060014797$, $\
 \label{tab:mig}
 \begin{tabular}{@{}lll@{}}
 \toprule
-Quantity & 17.3 ($L=73.9474$) & Addendum A ($\Lh=73.028468$)\\
+Quantity & 17.3 ($L=73.9474$) & IHD-CAL-016 ($\Lh=73.028468$)\\
 \midrule
 $\Delta_0$ & 0.6432529861 & 0.6432529861 (unchanged)\\
 $\Omega_{m0}$ & 0.307511457 & 0.307680442\\
@@ -120,7 +120,7 @@ Equation~(\ref{eq:lim}) is flat $\LCDM$ with $\rho_\Lambda=\epsilon_I$. The clos
 
 \begin{figure}[!ht]
 \centering
-\includegraphics[width=\textwidth]{ihd_lcdm_precision.png}
+\includegraphics[width=\textwidth]{IHD-CAL-016_fig1.png}
 \caption{IHD at $\Lh$ against flat $\LCDM$ with the same $H_0$, $\Omega_{m0}$ and $\Omega_{r0}$. (a) Percentage difference with redshift; growth uses the same early amplitude and a smooth information sector ($\mu=\Sigma=1$, the retained P-B1 branch). (b) Largest difference in $H(z)$ over $0\le z\le3$ as the band length is varied at fixed $\Omega_{m0}$; it falls as $1/L$ to within a few per cent.}
 \label{fig:p}
 \end{figure}
@@ -202,5 +202,5 @@ D17.3A-6 & Keep the frozen $\alpha_I$ and $H_0$. Use DESI DR2 for comparison and
 \end{tabularx}
 
 \vspace{8pt}
-\textbf{Reproduction.} \sloppy The script \texttt{ihd\_17\_3\_addendum\_A.py} regenerates Tables~\ref{tab:mig} and~\ref{tab:max}. Table~\ref{tab:chi} uses \texttt{fit\_bao.py} and \texttt{de\_fit.py} from \texttt{analysis/desi}, with \texttt{L\_LOG} set to $\Lh$ and no other change. The DESI DR2 BAO data (arXiv:2503.14738) come from \texttt{CobayaSampler/bao\_data}; the supernova sets come from \texttt{CobayaSampler/sn\_data}, with matching checksums.
+\textbf{Reproduction.} \sloppy The script \texttt{ihd\_cal\_016\_background.py} regenerates Tables~\ref{tab:mig} and~\ref{tab:max}. Table~\ref{tab:chi} uses \texttt{fit\_bao.py} and \texttt{de\_fit.py} from \texttt{analysis/desi}, with \texttt{L\_LOG} set to $\Lh$ and no other change. The DESI DR2 BAO data (arXiv:2503.14738) come from \texttt{CobayaSampler/bao\_data}; the supernova sets come from \texttt{CobayaSampler/sn\_data}, with matching checksums.
 \end{document}

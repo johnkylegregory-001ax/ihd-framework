@@ -1,8 +1,8 @@
 
-"""Calibrate the IHD background (alpha_I, H0) on SDSS and DESI DR2 BAO at L = ln(T_P/T_gamma).
+"""IHD-CAL-017: calibrate the IHD background (alpha_I, H0) on SDSS and DESI DR2 BAO at L = ln(T_P/T_gamma).
 
 Needs numpy, scipy and a copy of github.com/CobayaSampler/bao_data.
-    BAO_DATA=/path/to/bao_data python ihd_sdss_desi_calib.py
+    BAO_DATA=/path/to/bao_data python ihd_cal_017_bao.py
 The fits are comparison values: the framework keeps its frozen alpha_I and H0 (D17.3A-6).
 """
 import os, sys, json, numpy as np
@@ -94,7 +94,7 @@ if __name__=="__main__":
             if mod=="IHD":
                 e=(bgv[:,0][:,None]*RHO100*hs[None]**2); R["eps_I_1e-10"]=st(e.ravel()*1e10,lp.ravel()); R["c=eps/(L2 u)"]=st(e.ravel()/(L_HBAR**2*U_GAMMA),lp.ravel()); save[n]=w; save[n+"_bbn"]=lp; R["alpha_I_BBN"]=st(np.broadcast_to(bgv[:,0][:,None],lp.shape).ravel(),lp.ravel())
             out[mod+" | "+n]=R
-    # frozen test: Addendum A background, ruler free / ruler from BBN
+    # frozen test: IHD-CAL-016 background, ruler free / ruler from BBN
     fz=0.307680442; h0=.67777941
     for n,s in S.items():
         c=s.chi2(E_ihd,fz,CK/100/hr); j=c.argmin()
@@ -109,5 +109,5 @@ if __name__=="__main__":
     Ls=np.array([4,5,6,7,8,10,12,15,20,30,50,73.028468,150,1000]); 
     for n,s in S.items():
         out["L profile | "+n]=[[float(L),float(min(s.chi2(E_ihd,o,CK/100/hr,L).min() for o in np.linspace(.2,.4,81)))] for L in Ls]
-    np.savez(HERE/"calib_grids.npz",oms=oms,hr=hr,hs=hs,**save)
-    json.dump(out,open(HERE/"calib.json","w"),indent=1)
+    np.savez(HERE/"IHD-CAL-017_grids.npz",oms=oms,hr=hr,hs=hs,**save)
+    json.dump(out,open(HERE/"IHD-CAL-017_bao.json","w"),indent=1)

@@ -1,0 +1,128 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-018: Odd-integer series, registered prediction},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-018}\rhead{25 December 2026}\cfoot{\thepage}
+\newcommand{\LCDM}{\Lambda\mathrm{CDM}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-018\par}\vspace{3pt}{\large The Odd-Integer Series Closure: Theory Branch and Registered Prediction\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+Revision 16.1 (eq.~9) fixes the Gamma Energy Floor with a convergent series:
+\begin{equation}
+\epsilon_I=c\,L_\hbar^2\,u_\gamma,\qquad
+c=\sum_{n\ \mathrm{odd}}\frac1{n^2}=2\sum_{k=0}^{\infty}\frac1{(2k+1)^2}=\frac{\pi^2}{4},
+\qquad \epsilon_I=5.4935\times10^{-10}\ \mathrm{J\,m^{-3}}.
+\label{eq:cl}
+\end{equation}
+With the floor fixed this way, the IHD background has one free parameter fewer than flat $\LCDM$.
+\begin{itemize}
+\item It stays within $1.8\sigma$ of the free fit in every combination. Against $\LCDM$, $\chi^2$ is higher by $0.2$ to $2.3$ with DESI DR2 and by $1.0$ to $2.9$ with SDSS.
+\item It gives one answer everywhere: $H_0=67.85\pm0.03$ and $\Omega_{m0}=0.3066$--$0.3068$ in all ten data combinations. The free fits scatter from 67.1 to 68.3.
+\item $\pi^2/4=2.467$ lies between the two surveys: $c=2.42\pm0.05$ (SDSS + CMB) and $2.52\pm0.04$ (DESI + CMB).
+\item DESI needs most of the series: at least 20 terms at 95\%, relative to the full sum.
+\end{itemize}
+
+\section{Fits}
+The band length is $L_\hbar=73.028468$. The floor sets $\Omega_{I0}h^2$, so $\omega_c$ follows from $(\omega_b,h)$. The closure fit therefore has two free parameters, against three for $\LCDM$ and for free IHD. The CMB enters as the DESI DR2 compressed prior on $(\theta_*,\omega_b,\omega_{bc})$.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Best-fit $\chi^2$. $\Delta$ is the closure minus $\LCDM$, with one parameter fewer. The last column is the tension of the closure with free IHD, $\sqrt{\Delta\chi^2}$ for one parameter.}
+\label{tab:fit}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Data & $\LCDM$ & IHD, free & IHD, closure & $\Delta$ & $H_0$ (closure) & Tension\\
+\midrule
+DESI DR2 + CMB & 15.23 & 15.39 & 17.53 & $+2.30$ & 67.85 & $1.5\sigma$\\
+\quad + Pantheon+ & 1421.02 & 1420.87 & 1422.18 & $+1.16$ & 67.85 & $1.1\sigma$\\
+\quad + Union3 & 43.66 & 43.55 & 44.90 & $+1.24$ & 67.85 & $1.2\sigma$\\
+\quad + DES-SN5YR & 1664.73 & 1664.28 & 1664.89 & $+0.16$ & 67.85 & $0.8\sigma$\\
+\quad + DES-Dovekie & 1650.34 & 1650.10 & 1651.17 & $+0.83$ & 67.85 & $1.0\sigma$\\
+\midrule
+SDSS + CMB & 12.60 & 12.63 & 13.56 & $+0.96$ & 67.86 & $1.0\sigma$\\
+\quad + Pantheon+ & 1416.60 & 1416.43 & 1418.19 & $+1.58$ & 67.86 & $1.3\sigma$\\
+\quad + Union3 & 39.27 & 39.07 & 40.90 & $+1.64$ & 67.86 & $1.4\sigma$\\
+\quad + DES-SN5YR & 1657.96 & 1657.52 & 1660.86 & $+2.90$ & 67.86 & $1.8\sigma$\\
+\quad + DES-Dovekie & 1645.32 & 1645.10 & 1647.17 & $+1.85$ & 67.86 & $1.4\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The error on $H_0$ combines $0.024$ from the fit with $0.017$ from $T_\gamma=2.72548\pm0.00057$ K. The closure fixes $\Omega_{I0}h^2$ and the CMB acoustic angle fixes close to $\Omega_{m0}h^3$, so together they leave almost no freedom in $h$.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=\textwidth]{IHD-CAL-018_fig1.png}
+\caption{(a) Partial sums of the series against the coefficient that each survey prefers, with the CMB prior (68\% bands). (b) Best-fit $H_0$ with the floor free (symbols) and fixed by eq.~(\ref{eq:cl}) (black ticks).}
+\end{figure}
+
+\section{How many terms}
+Keeping $N$ pairs $\pm n$ leaves $c_N\simeq\pi^2/4-1/(2N)$.
+\begin{center}\small
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+$N$ & 1 & 3 & 5 & 10 & 20 & 37 & all\\
+\midrule
+$c_N$ & 2.0000 & 2.3022 & 2.3677 & 2.4174 & 2.4424 & 2.4539 & 2.4674\\
+$\chi^2$, DESI + CMB & 248.5 & 53.9 & 33.9 & 23.7 & 20.1 & 18.8 & 17.5\\
+$\chi^2$, SDSS + CMB & 86.1 & 17.9 & 13.6 & 12.6 & 12.9 & 13.1 & 13.6\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first pair alone, 81\% of the sum, is excluded by both surveys. DESI prefers the complete series. SDSS does not separate $N\ge5$ from the full sum. A ladder cut at the band length ($N\approx L_\hbar/2\approx37$) is allowed by both.
+
+\section{Without the CMB or a sound horizon}
+Eq.~(\ref{eq:cl}) with the shape of the BAO data alone gives $H_0=67.40\pm0.42$ (DESI) and $67.5\pm0.8$ (SDSS), using no early-universe ruler. The sound horizon is then an output: $r_d=150.6\pm2.0$ Mpc (DESI) and $149.0\pm3.5$ Mpc (SDSS). The CMB value, about 147.1 Mpc, is $1.7\sigma$ and $0.5\sigma$ below these.
+
+\section{Limits}
+\begin{itemize}
+\item \textbf{The fit is not evidence for the coefficient.} $\pi^2/4$ was chosen after comparison with these kinds of data, so the saved parameter cannot be counted in its favour. Revision 16.1 records that a simple constant this close is expected by chance. The series is an identity for $\pi^2/4$ and does not derive eq.~(\ref{eq:cl}).
+\item \textbf{The epoch is still open.} For constant $\epsilon_I$, eq.~(\ref{eq:cl}) holds at one moment only. D16.1-10 therefore registers the closure at the one-bit crossing, as $H_\times=K\,L_\times H_{\gamma,\times}$, and keeps eq.~(\ref{eq:cl}) as its approximate form today. These fits give $K=1.414\pm0.011$ (SDSS + CMB) and $1.393\pm0.007$ (DESI + CMB). Eq.~(\ref{eq:cl}) implies $K=1.402$. The two forms cannot both be exact.
+\item \textbf{The frozen floor is slightly different.} The closure is $0.36\%$ above the frozen $\epsilon_I=5.474\times10^{-10}$ J\,m$^{-3}$, about four times the $T_\gamma$ error. They cannot both be exact.
+\item \textbf{Assumed physics.} The CMB fits use standard physics before recombination. SDSS and DESI are fitted separately because they share sky.
+\end{itemize}
+
+\section{Registered prediction}
+\textbf{D17.3A-7 (author, 25 December 2026).} Three things are kept separate:
+\begin{itemize}
+\item \textbf{Theory branch.} Eq.~(\ref{eq:cl}) with the complete series. This is the IHD value of the floor, built from $L_\hbar$ and $u_\gamma$ and not calibrated to any survey.
+\item \textbf{Frozen branch.} The values of D17.3A-6, unchanged. The crossing form of D16.1-10 also stands.
+\item \textbf{Series approximation.} Eq.~(\ref{eq:cl}) cut at $N$ terms, used on its own as an approximation.
+\end{itemize}
+SDSS, DESI and the supernova sets are comparison data, for IHD and for $\LCDM$ alike. The theory branch is registered as a prediction. Because its value depends on the number of terms used, that number is part of the registration:
+\begin{center}\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Terms $N$ & 10 & 20 & 37 & 100 & \textbf{all}\\
+\midrule
+$c_N$ & 2.4174 & 2.4424 & 2.4539 & 2.4624 & \textbf{2.4674}\\
+$H_0$ (km\,s$^{-1}$\,Mpc$^{-1}$) & 67.43 & 67.64 & 67.73 & 67.81 & \textbf{67.85}\\
+$\Omega_{m0}$ & 0.3122 & 0.3094 & 0.3081 & 0.3072 & \textbf{0.3066}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item \textbf{Registered value:} the theory branch, the complete series, $c=\pi^2/4$, giving $H_0=67.85\pm0.03$ and $\Omega_{m0}=0.3066$.
+\item \textbf{What comes from where:} eq.~(\ref{eq:cl}) fixes $\epsilon_I$. Turning that into $H_0$ and $\Omega_{m0}$ takes one more measurement, here the CMB acoustic angle.
+\item \textbf{Rule:} $N$ is not adjusted after new data are seen. A finite $N$ would need its own registration, with a physical reason for that $N$, before the comparison.
+\item \textbf{Test:} in free IHD fits to data not used here, $c$ must converge on $2.467$. Its error is now about $0.04$; an error of $0.01$ would separate $\pi^2/4$ from $5/2$ at about $3\sigma$. The prediction fails if $c$ settles more than $3\sigma$ from $2.467$.
+\item \textbf{Conditions:} $L_\hbar=73.028468$, $T_\gamma=2.72548$ K, standard physics before recombination.
+\end{itemize}
+
+{\small\sloppy\textbf{Sources and code.} DESI DR2: \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}. SDSS/eBOSS: \href{https://arxiv.org/abs/2007.08991}{arXiv:2007.08991}. The supernova sets come from \texttt{CobayaSampler/sn\_data}. The fits are in \texttt{ihd\_cal\_018\_series.py}, and the results in \texttt{IHD-CAL-018\_results.json}.\par}
+\end{document}

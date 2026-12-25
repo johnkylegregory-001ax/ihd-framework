@@ -11,8 +11,6 @@
 
 <p>
 <a href="desi/w0wa_regions.png"><img src="desi/w0wa_regions.png" width="260" alt="w0wa regions"></a>
-<a href="desi/ihd_lcdm_precision.png"><img src="desi/ihd_lcdm_precision.png" width="260" alt="IHD compared with LCDM"></a>
-<a href="desi/ihd_sdss_desi_calibration.png"><img src="desi/ihd_sdss_desi_calibration.png" width="260" alt="SDSS and DESI compared with the frozen IHD background"></a>
 </p>
 
 ## jewel

@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-019: Growth and sigma8},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-019}\rhead{25 December 2026}\cfoot{\thepage}
+\newcommand{\LCDM}{\Lambda\mathrm{CDM}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-019\par}\vspace{3pt}{\large Growth of Structure and the First $\sigma_8$ for IHD\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+IHD-GRW-001 left the $f\sigma_8$ prediction unresolved because the framework had no $\sigma_8$. SDSS growth data now supply one, on the frozen background:
+\begin{equation}
+\sigma_8=0.851^{+0.035}_{-0.032}.
+\end{equation}
+\begin{itemize}
+\item It agrees with DESI DR1, used for comparison only: $\sigma_8=0.842\pm0.034$ (full shape + BAO, in $\LCDM$).
+\item The Planck primordial amplitude, carried through the IHD background, gives $\sigma_8=0.804$. SDSS growth is $1.4\sigma$ higher.
+\item The growth index is $\gamma=0.47^{+0.07}_{-0.06}$. The standard value 0.55 is $1.2\sigma$ away, so $\mu=\Sigma=1$ (D16-13) is consistent with the data.
+\item Matched $\LCDM$ gives $\sigma_8=0.850$. Growth does not separate the two models.
+\end{itemize}
+
+\section{Method}
+The background is frozen (D17.3A-6): $L_\hbar=73.028468$, $\alpha_I=0.7058279389$, $H_0=67.777941$, $\Omega_{m0}=0.307680$. Linear growth uses the smooth information sector of D16-13:
+\begin{equation}
+D''+(2-\epsilon_H)D'-\tfrac32\Omega_m(a)D=0,\qquad f=\frac{d\ln D}{d\ln a},\qquad
+f\sigma_8(z)=\sigma_8\,f(z)\,\frac{D(z)}{D(0)} .
+\end{equation}
+Two numbers are fitted: $\sigma_8$ and the sound horizon $r_d$. The data are the SDSS distances and redshift-space distortions with their joint covariances: BOSS DR12 ($z=0.38,\,0.51$), eBOSS DR16 galaxies ($0.698$), emission-line galaxies ($0.845$), quasars ($1.48$), and the DR7 growth value at $z=0.15$.
+
+\section{Fit}
+\begin{table}[!ht]
+\centering\small
+\caption{Growth calibration on the frozen background, and the same fit for matched flat $\LCDM$.}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & IHD & $\LCDM$\\
+\midrule
+$\sigma_8$ from SDSS & $0.851^{+0.035}_{-0.032}$ & $0.850^{+0.035}_{-0.032}$\\
+$r_d$ (Mpc) & 147.9 & 148.0\\
+$\chi^2$ (16 data values, 2 free) & 15.85 & 15.93\\
+$\sigma_8$ from the Planck amplitude & 0.8040 & 0.8047\\
+$\chi^2$ with that $\sigma_8$ & 17.93 & 17.89\\
+$\gamma$, early amplitude from Planck & $0.471^{+0.066}_{-0.060}$ & $0.472^{+0.068}_{-0.060}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Pipeline check.} The SDSS collaboration reports $\sigma_8=0.85\pm0.03$ from the same surveys.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.88\textwidth]{IHD-CAL-019_fig1.png}
+\caption{Growth rate on the frozen IHD background. Solid line and band: $\sigma_8$ fitted to SDSS, 68\%. Dashed: $\sigma_8$ from the Planck primordial amplitude. DESI DR1 points were not fitted; the one at $z=0.70$ is drawn slightly to the right for clarity.}
+\end{figure}
+
+\textbf{Comparison with DESI.} The IHD curve calibrated on SDSS predicts $f\sigma_8=0.461$ at $z=0.07$ and $0.483$ at $z=0.70$. DESI DR1 measures $0.440^{+0.080}_{-0.096}$ and $0.444^{+0.050}_{-0.047}$, which are $0.3\sigma$ and $0.8\sigma$ away. The curve with the Planck amplitude is within $0.3\sigma$ of both.
+
+\section{Limits}
+\begin{itemize}
+\item $\sigma_8$ here is measured, not derived. IHD does not yet supply a primordial amplitude.
+\item Growth is linear and scale-independent. The response kernel at finite wavenumber is still open.
+\item The highest and lowest points pull in opposite directions: quasars at $z=1.48$ lie above the curve and emission-line galaxies at $z=0.845$ below it. Both are within $1.7\sigma$.
+\item The Planck amplitude used is $\ln(10^{10}A_s)=3.044$ with $n_s=0.9649$. Its own error, about 0.7\% in $\sigma_8$, is not included in the $1.4\sigma$.
+\item DESI DR1's $\sigma_8$ assumes $\LCDM$. The two backgrounds differ by less than $0.1\%$, so the comparison is safe at this precision.
+\end{itemize}
+
+{\small\sloppy\textbf{Sources and code.} SDSS: \href{https://arxiv.org/abs/2007.08991}{arXiv:2007.08991}. DESI DR1: \href{https://arxiv.org/abs/2411.12022}{arXiv:2411.12022} ($\sigma_8$), \href{https://arxiv.org/abs/2610.21235}{arXiv:2610.21235} ($z=0.70$), \href{https://arxiv.org/abs/2512.03231}{arXiv:2512.03231} ($z=0.07$). Likelihood files: \texttt{CobayaSampler/bao\_data}. Script: \texttt{ihd\_cal\_019\_growth.py}. Results: \texttt{IHD-CAL-019\_results.json}.\par}
+\end{document}
