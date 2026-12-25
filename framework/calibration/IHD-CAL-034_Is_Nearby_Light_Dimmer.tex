@@ -1,0 +1,83 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-034: Is nearby light dimmer?},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-034}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-034\par}\vspace{3pt}{\large Does a Depth $D$ in Nearby Light Close the $H_0$ Gap?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+A depth $D=0.159\pm0.022$ in the nearby light, a loss of 0.172 mag, closes the $H_0$ gap by arithmetic (IHD-CAL-033). If the loss is real and acts on all nearby light, two more things follow:
+\begin{enumerate}
+\item Supernovae nearer than $z=0.0233$ look 0.172 mag too faint when their distances come from redshift.
+\item Cepheid distances set against redshift, with no supernovae, give the IHD value $H_0=67.89$.
+\end{enumerate}
+
+\section{Result}
+\begin{itemize}
+\item \textbf{Nearby supernovae are not dimmed.} 220 supernovae with $0.005<z<0.0233$ lie $0.015\pm0.016$ mag from the distant ones on the IHD curve. The expected 0.172 is $5.5\sigma$ away.
+\item \textbf{The offset sits in the star distances.} It appears when supernovae are set against Cepheid distances ($0.173\pm0.031$ mag). It mostly disappears when the same kind of supernova is set against redshift.
+\item \textbf{Cepheids against redshift lean the same way,} $0.100\pm0.043$ mag, between no offset and the full one.
+\end{itemize}
+A depth in all nearby light is ruled out as the cause. What stays open is a depth in the light of the stars that set the scale.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Offset between nearby and distant, in magnitudes. A depth in all nearby light predicts the third column.}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Comparison & Measured & Predicted\\
+\midrule
+Supernovae against Cepheid distances (the gap) & $0.173\pm0.031$ & 0.172\\
+Supernovae against redshift, $0.005<z<0.0233$ & $0.015\pm0.016$ & 0.172\\
+\quad only $0.005<z<0.01$ & $-0.016\pm0.044$ & 0.172\\
+Cepheid distances against redshift & $0.100\pm0.043$ & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-034_fig1.png}
+\caption{Top: Pantheon+ supernovae relative to the IHD curve, with the distant ones as the zero point. Dashed: the step expected from $D$. Bottom: the three comparisons of Table 1.}
+\end{figure}
+
+\section{Method}
+\[ D=2\ln\frac{73.50}{67.89},\qquad \Delta m=\frac{2.5}{\ln10}\,D=0.172\ {\rm mag} \]
+\begin{itemize}
+\item \textbf{Curve:} the best fit of IHD-CAL-021. The supernova test uses only its shape. $H_0$ drops out.
+\item \textbf{Errors:} the published Pantheon+ covariance, with 250 km/s of galaxy motion shared by light curves of the same supernova. With 150 or 400 km/s the offset is $0.018\pm0.014$ or $0.013\pm0.019$.
+\item \textbf{Volume effect:} motion makes galaxies at a given redshift slightly farther on average. Correcting for it lowers the offset to $0.006\pm0.016$. The larger value is quoted.
+\item \textbf{Cepheids against redshift:} the published $H_0=71.1\pm1.4$ (arXiv:2509.09665). A simple average over 37 hosts gives 70.3 to 71.6, with an error of 1.3.
+\end{itemize}
+
+\section{What a remaining candidate must do}
+\begin{itemize}
+\item Dim Cepheids, red giants and the other scale-setting stars in the anchors by 15\%, and leave supernovae alone.
+\item Act alike in the Milky Way, the Magellanic Clouds and NGC 4258 (IHD-CAL-033).
+\item Leave the same kinds of star alone in the supernova hosts. The nearest host, M101, is closer than NGC 4258, so distance alone cannot be the variable $Y$.
+\end{itemize}
+
+\section{Limits}
+\begin{itemize}
+\item The Cepheid result depends on how the hosts were selected. The same paper gives $72.5\pm1.4$ if they were selected by redshift, and an earlier study of 35 of the hosts gives $73.1^{+2.6}_{-2.3}$ (arXiv:2204.10866).
+\item Redshifts are corrected for galaxy motions with a published flow model. An error shared by the whole nearby region would shift the nearby points together.
+\item Supernovae below $z=0.005$ are left out, because their motions are too large a share of the redshift.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-034\_Is\_Nearby\_Light\_Dimmer.py}, with results in \texttt{IHD-CAL-034\_results.json}. \textbf{Data.} Pantheon+SH0ES, arXiv:2202.04077.\par}
+\end{document}
