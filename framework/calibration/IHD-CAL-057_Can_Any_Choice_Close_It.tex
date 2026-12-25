@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-057: Can any choice close the gap?},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-057}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-057\par}\vspace{3pt}{\large Can Any Choice in the Ladder Close the Gap?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+The IHD curve needs supernovae that peak at $M_B=-19.41$. The ladder measures $-19.25\pm0.03$. Two checks follow. Do all supernovae fall short of the needed brightness, or only a few? And does the gap close when the ladder is built in another way?
+
+\section{Result}
+\begin{itemize}
+\item \textbf{Most supernovae fall short.} 36 of 42 are fainter than the curve needs. They scatter by 0.13 mag around the measured value.
+\item \textbf{None of ten other choices closes the gap.} It ranges from $0.09\pm0.04$ to $0.24\pm0.04$ mag.
+\item \textbf{No single galaxy carries it.} Leaving out one galaxy at a time gives rates between 72.4 (without NGC 5584) and 73.5 (without NGC 1365).
+\item \textbf{The 12 nearest galaxies come closest,} at $2.3\sigma$ from the curve. The 13 in between lie farther away, at $5.5\sigma$.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-057_fig1.png}
+\caption{Top: peak brightness of 42 supernovae with Cepheid distances. Bottom: the gap to the IHD curve under other choices.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{The ladder refitted. The gap is $5\log_{10}(H_0/67.89)$.}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Choice & $H_0$ (km/s/Mpc) & Gap (mag) & From IHD\\
+\midrule
+Everything, as published & $73.0\pm1.0$ & $0.159\pm0.030$ & $5.3\sigma$\\
+Only NGC 4258 & $72.4\pm1.5$ & $0.141\pm0.046$ & $3.0\sigma$\\
+Only the Large Magellanic Cloud & $73.5\pm1.4$ & $0.174\pm0.040$ & $4.3\sigma$\\
+Only the Milky Way & $73.0\pm1.2$ & $0.157\pm0.035$ & $4.4\sigma$\\
+Only periods above 10 days & $72.5\pm1.0$ & $0.142\pm0.031$ & $4.5\sigma$\\
+Only periods below 35 days & $73.7\pm1.2$ & $0.178\pm0.036$ & $5.0\sigma$\\
+No effect of chemistry & $73.2\pm1.0$ & $0.163\pm0.030$ & $5.4\sigma$\\
+Own slope in far galaxies & $75.9\pm1.5$ & $0.242\pm0.044$ & $5.5\sigma$\\
+The 12 nearest galaxies & $70.8\pm1.3$ & $0.092\pm0.040$ & $2.3\sigma$\\
+The 13 in between & $75.0\pm1.4$ & $0.216\pm0.040$ & $5.5\sigma$\\
+The 12 farthest & $72.7\pm1.6$ & $0.148\pm0.048$ & $3.1\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item The refits share most of their data, so their agreement is not eleven separate confirmations.
+\item The three groups of galaxies were cut by distance alone. Their gaps do not grow or shrink steadily with distance.
+\item Only choices inside the SH0ES release are tested. Other colour laws and other selections of supernovae are not. IHD-CAL-035 tests light curves, colour and host galaxies.
+\item The peak magnitudes of single supernovae use Cepheid distances that share the zero point of the anchors.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-057\_Can\_Any\_Choice\_Close\_It.py}, with results in \texttt{IHD-CAL-057\_results.json}. \textbf{Data.} SH0ES 2022 release, arXiv:2112.04510, in the cleaned text copy of arXiv:2412.07840 (github.com/marcushogas/Cepheid-Distance-Ladder-Data). \par}
+\end{document}

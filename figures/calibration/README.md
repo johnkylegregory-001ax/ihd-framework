@@ -52,6 +52,10 @@ The information density divided by the Gamma Energy Floor. IHD keeps it between 
 <a href="IHD-CAL-052_fig1.png"><img src="IHD-CAL-052_fig1.png" width="380" alt="The shape of voids and hydrogen clouds, and the information fraction it gives"></a>
 <a href="IHD-CAL-053_fig1.png"><img src="IHD-CAL-053_fig1.png" width="380" alt="Bits on the horizon against mass, from merged black holes to M87*"></a>
 <a href="IHD-CAL-054_fig1.png"><img src="IHD-CAL-054_fig1.png" width="380" alt="Predictions for Euclid as differences from the IHD curve, with expected errors"></a>
+<a href="IHD-CAL-055_fig1.png"><img src="IHD-CAL-055_fig1.png" width="380" alt="The distance ladder in three rungs, with the gap at the third"></a>
+<a href="IHD-CAL-056_fig1.png"><img src="IHD-CAL-056_fig1.png" width="380" alt="Brightness of 3,130 Cepheids against the period of their pulse, and the slope in each galaxy"></a>
+<a href="IHD-CAL-057_fig1.png"><img src="IHD-CAL-057_fig1.png" width="380" alt="The gap to the IHD curve under ten other choices in the ladder"></a>
+<a href="IHD-CAL-058_fig1.png"><img src="IHD-CAL-058_fig1.png" width="380" alt="Distances from other stars compared with Cepheids in the same galaxies"></a>
 <a href="IHD-CAL-036_fig1.png"><img src="IHD-CAL-036_fig1.png" width="380" alt="The information fraction and its complement against the size of the universe, with DESI, SDSS and clock galaxies"></a>
 </p>
 

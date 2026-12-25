@@ -1,0 +1,77 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-058: Same galaxies, other stars},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-058}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-058\par}\vspace{3pt}{\large Do Other Stars Tell the Same Distance?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+If something about Cepheids caused the gap, other kinds of stars in the same galaxies would place them farther away. The whole gap is $0.159\pm0.030$ mag (IHD-CAL-055). Four other methods are compared with Cepheids seen by Hubble, galaxy by galaxy:
+\begin{itemize}
+\item \textbf{Cepheids seen by Webb,} with sharper images that separate crowded stars.
+\item \textbf{Red giants} at their brightest point (TRGB), which in red light hardly depends on age or chemistry.
+\item \textbf{JAGB stars,} carbon-rich giants with a nearly fixed infrared brightness.
+\item \textbf{Miras,} old stars that pulse over hundreds of days.
+\end{itemize}
+Two teams, SH0ES and CCHP, measured red giants and JAGB stars independently. All distances rest on NGC 4258 at $\mu=29.40$.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{All seven sets agree with the Hubble Cepheids} within $1.2\sigma$.
+\item \textbf{Together the other stars,} in 19 galaxies, differ by $+0.005\pm0.047$ mag. The gap would need 0.159, which is $2.8\sigma$ away.
+\item \textbf{Both teams agree} on this comparison, though they publish different expansion rates.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-058_fig1.png}
+\caption{Top: distance from other stars minus distance from Hubble Cepheids in each galaxy. Bottom: the average of each set. Orange: the difference expected if Hubble Cepheids alone caused the gap.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Average difference from Hubble Cepheids, and its distance from the whole gap (error of the gap not included).}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Stars & Galaxies & Difference (mag) & From the gap\\
+\midrule
+Cepheids, Webb & 15 & $-0.023\pm0.044$ & $4.2\sigma$\\
+Red giants, Webb (CCHP) & 10 & $+0.031\pm0.053$ & $2.4\sigma$\\
+Red giants, Webb (SH0ES) & 8 & $+0.002\pm0.066$ & $2.4\sigma$\\
+Red giants, Hubble (CCHP) & 11 & $+0.005\pm0.054$ & $2.8\sigma$\\
+JAGB stars, Webb (CCHP) & 7 & $+0.037\pm0.063$ & $1.9\sigma$\\
+JAGB stars, Webb (SH0ES) & 5 & $-0.032\pm0.064$ & $3.0\sigma$\\
+Miras, Hubble & 2 & $-0.095\pm0.081$ & $3.1\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{What it means for the open question}
+A cause that acts on Cepheids alone is disfavoured. What remains must act alike on four kinds of stars in these galaxies, or on their common anchor, or on the supernovae, or on the expansion between the two groups of supernovae.
+
+\section{Limits}
+\begin{itemize}
+\item All sets share the distance of NGC 4258 (1.5\%), so an error there would not show.
+\item The error of each method's zero point is added once to its average and dominates it. Without it the errors are 0.02 to 0.07 mag.
+\item CCHP finds $H_0=70.4\pm1.2$ (statistical) with red giants (arXiv:2408.06153). It uses another set of distant supernovae and 24 calibrators. This comparison of distances does not test that step.
+\item The combined value counts each galaxy once. It takes 0.035 mag for the shared zero point of the other stars.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-058\_Same\_Galaxies\_Other\_Stars.py}, with results in \texttt{IHD-CAL-058\_results.json}. \textbf{Data.} host\_data\_wJWST.dat, github.com/PantheonPlusSH0ES/DataRelease, listing arXiv:2112.04510, 2408.11770 and 2408.06153, with the Mira values of Huang et al.\ 2024.\par}
+\end{document}

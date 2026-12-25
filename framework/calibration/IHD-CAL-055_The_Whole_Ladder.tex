@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-055: The whole ladder},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-055}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-055\par}\vspace{3pt}{\large Which Rung of the Ladder Opens the Gap?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+The nearby expansion rate comes from a ladder of three rungs. Each rung compares two ways of measuring the same distances. This document puts all three on one plot, with the IHD curve that Planck alone sets (IHD-CAL-021) at the top end.
+\begin{enumerate}
+\item \textbf{Geometry and Cepheids:} parallax in the Milky Way, eclipsing stars in the Large Magellanic Cloud, water masers in NGC 4258.
+\item \textbf{Cepheids and Type Ia supernovae:} 37 galaxies with 42 supernovae.
+\item \textbf{Supernovae and the curve:} 277 supernovae at $0.023<z<0.15$.
+\end{enumerate}
+The ladder is one linear fit, $y=Lq$ with the full covariance of 3,490 values. It returns $H_0=73.04\pm1.01$ km/s/Mpc. SH0ES publishes $73.04\pm1.04$, with systematic checks added.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The first rung agrees with itself.} Each anchor, predicted from the other two, comes out within $0.6\sigma$.
+\item \textbf{The second rung sets the brightness of supernovae:} $M_B=-19.25\pm0.03$. Its average is zero by construction. The galaxies scatter around it as their errors allow ($\chi^2=35.6$ for 37 galaxies).
+\item \textbf{The gap shows at the third rung.} Supernovae with that brightness lie $0.16\pm0.03$ mag nearer than the IHD curve says, a gap of $5.3\sigma$. All six redshift bins show it, between 0.12 and 0.19 mag.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-055_fig1.png}
+\caption{Top: distance by one method against distance by the other. Bottom: the difference on each rung. Points for rungs 2 and 3 are averages.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Differences on each rung, second method minus first.}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}llc@{}}
+\toprule
+Rung & Comparison & Magnitudes\\
+\midrule
+1 & Milky Way, Cepheids of the other two anchors & $-0.003\pm0.036$\\
+1 & Large Magellanic Cloud & $+0.022\pm0.039$\\
+1 & NGC 4258 & $-0.023\pm0.044$\\
+2 & 37 galaxies, supernovae against Cepheids & 0 by construction, $\pm0.029$\\
+3 & 277 supernovae against the IHD curve & $-0.160\pm0.030$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{How to read it}
+The curve enters only at the third rung, so an error lower down would also show there. The plot says where the gap becomes visible, not what causes it. IHD-CAL-056 to 058 look at the lower rungs one by one. The registered value of the gap, $0.172\pm0.024$ mag (IHD-CAL-027), uses the Distance Network average of 73.50. SH0ES alone gives $0.159\pm0.030$.
+
+\section{Limits}
+\begin{itemize}
+\item The Milky Way is not drawn, since its Cepheids have no single distance.
+\item In rung 1 the three tests share data, so they are not independent.
+\item Supernova redshifts are taken from Pantheon+. They differ slightly from those behind the 2022 fit, which moves the third rung by 0.001 mag.
+\item $\Lambda$CDM fitted to Planck shows the same gap.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-055\_The\_Whole\_Ladder.py}, with results in \texttt{IHD-CAL-055\_results.json}. \textbf{Data.} SH0ES 2022 release, arXiv:2112.04510, in the cleaned text copy of arXiv:2412.07840 (github.com/marcushogas/Cepheid-Distance-Ladder-Data). Pantheon+SH0ES, arXiv:2202.04077.\par}
+\end{document}
