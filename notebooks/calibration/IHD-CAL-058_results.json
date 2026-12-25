@@ -1,0 +1,636 @@
+{
+ "expected_if_cepheids": [
+  0.15893003930256455,
+  0.029941259186205646
+ ],
+ "hubble_cepheid_zero_point_error": 0.025,
+ "sets": [
+  {
+   "name": "Cepheids, Webb",
+   "mean": -0.023052791693436266,
+   "error": 0.04355494868528699,
+   "error_scatter_only": 0.019288171374652982,
+   "chi2": 12.103505415600445,
+   "from_zero": -0.5292806532733576,
+   "from_gap": -4.178235458637453,
+   "galaxies": [
+    {
+     "galaxy": "M101",
+     "mu": 29.188,
+     "mu_error": 0.05,
+     "other": 29.1235,
+     "other_error": 0.035,
+     "difference": -0.06449999999999889,
+     "error": 0.06103277807866852
+    },
+    {
+     "galaxy": "N5643",
+     "mu": 30.553,
+     "mu_error": 0.059,
+     "other": 30.5065,
+     "other_error": 0.035,
+     "difference": -0.04650000000000176,
+     "error": 0.06860029154456998
+    },
+    {
+     "galaxy": "N4424",
+     "mu": 30.854,
+     "mu_error": 0.131,
+     "other": 31.045,
+     "other_error": 0.13,
+     "difference": 0.1910000000000025,
+     "error": 0.18455622449540954
+    },
+    {
+     "galaxy": "N4536",
+     "mu": 30.87,
+     "mu_error": 0.056,
+     "other": 30.921,
+     "other_error": 0.04,
+     "difference": 0.05099999999999838,
+     "error": 0.06881860213634101
+    },
+    {
+     "galaxy": "N1448",
+     "mu": 31.298,
+     "mu_error": 0.044,
+     "other": 31.289,
+     "other_error": 0.03,
+     "difference": -0.008999999999996788,
+     "error": 0.05325410782277739
+    },
+    {
+     "galaxy": "N1365",
+     "mu": 31.378,
+     "mu_error": 0.056,
+     "other": 31.312,
+     "other_error": 0.04,
+     "difference": -0.06599999999999895,
+     "error": 0.06881860213634101
+    },
+    {
+     "galaxy": "N2442",
+     "mu": 31.459,
+     "mu_error": 0.069,
+     "other": 31.442,
+     "other_error": 0.04,
+     "difference": -0.01699999999999946,
+     "error": 0.07975587752636165
+    },
+    {
+     "galaxy": "N1559",
+     "mu": 31.5,
+     "mu_error": 0.066,
+     "other": 31.371,
+     "other_error": 0.03,
+     "difference": -0.12900000000000134,
+     "error": 0.07249827584156743
+    },
+    {
+     "galaxy": "N4038",
+     "mu": 31.612,
+     "mu_error": 0.119,
+     "other": 31.67,
+     "other_error": 0.03,
+     "difference": 0.05800000000000338,
+     "error": 0.122723265927859
+    },
+    {
+     "galaxy": "N7250",
+     "mu": 31.642,
+     "mu_error": 0.128,
+     "other": 31.485,
+     "other_error": 0.06,
+     "difference": -0.15700000000000003,
+     "error": 0.14136477637657832
+    },
+    {
+     "galaxy": "N3972",
+     "mu": 31.644,
+     "mu_error": 0.093,
+     "other": 31.701,
+     "other_error": 0.05,
+     "difference": 0.05700000000000216,
+     "error": 0.10558882516630252
+    },
+    {
+     "galaxy": "N5584",
+     "mu": 31.773,
+     "mu_error": 0.057,
+     "other": 31.838,
+     "other_error": 0.03,
+     "difference": 0.06500000000000128,
+     "error": 0.06441273166075166
+    },
+    {
+     "galaxy": "N4639",
+     "mu": 31.823,
+     "mu_error": 0.087,
+     "other": 31.79,
+     "other_error": 0.06,
+     "difference": -0.03300000000000125,
+     "error": 0.10568348972285121
+    },
+    {
+     "galaxy": "N3447",
+     "mu": 31.947,
+     "mu_error": 0.042,
+     "other": 31.95,
+     "other_error": 0.03,
+     "difference": 0.0030000000000001137,
+     "error": 0.051613951602255764
+    },
+    {
+     "galaxy": "N5468",
+     "mu": 33.127,
+     "mu_error": 0.078,
+     "other": 32.975,
+     "other_error": 0.03,
+     "difference": -0.15200000000000102,
+     "error": 0.08357032966310471
+    }
+   ]
+  },
+  {
+   "name": "Red giants, Webb (CCHP)",
+   "mean": 0.030545814858710805,
+   "error": 0.053096671398926605,
+   "error_scatter_only": 0.031132884762668397,
+   "chi2": 4.611299121231532,
+   "from_zero": 0.5752868127874455,
+   "from_gap": -2.417933574014004,
+   "galaxies": [
+    {
+     "galaxy": "M101",
+     "mu": 29.188,
+     "mu_error": 0.05,
+     "other": 29.151,
+     "other_error": 0.042,
+     "difference": -0.036999999999999034,
+     "error": 0.06529931086925804
+    },
+    {
+     "galaxy": "N5643",
+     "mu": 30.553,
+     "mu_error": 0.059,
+     "other": 30.643,
+     "other_error": 0.071,
+     "difference": 0.08999999999999986,
+     "error": 0.09231467922275416
+    },
+    {
+     "galaxy": "N4424",
+     "mu": 30.854,
+     "mu_error": 0.131,
+     "other": 30.926,
+     "other_error": 0.03,
+     "difference": 0.07199999999999918,
+     "error": 0.13439121995130487
+    },
+    {
+     "galaxy": "N4536",
+     "mu": 30.87,
+     "mu_error": 0.056,
+     "other": 30.923,
+     "other_error": 0.052,
+     "difference": 0.05299999999999727,
+     "error": 0.0764198926981712
+    },
+    {
+     "galaxy": "N1365",
+     "mu": 31.378,
+     "mu_error": 0.056,
+     "other": 31.366,
+     "other_error": 0.069,
+     "difference": -0.012000000000000455,
+     "error": 0.08886506625215558
+    },
+    {
+     "galaxy": "N2442",
+     "mu": 31.459,
+     "mu_error": 0.069,
+     "other": 31.646,
+     "other_error": 0.097,
+     "difference": 0.18700000000000117,
+     "error": 0.11903780911962385
+    },
+    {
+     "galaxy": "N4038",
+     "mu": 31.612,
+     "mu_error": 0.119,
+     "other": 31.645,
+     "other_error": 0.078,
+     "difference": 0.03300000000000125,
+     "error": 0.14228492541376264
+    },
+    {
+     "galaxy": "N7250",
+     "mu": 31.642,
+     "mu_error": 0.128,
+     "other": 31.629,
+     "other_error": 0.047,
+     "difference": -0.012999999999998124,
+     "error": 0.13635615130972273
+    },
+    {
+     "galaxy": "N3972",
+     "mu": 31.644,
+     "mu_error": 0.093,
+     "other": 31.747,
+     "other_error": 0.068,
+     "difference": 0.10300000000000153,
+     "error": 0.11520850663036997
+    },
+    {
+     "galaxy": "N4639",
+     "mu": 31.823,
+     "mu_error": 0.087,
+     "other": 31.774,
+     "other_error": 0.073,
+     "difference": -0.04899999999999949,
+     "error": 0.11356936206565571
+    }
+   ]
+  },
+  {
+   "name": "Red giants, Webb (SH0ES)",
+   "mean": 0.0019974609692184494,
+   "error": 0.06579649908796194,
+   "error_scatter_only": 0.0347012866077351,
+   "chi2": 6.09034359438012,
+   "from_zero": 0.030358164900963595,
+   "from_gap": -2.385120492863097,
+   "galaxies": [
+    {
+     "galaxy": "N5643",
+     "mu": 30.553,
+     "mu_error": 0.059,
+     "other": 30.58,
+     "other_error": 0.06,
+     "difference": 0.02699999999999747,
+     "error": 0.0841486779456457
+    },
+    {
+     "galaxy": "N1448",
+     "mu": 31.298,
+     "mu_error": 0.044,
+     "other": 31.38,
+     "other_error": 0.07,
+     "difference": 0.08200000000000074,
+     "error": 0.08268010643437755
+    },
+    {
+     "galaxy": "N1559",
+     "mu": 31.5,
+     "mu_error": 0.066,
+     "other": 31.5,
+     "other_error": 0.05,
+     "difference": 0.0,
+     "error": 0.08280096617793781
+    },
+    {
+     "galaxy": "N5584",
+     "mu": 31.773,
+     "mu_error": 0.057,
+     "other": 31.81,
+     "other_error": 0.09,
+     "difference": 0.036999999999999034,
+     "error": 0.10653168542738822
+    },
+    {
+     "galaxy": "N3447",
+     "mu": 31.947,
+     "mu_error": 0.042,
+     "other": 31.92,
+     "other_error": 0.09,
+     "difference": -0.02699999999999747,
+     "error": 0.09931767214348108
+    },
+    {
+     "galaxy": "N2525",
+     "mu": 32.059,
+     "mu_error": 0.102,
+     "other": 31.81,
+     "other_error": 0.08,
+     "difference": -0.24899999999999878,
+     "error": 0.12963024338479043
+    },
+    {
+     "galaxy": "N3370",
+     "mu": 32.132,
+     "mu_error": 0.057,
+     "other": 32.19,
+     "other_error": 0.08,
+     "difference": 0.05799999999999983,
+     "error": 0.09822932352408827
+    },
+    {
+     "galaxy": "N5861",
+     "mu": 32.232,
+     "mu_error": 0.102,
+     "other": 32.1,
+     "other_error": 0.11,
+     "difference": -0.1319999999999979,
+     "error": 0.1500133327407934
+    }
+   ]
+  },
+  {
+   "name": "Red giants, Hubble",
+   "mean": 0.005327008791399634,
+   "error": 0.05428859910804227,
+   "error_scatter_only": 0.02687474638231453,
+   "chi2": 12.738882776919333,
+   "from_zero": 0.09812389486783597,
+   "from_gap": -2.8293791520660236,
+   "galaxies": [
+    {
+     "galaxy": "M101",
+     "mu": 29.188,
+     "mu_error": 0.05,
+     "other": 29.078,
+     "other_error": 0.04,
+     "difference": -0.10999999999999943,
+     "error": 0.06403124237432849
+    },
+    {
+     "galaxy": "N5643",
+     "mu": 30.553,
+     "mu_error": 0.059,
+     "other": 30.475,
+     "other_error": 0.08,
+     "difference": -0.0779999999999994,
+     "error": 0.09940321926376429
+    },
+    {
+     "galaxy": "N4424",
+     "mu": 30.854,
+     "mu_error": 0.131,
+     "other": 31.0,
+     "other_error": 0.06,
+     "difference": 0.1460000000000008,
+     "error": 0.1440867794074113
+    },
+    {
+     "galaxy": "N4536",
+     "mu": 30.87,
+     "mu_error": 0.056,
+     "other": 30.964,
+     "other_error": 0.05,
+     "difference": 0.09399999999999764,
+     "error": 0.07507329751649384
+    },
+    {
+     "galaxy": "N1448",
+     "mu": 31.298,
+     "mu_error": 0.044,
+     "other": 31.32,
+     "other_error": 0.06,
+     "difference": 0.022000000000002018,
+     "error": 0.07440430095095309
+    },
+    {
+     "galaxy": "N1365",
+     "mu": 31.378,
+     "mu_error": 0.056,
+     "other": 31.36,
+     "other_error": 0.05,
+     "difference": -0.018000000000000682,
+     "error": 0.07507329751649384
+    },
+    {
+     "galaxy": "N4038",
+     "mu": 31.612,
+     "mu_error": 0.119,
+     "other": 31.681,
+     "other_error": 0.05,
+     "difference": 0.06900000000000261,
+     "error": 0.12907749610214786
+    },
+    {
+     "galaxy": "N5584",
+     "mu": 31.773,
+     "mu_error": 0.057,
+     "other": 31.822,
+     "other_error": 0.1,
+     "difference": 0.04899999999999949,
+     "error": 0.11510430052782564
+    },
+    {
+     "galaxy": "N3370",
+     "mu": 32.132,
+     "mu_error": 0.057,
+     "other": 32.273,
+     "other_error": 0.05,
+     "difference": 0.14100000000000534,
+     "error": 0.07582216034906945
+    },
+    {
+     "galaxy": "N3021",
+     "mu": 32.473,
+     "mu_error": 0.161,
+     "other": 32.221,
+     "other_error": 0.05,
+     "difference": -0.25200000000000244,
+     "error": 0.1685852899869974
+    },
+    {
+     "galaxy": "N1309",
+     "mu": 32.552,
+     "mu_error": 0.064,
+     "other": 32.499,
+     "other_error": 0.07,
+     "difference": -0.05299999999999727,
+     "error": 0.09484724561103501
+    }
+   ]
+  },
+  {
+   "name": "JAGB stars, Webb (CCHP)",
+   "mean": 0.03734278730031324,
+   "error": 0.06299375637958456,
+   "error_scatter_only": 0.029038136007850934,
+   "chi2": 5.2009844439693005,
+   "from_zero": 0.5928014051947463,
+   "from_gap": -1.930147668438711,
+   "galaxies": [
+    {
+     "galaxy": "M101",
+     "mu": 29.188,
+     "mu_error": 0.05,
+     "other": 29.208,
+     "other_error": 0.045,
+     "difference": 0.019999999999999574,
+     "error": 0.06726812023536856
+    },
+    {
+     "galaxy": "N5643",
+     "mu": 30.553,
+     "mu_error": 0.059,
+     "other": 30.582,
+     "other_error": 0.038,
+     "difference": 0.028999999999999915,
+     "error": 0.070178344238091
+    },
+    {
+     "galaxy": "N4536",
+     "mu": 30.87,
+     "mu_error": 0.056,
+     "other": 30.971,
+     "other_error": 0.034,
+     "difference": 0.10099999999999909,
+     "error": 0.0655133574166368
+    },
+    {
+     "galaxy": "N1365",
+     "mu": 31.378,
+     "mu_error": 0.056,
+     "other": 31.384,
+     "other_error": 0.039,
+     "difference": 0.006000000000000227,
+     "error": 0.06824221567329126
+    },
+    {
+     "galaxy": "N2442",
+     "mu": 31.459,
+     "mu_error": 0.069,
+     "other": 31.605,
+     "other_error": 0.044,
+     "difference": 0.1460000000000008,
+     "error": 0.08183520025025906
+    },
+    {
+     "galaxy": "N7250",
+     "mu": 31.642,
+     "mu_error": 0.128,
+     "other": 31.592,
+     "other_error": 0.043,
+     "difference": -0.05000000000000071,
+     "error": 0.13502962637880622
+    },
+    {
+     "galaxy": "N4639",
+     "mu": 31.823,
+     "mu_error": 0.087,
+     "other": 31.733,
+     "other_error": 0.039,
+     "difference": -0.08999999999999986,
+     "error": 0.09534149149242421
+    }
+   ]
+  },
+  {
+   "name": "JAGB stars, Webb (SH0ES)",
+   "mean": -0.03168610220908916,
+   "error": 0.06419666110790496,
+   "error_scatter_only": 0.031562815105804436,
+   "chi2": 4.457623469539092,
+   "from_zero": -0.4935786637848591,
+   "from_gap": -2.96925320136598,
+   "galaxies": [
+    {
+     "galaxy": "N5643",
+     "mu": 30.553,
+     "mu_error": 0.059,
+     "other": 30.49,
+     "other_error": 0.04,
+     "difference": -0.06300000000000239,
+     "error": 0.07128113354878694
+    },
+    {
+     "galaxy": "N1448",
+     "mu": 31.298,
+     "mu_error": 0.044,
+     "other": 31.29,
+     "other_error": 0.04,
+     "difference": -0.007999999999999119,
+     "error": 0.05946427498927402
+    },
+    {
+     "galaxy": "N1559",
+     "mu": 31.5,
+     "mu_error": 0.066,
+     "other": 31.39,
+     "other_error": 0.04,
+     "difference": -0.10999999999999943,
+     "error": 0.07717512552629896
+    },
+    {
+     "galaxy": "N5584",
+     "mu": 31.773,
+     "mu_error": 0.057,
+     "other": 31.85,
+     "other_error": 0.04,
+     "difference": 0.07700000000000173,
+     "error": 0.06963476143421474
+    },
+    {
+     "galaxy": "N3447",
+     "mu": 31.947,
+     "mu_error": 0.042,
+     "other": 31.85,
+     "other_error": 0.07,
+     "difference": -0.09699999999999775,
+     "error": 0.08163332652783421
+    }
+   ]
+  },
+  {
+   "name": "Miras, Hubble",
+   "mean": -0.09481252796420513,
+   "error": 0.08068801740113138,
+   "error_scatter_only": 0.06546415929442065,
+   "chi2": 0.0035794183445182265,
+   "from_zero": -1.175050906169318,
+   "from_gap": -3.1447366714355756,
+   "galaxies": [
+    {
+     "galaxy": "M101",
+     "mu": 29.188,
+     "mu_error": 0.05,
+     "other": 29.09,
+     "other_error": 0.068,
+     "difference": -0.09799999999999898,
+     "error": 0.08440379138403678
+    },
+    {
+     "galaxy": "N1559",
+     "mu": 31.5,
+     "mu_error": 0.066,
+     "other": 31.41,
+     "other_error": 0.08,
+     "difference": -0.08999999999999986,
+     "error": 0.10371113729971339
+    }
+   ]
+  }
+ ],
+ "other_stars_together": {
+  "galaxies": 19,
+  "mean": 0.0049757050626474545,
+  "error": 0.046696985666121064,
+  "from_gap": -2.775377089940536,
+  "zero_point_error_used": 0.035,
+  "supernova_galaxies": [
+   "M101",
+   "N1309",
+   "N1365",
+   "N1448",
+   "N1559",
+   "N2442",
+   "N2525",
+   "N3021",
+   "N3370",
+   "N3447",
+   "N3972",
+   "N4038",
+   "N4424",
+   "N4536",
+   "N4639",
+   "N5584",
+   "N5643",
+   "N5861",
+   "N7250"
+  ]
+ }
+}

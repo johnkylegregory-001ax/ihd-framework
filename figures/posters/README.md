@@ -1,6 +1,6 @@
 # Posters
 
-Thirty-five posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
+Thirty-nine posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
 
 <p>
 <a href="IHD-CAL-021_Poster_1_Oldest_Light.pdf"><img src="IHD-CAL-021_Poster_1_Oldest_Light.png" width="270" alt="One curve through the oldest light"></a>
@@ -38,6 +38,10 @@ Thirty-five posters, 24 × 36 in. Click one for the print file (PDF). Each uses 
 <a href="IHD-CAL-052_Poster_Empty_Space.pdf"><img src="IHD-CAL-052_Poster_Empty_Space.png" width="270" alt="Empty space is round"></a>
 <a href="IHD-CAL-053_Poster_Horizon_Law.pdf"><img src="IHD-CAL-053_Poster_Horizon_Law.png" width="270" alt="One law for every black hole"></a>
 <a href="IHD-CAL-054_Poster_Euclid.pdf"><img src="IHD-CAL-054_Poster_Euclid.png" width="270" alt="What Euclid should see"></a>
+<a href="IHD-CAL-055_Poster_Whole_Ladder.pdf"><img src="IHD-CAL-055_Poster_Whole_Ladder.png" width="270" alt="Which rung opens the gap?"></a>
+<a href="IHD-CAL-056_Poster_Cepheid_Law.pdf"><img src="IHD-CAL-056_Poster_Cepheid_Law.png" width="270" alt="One law for every Cepheid?"></a>
+<a href="IHD-CAL-057_Poster_Any_Choice.pdf"><img src="IHD-CAL-057_Poster_Any_Choice.png" width="270" alt="Can any choice close the gap?"></a>
+<a href="IHD-CAL-058_Poster_Other_Stars.pdf"><img src="IHD-CAL-058_Poster_Other_Stars.png" width="270" alt="Other stars, same distance"></a>
 </p>
 
 The calculations are in the [calibration series](../../framework/calibration/README.md).
