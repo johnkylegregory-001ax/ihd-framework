@@ -17,7 +17,7 @@ The latest revision is [17.3](framework/cosmology/rev17/IHD_Revision_17.3.pdf). 
 
 *The orange curve is fitted to Planck 2018 alone, with the energy floor held at π²/4, then carried forward to the SDSS and DESI measurements. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. ΛCDM also fits these data: Planck alone leaves it the shaded range, and adding the galaxies narrows that range. Details are in [IHD-CAL-021](framework/calibration/IHD-CAL-021_Full_Planck_CMB_Test.pdf).*
 
-The same curve is compared with supernovae, helium and deuterium, lensing, ACT DR6 and the matter power spectrum in the [posters](figures/posters/README.md) and the [calibration series](framework/calibration/README.md). One test disagrees: distances measured nearby give a faster expansion today, for IHD and for ΛCDM ([IHD-CAL-027](framework/calibration/IHD-CAL-027_Hubble_Constant.pdf)).
+The same curve is compared with supernovae, helium and deuterium, lensing, ACT DR6 and the matter power spectrum in the [posters](figures/posters/README.md) and the [calibration series](framework/calibration/README.md). One gap stands out: distances measured nearby give a faster expansion today than IHD, by 6.9σ, and ΛCDM shows the same gap. IHD makes a registered prediction for nearby distances, that their scale is off by 0.172 ± 0.024 mag ([IHD-CAL-027](framework/calibration/IHD-CAL-027_Hubble_Constant.pdf)). This has not been shown.
 
 Only Revisions are named "Revision". Other numbered documents and notebooks are named `IHD-SSS-NNN`: a three-letter series and a permanent number.
 

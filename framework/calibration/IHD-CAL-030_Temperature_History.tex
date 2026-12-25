@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-030: Temperature history},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-030}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-030\par}\vspace{3pt}{\large The Temperature of the Oldest Light Through Time\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+IHD lets radiation dilute as $(1+z)^4$ with the number of photons conserved, so $T=T_0(1+z)$. Forty-six measurements out to $z=6.34$ agree.
+\begin{itemize}
+\item \textbf{The law fits with nothing adjusted:} $\chi^2=24.4$ for 46 values.
+\item \textbf{No departure is seen.} With $T=T_0(1+z)^{1-\beta}$, the data give $\beta=0.006\pm0.011$. IHD and $\Lambda$CDM both give $\beta=0$.
+\end{itemize}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Departure from the law, by method.}
+\begin{tabular}{@{}lrcr@{}}
+\toprule
+Data & Values & $\beta$ & $\chi^2$ at $\beta=0$\\
+\midrule
+Planck clusters & 18 & $0.013\pm0.021$ & 15.9\\
+South Pole Telescope clusters & 12 & $0.003\pm0.031$ & 5.4\\
+Gas in front of quasars & 16 & $0.003\pm0.015$ & 3.2\\
+All & 46 & $0.006\pm0.011$ & 24.4\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-030_fig1.png}
+\caption{Top: temperature against redshift. Bottom: measured over predicted.}
+\end{figure}
+
+\section{Why it matters for IHD}
+The theory branch ties its energy floor to today's photon energy density:
+\[ \varepsilon_I=\frac{\pi^2}{4}\,L_\hbar^2\,u_\gamma,\qquad u_\gamma=\frac{\pi^2}{15}\frac{(k_BT_0)^4}{(\hbar c)^3}=0.2606\ {\rm eV\,cm^{-3}}. \]
+If photons had been added or removed since the CMB was released, $T$ would leave the line, and the photon density used in the Planck fit would not match today's.
+
+\section{Method}
+$T_0=2.72548$ K is held at the COBE/FIRAS value. Two-sided errors use the side that faces the curve. The Planck clusters share a systematic error of 0.013 K, fitted as one common shift.
+
+\section{Limits}
+\begin{itemize}
+\item This test does not separate IHD from $\Lambda$CDM, which uses the same law.
+\item The gas values are read from published lists. The clusters in the two cluster sets may overlap.
+\item Collisions can warm the gas, which would raise some of the high-redshift values.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-030\_Temperature\_History.py}, with results in \texttt{IHD-CAL-030\_results.json}. \textbf{Data.} arXiv:1311.4694, 1312.2462, 2404.05037, 2505.02909, 2509.20760 and 2602.22399.\par}
+\end{document}
