@@ -1,0 +1,55 @@
+{
+  "study": "IHD-WEB-035",
+  "date_pacific": "2026-12-17",
+  "repository": "johnkylegregory-001ax/IHD",
+  "base_commit": "14a3911db280c54c6e6fc69f7a87509906a24a84",
+  "base_tree": "0cf85939bf6c8ee8529ed00265e819084e6039b0",
+  "author_proposal": "Equal logarithmic energy intervals; continuation explicitly authorized by the user",
+  "source_inputs": [
+    {
+      "path": "corpus/CURRENT_STATUS.md",
+      "git_blob_sha": "8be22c37e626cc4d9c5d6c9178f62a787e99fe63",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/14a3911db280c54c6e6fc69f7a87509906a24a84/corpus/CURRENT_STATUS.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-034/IHD-WEB-034_Gapped_Bath_and_Metric_Coupling.md",
+      "git_blob_sha": "934cb0f9f42660801685a6dccd48568fcda7da88",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/14a3911db280c54c6e6fc69f7a87509906a24a84/analysis/web/studies/IHD-WEB-034/IHD-WEB-034_Gapped_Bath_and_Metric_Coupling.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-034/gapped_bath_metric.py",
+      "git_blob_sha": "ea2431c6742a3be48fe6be67dac31bc8da6a3169",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/14a3911db280c54c6e6fc69f7a87509906a24a84/analysis/web/studies/IHD-WEB-034/gapped_bath_metric.py"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-034/results.json",
+      "git_blob_sha": "d854d1c90a23b8f7e23bf646603f36f796ec7b42",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/14a3911db280c54c6e6fc69f7a87509906a24a84/analysis/web/studies/IHD-WEB-034/results.json"
+    }
+  ],
+  "accepted_width": {
+    "natural_log": 73.028468,
+    "source": "corpus/CURRENT_STATUS.md",
+    "role": "Supplied accepted range for wide control, not a new floor calibration"
+  },
+  "conventions": {
+    "hbar": 1,
+    "canonical_inertia": 1,
+    "logarithm": "base ten, with exact Jacobian",
+    "final_bin": "shortened at the upper band edge"
+  },
+  "allocation_prescription": "Uniform J -> lambda J interpolation, including consistent counterterm scaling; not physical time evolution or a uniquely measured spectral energy",
+  "validation_scope": "Canonical coordinate invariance, explicit isolated weights, additive ground-shift allocation, reference/base changes and path dependence",
+  "notebook_execution": "Three actual code cells executed sequentially in local CPython; no Jupyter-kernel execution claim",
+  "open_inputs": [
+    "Physical state and full normal/pair covariance",
+    "Bound-mode preparation",
+    "Physical mode measure",
+    "Independent band strength",
+    "Metric coupling and compression response",
+    "Full continuum PSD-8"
+  ],
+  "preservation": "Accepted revisions, earlier studies and frozen WEB-001–030 archive unchanged",
+  "external_physical_inputs": "None added; transformations and allocation identity derived from supplied repository formulas",
+  "ai_assistance": "OpenAI Codex assisted derivation, code, checks and documentation"
+}

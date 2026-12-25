@@ -1,0 +1,88 @@
+{
+  "study": "IHD-WEB-037",
+  "date_pacific": "2026-12-17",
+  "repository": "johnkylegregory-001ax/IHD",
+  "base_commit": "2ad691c194848f908d6b45011e60ffeb164392ed",
+  "base_tree": "64452d1a59d2a0e3067c0eb5cc4569a0a8af2bd6",
+  "source_inputs": [
+    {
+      "path": "corpus/CURRENT_STATUS.md",
+      "git_blob_sha": "8be22c37e626cc4d9c5d6c9178f62a787e99fe63"
+    },
+    {
+      "path": "analysis/PSD_NORMALIZATION.md",
+      "git_blob_sha": "dcb1993fdab2494d81ce0b28138b23039919b3b8"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-031/IHD-WEB-031_Spectral_Normalization.md",
+      "git_blob_sha": "a75e11cdfc4b47cc80a0f4304971d0811b5ad34b"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-033/IHD-WEB-033_Coarse_State_and_Metric_Energy.md",
+      "git_blob_sha": "7fcb615a2e74bc8e0d9b4152783d2a19357b660f"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-033/coarse_bath_dictionary.py",
+      "git_blob_sha": "44bcdea887a8a54a12330463436a620985be545f"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-034/gapped_bath_metric.py",
+      "git_blob_sha": "ea2431c6742a3be48fe6be67dac31bc8da6a3169"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-036/IHD-WEB-036_Metric_Completion_and_Compression.md",
+      "git_blob_sha": "8d0e437a6b023c387ddeb619d501b5c668c5b05a"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-036/metric_completion.py",
+      "git_blob_sha": "a559c8f9d954fe9b4fff78ed0979ae9204d1e949"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-036/results.json",
+      "git_blob_sha": "bfac885db1fde461b5ebd5883d2eae4d1e8409df"
+    }
+  ],
+  "external_context": [
+    {
+      "title": "Constraints on Fluid Dynamics from Equilibrium Partition Functions",
+      "authors": [
+        "Nabamita Banerjee",
+        "Jyotirmoy Bhattacharya",
+        "Sayantani Bhattacharyya",
+        "Sachin Jain",
+        "Shiraz Minwalla",
+        "Tarun Sharma"
+      ],
+      "url": "https://arxiv.org/abs/1203.3544",
+      "pdf_url": "https://arxiv.org/pdf/1203.3544",
+      "doi": "10.1007/JHEP09(2012)046",
+      "scope": "Stationary Gibbs generating functional and redshifted local temperature, equations (1.1)-(1.5); not IHD state selection",
+      "accessed_pacific": "2026-12-17"
+    }
+  ],
+  "authorization": "Continuation of the author's approved investigation of state dependence after WEB-036, within the existing repository workflow.",
+  "execution": {
+    "method": "Sequential local CPython execution of the displayed notebook code cells",
+    "jupyter_kernel_used": false,
+    "environment_file": "environment.json",
+    "seed": 37017
+  },
+  "new_result": "The common-scaling lapse response differs between stationary Gibbs re-equilibration and isolated fixed populations by n_* T C_V (1-2 s_X)^2, equal to n_* beta times conserved source covariance.",
+  "constraints": [
+    "No thermal reset of historical WEB-028",
+    "Fixed proper multiplicity is assumed, not derived",
+    "Hydrostatic derivatives are not automatically real-time clock coefficients",
+    "No fitted cosmological temperature, abundance or rate",
+    "Reference differences are signed, not independent positive fluids",
+    "Accepted revisions, earlier studies and frozen archive are preserved"
+  ],
+  "open_inputs": [
+    "Physical mode measure",
+    "Actual coarse initial state and covariance",
+    "Metric coupling s(X) or G[g]",
+    "Population exchange kernel and consistent source noise",
+    "Independent amplitude",
+    "Finite-k gravity and continuum PSD-8"
+  ],
+  "ai_assistance": "Developed with OpenAI Codex assistance; finite mathematical checks are not observational validation"
+}

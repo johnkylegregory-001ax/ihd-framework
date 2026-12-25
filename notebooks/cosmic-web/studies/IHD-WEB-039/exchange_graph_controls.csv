@@ -1,0 +1,4 @@
+graph,exchange_edges,conserved_directions,static_susceptibility,spectral_projection,L_times_d_norm
+no_exchange,0,4,6.497679183815553e-17,0.0,0.0
+mirror_components,2,2,0.7690649895215965,0.7690649895215966,0.5614386142611983
+connected_control,3,1,0.7690649895215963,0.7690649895215963,0.31116164668858043

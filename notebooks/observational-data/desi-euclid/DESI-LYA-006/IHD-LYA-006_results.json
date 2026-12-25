@@ -1,0 +1,41 @@
+{
+  "notebook_id": "IHD-LYA-006",
+  "paper_id": "DESI-LYA-006",
+  "paper_arxiv_id": "2607.27412",
+  "paper_url": "https://arxiv.org/abs/2607.27412",
+  "source": {
+    "status": "PASS",
+    "sha256": "5c7504bfe8ebe0165e0918151fd6da3eedd7093d7d3e7f27da84129368615588",
+    "expected_sha256": "5c7504bfe8ebe0165e0918151fd6da3eedd7093d7d3e7f27da84129368615588",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/03_DESI_LYMAN_ALPHA/2026_Bernal_CoLoRe_2LPT_Lyman_Alpha_Mocks_arxiv260727412v2.pdf",
+    "bytes": 796017
+  },
+  "sample_overlap": "DESI DR2 Ly-alpha forest; several papers reuse the same sightlines/mocks",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "UNRESOLVED",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "colore_mocks",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {},
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    }
+  }
+}

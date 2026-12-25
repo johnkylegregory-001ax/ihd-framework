@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+
+Notebook[{
+Cell["JWL M12 - Jewel Phase Surface", "Title"],
+Cell["Mathematica companion for the experimental/statistical g_eff(T,gamma) landscape.", "Subtitle"],
+Cell["Status: scaffold only. This notebook must not be treated as executed evidence until it is run in Mathematica and the outputs are reviewed.", "Text"],
+
+Cell["1. Scope And Inputs", "Section"],
+Cell["Goal: construct g_eff = g_eff(T, gamma), or the appropriate reduced interaction coordinate, from reviewed Dataset 001 outputs.", "Text"],
+Cell["projectRoot = ExpandFileName[FileNameJoin[{NotebookDirectory[], \"..\", \"..\"}]];\ntableDir = FileNameJoin[{projectRoot, \"outputs\", \"tables\", \"wei_2026\"}];\nprocessedDir = FileNameJoin[{projectRoot, \"data\", \"processed\", \"wei_2026\"}];\nmathOutDir = FileNameJoin[{projectRoot, \"outputs\", \"mathematica\", \"JWL_M12\"}];\nIf[!DirectoryQ[mathOutDir], CreateDirectory[mathOutDir, CreateIntermediateDirectories -> True]];\n<|\"TableDirectory\" -> tableDir, \"ProcessedDirectory\" -> processedDir, \"OutputDirectory\" -> mathOutDir|>", "Input"],
+
+Cell["2. Load Phase Data", "Section"],
+Cell["Use JWL_05/JWL_08 outputs when available. Raw Fig3a phase-space tables can support interpolation only after their columns are reviewed.", "Text"],
+Cell["ClearAll[phaseRows, phasePath];\nphasePath = FileNameJoin[{tableDir, \"g_eff_phase_map.csv\"}];\nphaseRows = If[FileExistsQ[phasePath], Import[phasePath, \"Dataset\"], Missing[\"RunJWL05AndJWL08First\"]];\nphaseRows", "Input"],
+
+Cell["3. Interpolate Surface", "Section"],
+Cell["Interpolate measured points and overlay the Bose endpoint g = 0, intermediate corridor 0 < g < 1, and Fermi endpoint g = 1.", "Text"],
+Cell["ClearAll[points, gSurface];\npoints = Missing[\"InsertReviewedTriples_T_gamma_gEff\"];\ngSurface = Interpolation[points];\nShow[\n  Plot3D[gSurface[t, gam], {t, 0, 1}, {gam, 0, 1}, PlotRange -> {0, 1}, AxesLabel -> {\"T\", \"gamma\", \"g_eff\"}, PlotLabel -> \"Jewel phase surface\"],\n  Graphics3D[{Red, PointSize[Medium], Point[points]}]\n]", "Input"],
+
+Cell["4. Endpoint Overlay", "Section"],
+Cell["The landscape should visibly separate g = 0, 0 < g < 1, and g = 1 regions without using interpolation as a discovery claim by itself.", "Text"],
+Cell["ClearAll[classifyG];\nclassifyG[value_] := Which[value <= 0.05, \"Bose endpoint\", value >= 0.95, \"Fermi endpoint\", 0 < value < 1, \"Jewel corridor\", True, \"out of bounds\"];\nMissing[\"ClassifyReviewedGridAfterInterpolation\"]", "Input"],
+
+Cell["5. Gate", "Section"],
+Cell["Gate: this notebook creates the Bose-Jewel-Fermi landscape, but it does not authorize a dynamic Jewel law until JWL_M13 finds residual structure.", "Text"]
+},
+WindowTitle -> "JWL M12 - Jewel Phase Surface",
+StyleDefinitions -> "Default.nb"
+]

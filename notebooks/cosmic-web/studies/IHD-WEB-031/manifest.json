@@ -1,0 +1,66 @@
+{
+  "study": "IHD-WEB-031",
+  "date": "2026-12-13",
+  "files": [
+    {
+      "path": "01_static_spectral_weight.png",
+      "bytes": 118142,
+      "sha256": "234b443ecb6723c2606cceb4df18b30b834aeb1bc423a2e462bca650645b620d"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 992,
+      "sha256": "8c8d63c136e0d5632c09dd6ab86acf2e782b28a99945100487877d9090e00562"
+    },
+    {
+      "path": "IHD-WEB-031_Executed.ipynb",
+      "bytes": 164480,
+      "sha256": "e118fe4a6fce5563b016871df21e950131e947214245028898751e2aa4fc5119"
+    },
+    {
+      "path": "IHD-WEB-031_Spectral_Normalization.md",
+      "bytes": 15415,
+      "sha256": "c54ff778d1c5327b39a1e307ea554e954e719828aef9c7d8adff62955655c829"
+    },
+    {
+      "path": "README.md",
+      "bytes": 975,
+      "sha256": "15ac8ac7140480378a54ba088989e98ce218fec87a50acdc35038bd9eb87249e"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 4028,
+      "sha256": "54fabdde5d1c4863526c058a5e2439bfa27ea5cdfcc12427f36d5f3e96414a9b"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 114,
+      "sha256": "870e9e57982f1ec4f841a2e87c53214d89cc2c4e62c223391694894d4710cf48"
+    },
+    {
+      "path": "inputs/WEB028_results.json",
+      "bytes": 3203,
+      "sha256": "3e1b575a187ee6b166c37485758e7b87b0f74085bba8ede591ae0209b091a027"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 2005,
+      "sha256": "1070b7a4b8bd2ba6d008651f8703fd4e950db7846677a830230a1e81961fad94"
+    },
+    {
+      "path": "results.json",
+      "bytes": 8448,
+      "sha256": "84e2336ebabcdc83078deb4172507c9e2dbcd591af2ac366fa1ee8818d2330ed"
+    },
+    {
+      "path": "spectral_line_weights.csv",
+      "bytes": 874,
+      "sha256": "946f5ab99de2a84a459986251c558476c7b503f59e037b65210440acd520ae83"
+    },
+    {
+      "path": "spectral_normalization.py",
+      "bytes": 12581,
+      "sha256": "81c6942af4dc7cefd105dfc32f240cdcfdd374b24ee2d83adab6c538587c2154"
+    }
+  ]
+}

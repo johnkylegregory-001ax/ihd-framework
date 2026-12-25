@@ -1,0 +1,8 @@
+{
+  "paper_id": "EUC-009",
+  "program": "EUC",
+  "notebook_identifier": "IHD-EUC-009",
+  "status": "EXECUTED; see results JSON for PASS/FAIL/UNRESOLVED gates",
+  "notebook_path": "IHD-EUC-009.ipynb",
+  "results_path": "IHD-EUC-009_results.json"
+}

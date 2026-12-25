@@ -1,0 +1,55 @@
+{
+  "notebook_id": "IHD-SNI-002",
+  "paper_id": "SNI-002",
+  "paper_arxiv_id": "2607.24443",
+  "paper_url": "https://arxiv.org/abs/2607.24443",
+  "source": {
+    "status": "PASS",
+    "sha256": "9f6956e7663dc16b4ae4a820f1107fdda43700afd7e4c6bb58f3962111b6d28d",
+    "expected_sha256": "9f6956e7663dc16b4ae4a820f1107fdda43700afd7e4c6bb58f3962111b6d28d",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/06_SUPERNOVAE_DISTANCE_LADDER/2026_Choudhury_Corrected_Pantheon_DES_Dovekie_Hubble_Constant_arxiv260724443v2.pdf",
+    "bytes": 502170
+  },
+  "sample_overlap": "DES-Dovekie/Pantheon+ SN; SNI-001 additionally reuses DESI DR2 BAO",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "UNRESOLVED",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "local_ladder",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {
+      "H0_local": [
+        73.499,
+        0.809
+      ],
+      "H0_CMB_LCDM": [
+        67.24,
+        0.35
+      ]
+    },
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "published_nominal_difference": {
+      "difference_km_s_Mpc": 6.259,
+      "quadrature_sigma": 0.8814652573981575,
+      "note": "Published local vs CMB-LCDM comparison; not IHD H0"
+    }
+  }
+}

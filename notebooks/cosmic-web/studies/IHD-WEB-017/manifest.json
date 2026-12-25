@@ -1,0 +1,30 @@
+{
+  "01_covariance_channels.png": {
+    "size": 292923,
+    "sha256": "014876b0590ac40777246d94aed7466a7d966efcf0755ee29716af679686b9f5"
+  },
+  "IHD-WEB-017.ipynb": {
+    "size": 422560,
+    "sha256": "58f0bca80c4dec502509ccd4cb8ad27f9cd7d1ae64bed7620be4f102a1e2043d"
+  },
+  "IHD-WEB-017_Coarse_Grained_Closure.md": {
+    "size": 22113,
+    "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+  },
+  "build_notebook.py": {
+    "size": 3574,
+    "sha256": "f6261cb123706d90a89c9275427f07de51d261c62fcea84f0c117a594b6930cd"
+  },
+  "coarse_covariance.py": {
+    "size": 7227,
+    "sha256": "9568fca3c2fe7846024cb7b7de0046fa0cc7f5c66090552a4a3f0528484a0d1e"
+  },
+  "results.json": {
+    "size": 3174,
+    "sha256": "f45dc3d63025fe0faaa412e326dc6ff100dc1e0a98f3db5dcd9e30dd91f2040a"
+  },
+  "source_provenance.json": {
+    "size": 1147,
+    "sha256": "7b9d04e438b2991ab313e3797172a86f76b6483739994690646cc2d3efbaf664"
+  }
+}

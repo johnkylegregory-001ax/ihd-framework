@@ -1,0 +1,241 @@
+{
+  "study": "IHD-WEB-019",
+  "checks": [
+    {
+      "name": "unimodular tensor volume",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "tensor expansion unchanged",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "tensor shear squared",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "direct spatial Ricci scalar for tensor wave",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "quadratic geometric tensor contact",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "equal tensor kinetic and gradient shifts",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "minimum shell first tensor vertex zero",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "minimum shell second tensor vertex nonzero",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "angular fourth moment",
+      "passed": true,
+      "error": 8.326672684688674e-16
+    },
+    {
+      "name": "tensor shear curvature is 2 epsilon / 15",
+      "passed": true,
+      "error": 6.369112764970097e-09
+    },
+    {
+      "name": "shell curvature expansion coefficient",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite positive state energy width 0.003",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "shared scalar/tensor moment width 0.003",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite positive state energy width 0.01",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "shared scalar/tensor moment width 0.01",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite positive state energy width 0.03",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "shared scalar/tensor moment width 0.03",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite positive state energy width 0.1",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "shared scalar/tensor moment width 0.1",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite positive state energy width 0.3",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "shared scalar/tensor moment width 0.3",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite positive state energy width 1.0",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "shared scalar/tensor moment width 1.0",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "narrow state C / energy tends to one quarter",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "narrow state metric density tends to half canonical energy",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "narrow state tensor shear curvature tends to 2/15",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "equal-energy reciprocal branches have equal state weights",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "reciprocal branches cancel gradient stiffness vertex",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "monotone covariance static slope sign",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "full homogeneous lapse source",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "metric density per stationary mode",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "minimum lapse vertex E / 2",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar density and tensor contact share C",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite-mode lapse vertex diagonal limit",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "passed": 34,
+  "total": 34,
+  "spectral_rows": [
+    {
+      "width": 0.003,
+      "raw_energy": 0.007015821929654062,
+      "normalizing_factor": 142.5349745228366,
+      "C": 0.24775341799095427,
+      "rho": 0.5044931640180912,
+      "pressure": 0.002995442678727535,
+      "shear_adiabatic": 0.134728242237609,
+      "shear_contact": 0.13513059894056983
+    },
+    {
+      "width": 0.01,
+      "raw_energy": 0.013073090865898827,
+      "normalizing_factor": 76.4930046197798,
+      "C": 0.24253908811174338,
+      "rho": 0.5149218237765132,
+      "pressure": 0.009947882517675477,
+      "shear_adiabatic": 0.13794363722405506,
+      "shear_contact": 0.13930206284393862
+    },
+    {
+      "width": 0.03,
+      "raw_energy": 0.024040851999271366,
+      "normalizing_factor": 41.59586357548011,
+      "C": 0.22787992577878677,
+      "rho": 0.5442401484424264,
+      "pressure": 0.029493432294950894,
+      "shear_adiabatic": 0.14682986915821444,
+      "shear_contact": 0.15102939271030388
+    },
+    {
+      "width": 0.1,
+      "raw_energy": 0.055046686619852306,
+      "normalizing_factor": 18.166397678136637,
+      "C": 0.18021344056221547,
+      "rho": 0.6395731188755691,
+      "pressure": 0.09304874591704605,
+      "shear_adiabatic": 0.17445606939037114,
+      "shear_contact": 0.18916258088356094
+    },
+    {
+      "width": 0.3,
+      "raw_energy": 0.19760869894953934,
+      "normalizing_factor": 5.060505966163749,
+      "C": 0.085128720263306,
+      "rho": 0.8297425594733882,
+      "pressure": 0.2198283729822587,
+      "shear_adiabatic": 0.22542782820872706,
+      "shear_contact": 0.2652303571226886
+    },
+    {
+      "width": 1.0,
+      "raw_energy": 3.298363594897892,
+      "normalizing_factor": 0.30318064434947695,
+      "C": 0.008789082111835796,
+      "rho": 0.9824218357763284,
+      "pressure": 0.3216145571842189,
+      "shear_adiabatic": 0.26279972178251154,
+      "shear_contact": 0.32630206764386477
+    }
+  ],
+  "shell_shear_curvature": 0.1333333397024461,
+  "status": "Conditional action/contact and state-shape controls. No completed native causal action, cosmological normalization, or lensing fit."
+}

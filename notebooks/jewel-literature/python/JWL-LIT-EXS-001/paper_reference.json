@@ -1,0 +1,28 @@
+{
+  "id": "JWL-LIT-EXS-001",
+  "title": "Anyonic Neural Network Wavefunctions",
+  "authors": [
+    "Andres Perez Fadon",
+    "Pok Man Tam",
+    "Leyna Shackleton"
+  ],
+  "date": "2026-10-16",
+  "updated": "2026-10-16T17:39:06Z",
+  "arxiv_id": "2610.23815",
+  "doi": "",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/2610.23815v1",
+  "pdf_location": "01_EXCLUSION_STATISTICS/2026_Fadon_Anyonic_Neural_Network_Wavefunctions_arxiv261023815v1.pdf",
+  "pdf_sha256": "50b7a1b859bb061cd7560b68aeacf10e37b7509134fa186e758bf15269743461",
+  "pdf_pages": 32,
+  "pdf_bytes": 2163544,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2610.23815",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-001"
+}

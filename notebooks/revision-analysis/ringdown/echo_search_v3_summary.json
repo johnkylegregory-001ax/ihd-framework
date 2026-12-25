@@ -1,0 +1,250 @@
+{
+ "events": {
+  "GW250114_082203": {
+   "percentile": 1.0924572254799583,
+   "typical_limit": {
+    "formation": 0.48676470588235293,
+    "peak": 0.6789473684210525,
+    "late": 1.345323741007194,
+    "peak_corotating": 0.8027777777777778
+   },
+   "as_run_limit": {
+    "formation": 0.25,
+    "peak": 0.25,
+    "late": 0.25,
+    "peak_corotating": 0.25
+   },
+   "power_at_prediction": {
+    "formation": 0.994,
+    "peak": 0.845,
+    "late": 0.237,
+    "peak_corotating": 0.662
+   }
+  },
+  "GW230814_230901": {
+   "percentile": 18.943422116586213,
+   "typical_limit": {
+    "formation": 1.0,
+    "peak": 1.4068965517241379,
+    "late": 2.762162162162162,
+    "peak_corotating": 1.6523364485981311
+   },
+   "as_run_limit": {
+    "formation": 0.5217391304347827,
+    "peak": 0.751219512195122,
+    "late": 1.5500000000000003,
+    "peak_corotating": 0.8666666666666667
+   },
+   "power_at_prediction": {
+    "formation": 0.469,
+    "peak": 0.221,
+    "late": 0.083,
+    "peak_corotating": 0.156
+   }
+  },
+  "GW240920_124024": {
+   "percentile": 30.349441286022348,
+   "typical_limit": {
+    "formation": 1.0170212765957447,
+    "peak": 1.3952095808383231,
+    "late": null,
+    "peak_corotating": 1.6928
+   },
+   "as_run_limit": {
+    "formation": 0.8102040816326531,
+    "peak": 1.1364705882352943,
+    "late": 2.253658536585366,
+    "peak_corotating": 1.259090909090909
+   },
+   "power_at_prediction": {
+    "formation": 0.476,
+    "peak": 0.234,
+    "late": 0.078,
+    "peak_corotating": 0.171
+   }
+  },
+  "GW231226_101520": {
+   "percentile": 47.98058051854147,
+   "typical_limit": {
+    "formation": 1.1165048543689322,
+    "peak": 1.6162162162162164,
+    "late": null,
+    "peak_corotating": 1.8358974358974358
+   },
+   "as_run_limit": {
+    "formation": 1.0851063829787235,
+    "peak": 1.58,
+    "late": null,
+    "peak_corotating": 1.7947368421052636
+   },
+   "power_at_prediction": {
+    "formation": 0.397,
+    "peak": 0.208,
+    "late": 0.087,
+    "peak_corotating": 0.153
+   }
+  },
+  "GW240615_113620": {
+   "percentile": 20.92869394756187,
+   "typical_limit": {
+    "formation": 1.6491525423728814,
+    "peak": 2.3873015873015877,
+    "late": null,
+    "peak_corotating": 2.721951219512195
+   },
+   "as_run_limit": {
+    "formation": 0.9806451612903226,
+    "peak": 1.4964285714285714,
+    "late": null,
+    "peak_corotating": 1.6655737704918032
+   },
+   "power_at_prediction": {
+    "formation": 0.178,
+    "peak": 0.112,
+    "late": 0.071,
+    "peak_corotating": 0.1
+   }
+  },
+  "GW150914": {
+   "percentile": 51.166199501118626,
+   "typical_limit": {
+    "formation": 1.7240875912408762,
+    "peak": 2.4837209302325585,
+    "late": null,
+    "peak_corotating": null
+   },
+   "as_run_limit": {
+    "formation": 1.7458333333333336,
+    "peak": 2.502325581395349,
+    "late": null,
+    "peak_corotating": null
+   },
+   "power_at_prediction": {
+    "formation": 0.164,
+    "peak": 0.106,
+    "late": 0.07,
+    "peak_corotating": 0.09
+   }
+  },
+  "GW190521_074359": {
+   "percentile": 26.67924620775847,
+   "typical_limit": {
+    "formation": 1.7500000000000002,
+    "peak": 2.5139072847682122,
+    "late": null,
+    "peak_corotating": null
+   },
+   "as_run_limit": {
+    "formation": 1.2545454545454544,
+    "peak": 1.85,
+    "late": null,
+    "peak_corotating": 2.2370370370370374
+   },
+   "power_at_prediction": {
+    "formation": 0.149,
+    "peak": 0.08,
+    "late": 0.045,
+    "peak_corotating": 0.061
+   }
+  }
+ },
+ "combined": {
+  "percentile": 0.31,
+  "typical_limit": {
+   "formation": 0.4592332613390929,
+   "peak": 0.6441948991244766,
+   "late": 1.3012925969447708,
+   "peak_corotating": 0.7426171079429735
+  },
+  "as_run_limit": {
+   "formation": 0.25,
+   "peak": 0.25,
+   "late": 0.25,
+   "peak_corotating": 0.25
+  },
+  "power_at_prediction": {
+   "formation": 0.99885,
+   "peak": 0.9004,
+   "late": 0.2504,
+   "peak_corotating": 0.73405
+  },
+  "prediction_above_background_median": {
+   "formation": 1.0,
+   "peak": 0.99675,
+   "late": 0.80385,
+   "peak_corotating": 0.98425
+  },
+  "typical_efficiency_at_0p25": {
+   "formation": 0.6826,
+   "peak": 0.60195,
+   "late": 0.5362,
+   "peak_corotating": 0.58415
+  }
+ },
+ "combined_without_GW250114": {
+  "percentile": 7.6450000000000005,
+  "typical_limit": {
+   "formation": 0.7122416534181241,
+   "peak": 1.0130222463374932,
+   "late": 2.033189655172414,
+   "peak_corotating": 1.1860041407867494
+  },
+  "as_run_limit": {
+   "formation": 0.25,
+   "peak": 0.25,
+   "late": 0.25,
+   "peak_corotating": 0.25
+  },
+  "power_at_prediction": {
+   "formation": 0.82475,
+   "peak": 0.4079,
+   "late": 0.103,
+   "peak_corotating": 0.29725
+  },
+  "prediction_above_background_median": {
+   "formation": 0.9905,
+   "peak": 0.897,
+   "late": 0.6427,
+   "peak_corotating": 0.84385
+  },
+  "typical_efficiency_at_0p25": {
+   "formation": 0.5733,
+   "peak": 0.54405,
+   "late": 0.5077,
+   "peak_corotating": 0.53005
+  }
+ },
+ "GW250114_alone": {
+  "percentile": 1.185,
+  "typical_limit": {
+   "formation": 0.4835601324016182,
+   "peak": 0.6805544709098008,
+   "late": 1.3434343434343434,
+   "peak_corotating": 0.796433734939759
+  },
+  "as_run_limit": {
+   "formation": 0.25,
+   "peak": 0.25,
+   "late": 0.25,
+   "peak_corotating": 0.25
+  },
+  "power_at_prediction": {
+   "formation": 0.99615,
+   "peak": 0.84575,
+   "late": 0.23725,
+   "peak_corotating": 0.66405
+  },
+  "prediction_above_background_median": {
+   "formation": 1.0,
+   "peak": 0.99125,
+   "late": 0.781,
+   "peak_corotating": 0.9704
+  },
+  "typical_efficiency_at_0p25": {
+   "formation": 0.669,
+   "peak": 0.60545,
+   "late": 0.5497,
+   "peak_corotating": 0.57715
+  }
+ }
+}

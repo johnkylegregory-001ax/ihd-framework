@@ -1,0 +1,3 @@
+branch,gap_over_E0,max_horizon_entropy_fraction_at_floor_energy,minimum_energy_over_floor_energy,direct_entropy_energy_identification_compatible
+bare_Estar_at_floor_reference,1.0,0.07658724063250828,13.057005210545986,False
+running_Estar_at_floor_reference,1.189207115002721,0.06440193610204985,15.52748349700889,False

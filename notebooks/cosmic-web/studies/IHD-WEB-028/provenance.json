@@ -1,0 +1,27 @@
+[
+  {
+    "path": "inputs/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-027/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+    "sha256": "2b933baeabeac9bc0aea29313183779c10e48c74247d2b5cf5009ef35f701384"
+  },
+  {
+    "path": "inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-026/inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+    "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+  },
+  {
+    "path": "inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-026/inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+    "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60"
+  },
+  {
+    "path": "inputs/WEB026_results.json",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-026/results.json",
+    "sha256": "172dc77a3893ef33a5d038b8e8f7b594ffe16b23d56523698d2d4616e008e2a4"
+  },
+  {
+    "path": "inputs/WEB027_results.json",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-027/results.json",
+    "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+  }
+]

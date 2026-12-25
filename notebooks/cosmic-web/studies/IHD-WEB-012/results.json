@@ -1,0 +1,93 @@
+{
+  "checks_passed": 36,
+  "checks": [
+    "clock Ward identity 0",
+    "clock Ward identity 1",
+    "inverse-work covariance condition",
+    "covariance determinant invariant",
+    "instantaneous quench occupation",
+    "instantaneous quench work",
+    "covariance integration k=1.5",
+    "canonical exchange identity k=1.5",
+    "full stress conservation k=1.5",
+    "curvature-work sign k=1.5",
+    "quantum covariance invariant k=1.5",
+    "nonnegative instantaneous occupation k=1.5",
+    "mode Wronskian k=1.5",
+    "work inverse nonsingular in this example k=1.5",
+    "covariance integration k=2.4",
+    "canonical exchange identity k=2.4",
+    "full stress conservation k=2.4",
+    "curvature-work sign k=2.4",
+    "quantum covariance invariant k=2.4",
+    "nonnegative instantaneous occupation k=2.4",
+    "mode Wronskian k=2.4",
+    "work inverse nonsingular in this example k=2.4",
+    "covariance integration k=4.1",
+    "canonical exchange identity k=4.1",
+    "full stress conservation k=4.1",
+    "curvature-work sign k=4.1",
+    "quantum covariance invariant k=4.1",
+    "nonnegative instantaneous occupation k=4.1",
+    "mode Wronskian k=4.1",
+    "work inverse nonsingular in this example k=4.1",
+    "integrated oscillator work balance",
+    "integrated metric pressure work balance",
+    "independent mode functions vs covariances",
+    "independent occupation-coherence evolution",
+    "work-to-state numerical reconstruction",
+    "static geometry control"
+  ],
+  "max_absolute_errors": {
+    "oscillator_work_balance": 2.1402879468723768e-12,
+    "metric_pressure_work_balance": 3.8025693704923924e-12,
+    "mode_covariance_comparison": 4.752148674569412e-11,
+    "occupation_coherence_comparison": 1.51083937027785e-11,
+    "inverse_work_spline_reconstruction": 1.2930147991419005e-05
+  },
+  "mode_examples": [
+    {
+      "kappa": 1.5,
+      "initial_energy": 1.041499986664533,
+      "final_energy": 0.22745782996304578,
+      "total_work": -0.8140421567013938,
+      "final_instantaneous_occupation": 0.04327405061922318,
+      "maximum_instantaneous_occupation": 0.07558345772518116,
+      "initial_metric_density": 0.11335147101982768,
+      "final_metric_density": 0.0015089024537544324
+    },
+    {
+      "kappa": 2.4,
+      "initial_energy": 1.2821829259335642,
+      "final_energy": 0.2763654214346276,
+      "total_work": -1.0058175044989184,
+      "final_instantaneous_occupation": 0.008800649046172393,
+      "maximum_instantaneous_occupation": 0.03454855858071049,
+      "initial_metric_density": 0.9876819159534702,
+      "final_metric_density": 0.0024401689336121125
+    },
+    {
+      "kappa": 4.1,
+      "initial_energy": 2.0669781976886945,
+      "final_energy": 0.44534810192356705,
+      "total_work": -1.621630095765111,
+      "final_instantaneous_occupation": 0.0011397536962283183,
+      "maximum_instantaneous_occupation": 0.012706866094358449,
+      "initial_metric_density": 2.00438089035999,
+      "final_metric_density": 0.004398222177749413
+    }
+  ],
+  "parameters": {
+    "hbar": 1,
+    "c": 1,
+    "Vc": 1,
+    "e0_squared": 0.7,
+    "r": 4.0,
+    "initial_a": 1,
+    "initial_H": 1,
+    "t_final": 6,
+    "background": "a=(1+1.5t)^(2/3); H=(1+1.5t)^-1; prescribed, not coupled Friedmann solution",
+    "initial_state": "independent zero-mean instantaneous oscillator vacua"
+  },
+  "scope": "Exact homogeneous exchange split and Gaussian evolution under the declared IHD lapse completion. Covariant clock Ward identity supplied separately; no unique native spatial exchange or physical NETP normalization established."
+}

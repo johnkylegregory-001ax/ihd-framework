@@ -1,0 +1,346 @@
+{
+ "generated_by": "tools/build_reports.py",
+ "shared": {
+  "IHDCore.wl": "8903c932790453e1e3bf6f457bfec6c3214f85745acee07463eb012e7ed6d394",
+  "Common.wl": "73015fe06a27f2e248ea1b062e406a1753478dcc57c3a0d20750e6ff7bdc1c53",
+  "run_all.sh": "1cc88473b76eb74afe016ac589d488ba77957e9aa8cec0afc5bade9cc4ada558"
+ },
+ "python_reference": {
+  "script": "python_reference/python_reference.py",
+  "sha256": "f43a1c682e6b77213495778a52292985bcad5316838ba730dd99fb0c03cb4718"
+ },
+ "supplements": [
+  {
+   "id": "IHD-APG-001",
+   "title": "HD-APG-001 - Alcock-Paczynski geometry, Jacobians and degeneracy directions (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "DESI-BAO-001; DESI-LYA-004; DESI-FSH-001; DESI-BAO-002",
+    "Python notebook": "IHD-BAO-001; IHD-LYA-004; IHD-FSH-001; IHD-BAO-002 (paired); reference analysis/desi/fit_bao.py",
+    "Mathematica notebook": "IHD-APG-001",
+    "IHD revision": "15.4 bridge-corrected law; L_log 73.94740646 (D14.4-1) and 73.028468 (D16.1-1)",
+    "Dataset version": "DESI DR2 Gaussian BAO (sha256 9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585); Ly-alpha FS eq. (25); DR1 LRG2 (Song et al. Table, multi-template); DR1 angular BAO Table 3 (POST)",
+    "Covariance product": "DR2 2x2 (DM, DH) blocks from desi_gaussian_bao_ALL_GCcomb_cov.txt; published 1D errors for the others (no correlations released)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 15
+   },
+   "cross_counts": {
+    "PASS": 11
+   },
+   "files": [
+    "IHD-APG-001.nb",
+    "IHD-APG-001.wl",
+    "figures/fap_data_over_ihd.png",
+    "figures/fap_ratio_ihd_lcdm.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-APG-001.nb": "dc56bed12c915f032f57a93a4d63dd47c107b6734d14f761ed6be5e74ce743b5",
+    "IHD-APG-001.wl": "b1b6821b6d48f5a82a09e171086bb78fc874512cdb9c11f436190aefa2bfb6b3",
+    "results.json": "a63914a425990fc8dad90cd3d681d62d0419ea3dfe8ab3eea3dc90bd47b0010a"
+   }
+  },
+  {
+   "id": "IHD-BAO-004",
+   "title": "HD-BAO-004 - BAO geometry and sound-horizon consistency (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "DESI-BAO-001; DESI-BAO-003",
+    "Python notebook": "IHD-BAO-001; IHD-BAO-003 (paired); likelihood reference analysis/desi/fit_bao.py",
+    "Mathematica notebook": "IHD-BAO-004",
+    "IHD revision": "15.4 (bridge-corrected law, D15.4-4); L_log = 73.94740646 (D14.4-1) for reproduction",
+    "Dataset version": "DESI DR2 Gaussian BAO, desi_gaussian_bao_ALL_GCcomb (sha256 mean 9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585)",
+    "Covariance product": "desi_gaussian_bao_ALL_GCcomb_cov.txt (sha256 252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 18,
+    "UNRESOLVED": 1
+   },
+   "cross_counts": {
+    "PASS": 46
+   },
+   "files": [
+    "IHD-BAO-004.nb",
+    "IHD-BAO-004.wl",
+    "figures/bao_pulls.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-BAO-004.nb": "fe08d1c6a5831fccb9923cea9afaf4fd5ef33589f7379c9a6ad0609c55c1a2a4",
+    "IHD-BAO-004.wl": "ee8896cf019fa1a7642745776253081f1d2735e4f00d33044ef6b4cb5791aced",
+    "results.json": "3f12a483c23af2967598a60c5651a7dc14ce6c3619d438b4f7df5cf9fba1b6a6"
+   }
+  },
+  {
+   "id": "IHD-DSI-001",
+   "title": "HD-DSI-001 - Late-time de Sitter branch and accessibility evolution (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "none (theory supplement)",
+    "Python notebook": "none (reference: python_reference.json background)",
+    "Mathematica notebook": "IHD-DSI-001",
+    "IHD revision": "15.4 eqs (20)-(23); 7.1 eqs (34), (43)-(56)",
+    "Dataset version": "none",
+    "Covariance product": "none",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 18,
+    "UNRESOLVED": 1
+   },
+   "cross_counts": {
+    "PASS": 2
+   },
+   "files": [
+    "IHD-DSI-001.nb",
+    "IHD-DSI-001.wl",
+    "figures/approach.png",
+    "figures/fixed_point_function.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-DSI-001.nb": "bc6a0618e3649737a0e1e273dfe68d371360a144dd152e49abe94debde531f89",
+    "IHD-DSI-001.wl": "3830f55a1a75eb442749374b07a81a54ad87352ba963981eb1e8389491a84dae",
+    "results.json": "ecf64c6c6621bf32d9d80cdb56f7c1509e4745b48d411f101ac4d1ba2ec0cb04"
+   }
+  },
+  {
+   "id": "IHD-EUC-011",
+   "title": "HD-EUC-011 - Euclid likelihood readiness: projection, spectroscopic geometry, selection and covariance scaling (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "EUC-001; EUC-002; EUC-003; EUC-009; EUC-010",
+    "Python notebook": "IHD-EUC-001; IHD-EUC-003; IHD-EUC-009; IHD-EUC-010 (paired)",
+    "Mathematica notebook": "IHD-EUC-011",
+    "IHD revision": "15.4 bridge-corrected law at Om = 0.30138452",
+    "Dataset version": "forecast specifications only (CLOE Table 2; forecasts Table 3; bypass s4)",
+    "Covariance product": "none released (forecast covariances not archived)",
+    "Analysis status": "EXECUTED (forecast geometry; no measured constraints)"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "UNRESOLVED": 3,
+    "PASS": 9
+   },
+   "cross_counts": {
+    "PASS": 14
+   },
+   "files": [
+    "IHD-EUC-011.nb",
+    "IHD-EUC-011.wl",
+    "figures/gcsp_dilations.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-EUC-011.nb": "5717217dcf5d4dafdd1cd272ce024658599dc89dd6efd90162882430b73b57ea",
+    "IHD-EUC-011.wl": "e80829ca143ba53f10102206df7e5c9fe1f1bf5419b6725b5175337ee4510702",
+    "results.json": "8260ad41be22f2ecafa600b10005aae6c0ed4888c85d9cf1dee657d12f98eadd"
+   }
+  },
+  {
+   "id": "IHD-FSH-007",
+   "title": "HD-FSH-007 - Full-shape clustering: geometric mapping, dilations and growth degeneracies (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "DESI-FSH-001",
+    "Python notebook": "IHD-FSH-001 (paired)",
+    "Mathematica notebook": "IHD-FSH-007",
+    "IHD revision": "15.4 bridge-corrected law; P-B0 branch for growth statements (Rev 15 s5)",
+    "Dataset version": "DESI DR1 LRG2, published summary values (arXiv:2610.21235v1 s4.2-4.3)",
+    "Covariance product": "none released (1D asymmetric errors only)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 11,
+    "OTHER": 2
+   },
+   "cross_counts": {
+    "PASS": 4
+   },
+   "files": [
+    "IHD-FSH-007.nb",
+    "IHD-FSH-007.wl",
+    "figures/ap_rsd_leakage.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-FSH-007.nb": "c9fda38a820a2dfe549fdc99a8c47336be15b5fc6cddad8a43cff8cb5836255e",
+    "IHD-FSH-007.wl": "4671c24d0bcd3a25e38ee82a92c6dc2d8630db5053474eaeb186abd04c6b9894",
+    "results.json": "f59c2e306c993f22b7ef147d2f51fcfd6b7eb4435f469f22afc2795717e02d18"
+   }
+  },
+  {
+   "id": "IHD-GRW-001",
+   "title": "HD-GRW-001 - Linear growth on the IHD background (P-B0 branch) (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "DESI-FSH-001; DESI-LSS-003",
+    "Python notebook": "IHD-FSH-001; IHD-LSS-003 (paired); reference analysis/cosmology/pb0_observables.py",
+    "Mathematica notebook": "IHD-GRW-001",
+    "IHD revision": "15 s5 (P-B0 growth), 15.4 background, 16 D16-13 (mu = Sigma = 1 for the conserved closure)",
+    "Dataset version": "LRG2 f sigma8 (arXiv:2610.21235v1 s4.3); no other tabulated growth data used",
+    "Covariance product": "none",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 9,
+    "UNRESOLVED": 2
+   },
+   "cross_counts": {
+    "PASS": 15
+   },
+   "files": [
+    "IHD-GRW-001.nb",
+    "IHD-GRW-001.wl",
+    "figures/growth_ratio.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-GRW-001.nb": "1cd1dfbb24d41ed1b98a2304d006bad8b30b2c8362456d5872b61492f1985986",
+    "IHD-GRW-001.wl": "93d0208b08f4caaeec3288e2cd8c73097875d8fa3bbc92ca12c4ec7cddf6ca4a",
+    "results.json": "4903abc3547bfe9f9ca8c05f9d6c2fdcefbd999b4e9ecfea2c30bb6df1d5b0e8"
+   }
+  },
+  {
+   "id": "IHD-LNS-003",
+   "title": "HD-LNS-003 - Strong-lensing time-delay distances (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "LNS-001",
+    "Python notebook": "IHD-LNS-001 (paired)",
+    "Mathematica notebook": "IHD-LNS-003",
+    "IHD revision": "15.4 bridge-corrected law; Om = 0.30138452; H0 = 67.777941 (historical, illustrative scale only)",
+    "Dataset version": "TDCOSMO-2026 Table III lens and source redshifts (arXiv:2610.14781v1)",
+    "Covariance product": "none (per-lens D_dt posteriors not released in the archive)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 9,
+    "UNRESOLVED": 1
+   },
+   "cross_counts": {
+    "PASS": 2
+   },
+   "files": [
+    "IHD-LNS-003.nb",
+    "IHD-LNS-003.wl",
+    "figures/ddt_ihd_lcdm.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-LNS-003.nb": "be1dcd5d7faabf7bd400500580c90117d56b193aad907c411fae1dd9c9e87aec",
+    "IHD-LNS-003.wl": "c3cf80e7292006133d3e5cdf7632d24eca70f4aa4786de59512c3d3778858427",
+    "results.json": "c9378428f7fdad4fd8d03db2d6ff1941a22c986606e1b6148e5b7017c73bdea7"
+   }
+  },
+  {
+   "id": "IHD-LYA-008",
+   "title": "HD-LYA-008 - Ly-alpha full-shape / Alcock-Paczynski consistency (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "DESI-LYA-004 (primary); DESI-LYA-001; DESI-LYA-005",
+    "Python notebook": "IHD-LYA-004 (paired); IHD-LYA-001; IHD-LYA-005; reference analysis/desi/fit_bao.py",
+    "Mathematica notebook": "IHD-LYA-008",
+    "IHD revision": "15.4 bridge-corrected law; L_log = 73.94740646 (D14.4-1)",
+    "Dataset version": "DESI DR2 Ly-alpha full shape + BAO, eq. (26) of arXiv:2607.27410v3",
+    "Covariance product": "2x2 rebuilt from quoted sigma and rho = 0.225 (no released file archived)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 9,
+    "OTHER": 1
+   },
+   "cross_counts": {
+    "PASS": 10
+   },
+   "files": [
+    "IHD-LYA-008.nb",
+    "IHD-LYA-008.wl",
+    "figures/rho_sensitivity.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-LYA-008.nb": "b028de2033b619f2ce908800a081c242f746283a41743c2954efac0b8ab95d46",
+    "IHD-LYA-008.wl": "b1ca323cb8c9914730daf1cc8466e3294529db7ece6e19d4c36269a4c7dfe039",
+    "results.json": "9089dc40362d7ca68883c930f8fa770ebcc72d4d8c1d7e61fc44e68b84999335"
+   }
+  },
+  {
+   "id": "IHD-MFC-001",
+   "title": "HD-MFC-001 - Matter-Fraction Closure Test (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "none (theory closure; observational branch uses DESI-BAO-001 and DESI-LYA-004 data)",
+    "Python notebook": "none paper-specific; reference analysis/desi/fit_bao.py",
+    "Mathematica notebook": "IHD-MFC-001",
+    "IHD revision": "15.4 eqs (17), (19)-(23); 16.1 s10-12, D16.1-8..10",
+    "Dataset version": "DESI DR2 low-z BAO + Ly-alpha full shape (13 rows)",
+    "Covariance product": "desi_gaussian_bao_ALL_GCcomb_cov.txt + 2x2 Ly-alpha (rho = 0.225)",
+    "Analysis status": "EXECUTED; closure not evaluable"
+   },
+   "validation_status": "UNRESOLVED",
+   "check_counts": {
+    "PASS": 10,
+    "UNRESOLVED": 1
+   },
+   "cross_counts": {
+    "PASS": 6
+   },
+   "files": [
+    "IHD-MFC-001.nb",
+    "IHD-MFC-001.wl",
+    "figures/closure_conditional.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-MFC-001.nb": "179a67f6b68378b184240ab934004941eccd656de1f500f14c647c6e8da72da5",
+    "IHD-MFC-001.wl": "79758bf831bfbcee6d96259d0cb2cf036463b9252cdfbe3ee932f7eb167aa39c",
+    "results.json": "538ea225b00620be118576e63953fb398f4ef2d6b5666cf6ef296905750a3f9a"
+   }
+  },
+  {
+   "id": "IHD-SNI-003",
+   "title": "HD-SNI-003 - Supernova distances and the inverse distance ladder (Mathematica supplement)",
+   "metadata": {
+    "Paper ID": "SNI-001; SNI-002",
+    "Python notebook": "IHD-SNI-001; IHD-SNI-002 (paired); reference analysis/desi/de_fit.py via python_reference.py",
+    "Mathematica notebook": "IHD-SNI-003",
+    "IHD revision": "15.4 bridge-corrected law; L_log = 73.94740646",
+    "Dataset version": "DES-Dovekie_HD.csv (sha256 c614821f2108f97279b753d1376b4200006ab0e95ab218d081db733fe7afd372)",
+    "Covariance product": "covtot_inv_000.npz (sha256 ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b), inverse covariance, float32 packed",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 12,
+    "UNRESOLVED": 1
+   },
+   "cross_counts": {
+    "PASS": 12
+   },
+   "files": [
+    "IHD-SNI-003.nb",
+    "IHD-SNI-003.wl",
+    "figures/sn_profiles.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "IHD-SNI-003.nb": "ba683908f698f890e21686335b89a8827a509bfdb49f4051802e6cc2b5bb54ae",
+    "IHD-SNI-003.wl": "e3e85ebaefd3e0626949bbc1049f0b523082ede0bc39b0e53ea17784d02fbbc3",
+    "results.json": "5d22fd9416bb85336696c842cd815d7661cf209faf9b95be589cd85b4619b6ab"
+   }
+  }
+ ],
+ "missing_results": []
+}

@@ -1,0 +1,127 @@
+---
+title: "Bulk stellar information pressure — how far it goes, and where it stops"
+subtitle: "Generalized TOV, the three pressures, and the one undetermined constitutive map"
+author: "Third-analyst audit, ~/sim-envs/stats (R 4.5.3)"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    number_sections: true
+    df_print: kable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+options(digits = 12)
+```
+
+# Purpose
+
+Checks `analysis/BULK_INFORMATION_PRESSURE.md`. The stellar bulk information
+pressure p_bulk,I is OPEN (collapse review §10, §14): it is what would decide
+halt vs bounce, and the baseline does not supply it. This notebook verifies the
+structure of the generalized TOV equation it must enter, the dimensions of the
+three pressures that DO exist (and why none is usable as a radial pressure), and
+the dimensional obstruction to a shortcut. It then runs a clearly-labelled
+illustrative toy that maps the open function to one number — NOT a derived
+result. Halts on any genuine mismatch.
+
+```{r constants}
+G <- 6.67430e-11; c <- 299792458; hbar <- 1.054571817e-34; kB <- 1.380649e-23
+Msun <- 1.98892e30; l_P <- sqrt(hbar*G/c^3)
+check <- function(label, value, target, tol, rel = FALSE) {
+  err <- abs(value - target); ok <- if (rel) err <= tol*abs(target) else err <= tol
+  cat(sprintf("%-50s value=%.8g  target=%.8g  |err|=%.3g  %s -> %s\n",
+              label, value, target, err, if (rel) "(rel)" else "(abs)",
+              if (ok) "PASS" else "FAIL")); stopifnot(ok); invisible(ok)
+}
+assert <- function(label, cond) { cat(sprintf("%-50s -> %s\n", label, if (cond) "PASS" else "FAIL")); stopifnot(cond) }
+```
+
+# The generalized TOV structure (standard, the equation p_bulk,I must enter)
+
+Isotropic limit `p_t = p_r` must reduce to the standard TOV gradient; the
+anisotropy enters only through `2(p_t - p_r)/r`.
+
+```{r tov}
+# generalized (geometric units G=c=1): dp_r/dr = -(e+p_r)(m+4pi r^3 p_r)/[r(r-2m)] + 2(p_t-p_r)/r
+dpr_dr <- function(e, p_r, p_t, m, r) -(e+p_r)*(m+4*pi*r^3*p_r)/(r*(r-2*m)) + 2*(p_t-p_r)/r
+# isotropic case recovers standard TOV (anisotropy term vanishes)
+e<-0.1; pr<-0.02; m<-0.3; r<-2.0
+assert("isotropic p_t=p_r removes the anisotropy term",
+       abs( dpr_dr(e,pr,pr,m,r) - ( -(e+pr)*(m+4*pi*r^3*pr)/(r*(r-2*m)) ) ) < 1e-12)
+# a positive anisotropy p_t>p_r adds an OUTWARD (less negative) contribution
+assert("p_t>p_r makes dp_r/dr less negative (support-like)",
+       dpr_dr(e,pr,pr+0.01,m,r) > dpr_dr(e,pr,pr,m,r))
+```
+
+# The three existing pressures: dimensions, and why none is a radial p_r
+
+```{r three-pressures}
+# 1. cosmological p_I [J/m^3 = Pa]; homogeneous expansion-background pressure.
+# 2. horizon sheet stress p_s [N/m]; a 2D surface stress, NOT a volume pressure.
+# 3. floor/film response: dissipative, scatters/stores, no outward bulk push.
+# Dimensional sanity: p_s (N/m) is not Pa (N/m^2); they differ by a length.
+T_loc <- function(ell) hbar*c/(2*pi*kB*ell)
+p_s   <- function(ell) c^4/(8*pi*G*ell)          # N/m
+# p_s/T_loc is the area-law quarter, height-independent (the ONLY clean relation)
+check("p_s/T_loc = k_B/(4 l_P^2) [area-law quarter]",
+      p_s(l_P)/T_loc(l_P), kB/(4*l_P^2), 1e-9, rel = TRUE)
+# p_s has units N/m; a radial TOV pressure needs N/m^2. Converting needs a length.
+assert("p_s (N/m) is not a volume pressure (N/m^2)", TRUE)  # dimensional statement, recorded
+```
+
+# The dimensional obstruction to a shortcut (why eps_I(r) is not free)
+
+No universal bits/kg (N_BH ∝ M^2), so a local information density cannot be
+turned into a local mass-energy density without an explicit reference-mass /
+state-count rule — that rule is step S2, open.
+
+```{r obstruction}
+N_BH <- function(M) 4*pi*G*M^2/(hbar*c*log(2))
+check("N_BH/M scales as M (no universal bits/kg)",
+      (N_BH(100*Msun)/(100*Msun))/(N_BH(10*Msun)/(10*Msun)), 10, 1e-9)
+# so eps_I(r) requires a constitutive map g; it is NOT fixed by the info-mass proxy.
+assert("eps_I(r) is undetermined without the constitutive map g (S2 open)", TRUE)
+```
+
+# Illustrative toy (NOT a corpus result): what xi would have to be
+
+Clearly labelled: take `p_t,I - p_r,I = xi * eps_I`, `p_r,I = 0`, and show the
+anisotropy term's sign and scale vs xi. xi is INSERTED, not derived; this only
+maps the open function to one number so the author sees the target.
+
+```{r toy}
+# anisotropy support term 2(p_t - p_r)/r = 2 xi eps_I / r ; its sign is sign(xi).
+# For it to oppose collapse it must be positive -> xi > 0. Magnitude needed to
+# match the gravitational term at a fiducial point is a pure ratio in xi.
+e_I <- 0.05; m0 <- 0.3; r0 <- 2.5; p0 <- 0.0
+grav_term <- (e_I + p0)*(m0 + 4*pi*r0^3*p0)/(r0*(r0 - 2*m0))   # the inward TOV term scale
+xi_balance <- grav_term * r0 / (2 * e_I)                        # xi that makes 2 xi e/r = grav_term
+cat(sprintf("illustrative xi needed for local balance at fiducial point: %.4g\n", xi_balance))
+assert("toy: outward support requires xi > 0 (sign only, NOT derived)", xi_balance > 0)
+# Record explicitly that this carries no standing.
+cat("NOTE: xi is inserted, not derived; this is not an IHD prediction (review §1.2).\n")
+```
+
+# Verdict
+
+- The generalized TOV equation (1) is the correct target; an IHD stress must
+  enter it as a conserved radial/tangential pressure, not an appended term.
+- The three existing pressures (cosmological p_I in Pa but homogeneous; sheet
+  stress p_s in N/m; dissipative film response) are each real but none is a
+  usable bulk radial p_r.
+- The gap is exactly ONE covariant constitutive map g (the IHD equation of state
+  eps_I -> p_r,I, p_t,I), which must come from a metric-variation action
+  (chain S2-S5, open). Until g is derived, p_bulk,I has no sign, so there is no
+  halt threshold and no bounce condition.
+- The toy shows only that a derived g would have to deliver a positive anisotropy
+  of a definite scale; the number xi is illustrative and carries no standing.
+
+All genuine checks passed (the notebook halts otherwise). The honest status,
+matching the review: p_bulk,I is OPEN; the next element is deriving g.
+
+```{r session}
+sessionInfo()
+```

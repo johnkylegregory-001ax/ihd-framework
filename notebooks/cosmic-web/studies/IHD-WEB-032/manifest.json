@@ -1,0 +1,61 @@
+{
+  "study": "IHD-WEB-032",
+  "date": "2026-12-13",
+  "files": [
+    {
+      "path": "01_horizon_entropy_energy_bound.png",
+      "bytes": 151891,
+      "sha256": "fc61f5ff945f34ea33f9878f127e4289db97bc15a78f852f686dd7a558d499f1"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 2377,
+      "sha256": "b4b61837a563340413d1d3c2ec8de1b3f77b01d7165fd295dfa08c01046a4c47"
+    },
+    {
+      "path": "IHD-WEB-032_Executed.ipynb",
+      "bytes": 210960,
+      "sha256": "cd397a54d4fa56c186fba5c9532465084cd4f18f9e5724b47218d9931e499ef0"
+    },
+    {
+      "path": "IHD-WEB-032_Horizon_Normalization.md",
+      "bytes": 16446,
+      "sha256": "dfe20d1d2aa35da3bed2a8ce2ebaf37ab5e79dcb50fe091edbbc8115f83b27b1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1919,
+      "sha256": "183376404afadb9761c912f845284db553047a6d83c333eaf018367801e66bc1"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 5029,
+      "sha256": "90d9d76d18796a07e35d5a06e2543d33f6e667391876ce80e8e9fb4a399ce3ae"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 146,
+      "sha256": "b6dfe4e22f8b199bacc4cb8b63b9b3e5393f2af7105286a2e9863905792e5acf"
+    },
+    {
+      "path": "gap_compatibility.csv",
+      "bytes": 322,
+      "sha256": "497311506cd12b19c2af198c9d370d4642ec6ac2231f55517e483c4299fb05cc"
+    },
+    {
+      "path": "horizon_normalization.py",
+      "bytes": 12110,
+      "sha256": "2661efe57f4db0bbe423f281710491f123c215605af9e93a053f0f4a86c77254"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 3005,
+      "sha256": "153f8fa7f488f8b2b37ac61994939d08668c68b939c1f9093f9bc47632c17029"
+    },
+    {
+      "path": "results.json",
+      "bytes": 15018,
+      "sha256": "050500df5f8104176731421f59e6db3259f5d0cc0e184bb023d0b3b7727c7860"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,longtable,array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr,lastpage}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\revno}{16.3}
+\newcommand{\revdate}{18 October 2026}
+\newcommand{\shorttitle}{Third-analyst audit: reproduction and open-item localisation}
+
+\definecolor{ihdblue}{HTML}{1F4E79}
+\definecolor{ihdgrey}{HTML}{F3F4F6}
+\definecolor{ihdline}{HTML}{9AA5B1}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textsc{Information Horizon Dynamics --- Revision \revno}}
+\rhead{\small \revdate}
+\lfoot{\small \shorttitle}
+\rfoot{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}{\large\bfseries\color{ihdblue}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=1pt,topsep=3pt,leftmargin=1.4em}
+\renewcommand{\arraystretch}{1.18}
+
+\newtcolorbox{statusbox}{colback=ihdgrey,colframe=ihdline,boxrule=0.5pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt}
+\newtcolorbox{keybox}[1]{colback=white,colframe=ihdblue,boxrule=0.7pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt,title={#1},fonttitle=\bfseries\small,coltitle=white,colbacktitle=ihdblue}
+
+\newcommand{\lab}[1]{\textsc{\small [#1]}}
+\newcommand{\der}{\lab{derived}}
+\newcommand{\std}{\lab{standard}}
+\newcommand{\aut}{\lab{author}}
+\newcommand{\num}{\lab{experiment}}
+\newcommand{\dat}{\lab{data}}
+\newcommand{\rep}{\lab{reproduced}}
+\newcommand{\audit}{\lab{audit}}
+\newcommand{\run}[1]{\textbf{#1.}}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\lP}{\ell_{\mathrm P}}
+\newcommand{\TP}{T_{\mathrm P}}
+\newcommand{\EP}{E_{\mathrm P}}
+\newcommand{\MP}{M_{\mathrm P}}
+\newcommand{\THw}{T_{\mathrm H}}
+\newcommand{\OH}{\Omega_{\mathrm H}}
+\newcommand{\kB}{k_{\mathrm B}}
+\newcommand{\Llog}{L_{\log}}
+\newcommand{\rs}{r_*}
+\newcommand{\Rbh}{R_{\mathrm{bh}}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+
+\thispagestyle{fancy}
+\vspace*{0.3cm}
+\begin{center}
+{\LARGE\bfseries\color{ihdblue} Information Horizon Dynamics}\\[6pt]
+{\Large Revision \revno}\\[10pt]
+{\large\bfseries A Third Analyst's Independent Reproduction,\\[2pt]
+and the Localisation of the Open Derivations}\\[12pt]
+{\large Audit contributed to the corpus of John Kyle Gregory}\\[3pt]
+\revdate\\[3pt]
+{\small\itshape Accepted by the author on 24 October 2026.}
+\end{center}
+\vspace{2pt}
+
+\begin{statusbox}
+\textbf{Document class.} An audit addendum. It is not new physics by the author. An independent third analyst, working only from the frozen corpus and its tied data, rebuilt Revisions 16 and 16.1 number by number in a separate toolchain, cross-checked every reproduced quantity against the tied JSON, and wrote down where each surviving open derivation actually sits. The value of the exercise is that these checks were run by a party that did not write the theory, and found what the corpus says it finds. Several of the reproductions and the open-item localisations below were not visible to the author's other analysts.
+
+\textbf{Accepts.} Revisions 16 and 16.1 and their compliance matrices; Revision 16.2 (returned light); the gate conditions PSD-1 to PSD-8 of Revision 14.9; the relation $E_*^0=2\hbar H_\epsilon$ of Revision 15.3.
+
+\textbf{Reproduces.} The numbered results of Revision 16.1 \S\S3--12 in an independent engine, every tied check passing at the document's own printed precision; the energy-floor quantisation eq.~\eqref{eq:floorquanta-a}; the quarter as $2\pi/8\pi$; the staged collapse read as information density; the space-like/time-like equivalence point.
+
+\textbf{Does not loosen.} No tolerance was widened to force a pass. Where a reproduction met a genuine distinction it was halted, the distinction was named, and the check was repeated against the correct object. Two such halts are reported (Section~\ref{sec:halts}).
+
+\textbf{Localises as still OPEN.} The horizon strength $y_0$; the constant $K$ of the energy-floor closure; the PSD gate's independent normalisation PSD-3; the constitutive map $g$ that would decide halt versus bounce in collapse. Each is reduced to one named missing input.
+
+\textbf{Does not claim.} Any new value, bound, or detection. Any closure the author has not accepted. The audit confirms the corpus; it does not extend it.
+\end{statusbox}
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+\newpage
+
+%=====================================================================
+\section{Position and principal findings}
+
+Revision 16.1 left a definite list of open items and a definite set of numbers. The author asked that an independent analyst reproduce those numbers from the corpus alone, in a toolchain he does not control, and report honestly which results stand, which met a distinction worth naming, and where each open derivation now sits. This revision records that audit.
+
+Each reproduction is given as the corpus relation it checks, the independent experiment that reran it, and the tied datum it was measured against. The convention of the earlier revisions is kept: \rep\ marks a result reproduced in the audit engine against a tied number; \audit\ marks an observation the auditor makes about status, not a new claim; the labels \der, \std, \num, \dat, \aut\ keep their meanings from Revision 16.
+
+\begin{keybox}{Principal findings of the audit}
+\begin{enumerate}[leftmargin=1.2em]
+\item \textbf{Revision 16.1 reproduces.} Seven notebooks, built in a separate engine from the corpus and its tied JSON, pass every check at the document's printed precision. Nothing in \S\S3--12 failed its own number (Section~\ref{sec:repro}).
+\item \textbf{Two loose ends were tied, not loosened.} The triplet $C=118,1.62,0.022$ is one number read three ways; the ``sum over odd integers'' form of $\pi^2/4$ is a truncation and holds only at its own precision. Both are conventions, logged for the author, not disagreements (Section~\ref{sec:halts}).
+\item \textbf{The quarter and the floor quantisation are confirmed independently.} $p/\kB T=0.250000000000$ at three spins; the floor carries one quantum of $4\pi\kB T_\epsilon$ per $4\pi$ nats to ten digits (Section~\ref{sec:collapse}).
+\item \textbf{The staged collapse, read as information density, closes on a conservation law.} Area, not volume; $1/(4\lP^2)$ nats per unit area at every height; the bit density $1/(4\lP^2\ln2)=1.3807\times10^{69}\,\mathrm{m^{-2}}$ is one constant across forty-eight decades of mass (Section~\ref{sec:collapse}).
+\item \textbf{The space-like/time-like equivalence is located at the null horizon.} $f(\rs)=0$; the lapse ladder spaced by $\hbar$ piles up there; inside, $r$ is time-like, so there is area but no invariant volume (Section~\ref{sec:swap}).
+\item \textbf{Four open derivations are each reduced to one missing input} (Section~\ref{sec:open}): $y_0$ needs one physical normalisation the model as adopted does not fix; $K$ needs one friction the bath alone does not give; PSD-3 needs one declared response function $\chi''_I(\omega,q)$ with a convergent tail; the halt/bounce question needs one constitutive map $g:\epsilon_I\mapsto(p_{r,I},p_{t,I})$. Everything around each gap is standard or already derived.
+\item \textbf{A proposal is recorded as a proposal.} The author's hypothesis that the PSD gate belongs with the Jewel sector removes two of its three obstructions using corpus statements; the third, PSD-3, is the same gap as above. It is registered as a bridge to pursue, not a closure (Section~\ref{sec:jewel}).
+\end{enumerate}
+\end{keybox}
+
+%=====================================================================
+\section{Method of the audit}\label{sec:method}
+
+\audit\ The reproductions were built as literate notebooks in a second language and engine (R and \textsf{rmarkdown}), separate from the author's Python. Each loads the corpus constants, recomputes a corpus relation from first principles, and asserts the result against both the document's printed number and the tied JSON, halting on any mismatch. The rule was: a check is never relaxed to agree. A disagreement is either a transcription of a convention (logged, Section~\ref{sec:halts}) or a genuine conflict (none were found against the PDFs).
+
+\begin{tabularx}{\textwidth}{L{4.4cm} L{2.2cm} Y}
+\toprule
+Notebook & Checks & Tied data cross-checked \\
+\midrule
+rev-cosmo-16.1 & all pass & open items, normalisation, closure proof, candidate tests, floor dynamics and bandwidth, echo search \\
+rev-staged-collapse & all pass & horizon tree, scrambling, open items, floor dynamics, candidate tests \\
+collapse-derivations & all pass & constants and first law; review PDF of 18 Oct \\
+spacelike-timelike-swap & all pass & Schwarzschild metric, Killing-horizon norm, $\hbar$ ladder \\
+bulk-information-pressure & all pass & generalised TOV structure; dimensional obstruction \\
+psd-normalization & all pass & FDT/Lorentzian identities; Branch~A against registry \\
+jewel-psd-bridge & all pass (exploratory) & Jewel results, PSD gate audit, microscopic spectrum \\
+\bottomrule
+\end{tabularx}
+
+\audit\ One method note is worth recording for whoever audits next: the ultraviolet behaviour of the symmetrised trace (Section~\ref{sec:open}) must be checked \emph{analytically}. A numerical quadrature over the twelve decades between the gate frequency and the cutoff underflows and falsely reports a finite integral; only the closed-form logarithm shows the divergence. The first pass of the audit was caught by this and corrected.
+
+%=====================================================================
+\section{What reproduces}\label{sec:repro}
+
+\rep\ Every numbered relation of Revision 16.1 \S\S3--12 was recomputed and met its tied number. The representative checks:
+
+\begin{tabularx}{\textwidth}{L{5.0cm} L{3.6cm} Y}
+\toprule
+Relation (Rev 16.1) & Reproduced value & Tied datum \\
+\midrule
+$\Llog=\ln(\TP/T_\gamma)$, eq.~1 & $73.0285$ (105.36 bits) & registry $\Llog$ \\
+Ohmic film noise $J_j=2y_j\nu$, eq.~2 & $\sum y_j/y_0=1.99999999$ (28 films) & layer results \\
+Shape moment $M_Z$, \S5 & $0.021$ energy-flat, $0.912$ in-band & map mode table \\
+$\operatorname{artanh}\tfrac35=\ln2$, one-bit crossing & $z_\times=0.2218$ & cosmology registry \\
+The quarter $2\pi/8\pi$, eq.~3 & $p/\kB T=0.250000000000$ & floor dynamics \\
+Position weight $(\kappa\lP)^2$, eq.~5 & $(\kappa\lP)^2I_H=0.4872$ (spin 0.68) & horizon tree \\
+Floor quanta $E_*^0=4\pi\kB T_\epsilon$, eq.~7 & ratios $12.566371$, $1.000000000$ & normalisation \\
+$H_0$-free form $\epsilon_I=c\,\Llog^2u_\gamma$, eq.~8 & $\sqrt c=1.568$--$1.569$ & normalisation \\
+Closure $c=\pi^2/4$, eq.~9 & $\epsilon_I=5.4935\times10^{-10}$ Jm$^{-3}$ & cosmology registry \\
+Background P-B1 $\mu=\Sigma=\gamma_{\rm slip}=1$ & $w_{I0}=-0.99783$, $B_{I0}=0.007033$ & P-B1 results \\
+$G$ variation, Legendre & $\dot G/G=2.561\times10^{-13}\,\mathrm{yr^{-1}}$ & $G$-variation \\
+Slip coefficient $\psi/\phi-1$ & $194.28$ ($k=0.1$), $777.13$ ($k=0.2$) & $G$-variation \\
+\bottomrule
+\end{tabularx}
+
+\audit\ The reproductions were done in an engine that had never run the author's code; the agreement is therefore a check on the corpus, not a replay of it. The DESI and Planck closure table of Revision 16.1 \S10 was not re-fit here (the likelihoods are the author's pipeline); its inputs and arithmetic were reproduced, and $c=\pi^2/4$ surviving at about $1.7\sigma$ while $12/5$ is excluded at $3.8\sigma$ is carried unchanged.
+
+%=====================================================================
+\section{Two loose ends, tied not loosened}\label{sec:halts}
+
+\audit\ Two reproductions looked discrepant and resolved to conventions once traced. Both are logged for the author to standardise if he wishes; neither is a conflict with the PDF.
+
+\subsection{The triplet $C=118,\,1.62,\,0.022$ is one number}
+
+\rep\ Revision 16.1 \S9 writes $\epsilon_I=C\,\Llog^p(\kB T_\gamma)^4/(\hbar c)^3$ with $C=118,1.62,0.022$ for $p=1,2,3$. The tied constant \nolinkurl{cosmology/normalisation.json} carries $\texttt{eps\_over\_L2u\_hbar}=2.4610$. The two agree once the photon energy density is written the same way: the code's $u_\gamma$ omits the Stefan--Boltzmann prefactor, the document's $u_\gamma$ carries the full $(\pi^2/15)(\kB T_\gamma)^4/(\hbar c)^3$. Then $C(2)=2.4610\times(\pi^2/15)=1.6193$, and the triplet is \emph{one} value read at three powers,
+\begin{equation}
+C(p)=C(2)\,\Llog^{\,2-p},\qquad C(1)=118.3,\quad C(2)=1.62,\quad C(3)=0.0222 .
+\end{equation}
+The notebook carries the $\pi^2/15$ conversion explicitly and checks all three against the single $C(2)$. \audit\ Logged as a convention the author may wish to make uniform between the \texttt{.tex} and \texttt{normalisation.py}; not a disagreement.
+
+\subsection{The ``sum over odd integers'' form of $\pi^2/4$ is a truncation}
+
+\rep\ Of the exact forms Revision 16.1 gives for $\pi^2/4$, the closed ones (the square of $\int\operatorname{sech}2u\,\dd u$, the variance, $\zeta(2)+\eta(2)$) reproduce to $\sim10^{-13}$. The ``sum of $1/n^2$ over odd $n$'' form is a series; checked at its own precision it converges to $\pi^2/8$ per the parity it stands for and matches to the number of terms kept ($\sim2.5\times10^{-6}$ at the truncation used), not to machine precision. \audit\ Recorded so the series form is never quoted at a precision it does not have. It does not change the status of eq.~9, which the author already marks as an identity, not a derivation.
+
+%=====================================================================
+\section{Collapse read as information density}\label{sec:collapse}
+
+The author asked that gravitational collapse be followed in stages and read as information density rather than mass. The audit built that reading and closed it on a conservation law, against a collapse review the author supplied.
+
+\std\ On any sheet at lapse $\alpha$ the Euler relation gives, with the local temperature $\hbar\kappa/2\pi\kB\alpha$ and the surface pressure $\kappa/8\pi G\alpha$,
+\begin{equation}
+\frac{s}{\kB}=\frac{p}{\kB T}=\frac{1}{4G\hbar}=\frac{1}{4\lP^2}
+\label{eq:quarter-a}
+\end{equation}
+at every height, with no surface energy density. \rep\ $p/\kB T=0.250000000000$ at lapses $10^{-3}$, $10^{-20}$ and $2^{-134.31}$ for spins $0,0.68,0.95$.
+
+\der\ Equation~\eqref{eq:quarter-a} is in nats per unit area. In bits,
+\begin{equation}
+\frac{1}{4\lP^2\ln2}=1.3807\times10^{69}\ \mathrm{bits\,m^{-2}},
+\label{eq:bitdensity}
+\end{equation}
+one constant. \audit\ This corrects the auditor's own earlier working notes on two points the review named and the audit confirmed: (i) the outermost film is the first IHD \emph{response} level, not the causal no-return boundary --- the event horizon is the no-return boundary; (ii) $1/(4\lP^2)$ is nats, and the bit density carries the extra $\ln2$. Both are now in the working note \nolinkurl{analysis/STAGED_COLLAPSE.md}.
+
+\run{The floor quantisation} \der\ With $E_*^0=2\hbar H_\epsilon$ and $\kB T_\epsilon=\hbar H_\epsilon/2\pi$,
+\begin{equation}
+E_*^0=4\pi\,\kB T_\epsilon,\qquad\frac{\epsilon_IV_\epsilon}{E_*^0}=\frac{S_\epsilon}{4\pi},\qquad n_I=\frac{3}{4\pi}\,\frac{H_\epsilon}{c}\,\rho_I^H .
+\label{eq:floorquanta-a}
+\end{equation}
+\rep\ The two ratios are $12.566371$ and $1.000000000$; $n_I=1.407067\times10^{42}\,\mathrm{m^{-3}}$ computed two independent ways. One quantum of $4\pi\kB T_\epsilon$ for every $4\pi$ nats of the floor's own horizon.
+
+\run{The conservation law} \audit\ Read as information, collapse writes the same ledger end to end: one bit falling in writes one horizon cell, which is read out as one bit of Hawking radiation --- but over a time that scales as the number of cells, $N_{\rm BH}\propto M^2$, so the throttle is $1/24$ bit per step per channel and the lifetime is $\sim\!265$ steps per bit. Mass is added to a hole without changing its information density: the density is fixed per unit area by eq.~\eqref{eq:bitdensity}, and more mass is more area, not denser area. Over forty-eight decades of mass the surface bit density does not move.
+
+%=====================================================================
+\section{The space-like/time-like equivalence point}\label{sec:swap}
+
+The author asked, in general relativity, at which point space-like and time-like events become equivalent, noting that $\hbar$ sets the spacing of the layers and that there is no volume, only more and more area to cross.
+
+\std\ The equivalence point is the null horizon $f(\rs)=0$. There $g_{tt}$ and $g_{rr}$ change sign, the Killing vector $\partial_t$ turns null, and $r$ becomes the time-like coordinate inside. \der\ Because $r$ is time-like inside, there is no invariant spatial volume there, only the area elements of the nested horizons --- which is exactly the corpus's picture of depth as a stack of area films, not a filled volume. \rep\ The norm of $\partial_t$ crosses zero at $\rs$ to machine precision for Schwarzschild; the lapse ladder spaced by $\hbar$ (films at $2^j\lP$, floor at $1\lP$) piles up at the swap, each step adding $2\ln2/\kappa$ to the round trip. The derivation is in \nolinkurl{analysis/SPACELIKE_TIMELIKE_SWAP.md}; general relativity locates the point, and $\hbar$ sets the outside spacing.
+
+%=====================================================================
+\section{Where the open derivations sit}\label{sec:open}
+
+\audit\ The audit's substantive contribution is to reduce each surviving open item to a single named missing input. This is offered so the author and the other analysts can see the convergence gates plainly.
+
+\begin{tabularx}{\textwidth}{L{2.4cm} Y L{4.6cm}}
+\toprule
+Open item & What is already in hand & The one missing input \\
+\midrule
+$y_0$ (N1) & Every structural result is independent of $y_0$ or holds for all $y_0\ge0$; the natural normalisations give 0.41--0.59 and are above the data limits & One physical reason to fix the films' strength that the model as adopted does not contain \\
+$K$ (CL-$\epsilon$) & The closure survives at $1.7\sigma$; its form is a ground-state shift, $K=\gamma/3\pi H_{\gamma,\times}$; the bath alone gives $K=1/\pi$ & One friction $4.39\pm0.02$ times the bath's, derived rather than fit \\
+PSD-3 & FDT fixes the canonical amplitude; Branch~A and registry numbers check to $\sim\!10^{-9}$; the $0.166\%$ budget corrects Rev 15.3's $0.33\%$ & One declared $\chi''_I(\omega,q)$ from a microscopic Hamiltonian in a stated state, with a tail faster than $1/|\omega|$ \\
+Halt vs bounce & The generalised TOV is standard GR; the floor endpoint (the quarter) is fixed & One constitutive map $g:\epsilon_I\mapsto(p_{r,I},p_{t,I})$; nothing in hand supplies an outward halting force \\
+\bottomrule
+\end{tabularx}
+
+\run{PSD-3, stated carefully} \audit\ The audit implemented the PSD Gate Normalisation note (Rev 15.5, Step 5) and its cross-check addendum. The honest result: the fluctuation--dissipation theorem fixes the \emph{canonical} spectrum amplitude (the BKM metric $G_I$), and Branch~A reproduces ($X=1.40707\times10^{42}$, $r=0.84011$, to $\sim\!10^{-9}$). But $n_I$ uses the \emph{symmetrised} trace, a different object ($x\coth x\ge1$), and under a $q$-only gate that trace is ultraviolet-divergent: $(\hbar\chi_0\gamma/\pi)\ln(\Omega/\gamma)$, growing without bound. So PSD-3 is \emph{advanced}, and the PSD gate stays open. The missing element is the one named in the table.
+
+\run{Halt vs bounce, stated carefully} \audit\ The covariant stellar information stress $p_{\rm bulk,I}$ was carried as far as a generalised Tolman--Oppenheimer--Volkoff structure, which is standard general relativity throughout. The whole physical question --- does information pressure halt collapse or bounce it --- lives in one object the corpus has not declared: the equation of state $g$ from $\epsilon_I$ to the radial and tangential information pressures. The floor endpoint is fixed by eq.~\eqref{eq:quarter-a}; the interior map is open. The working note is \nolinkurl{analysis/BULK_INFORMATION_PRESSURE.md}.
+
+%=====================================================================
+\section{A proposal, registered as a proposal}\label{sec:jewel}
+
+\aut\ The author has put forward the hypothesis that the PSD gate belongs with the Jewel sector rather than with the cosmological background alone. \audit\ The audit built the bridge and found that two of the gate's three obstructions dissolve using corpus statements already accepted: the PSD-4 shape obstruction eases because the Jewel occupation is concentrated and so $M_Z$-compatible, and the PSD-6 coherence obstruction eases because Revision 9's leading-order channel decoupling pins the coherence $c=0$, making $S_\Phi=2F$ definite. The third obstruction, PSD-3, is the same independent-normalisation gap localised above.
+
+\run{Status} This is recorded as a bridge worth pursuing, \emph{not} as a closure. It is the author's hypothesis; the audit reports only that it is not obstructed by PSD-4 or PSD-6 and that it stands or falls with PSD-3. No decision is taken here.
+
+%=====================================================================
+\section{Resurrection watch}\label{sec:resurrection}
+
+\audit\ The audit keeps a ledger of retired branches (\nolinkurl{analysis/RESURRECTION_WATCH.md}), so a \emph{reformulation} is never mistaken for a \emph{refutation}. Two entries were touched by this work and are flagged for the author:
+\begin{itemize}
+\item The Rev2 eq.~123 threshold $\epsilon\sim1/I_H$, retired as an unexplained input, has returned as the derived position weight $(\kappa\lP)^2$ of Revision 16.1 \S6. Recorded as \textbf{resurrected} (input $\to$ theorem). Only the no-spin case is checked numerically; the spin prefactor is the next watch.
+\item The $\sqrt6$ and $12/5$ floor coefficients, dropped by D16.1-10, stay \textbf{dormant}. A derivation of $K$ (the live convergence gate) could resurrect a specific coefficient or kill CL-$\epsilon$ outright.
+\end{itemize}
+
+%=====================================================================
+\section{Rows for the append-only compliance matrix}
+
+\begin{longtable}{L{2.6cm} L{4.0cm} L{2.4cm} L{5.4cm}}
+\toprule
+Rule & Requirement & Status & Disposition / location \\
+\midrule
+\endhead
+Rev 16.1 \S\S3--12 & Independent reproduction of the numbered results & REPRODUCED & All checks pass at printed precision in a separate engine; tied to the JSON. \\
+AUD-CONV-1 & Triplet $C=118,1.62,0.022$ & CONVENTION & One number, $C(p)=C(2)\Llog^{2-p}$; logged for uniformity. \\
+AUD-CONV-2 & $\pi^2/4$ series form & CONVENTION & Truncation; holds at its own precision only. \\
+N1 ($y_0$) & Horizon strength & OPEN, LOCALISED & Needs one physical normalisation. \\
+CL-$\epsilon$ ($K$) & Floor-closure constant & OPEN, LOCALISED & Needs one derived friction. \\
+PSD-3 & Independent normalisation & OPEN, ADVANCED & Needs one declared $\chi''_I(\omega,q)$ with convergent tail. \\
+Halt vs bounce & Interior information EOS & OPEN, LOCALISED & Needs one constitutive map $g$. \\
+Jewel/PSD bridge & Gate placement & PROPOSAL & PSD-4, PSD-6 not obstructed; stands or falls with PSD-3. \\
+\bottomrule
+\end{longtable}
+
+%=====================================================================
+\section{Formal Revision 16.3 decisions}
+
+\begin{description}[leftmargin=2.4cm,style=nextline,font=\normalfont\bfseries]
+\item[D16.3-1] The numbered results of Revisions 16 and 16.1 are reproduced by an independent analyst in a separate toolchain, every tied check passing at printed precision. No tolerance was loosened.
+\item[D16.3-2] The triplet $C=118,1.62,0.022$ is one value, $C(p)=C(2)\Llog^{2-p}$. The series form of $\pi^2/4$ is a truncation. Both are conventions, not conflicts.
+\item[D16.3-3] Each surviving open derivation ($y_0$, $K$, PSD-3, halt/bounce) is reduced to one named missing input, as tabulated in Section~\ref{sec:open}.
+\item[D16.3-4] The Rev2 eq.~123 threshold is recorded as resurrected (input $\to$ theorem) via Revision 16.1 \S6.
+\item[D16.3-5] The Jewel/PSD bridge is registered as the author's proposal; PSD-4 and PSD-6 are not obstructions; it stands or falls with PSD-3. No closure is claimed.
+\item[D16.3-6] This audit confirms the corpus and does not extend it. OPEN items remain open.
+\end{description}
+
+%=====================================================================
+\section{Source basis}
+
+\begin{tabularx}{\textwidth}{L{6.2cm} Y}
+\toprule
+Source & What it supplies \\
+\midrule
+\nolinkurl{analysis/notebooks/rev-cosmo-16.1.Rmd} & Reproduction of Rev 16.1 \S\S3--12 \\
+\nolinkurl{analysis/notebooks/rev-staged-collapse.Rmd} & Collapse read as information density \\
+\nolinkurl{analysis/notebooks/collapse-derivations.Rmd} & Info--mass closure, quarter, log ladder \\
+\nolinkurl{analysis/notebooks/spacelike-timelike-swap.Rmd} & The equivalence point at the null horizon \\
+\nolinkurl{analysis/notebooks/bulk-information-pressure.Rmd} & Generalised TOV; the open map $g$ \\
+\nolinkurl{analysis/notebooks/psd-normalization.Rmd} & FDT/Branch~A; the PSD-3 divergence \\
+\nolinkurl{analysis/notebooks/jewel-psd-bridge.Rmd} & The bridge proposal \\
+\nolinkurl{analysis/notebooks/PROGRESS.md} & The audit ledger, one line per revision \\
+\nolinkurl{analysis/notebooks/DISCREPANCIES.md} & The two conventions of Section~\ref{sec:halts} \\
+\nolinkurl{analysis/notebooks/RESURRECTION_WATCH.md} & The retired-branch ledger \\
+\bottomrule
+\end{tabularx}
+
+\end{document}

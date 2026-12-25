@@ -1,0 +1,8 @@
+{
+  "paper_id": "EUC-007",
+  "dataset_ids": [],
+  "dataset_groups": [],
+  "paper_specific_likelihood_status": "METHOD_ONLY",
+  "review_status": "REVIEWED",
+  "availability_note": "Euclid method/forecast products are synthetic; no independent Euclid cosmology observation likelihood is public at this cutoff."
+}

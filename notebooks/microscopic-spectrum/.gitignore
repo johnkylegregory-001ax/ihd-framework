@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+outputs/**/*.tmp
+outputs/**/*.bak
+work/*.html
+work/pdf_render*/

@@ -1,0 +1,43 @@
+{
+  "checks_passed": 23,
+  "checks": [
+    "spatial gradient and two mixed vertices from one Hessian",
+    "mixed variations commute",
+    "spatial additions vanish for homogeneous modes",
+    "constraint-reduced inverse response",
+    "constraint-reduced source",
+    "independent Newtonian 00 Einstein tensor",
+    "independent traceless spatial Einstein tensor",
+    "independent scalar curvature",
+    "all linearized metric components satisfied",
+    "original scalar equation satisfied",
+    "linear mixing stress is identically conserved",
+    "Weyl potential cancellation",
+    "zero coupling recovers metric GR response",
+    "Einstein-frame kinetic normalization matches trace reduction",
+    "motion transfer matches Yukawa form",
+    "positive bare kinetic coefficient gives enhancement below one third",
+    "range-amplitude relation",
+    "localized linear mixing density integrates to zero",
+    "30 direct coupled matrix solves",
+    "point-source force includes derivative of Yukawa factor",
+    "point-source weak deflection unchanged at fixed bare coupling",
+    "normalized mixed scalar kernel in real and Fourier space",
+    "curved-background scalar tadpole exposed"
+  ],
+  "direct_solve_max_relative_error": 3.948410796642236e-16,
+  "point_force_max_error": 3.780309398848658e-12,
+  "deflection_max_relative_error": 2.220446049250313e-16,
+  "mixed_kernel_relative_error": 1.3766765505351941e-14,
+  "example": {
+    "F0": 1.0,
+    "Z": 1.0,
+    "f": 1.0,
+    "epsilon": 0.4,
+    "Zeff": 2.5,
+    "alpha": 0.2,
+    "range_bare": 1.5811388300841898,
+    "range_effective": 2.5
+  },
+  "scope": "Spatial ambiguity proof plus a standard Lorentz-covariant curvature-mixing benchmark about Minkowski. No selection of native IHD coefficients or cosmological fit; fixed-source linear lensing cancellation only."
+}

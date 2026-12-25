@@ -1,0 +1,2236 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,bm}
+\usepackage{mathrsfs}
+\usepackage{booktabs,longtable,array,tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD Revision 17.3 (Integrated)}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{IHD Revision 17.3}
+\rhead{20 December 2026}
+\cfoot{\thepage}
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+\newcommand{\GN}{G_{N}}
+\newcommand{\rhoH}{\rho_{I}^{H}}
+\newcommand{\WH}{W_{H}}
+\newcommand{\sH}{s_{H}}
+\newcommand{\KH}{\mathcal K}
+\newcommand{\Ctwo}{\mathcal C_{2}}
+\newcommand{\Aresp}{\mathcal A}
+\newcommand{\KQt}{\widetilde K_{Q}}
+\newcommand{\OmH}{\Omega_{H}}
+\newcommand{\NHK}{G(k,a)}
+\newcommand{\eqbox}[1]{\boxed{#1}}
+\begin{document}
+
+\begin{titlepage}
+\centering
+\vspace*{1.2in}
+{\Huge\bfseries Information-Horizon Dynamics (IHD)\\Revision 17.3\par}
+\vspace{0.35in}
+{\Large Integrated 17.2 Mathematical Spine and 17.3 Research Closure,\\Baryon Ratios, Causal Response, and SPT-3G Validation\par}
+\vspace{0.55in}
+{\large 20 December 2026\par}\vspace{0.25in}\par{\large Research framework of John Kyle Gregory\par}
+\vfill
+\begin{minipage}{0.86\textwidth}
+\textbf{Revision status.} This integrated document preserves all original 17.2 technical sections and adds the subsequent 17.3 research record, including ACT-chain baryon-ratio diagnostics, orbit and two-field response audits, and the CMB-001--005 SPT-3G numerical validation. It does not claim a physical IHD CMB detection or unblocked likelihood.\par\medskip\textbf{Inherited basis.} This document inherits the full Rev. 17.1 local/quadratic closure and incorporates the subsequent Kerr-Weyl, matched-curvature, causal-memory, horizon-source, coefficient-recovery, background-fraction, Information--Geometry Balance, and baryon-projection analyses through IHD-HOR-031. Established GR/QFT ingredients are kept separate from IHD-specific constructions, and provisional candidate laws are explicitly labeled as such.
+\end{minipage}
+\vfill
+{\small Research revision; equations should be interpreted within the assumptions stated in each section.}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{Executive Summary}
+
+Revision 17.2 retains the complete Revision 17.1 correspondence structure and adds the Weyl-curvature, horizon-response, coefficient-closure, background-fraction, and matter-partition results derived on 18--19 December 2026. The principal results are:
+
+\begin{enumerate}
+\item The scalar response defines the \textbf{Newtonian Horizon Kernel} \(\NHK\), normalized so that
+\begin{equation}
+\eqbox{U_{k}^{\rm grav}=-\frac{4\pi \GN a^{2}}{k^{2}}\,\NHK},
+\qquad
+\eqbox{\NHK=1+\mu(k,a)}.
+\end{equation}
+For the retained local IHD response, the subhorizon principal symbol is Einstein-like and
+\begin{equation}
+\eqbox{\NHK\rightarrow1\quad (k/aH\rightarrow\infty)},
+\end{equation}
+which yields the Poisson kernel, \(\Psi=-\GN M/r\), and Newton's inverse-square law.
+
+\item The first retained horizon-scale correction is
+\begin{equation}
+\eqbox{\NHK=1+c_{2}(a)\left(\frac{aH}{k}\right)^{2}+\cdots},
+\end{equation}
+with the minimal coarse-action contribution
+\begin{equation}
+\eqbox{c_{2}^{\rm min}=\frac32\,\Omega_{I}\frac{1+w_{I}}{c_{s}^{2}}}.
+\end{equation}
+The compression coefficient \(\Ctwo\) changes the scalar sound speed but not the gravitational \(p^{2}\) principal symbol.
+
+\item The IHD horizon normalization
+\begin{equation}
+\eqbox{\GN=\frac{c^{3}}{4\hbar\rhoH}}
+\end{equation}
+turns the Bekenstein-Hawking entropy into
+\begin{equation}
+\eqbox{S_{H}=k_{B}\rhoH A},
+\qquad
+\eqbox{\sH\equiv\frac{S_{H}}{k_{B}}=\ln\WH=\rhoH A}.
+\end{equation}
+
+\item For Kerr, the \textbf{Horizon Mass State Count} is
+\begin{equation}
+\eqbox{M^{2}=\frac{\rhoH}{c^{2}}
+\left[
+\frac{\hbar^{2}}{\pi}\ln\WH+
+\frac{4\pi J^{2}}{\ln\WH}
+\right]}
+\equiv M_{Q}^{2}+M_{J}^{2}.
+\end{equation}
+The first term is the quantum/state-count channel; the second is the rotational channel.
+
+\item Differentiating this single mass function reproduces the exact Kerr conjugates:
+\begin{equation}
+\eqbox{T_{H}=\left.\frac{\partial(Mc^{2})}{\partial S_{H}}\right|_{J}},
+\qquad
+\eqbox{\Omega_{H}=\left.\frac{\partial(Mc^{2})}{\partial J}\right|_{S_{H}}},
+\end{equation}
+thereby reconstructing the Kerr first law and Smarr relation.
+
+\item The \textbf{Rotational State Count Inequality}
+\begin{equation}
+\eqbox{\ln\WH\ge\frac{2\pi|J|}{\hbar}}
+\end{equation}
+is exactly equivalent, under the IHD horizon normalization, to the established GR area-angular-momentum inequality
+\begin{equation}
+\eqbox{A\ge\frac{8\pi\GN|J|}{c^{3}}}.
+\end{equation}
+Define the \textbf{Geometric Gate parameter}
+\begin{equation}
+\eqbox{n_{H}=\frac{2\pi J}{\hbar\ln\WH}
+=\frac{8\pi\GN J}{c^{3}A}},
+\qquad |n_{H}|\le1.
+\end{equation}
+This is distinct from the observer-accessibility gate \(\Gamma_{\mathfrak A}^{\rm acc}=W_{\mathfrak A}/W_{H}\).
+
+\item The Horizon Mass State Count admits a minimal two-channel Hilbert representation. The \textbf{Horizon Unitary Transform}
+\begin{equation}
+\eqbox{U_{H}(n_{H})=
+\frac{1}{\sqrt{1+n_{H}^{2}}}
+\begin{pmatrix}1&-n_{H}\\ n_{H}&1\end{pmatrix}}
+\end{equation}
+rotates the state-count and rotational channel basis. At extremality, \(|n_{H}|=1\), the state is an equal coherent superposition.
+
+\item Earlier accessibility closure and the Spacetime Transform give the exact Hessian map
+\begin{equation}
+\eqbox{\Delta=1-\kappa=e^{-D/2}=\frac{1}{\sqrt{1+u_{I}^{2}}}}.
+\end{equation}
+The normalized Hessian is
+\begin{equation}
+\eqbox{\widetilde{\mathbb H}_{I}=I+\Delta P},
+\qquad P^{2}=I,
+\end{equation}
+with Gregory \(Z_{2}\) eigenvalues
+\begin{equation}
+\eqbox{\mu_{\pm}=1\pm\Delta}.
+\end{equation}
+
+\item The physical two-field Hamiltonian finally fixes the dimensional scale. Its exact modes obey
+\begin{equation}
+\eqbox{\omega_{\pm}^{2}=\OmH^{2}(1\pm\Delta)},
+\end{equation}
+with
+\begin{equation}
+\eqbox{\OmH^{2}(k)=
+\frac{T_{0}V_{QQ}+\KQt V_{YY}+\Xi^{2}}
+{2\KQt T_{0}}}.
+\end{equation}
+Thus the Hessian eigenvalues are normalized squared-frequency eigenvalues, and the exact one-quantum splitting is
+\begin{equation}
+\eqbox{\Delta E_{1}=\hbar\OmH
+\left[\sqrt{1+\Delta}-\sqrt{1-\Delta}\right]}.
+\end{equation}
+
+\item The quadratic Hamiltonian has an exact invariant one-excitation two-channel subspace. This supplies a concrete Hilbert-space implementation of the horizon channel and global information conservation at quadratic order.
+
+\item The horizon partition function is most naturally built from the microcanonical state count, the Geometric Gate, observer accessibility, and the derived fluctuation determinant. The leading saddle reproduces \(T=T_{H}\) and \(\Omega=\Omega_{H}\).
+\end{enumerate}
+
+
+
+\subsection*{Principal additions in Revision 17.2}
+
+The new results beyond Rev. 17.1 are:
+\begin{enumerate}[resume]
+\item Vacuum Kerr supplies a direct curvature realization of the Horizon Unitary parameter. In the Kinnersley/type-D principal frame,
+\begin{equation}
+\eqbox{\Psi_2^{H}=-\frac{M}{r_+^3}(1-i n_H\cos\theta)^{-3}},
+\qquad
+\eqbox{n_H=\frac{a}{r_+}}.
+\end{equation}
+The branch-continuous cubic root obeys
+\begin{equation}
+\eqbox{\frac{\Im(-\Psi_2^H)^{1/3}}{\Re(-\Psi_2^H)^{1/3}}=n_H\cos\theta},
+\end{equation}
+so at a horizon pole its normalized electric/magnetic curvature state has exactly the same coefficient structure as the IHD Horizon State.
+
+\item The general complex Horizon--Spacetime Transform is
+\begin{equation}
+\eqbox{\mathfrak C_H=\Delta e^{i\theta_H}},
+\qquad
+\theta_H=\arctan n_H.
+\end{equation}
+The bare Kerr Weyl root lies on the one-dimensional \textbf{Kappa Transform Lock}
+\begin{equation}
+\eqbox{\Delta=\cos\theta_H=\frac{1}{\sqrt{1+n_H^2}}}.
+\end{equation}
+The full IHD transform is two-dimensional unless an additional dynamical relation enforces this lock.
+
+\item The matched principal-Weyl ratio gives an invariant curvature test:
+\begin{equation}
+\eqbox{\mathcal R_W=\left(\frac{\lambda_W^{\rm IHD}}{\lambda_W^{\rm GR}}\right)^{1/3}}
+=\Delta_W e^{i\delta\theta_W}.
+\end{equation}
+For a small matched eigenvalue perturbation \(\varepsilon_W=\delta\lambda_W/\lambda_W^{(0)}\),
+\begin{equation}
+\eqbox{\delta\Delta=\frac13\Re\varepsilon_W},
+\qquad
+\eqbox{\delta\theta_H=\frac13\Im\varepsilon_W}.
+\end{equation}
+
+\item The Weyl response feeds directly into the previously derived physical Hamiltonian. For
+\begin{equation}
+N_H=\cos2\theta_H\,\sigma_z+\sin2\theta_H\,\sigma_x,
+\end{equation}
+and \(N_H^\perp=-\sin2\theta_H\,\sigma_z+\cos2\theta_H\,\sigma_x\),
+\begin{equation}
+\eqbox{\delta\mathcal K_H=
+\delta\Omega_H^2(I+\Delta N_H)+\frac{\Omega_H^2}{3}
+\left[(\Re\varepsilon_W)N_H+2\Delta(\Im\varepsilon_W)N_H^\perp\right]}.
+\end{equation}
+Thus the real curvature perturbation changes the spectral splitting while the imaginary part rotates the Horizon Unitary basis.
+
+\item The leading matched horizon source is quadrupolar. The spin-lowering factor is
+\begin{equation}
+\eqbox{\Lambda_2=\sqrt{24}=2\sqrt6},
+\end{equation}
+and matched \(M,J\) removes the \(\ell=0\) mass and \(\ell=1\) spin completion sectors. The first physical test is therefore \(\ell=2\).
+
+\item The static spherical Teukolsky calculation was corrected to the physical future-horizon branch
+\begin{equation}
+\eqbox{R_{-2}\propto\Delta_K^2},
+\end{equation}
+with \(\Delta_K=r(r-2M)\) in Schwarzschild. The corrected unit-source calculation was then mapped through the Chandrasekhar/Moncrief/Weyl chain to the first numerical matched-Weyl response slopes.
+
+\item The rotating \(m=\pm2\) Kerr transfer is complex, but its common propagation phase cancels in a matched IHD/GR ratio. A nonzero \(\delta\theta_H\) therefore requires an IHD-specific complex source, propagator, or reconstruction response. The inherited causal-memory resolvent provides a controlled source of such phase.
+
+\item The exact stationary memory response is
+\begin{equation}
+\eqbox{B^R(\omega)=D-\sum_j\frac{c_j}{\nu_j^2-(\omega+i0^+)^2}},
+\qquad
+\eqbox{B_{\rm eff}^R=\frac{B^R}{1+B^R/(6M^2)}}.
+\end{equation}
+The conserved feedback dresses but does not manufacture a phase. A smooth phase over a band therefore requires continuum spectral support, finite widths, or another dissipative IHD channel.
+
+\item The horizon memory projection coefficient \(\alpha_{2m}^{H}\) is not a new constant. It is a dimensionless horizon-weighted overlap functional of the conserved stress source. The angular normalization closes exactly; the remaining radial profiles are inherited from the same \(Q_S,Y\) Hamiltonian modes.
+
+\item The retained local action yields horizon-regular radial stress profiles in ingoing coordinates. The stress operator is rank one in radial derivatives in the principal \((Q_S,Y)\) basis: only \(Q_S\) carries the clock/current derivative at leading order.
+
+\item The physical Hamiltonian was covariantized into coupled horizon radial mode equations. The local flat/WKB limit reproduces exactly the old quartic dispersion, providing a nontrivial internal validation.
+
+\item The remaining coefficient list was reduced almost completely. The upper-half coefficients \(A,C,Q_H,\epsilon_I,r_S\) and the lower coefficients \(v_S,K_Q,c_Q^2,m_Q^2\) were recovered or defined from prior IHD structure. The only genuinely residual local coefficients are \(\mu_0\) and \(\delta M_{YY,0}^2\).
+
+\item The background closes in the single variable \(\Delta\):
+\begin{equation}
+\eqbox{E^2=\alpha_I\frac{1-\Delta^2}{\Delta^2}},
+\qquad
+\eqbox{\Omega_I(\Delta)=\frac{\Delta^2}{1-\Delta^2}F_I(\Delta)}.
+\end{equation}
+This is the \textbf{IHD Information-Fraction Closure}. The frozen branch gives \(w_{I0}^{\rm eff}\simeq-0.99783\) and an information-dominated de Sitter-like future fixed point.
+
+\item The background complement is exactly
+\begin{equation}
+\eqbox{1-\Omega_I=\Omega_m+\Omega_r}.
+\end{equation}
+The sharp \(A=0\) response-reorganization surface occurs near a 50/50 background partition. The later \(A=C\) surface is an \textbf{Information--Geometry Balance} surface where \(\epsilon_I=Q_H\) and \(\kappa_I=1\).
+
+\item The clean basis-invariant test shows that \(A=C\) is generically a physical perturbative branch boundary for the canonical two-mode sector, not merely a chart singularity. At finite physical momentum the ADM constraint polynomial remains regular, but the invariant product \(\omega_+^2\omega_-^2\) becomes negative on the healthy branch unless a specific gyroscopic-residue cancellation holds.
+
+\item Finally, the closed matter complement exposes a numerically striking \textbf{Baryon Projection Candidate}
+\begin{equation}
+\eqbox{\mathcal B_{2\pi}:\quad \frac{\Omega_b}{\Omega_m}\stackrel{?}{=}\frac1{2\pi}}.
+\end{equation}
+It predicts \(\Omega_{b0}=0.04894197\) and \(\omega_b=0.0224832\) for the frozen background, close to standard Planck/PDG benchmarks. This is explicitly a candidate closure, not yet a theorem: the physical matter-sector projector producing \(1/(2\pi)\) remains to be derived.
+\end{enumerate}
+
+
+The conceptual outcome is that local gravity, horizon geometry, state counting, thermodynamics, accessibility, and the quadratic information Hamiltonian are no longer independent constructions. They are mutually constrained representations of the same retained IHD structure.
+
+\section{Frozen IHD Background and Conventions}
+
+The frozen cosmological calibration retained for observational comparisons is
+\begin{align}
+H_{0}&=67.777941\ {\rm km\ s^{-1}\ Mpc^{-1}},\\
+\Omega_{m0}&=0.307511457,\\
+\Omega_{I0}&=0.692398543,\\
+\Omega_{r0}&=0.00009.
+\end{align}
+The information-background parameters used in the current branch are
+\begin{equation}
+\Delta_{0}=0.6432529861,
+\qquad
+\alpha_{I}=0.7058279389,
+\qquadL_{\log}=73.9474,
+\end{equation}
+with
+\begin{equation}
+x_{0}=\frac{1-\Delta_{0}^{2}}{\Delta_{0}^{2}}.
+\end{equation}
+The frozen background law is
+\begin{align}
+E_{\rm IHD}^{2}(z)&=\Omega_{m0}(1+z)^{3}+\Omega_{r0}(1+z)^{4}+\alpha_{I}F_{I}[\Delta(z)],\\
+\Delta(z)&=[1+x_{0}E_{\rm IHD}^{2}(z)]^{-1/2},\\
+F_{I}(\Delta)&=1-\frac{\operatorname{artanh}\Delta+\Delta}{L_{\log}},\\
+H_{\rm IHD}(z)&=H_{0}E_{\rm IHD}(z).
+\end{align}
+Matched flat \(\Lambda\)CDM uses the same \(H_{0},\Omega_{m0},\Omega_{r0}\), with \(\Omega_{\Lambda0}=\Omega_{I0}\).
+
+Throughout the horizon sections, \(\GN\) denotes Newton's constant while \(\NHK\) denotes the IHD Newtonian Horizon Kernel.
+
+\section{From the 5D Information Lift to the Physical Scalar}
+
+The extended IHD language is a four-dimensional spacetime plus an information quantity/field, not five ordinary spatial dimensions. The composite quantity is
+\begin{equation}
+\Psi_{S}=\ln[\rho_{S}(-g)^{\beta/2}]
+=\ln\rho_{S}+\beta\ln\sqrt{-g}.
+\end{equation}
+The four-component principal scalar variables can be written in the \(\Phi\) convention as
+\begin{equation}
+Z=(x,y,\alpha,b),
+\qquad
+x=\dot\pi,
+\qquad
+y=\frac{\dot\Phi}{H}.
+\end{equation}
+The exact null direction is
+\begin{equation}
+\eqbox{\mathcal N_{4}=(v_{S},-1,1,0)},
+\end{equation}
+using the normalized \(\Phi\) basis. The conserved-current identity is
+\begin{equation}
+r_{S}v_{S}+s_{S}=0,
+\end{equation}
+with
+\begin{equation}
+v_{S}^{2}=2X_{S},
+\qquad
+r_{S}=\frac{\mathcal K_{S}v_{S}}{\rho_{S}},
+\qquad
+s_{S}=-r_{S}v_{S}.
+\end{equation}
+The surviving scalar is
+\begin{equation}
+\eqbox{Q_{S}=\pi+\frac{v_{S}}{H}\Phi},
+\end{equation}
+and its principal velocity is \(\dot Q_{S}\simeq x+v_{S}y\).
+
+The 5D/4C relationship is a pullback rather than a naive quotient:
+\begin{equation}
+\eqbox{K_{4}=J^{T}\mathbb K_{5}J}.
+\end{equation}
+For a positive semidefinite \(\mathbb K_{5}\) with one-dimensional kernel and full-rank \(J\),
+\begin{equation}
+K_{4}\mathcal N_{4}=0
+\iff
+J\mathcal N_{4}\propto\mathcal N_{5}
+\end{equation}
+when the pullback slice contains the null line. This was the 5D--4C Null-Lift Criterion.
+
+Writing the 4C kinetic matrix in block form,
+\begin{equation}
+K_{4}=\begin{pmatrix}A&B\\B^{T}&C\end{pmatrix},
+\end{equation}
+constraint elimination gives the Schur complement
+\begin{equation}
+K_{\rm phys}=A-BC^{-1}B^{T},
+\end{equation}
+with the physical null preserved. In the exact IHD principal action, elimination gives
+\begin{equation}
+\eqbox{K_{\rm phys}=K_{Q}\begin{pmatrix}1&v\\v&v^{2}\end{pmatrix}}
+=K_{Q}(1,v)^{T}(1,v),
+\end{equation}
+with null \((v,-1)\) and survivor \((1,v)\).
+
+The scalar propagation law is
+\begin{equation}
+\eqbox{\ddot Q_{S}+
+\left(3H+\frac{\dot K_{Q}}{K_{Q}}\right)\dot Q_{S}
++\left(c_{Q}^{2}\frac{k^{2}}{a^{2}}+m_{Q}^{2}\right)Q_{S}=0}.
+\end{equation}
+
+\subsection{Composite versus independent information dynamics}
+
+A central distinction in Rev. 17.1 is whether \(\Psi_{S}\) is composite or independently canonical. For a composite algebraic response, the reduced information row is parallel to the surviving scalar direction,
+\begin{equation}
+c_{\Psi}=\lambda_{\Psi}(1,v_{S}),
+\end{equation}
+so an algebraic quadratic response only dresses
+\begin{equation}
+\eqbox{K_{Q}^{\rm eff}=K_{Q}+\kappa_{\Psi}\lambda_{\Psi}^{2}}
+\end{equation}
+and retains one scalar degree of freedom.
+
+If a canonical gradient term \(-T_{0}(\nabla\Psi)^{2}/2\) is introduced, the constraint structure changes. The first-order kinetic matrix becomes
+\begin{equation}
+K_{\rm can}=\begin{pmatrix}
+\KQt&v\KQt&0\\
+v\KQt&v^{2}\KQt&0\\
+0&0&T_{0}
+\end{pmatrix},
+\end{equation}
+with eigenvalues
+\begin{equation}
+\eqbox{0,\quad(1+v^{2})\KQt,\quad T_{0}}.
+\end{equation}
+Thus a canonical dynamic information variable generically produces two scalar modes; the one-scalar branch is the composite/effective-response branch unless an additional degeneracy is engineered.
+
+\section{Physical Hamiltonian, Gyroscopic Mixing, and Potential Matrix}
+
+Introduce the canonical transform
+\begin{equation}
+\chi=\frac{\Phi}{H},
+\qquad
+Q=\pi+v\chi,
+\qquad
+R=v\pi-\chi.
+\end{equation}
+The null coordinate has no kinetic term, giving the primary constraint
+\begin{equation}
+\eqbox{P_{R}=0}.
+\end{equation}
+The two-field local reduced Lagrangian is
+\begin{equation}
+L_{\rm red}^{\rm local}
+=\frac12\KQt\dot Q^{2}+\Xi Y\dot Q+\frac12U_{Y}Y^{2}+\frac12T_{0}\dot Y^{2}+\mathcal L_{\rm spatial/mass}.
+\end{equation}
+The exact gyroscopic coefficient is
+\begin{equation}
+\Xi=
+-\frac{(\epsilon_{I}C-2Q_{H})
+(2Q_{H}-\epsilon_{I}A+\epsilon_{I}Mr_{S}v_{S})}
+{\epsilon_{I}r_{S}v_{S}^{2}(A-C)}.
+\end{equation}
+The auxiliary-limit identity is
+\begin{equation}
+\eqbox{U_{Y}=\frac{\Xi^{2}}{\KQt-K_{Q}}},
+\qquad
+V_{YY}^{(0)}=-U_{Y}=\frac{\Xi^{2}}{K_{Q}-\KQt}.
+\end{equation}
+
+The Hamiltonian is
+\begin{equation}
+\eqbox{H_{k}=\frac12(P-Dq)^{T}G^{-1}(P-Dq)+\frac12q^{T}V_{k}q},
+\end{equation}
+with
+\begin{equation}
+q=(Q,Y)^{T},
+\qquad
+G=\operatorname{diag}(\KQt,T_{0}),
+\qquad
+D=\begin{pmatrix}0&\Xi\\0&0\end{pmatrix}.
+\end{equation}
+The dispersion relation is
+\begin{equation}
+\det[V-\omega^{2}G-i\omega(D-D^{T})]=0,
+\end{equation}
+that is,
+\begin{equation}
+\KQt T_{0}\omega^{4}-\mathcal B_{k}\omega^{2}+\det V=0,
+\end{equation}
+with
+\begin{equation}
+\eqbox{\mathcal B_{k}=T_{0}V_{QQ}+\KQt V_{YY}+\Xi^{2}}.
+\end{equation}
+
+The potential matrix is organized as
+\begin{equation}
+V_{k}=\begin{pmatrix}
+K_{Q}\Omega_{Q}^{2}+\mu_{k}^{2}/V_{YY}^{(0)}&\mu_{k}\\
+\mu_{k}&V_{YY}^{(0)}+T_{0}k^{2}/a^{2}+\delta M_{YY}^{2}
+\end{pmatrix},
+\end{equation}
+where \(\Omega_{Q}^{2}=c_{Q}^{2}k^{2}/a^{2}+m_{Q}^{2}\).
+
+\section{Metric-Mediated Mixing and the Newtonian Horizon Kernel}
+
+The exact potential-sector Schur complement gives the Metric-Mediated Mixing Identity
+\begin{equation}
+\eqbox{\mu_{k}=\mu_{k}^{\rm bare}-\mathcal J_{Q}^{T}\mathcal C_{g}^{-1}\mathcal J_{Y}}.
+\end{equation}
+For the coarse stress response,
+\begin{align}
+\delta\rho_{I}&=\dot{\bar\rho}_{I}\pi+\mathcal A\,\delta X,\\
+\delta p_{I}&=\dot{\bar p}_{I}\pi+\mathcal K\,\delta X,\\
+\delta T^{0}{}_{i}&=-2\mathcal K\,\partial_{i}\pi,
+\end{align}
+with no linear anisotropic stress in the retained sector.
+
+The earlier modified-Poisson relation is
+\begin{equation}
+\eqbox{k^{2}\Psi=-4\pi\GN a^{2}\rho_{m}\delta_{m}[1+\mu(k,a)]}.
+\end{equation}
+Define the \textbf{Newtonian Horizon Kernel}
+\begin{equation}
+\eqbox{\NHK\equiv1+\mu(k,a)}.
+\end{equation}
+Then
+\begin{equation}
+\eqbox{U_{k}^{\rm grav}=-\frac{4\pi\GN a^{2}}{k^{2}}\NHK}.
+\end{equation}
+The gravity-mediated horizon/information mixing is
+\begin{equation}
+\eqbox{\mu_{QY}^{\rm grav}=-\frac{4\pi\GN a^{2}\bar\rho_{I}\mathcal R_{Q}}{k^{2}}\NHK}.
+\end{equation}
+
+\subsection{Newtonian correspondence}
+
+With physical wavenumber \(p=k/a\), write the scalar constraint as
+\begin{equation}
+\mathcal D_{\rm IHD}\Psi=-4\pi\GN Z_{\rho}\delta\rho,
+\qquad
+\mathcal D_{\rm IHD}=p^{2}+\Pi_{\rm IHD}.
+\end{equation}
+Then
+\begin{equation}
+\NHK=\frac{Z_{\rho}}{1+\Pi_{\rm IHD}/p^{2}}.
+\end{equation}
+If the Einstein spatial principal symbol is retained, \(Z_{\rho}\to1\), and \(\Pi_{\rm IHD}/p^{2}\to0\) in the weak-field quasistatic subhorizon limit, then
+\begin{equation}
+\eqbox{\NHK\to1}.
+\end{equation}
+Consequently,
+\begin{equation}
+U_{p}^{\rm grav}\to-\frac{4\pi\GN}{p^{2}},
+\qquad
+\Psi(r)\to-\frac{\GN M}{r},
+\qquad
+|\bm g|\to\frac{\GN M}{r^{2}}.
+\end{equation}
+
+\subsection{Theorem A: IHD Newtonian Correspondence Theorem}
+
+\textbf{Theorem A (retained local Rev. 17.1 sector).} Suppose the conserved scalar density channel retains the Einstein spatial principal symbol, the physically normalized source obeys \(Z_{\rho}\to1\), and all retained information/memory/contact corrections are subleading to \(p^{2}\) for \(p/H\to\infty\), \(\omega/p\to0\). Then
+\begin{equation}
+\eqbox{U_{p}^{\rm grav}=-\frac{4\pi\GN}{p^{2}}
+\left[1+\mathcal O(H^{2}/p^{2})\right]},
+\end{equation}
+so the local weak-field force law is Newtonian up to horizon-suppressed corrections.
+
+This theorem is internal to the retained local/quadratic IHD response. If future revisions add principal-order nonminimal spatial operators, the proof must be rechecked.
+
+\section{High-\(k\) Expansion, Compression Closure, and the First Horizon Correction}
+
+Let
+\begin{equation}
+\epsilon=\frac{H}{p}=\frac{aH}{k}.
+\end{equation}
+Write
+\begin{equation}
+Z_{\rho}=1+z_{2}\epsilon^{2}+z_{4}\epsilon^{4}+\cdots,
+\end{equation}
+and
+\begin{equation}
+\frac{\Pi_{\rm IHD}}{p^{2}}=\pi_{0}\epsilon^{2}+\pi_{2}\epsilon^{4}+\cdots.
+\end{equation}
+Then
+\begin{equation}
+\eqbox{\NHK=1+c_{2}\epsilon^{2}+c_{4}\epsilon^{4}+\cdots},
+\end{equation}
+with
+\begin{equation}
+\eqbox{c_{2}=z_{2}-\pi_{0}},
+\qquad
+\eqbox{c_{4}=z_{4}+\pi_{0}^{2}-\pi_{2}-z_{2}\pi_{0}}.
+\end{equation}
+
+The retained coarse action is
+\begin{equation}
+P(\tau,X)=-\mathcal V(\tau)+\mathcal K(\tau)X+\frac{\Ctwo(\tau)}{2}(X-1)^{2}.
+\end{equation}
+At \(X=1\),
+\begin{equation}
+P_{X}=\mathcal K,
+\qquad
+P_{XX}=\Ctwo,
+\qquad
+\eqbox{\Aresp=\frac{\partial\rho_{I}}{\partial X}=\mathcal K+2\Ctwo}.
+\end{equation}
+The scalar sound speed is
+\begin{equation}
+\eqbox{c_{s}^{2}=\frac{\mathcal K}{\mathcal K+2\Ctwo}}.
+\end{equation}
+The principal scalar action is
+\begin{equation}
+S_{\pi,\rm principal}^{(2)}=\int a^{3}
+\left[(\mathcal K+2\Ctwo)\dot\pi^{2}-\frac{\mathcal K}{a^{2}}(\nabla\pi)^{2}\right].
+\end{equation}
+Because \(P(\tau,X)\) is minimally coupled and contains no metric derivatives/curvature coupling, \(\Ctwo\) does not renormalize the metric \(p^{2}\) principal symbol. It contributes a finite response
+\begin{equation}
+\Pi_{C_{2}}=-8\pi\GN(\mathcal K+2\Ctwo),
+\end{equation}
+so
+\begin{equation}\pi_{0,C_{2}}=-\frac{8\pi\GN(\mathcal K+2\Ctwo)}{H^{2}}.
+\end{equation}
+
+Using \(\rho_{I}+p_{I}=2\mathcal K\) and \(\Omega_{I}=8\pi\GN\rho_{I}/(3H^{2})\), the minimal first horizon correction is
+\begin{equation}
+\eqbox{c_{2}^{\rm min}=\frac32\Omega_{I}\frac{1+w_{I}}{c_{s}^{2}}}.
+\end{equation}
+The complete coefficient is
+\begin{equation}
+c_{2}=c_{2}^{\rm min}+\Delta c_{2}^{\rm residual},
+\end{equation}
+with
+\begin{equation}
+\Delta c_{2}^{\rm residual}=z_{2}-\pi_{0,\rm matter}-\pi_{0,\rm mem}-\pi_{0,\rm contact}.
+\end{equation}
+The Rev. 17 expansion density-momentum cancellation removes a standalone expansion-trace Poisson-mass contribution.
+
+\section{Literature Reconciliation: What the Recent Papers Add}
+
+The recent literature was not used as authority for IHD-specific identities; it was used to determine which structural interpretations are externally well-motivated and which remain IHD hypotheses.
+
+\subsection{Dissipative actions and horizon symmetries}
+
+Blake, Das, and Davison construct a quadratic Schwinger-Keldysh hydrodynamic action from AdS$_4$ gravity in which effective hydrodynamic degrees of freedom arise as relative diffeomorphisms between the black-hole horizon and asymptotic boundaries. This supports treating an IHD information-response variable as potentially effective rather than automatically fundamental. Their work also emphasizes that reduced actions, boundary conditions, and the omitted Einstein constraints must remain mutually consistent.
+
+\subsection{Horizon memory}
+
+Cipriani, Donnay, Heissenberg, and Herres derive a low-frequency memory effect on a Schwarzschild horizon in the extreme-mass-ratio limit. The response separates into an angle-independent area mode and angular superrotation memory. This provides a concrete GR benchmark for an IHD causal-memory sector that can be infrared-important without modifying the ultraviolet Poisson principal symbol.
+
+\subsection{Geometrized ETH and accessibility}
+
+Chakraborty, Kibe, Mukhopadhyay, and Pinochet distinguish diagonal/eigenstate hiding from coherence hiding. Their exact-recovery condition can be written schematically as
+\begin{equation}
+K_{G}^{ab}=\delta_{ab}\sigma_{G},
+\end{equation}
+which separates \(K_{G}^{aa}=\sigma_{G}\) from the off-diagonal condition \(K_{G}^{ab}=0\) for \(a\ne b\). This motivates keeping state-count accessibility and coherence accessibility separate in IHD.
+
+\subsection{Reflected entropy and branch smoothing}
+
+Akers, Faulkner, Lin, and Rath establish the leading random-tensor-network relation
+\begin{equation}
+\frac{S_{R}(A:B)}{\log\chi}\to2\Gamma_{W}
+\end{equation}
+for a unique dominant wedge away from transitions. Rath's companion work smooths a classical reflected-entropy transition with a connected-branch probability. In IHD this motivates comparison to noisy sign-changing branch gaps, but does not identify reflected entropy with IHD accessibility.
+
+\subsection{Open-system black-hole thermodynamics}
+
+Rignon-Bret and Vilatte show that the monotonic thermodynamic quantity depends on the accessible algebra and reference state; asymptotic observers need not have direct access to horizon area. This directly motivates the distinction between the physical horizon state count and the observer-accessible subset.
+
+\section{Horizon Memory Decomposition and the Area-Mass Channel}
+
+The horizon memory result can be organized as
+\begin{equation}
+\Delta h_{AB}=8GME\,\gamma_{AB}+D_{A}Y_{B}+D_{B}Y_{A},
+\end{equation}
+with
+\begin{equation}
+Y_{A}=D_{A}y+\epsilon_{A}{}^{B}D_{B}z.
+\end{equation}
+This separates an area/trace channel from electric-parity and magnetic-parity angular memory. The area channel carries total absorbed energy; the angular pieces retain information about the angular structure and angular momentum of the infall.
+
+For Schwarzschild,
+\begin{equation}
+A=\frac{16\pi\GN^{2}M^{2}}{c^{4}},
+\end{equation}
+so
+\begin{equation}
+\eqbox{M(A)=\frac{c^{2}}{4\GN}\sqrt{\frac{A}{\pi}}}.
+\end{equation}
+To first order in absorbed energy \(\mathcal E\),
+\begin{equation}
+\Delta A=\frac{32\pi\GN^{2}M\mathcal E}{c^{6}}.
+\end{equation}
+The exact finite-energy change is
+\begin{equation}
+\Delta A=
+\frac{32\pi\GN^{2}M\mathcal E}{c^{6}}
++\frac{16\pi\GN^{2}\mathcal E^{2}}{c^{8}}.
+\end{equation}
+
+Using the IHD normalization,
+\begin{equation}
+\eqbox{M=\frac{\hbar\rhoH}{c\sqrt\pi}\sqrt A}.
+\end{equation}
+The entropy becomes
+\begin{equation}
+\eqbox{S_{H}=k_{B}\rhoH A},
+\end{equation}
+and therefore
+\begin{equation}
+\eqbox{M=\frac{\hbar}{c}\sqrt{\frac{\rhoH S_{H}}{\pi k_{B}}}}
+=\frac{\hbar}{c}\sqrt{\frac{\rhoH\ln\WH}{\pi}}.
+\end{equation}
+This is the Schwarzschild horizon mass-state-count relation.
+
+\section{Kerr Horizon Mass State Count}
+
+For Kerr,
+\begin{equation}
+A=\frac{8\pi\GN^{2}M^{2}}{c^{4}}
+\left(1+\sqrt{1-\chi^{2}}\right),
+\qquad
+\chi=\frac{cJ}{\GN M^{2}}.
+\end{equation}
+The Christodoulou mass formula is
+\begin{equation}
+M^{2}=\frac{c^{4}A}{16\pi\GN^{2}}+\frac{4\pi J^{2}}{c^{2}A}.
+\end{equation}
+Substitution of \(\rhoH=c^{3}/(4\GN\hbar)\) and \(\sH=\rhoH A=\ln\WH\) gives
+\begin{equation}
+\eqbox{M^{2}=\frac{\rhoH}{c^{2}}
+\left[\frac{\hbar^{2}}{\pi}\sH+\frac{4\pi J^{2}}{\sH}\right]}.
+\end{equation}
+Define
+\begin{equation}
+M_{Q}^{2}=\frac{\rhoH\hbar^{2}}{\pi c^{2}}\sH,
+\qquad
+M_{J}^{2}=\frac{4\pi\rhoH J^{2}}{c^{2}\sH}.
+\end{equation}
+Then
+\begin{equation}
+\eqbox{M^{2}=M_{Q}^{2}+M_{J}^{2}}.
+\end{equation}
+
+At fixed \(J\), minimizing \(M^{2}\) with respect to \(\sH\) gives
+\begin{equation}
+\eqbox{\sH^{\rm ext}=\frac{2\pi|J|}{\hbar}},
+\end{equation}
+and therefore
+\begin{equation}
+M_{\rm ext}^{2}=\frac{4\hbar\rhoH|J|}{c^{2}},
+\end{equation}
+which is equivalent to
+\begin{equation}
+\eqbox{|J|=\frac{\GN M_{\rm ext}^{2}}{c}}.
+\end{equation}
+
+\section{Kerr Thermodynamics from the State Count}
+
+The physical energy is
+\begin{equation}
+E(\sH,J)=c\sqrt{\rhoH}
+\sqrt{\frac{\hbar^{2}}{\pi}\sH+\frac{4\pi J^{2}}{\sH}}.
+\end{equation}
+Differentiating gives
+\begin{equation}
+\eqbox{T_{H}=\left.\frac{\partial E}{\partial S_{H}}\right|_{J}}
+=\frac{\rhoH}{2Mk_{B}}
+\left[\frac{\hbar^{2}}{\pi}-\frac{4\pi J^{2}}{\sH^{2}}\right],
+\end{equation}
+and
+\begin{equation}
+\eqbox{\Omega_{H}=\left.\frac{\partial E}{\partial J}\right|_{S_{H}}}
+=\frac{4\pi\rhoH J}{M\sH}.
+\end{equation}
+Since \(\sH=\rhoH A\),
+\begin{equation}
+\Omega_{H}=\frac{4\pi J}{MA}=\frac{ac}{r_{+}^{2}+a^{2}},
+\end{equation}
+which is the Kerr horizon angular velocity.
+
+Define
+\begin{equation}
+q_{H}=\frac{2\pi J}{\hbar\sH}.
+\end{equation}
+Then
+\begin{equation}
+\eqbox{T_{H}=\frac{\hbar c^{3}}{8\pi\GN Mk_{B}}(1-q_{H}^{2})}.
+\end{equation}
+Using Kerr variables gives
+\begin{equation}
+T_{H}=\frac{\hbar c^{3}}{4\pi\GN Mk_{B}}
+\frac{\sqrt{1-\chi^{2}}}{1+\sqrt{1-\chi^{2}}},
+\end{equation}
+the standard Kerr Hawking temperature.
+
+The total differential reconstructs the first law,
+\begin{equation}
+\eqbox{d(Mc^{2})=T_{H}\,dS_{H}+\Omega_{H}\,dJ},
+\end{equation}
+and homogeneity gives the Smarr relation
+\begin{equation}
+\eqbox{Mc^{2}=2T_{H}S_{H}+2\Omega_{H}J}.
+\end{equation}
+
+\section{The Two Gates and the Geometric Horizon Theorem}
+
+Define the signed Horizon Unitary parameter
+\begin{equation}
+\eqbox{n_{H}=\frac{2\pi J}{\hbar\ln\WH}
+=\frac{8\pi\GN J}{c^{3}A}}.
+\end{equation}
+The physical Kerr-horizon domain is
+\begin{equation}
+\eqbox{|n_{H}|\le1}.
+\end{equation}
+Equivalently,
+\begin{equation}
+\eqbox{\ln\WH\ge\frac{2\pi|J|}{\hbar}}
+\end{equation}
+is the \textbf{Rotational State Count Inequality}.
+
+The established GR theorem of Jaramillo, Reiris, and Dain gives, for an axisymmetric closed stably outermost marginally trapped surface with nonnegative cosmological constant and dominant-energy-condition matter,
+\begin{equation}
+A\ge\frac{8\pi\GN|J|}{c^{3}}.
+\end{equation}
+The IHD coarse stress tensor is
+\begin{equation}
+T_{\mu\nu}^{(I)}=Pg_{\mu\nu}+2P_{X}\nabla_{\mu}\tau\nabla_{\nu}\tau.
+\end{equation}
+For timelike \(\nabla\tau\), the dominant energy condition reduces to
+\begin{equation}
+P_{X}\ge0,
+\qquad
+XP_{X}-P\ge0.
+\end{equation}
+On the \(X=1\), positive-density branch this becomes
+\begin{equation}
+\mathcal K\ge0,
+\qquad
+\mathcal V\ge0,
+\qquad
+-1\le w_{I}\le1.
+\end{equation}
+
+\subsection{Theorem B: IHD Geometric Horizon Gate Theorem}
+
+\textbf{Theorem B (retained local axisymmetric sector).} Let \(\Sigma\) be a smooth closed axisymmetric stably outermost marginally trapped surface in the retained local IHD theory, with nonnegative explicit cosmological constant and total matter stress satisfying the dominant energy condition. Then
+\begin{equation}
+A\ge\frac{8\pi\GN|J|}{c^{3}}.
+\end{equation}
+Under \(\rhoH=c^{3}/(4\GN\hbar)\) and \(\ln\WH=\rhoH A\),
+\begin{equation}
+\eqbox{\ln\WH\ge\frac{2\pi|J|}{\hbar}},
+\qquad
+\eqbox{|n_{H}|\le1}.
+\end{equation}
+On the vacuum Kerr saturation branch, equality is extremality.
+
+This is an IHD state-count/geometric corollary of an established GR horizon theorem; the area-angular-momentum inequality itself is not an IHD discovery.
+
+The distinct \textbf{observer accessibility gate} is
+\begin{equation}
+\eqbox{\Gamma_{\mathfrak A}^{\rm acc}=\frac{W_{\mathfrak A}}{W_{H}}
+=\exp\left[-\frac{S_{H}-S_{\mathfrak A}}{k_{B}}\right]}.
+\end{equation}
+The Geometric Gate asks whether the horizon state exists; the accessibility gate asks what fraction of an existing horizon state space is accessible to an observer algebra.
+
+\section{Horizon Hilbert Space and Information Conservation}
+
+The null constraint quantizes as
+\begin{equation}
+\hat P_{R}\Psi=-i\hbar\partial_{R}\Psi=0,
+\end{equation}
+so physical wavefunctions are independent of the null coordinate. For the two-scalar canonical branch,
+\begin{equation}
+\mathcal H_{\rm phys}\simeq L^{2}(\mathbb R^{2},dQ_{S}\,dY),
+\end{equation}
+while the one-scalar/effective-information branch reduces to \(L^{2}(\mathbb R,dQ_{S})\).
+
+The reduced Hamiltonian is independent of \(R\), hence
+\begin{equation}
+[\hat H,\hat P_{R}]=0,
+\end{equation}
+so the constraint is preserved. A self-adjoint physical Hamiltonian generates unitary evolution
+\begin{equation}
+U(t)=e^{-i\hat Ht/\hbar},
+\end{equation}
+and preserves density-matrix eigenvalues and von Neumann entropy globally.
+
+The Horizon Mass State Count admits a minimal two-channel representation
+\begin{equation}
+\mathcal H_{H}^{\rm ch}=\operatorname{span}\{|Q_{H}\rangle,|J_{H}\rangle\}\simeq\mathbb C^{2}.
+\end{equation}
+Define the Horizon Mass Amplitude
+\begin{equation}
+|\mathcal M_{H}\rangle=M_{Q}|Q_{H}\rangle+\operatorname{sgn}(J)M_{J}|J_{H}\rangle,
+\end{equation}
+so
+\begin{equation}
+\langle\mathcal M_{H}|\mathcal M_{H}\rangle=M^{2}.
+\end{equation}
+The normalized Horizon State is
+\begin{equation}
+\eqbox{|H\rangle=\frac{|Q_{H}\rangle+n_{H}|J_{H}\rangle}{\sqrt{1+n_{H}^{2}}}}.
+\end{equation}
+The Horizon Unitary Transform is
+\begin{equation}
+\eqbox{U_{H}(n_{H})=\frac1{\sqrt{1+n_{H}^{2}}}
+\begin{pmatrix}1&-n_{H}\\n_{H}&1\end{pmatrix}},
+\qquad U_{H}^{\dagger}U_{H}=I.
+\end{equation}
+At positive extremality,
+\begin{equation}
+\eqbox{|H_{\rm ext}\rangle=\frac{|Q_{H}\rangle+|J_{H}\rangle}{\sqrt2}}.
+\end{equation}
+This is a pure coherent state, not a 50/50 classical mixture.
+
+If an observer loses access to the off-diagonal coherence, the pure extremal density matrix
+\begin{equation}\rho_{\rm ext}=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix}
+\end{equation}
+is mapped to
+\begin{equation}
+\rho_{\rm ext}^{\rm diag}=\frac12I,
+\end{equation}
+whose accessible entropy is \(k_{B}\ln2\). Thus information destruction and information inaccessibility remain distinct.
+
+\section{Spacetime Transform, Accessibility Depth, and Gregory \(Z_{2}\) Hessian Symmetry}
+
+The earlier Spacetime Transform is
+\begin{equation}
+\eqbox{\Delta=\frac{1}{\sqrt{1+u_{I}^{2}}}},
+\qquad
+u_{I}^{2}\equiv u_{I}^{2}=\Delta^{-2}-1
+=\frac{4\hbar^{2}S_{L}}{(E_{0}^{*})^{2}}.
+\end{equation}
+The rank-one accessibility closure was
+\begin{equation}
+A_{\rm acc}=(1-\kappa)^{2}=e^{-D}.
+\end{equation}
+On the common affected channel, \(A_{\rm acc}=\Delta^{2}\), hence
+\begin{equation}
+\eqbox{\Delta=1-\kappa=e^{-D/2}},
+\qquad
+\eqbox{D=-2\ln\Delta=\ln(1+u_{I}^{2})}.
+\end{equation}
+
+The normalized information Hessian is
+\begin{equation}
+\eqbox{\widetilde{\mathbb H}_{I}=\begin{pmatrix}1&\Delta\\\Delta&1\end{pmatrix}=I+\Delta P},
+\qquad
+P=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+\qquad P^{2}=I.
+\end{equation}
+Thus the nontrivial structure is a Gregory \(Z_{2}\) exchange symmetry. With
+\begin{equation}
+\Pi_{\pm}=\frac12(I\pm P),
+\end{equation}
+we have
+\begin{equation}
+\eqbox{\widetilde{\mathbb H}_{I}=(1+\Delta)\Pi_{+}+(1-\Delta)\Pi_{-}},
+\end{equation}
+so
+\begin{equation}
+\eqbox{\mu_{+}=1+\Delta=2-\kappa},
+\qquad
+\eqbox{\mu_{-}=1-\Delta=\kappa}.
+\end{equation}
+At \(\Delta=1\), the antisymmetric difference mode is null and the symmetric balanced-center mode survives. At \(\Delta\to0\), the two sectors become degenerate.
+
+The Horizon Unitary Transform changes orientation but cannot alter the spectrum. For
+\begin{equation}
+|H(n)\rangle=\frac{(1,n)^{T}}{\sqrt{1+n^{2}}},
+\end{equation}
+\begin{equation}
+\eqbox{\varepsilon_{H}(\Delta,n)=1+\frac{2\Delta n}{1+n^{2}}}.
+\end{equation}
+At \(n=\pm1\), the horizon state lands exactly on the \(Z_{2}\) Hessian eigenchannels. The gate-to-gate normalized splitting is
+\begin{equation}
+\eqbox{\Delta\varepsilon_{\rm gate}=2\Delta=2e^{-D/2}}.
+\end{equation}
+
+\section{Physical Mode Spectrum and the Derived Horizon Energy Scale}
+
+The exact quadratic mode frequencies are
+\begin{equation}
+\omega_{\pm}^{2}=\frac{\mathcal B_{k}\pm
+\sqrt{\mathcal B_{k}^{2}-4\KQt T_{0}\det V_{k}}}
+{2\KQt T_{0}}.
+\end{equation}
+Define
+\begin{equation}
+\eqbox{\OmH^{2}(k)=\frac{\omega_{+}^{2}+\omega_{-}^{2}}{2}
+=\frac{\mathcal B_{k}}{2\KQt T_{0}}}
+\end{equation}
+and
+\begin{equation}
+\eqbox{\Delta_{H}(k)=\frac{\omega_{+}^{2}-\omega_{-}^{2}}{\omega_{+}^{2}+\omega_{-}^{2}}
+=\frac{\sqrt{\mathcal B_{k}^{2}-4\KQt T_{0}\det V_{k}}}{\mathcal B_{k}}}.
+\end{equation}
+Then exactly
+\begin{equation}
+\eqbox{\omega_{\pm}^{2}=\OmH^{2}(1\pm\Delta_{H})}.
+\end{equation}
+The Hessian/physical closure is \(\Delta=\Delta_{H}\) when the normalized Hessian is the kinetic/symplectic normal-mode curvature matrix.
+
+Define the physical quantum energy scale
+\begin{equation}
+\eqbox{\Lambda_{H}^{(E)}=\hbar\OmH}.
+\end{equation}
+The one-excitation energies above the shared vacuum are
+\begin{equation}
+E_{\pm}^{(1)}-E_{\rm vac}=\hbar\omega_{\pm}=\Lambda_{H}^{(E)}\sqrt{1\pm\Delta}.
+\end{equation}
+Therefore the exact one-quantum splitting is
+\begin{equation}
+\eqbox{\Delta E_{1}=\Lambda_{H}^{(E)}
+\left[\sqrt{1+\Delta}-\sqrt{1-\Delta}\right]}.
+\end{equation}
+The vacuum energy is
+\begin{equation}
+E_{\rm vac}=\frac{\Lambda_{H}^{(E)}}{2}
+\left[\sqrt{1+\Delta}+\sqrt{1-\Delta}\right].
+\end{equation}
+
+Using \(\Delta=e^{-D/2}\), accessibility depth directly sets the physical spectral splitting. Stability requires \(\KQt>0\), \(T_{0}>0\), \(\mathcal B_{k}>0\), \(\det V_{k}\ge0\), and a nonnegative discriminant.
+
+\section{Invariant Horizon Subspace at Quadratic Order}
+
+After symplectic diagonalization,
+\begin{equation}
+\hat H_{\rm phys}=\hbar\omega_{+}\left(\hat N_{+}+\frac12\right)
++\hbar\omega_{-}\left(\hat N_{-}+\frac12\right).
+\end{equation}
+The total normal-mode occupation \(\hat N=\hat N_{+}+\hat N_{-}\) commutes with the quadratic Hamiltonian. Therefore the one-excitation sector
+\begin{equation}
+\eqbox{\mathcal H_{H}^{(1)}=\operatorname{span}\{|1_{+},0_{-}\rangle,|0_{+},1_{-}\rangle\}}
+\end{equation}
+is exactly invariant.
+
+With projector
+\begin{equation}
+P_{H}=|+\rangle\langle+|+|-\rangle\langle-|,
+\end{equation}
+we obtain
+\begin{equation}
+\eqbox{[\hat H_{\rm phys},P_{H}]=0}
+\end{equation}
+at quadratic order. Thus the horizon two-channel representation can be realized as an exact invariant one-particle subspace of the recent \(Q_{S}-Y\) Hamiltonian. Higher-order interactions may couple this subspace to additional physical states while preserving global unitarity.
+
+In the \((|Q_{H}\rangle,|J_{H}\rangle)\) basis, define
+\begin{equation}
+\bar E=\frac{E_{+}+E_{-}}{2},
+\qquad
+\delta E=\frac{E_{+}-E_{-}}{2},
+\qquad n_{H}=\tan\theta_{H}.
+\end{equation}
+Then
+\begin{equation}
+H_{H}^{(QJ)}=\bar E I+\delta E
+\left[\cos2\theta_{H}\,\sigma_{z}+\sin2\theta_{H}\,\sigma_{x}\right].
+\end{equation}
+At extremality \(n_{H}=1\), \(\theta_{H}=\pi/4\), and the channel basis is maximally mixed by the Hamiltonian while the symmetric/antisymmetric combinations are energy eigenstates.
+
+\section{Horizon Partition Function}
+
+The primary horizon object remains the microcanonical state count
+\begin{equation}
+\WH(E,J)=e^{S_{H}(E,J)/k_{B}}.
+\end{equation}
+In \(s=\ln\WH\) variables,
+\begin{equation}
+E_{H}(s,J)=c\sqrt{\rhoH}
+\sqrt{\frac{\hbar^{2}}{\pi}s+\frac{4\pi J^{2}}{s}}.
+\end{equation}
+The Geometric Gate domain is
+\begin{equation}
+\mathcal G_{H}=\left\{(s,J):s\ge\frac{2\pi|J|}{\hbar}\right\}.
+\end{equation}
+A formal rotating partition function is
+\begin{equation}
+\eqbox{Z_{H}(\beta,\Omega)=
+\int_{\mathcal G_{H}}ds\,dJ\,\mu(s,J)
+\exp[s-\beta(E_{H}-\Omega J)]\,Z_{\rm fluc}(s,J)}.
+\end{equation}
+The exact quadratic fluctuation factor is
+\begin{equation}
+\eqbox{Z_{\rm fluc}=\frac{
+\exp[-\frac{\beta\hbar}{2}(\omega_{+}+\omega_{-})]
+}{(1-e^{-\beta\hbar\omega_{+}})(1-e^{-\beta\hbar\omega_{-}})}}.
+\end{equation}
+At leading semiclassical order, the saddle conditions reproduce
+\begin{equation}
+\eqbox{T=T_{H}},
+\qquad
+\eqbox{\Omega=\Omega_{H}}.
+\end{equation}
+Including observer access gives
+\begin{equation}
+\eqbox{Z_{\mathfrak A}=\int ds\,dJ\,\mu\,
+\Gamma_{\rm geom}\Gamma_{\mathfrak A}^{\rm acc}
+\exp[s-\beta(E_{H}-\Omega J)]Z_{\rm fluc}}.
+\end{equation}
+Coherence accessibility is a density-matrix/dephasing operation and should not be conflated with the scalar state-count gate.
+
+Asymptotically flat black holes have canonical/grand-canonical stability subtleties; accordingly, Rev. 17.2 retains the Rev. 17.1 treatment and treats \(W_{H}\) as primary and \(Z_{H}\) as a formal saddle transform or as a stabilized-ensemble object.
+
+
+\section{Revision 17.2 Change Ledger and Correction Ledger}
+
+Revision 17.2 incorporates IHD-HOR-011 through IHD-HOR-031. The principal sequence is:
+\begin{align*}
+\text{Ricci/Pauli test} &\rightarrow \text{Kerr Weyl root}
+\rightarrow \text{complex transform}
+\rightarrow \text{matched curvature ratio}\\
+&\rightarrow \text{Hamiltonian backreaction}
+\rightarrow \text{horizon source}
+\rightarrow \text{coefficient closure}
+\rightarrow \text{background fraction}.
+\end{align*}
+
+A numerical correction is binding: the first spherical run in IHD-HOR-019 used the generic constant Frobenius branch. For the standard Kinnersley spin-\(-2\) Teukolsky master field the physical future-horizon static branch is instead
+\begin{equation}
+\eqbox{R_{-2}\sim C_H\Delta_K^2}.
+\end{equation}
+All Rev. 17.2 numerical horizon statements therefore use the corrected IHD-HOR-020 branch. The earlier HOR-019 transfer numbers are retained only as a numerical-method lesson and are not physical Kinnersley horizon amplitudes.
+
+\section{Vacuum Kerr Weyl Root and the Horizon Unitary Transform}
+
+Vacuum Kerr has \(R_{\mu\nu}=0\), so the earlier Ricci--Pauli analogy is trivial in the exact vacuum solution. The nontrivial local curvature is Weyl. Kerr is Petrov type D, and in a principal Kinnersley tetrad the only nonzero background Newman--Penrose Weyl scalar is
+\begin{equation}
+\Psi_2=-\frac{M}{(r-ia\cos\theta)^3}.
+\end{equation}
+On the outer horizon,
+\begin{equation}
+\Psi_2^H=-\frac{M}{r_+^3}\left(1-i\frac{a}{r_+}\cos\theta\right)^{-3}.
+\end{equation}
+For Kerr,
+\begin{equation}
+J=Ma,
+\qquad
+A=4\pi(r_+^2+a^2)=8\pi Mr_+,
+\end{equation}
+so the IHD Horizon Unitary parameter reduces geometrically to
+\begin{equation}
+\eqbox{n_H=\frac{8\pi J}{A}=\frac{a}{r_+}}
+\end{equation}
+in geometrized units. Therefore
+\begin{equation}
+\eqbox{\Psi_2^H=-\frac{M}{r_+^3}(1-in_H\cos\theta)^{-3}}.
+\end{equation}
+
+Choose the cubic-root branch continuous with Schwarzschild:
+\begin{equation}
+\mathcal Z_W\equiv(-\Psi_2^H)^{1/3}
+=\frac{M^{1/3}}{r_+}\frac{1}{1-in_H\cos\theta}.
+\end{equation}
+Then
+\begin{equation}
+\eqbox{\frac{\Im\mathcal Z_W}{\Re\mathcal Z_W}=n_H\cos\theta}.
+\end{equation}
+The normalized curvature state is
+\begin{equation}
+|W_H(\theta)\rangle=
+\frac{|E_W\rangle+n_H\cos\theta|B_W\rangle}
+{\sqrt{1+n_H^2\cos^2\theta}}.
+\end{equation}
+At the north pole,
+\begin{equation}
+\eqbox{|W_H^N\rangle=
+\frac{|E_W\rangle+n_H|B_W\rangle}{\sqrt{1+n_H^2}}},
+\end{equation}
+which is algebraically identical to the Horizon State under the channel map
+\begin{equation}
+|Q_H\rangle\leftrightarrow|E_W\rangle,
+\qquad
+|J_H\rangle\leftrightarrow|B_W\rangle.
+\end{equation}
+
+The full Weyl phase obeys
+\begin{equation}
+\arg(-\Psi_2^H)=3\arctan[n_H\cos\theta].
+\end{equation}
+At a pole,
+\begin{equation}
+\eqbox{\arg(-\Psi_2^H)=3\theta_H},
+\qquad
+\theta_H=\arctan n_H.
+\end{equation}
+Thus the cubic root removes the triple-angle representation and exposes the fundamental Horizon Unitary angle directly. This use of the type-D Weyl eigenvalue and its principal frame is consistent with standard Kerr perturbation and type-D curvature methods \cite{Teukolsky1972,Aksteiner2010}.
+
+\section{Complex Horizon--Spacetime Transform and Kappa Transform Lock}
+
+The general two-parameter IHD transform is
+\begin{equation}
+\eqbox{\mathfrak C_H=\Delta e^{i\theta_H}}
+=\Delta\frac{1+in_H}{\sqrt{1+n_H^2}}.
+\end{equation}
+It reconstructs
+\begin{equation}
+\Delta=|\mathfrak C_H|,
+\qquad
+n_H=\tan(\arg\mathfrak C_H),
+\qquad
+D=-2\ln|\mathfrak C_H|,
+\qquad
+\kappa=1-|\mathfrak C_H|.
+\end{equation}
+The Geometric Gate is the phase wedge
+\begin{equation}
+|\arg\mathfrak C_H|\le\frac{\pi}{4}.
+\end{equation}
+
+The dimensionless Kerr Weyl root at a pole is
+\begin{equation}
+\widehat{\mathcal Z}_W=\frac{1}{1-in_H}
+=\frac{e^{i\theta_H}}{\sqrt{1+n_H^2}}
+=\cos\theta_H\,e^{i\theta_H}.
+\end{equation}Hence bare Kerr occupies the one-dimensional submanifold
+\begin{equation}
+\eqbox{\Delta=\cos\theta_H=\frac1{\sqrt{1+n_H^2}}}.
+\end{equation}
+This is the \textbf{Kappa Transform Lock}. Define its residual
+\begin{equation}
+\eqbox{\mathcal L_\kappa=\Delta\sqrt{1+n_H^2}-1}.
+\end{equation}
+The general IHD transform need not satisfy \(\mathcal L_\kappa=0\).
+
+The bare Kerr root alone cannot encode independent \(\Delta\) and \(n_H\), since its modulus is fixed by its phase. A genuine two-parameter curvature realization therefore requires an IHD curvature-amplitude response in addition to the Kerr orientation phase.
+
+\section{Matched Weyl Ratio and Curvature-to-Hamiltonian Backreaction}
+
+Let \(\lambda_W^{(0)}\) be the continuously tracked principal self-dual Weyl eigenvalue of a matched GR/Kerr reference and \(\lambda_W^{\rm IHD}\) the corresponding IHD eigenvalue. Define
+\begin{equation}
+\eqbox{\mathcal R_W=
+\left(\frac{\lambda_W^{\rm IHD}}{\lambda_W^{(0)}}\right)^{1/3}}.
+\end{equation}
+For
+\begin{equation}
+\lambda_W^{\rm IHD}=\lambda_W^{(0)}(1+\varepsilon_W),
+\qquad |\varepsilon_W|\ll1,
+\end{equation}
+we obtain
+\begin{equation}
+\eqbox{\delta\Delta=\frac13\Re\varepsilon_W},
+\qquad
+\eqbox{\delta\theta_H=\frac13\Im\varepsilon_W}.
+\end{equation}
+
+The invariant first-order eigenvalue perturbation is
+\begin{equation}
+\delta\lambda_W=
+\frac{\langle\Sigma_0,\delta\mathcal W^+\Sigma_0\rangle}
+{\langle\Sigma_0,\Sigma_0\rangle},
+\end{equation}
+where \(\Sigma_0\) is the principal self-dual bivector. This avoids treating a generic coordinate-frame \(\delta\Psi_2\) as an invariant object.
+
+The quadratic Hamiltonian squared-frequency matrix can be written
+\begin{equation}
+\mathcal K_H=\Omega_H^2(I+\Delta N_H),
+\qquad
+N_H=\cos2\theta_H\,\sigma_z+\sin2\theta_H\,\sigma_x.
+\end{equation}
+Define
+\begin{equation}
+N_H^\perp=-\sin2\theta_H\,\sigma_z+\cos2\theta_H\,\sigma_x.
+\end{equation}
+Then
+\begin{equation}
+\eqbox{\delta\mathcal K_H=
+\delta\Omega_H^2(I+\Delta N_H)+\frac{\Omega_H^2}{3}
+\left[(\Re\varepsilon_W)N_H+2\Delta(\Im\varepsilon_W)N_H^\perp\right]}.
+\end{equation}
+At fixed mean scale, the physical squared-frequency shifts are
+\begin{equation}
+\delta\omega_\pm^2=\pm\frac{\Omega_H^2}{3}\Re\varepsilon_W.
+\end{equation}
+The imaginary Weyl response rotates the eigenvectors at first order rather than shifting the eigenvalues.
+
+\section{Horizon-Regular Multipoles and the Leading Quadrupole}
+
+The effective IHD stress is decomposed as
+\begin{equation}
+\delta T^{\rm eff}=\mathcal J^Q Q_S+\mathcal J^Y Y+
+\delta T^{\rm mem}+\delta T^{\rm contact}.
+\end{equation}
+The spin-\(-2\) Teukolsky source is projected mode by mode. The retarded radial Green function uses the homogeneous solution regular/ingoing at the future horizon and the outer solution satisfying the chosen asymptotic boundary condition. The horizon amplitude has the schematic form
+\begin{equation}
+\mathcal A_{\ell m\omega}^{H}
+=\int_{r_+}^{\infty}dr\,
+\frac{R_{\ell m\omega}^{\rm up}(r)\mathcal T_{-2}^{\ell m\omega}(r)}
+{\mathcal W_{\ell m\omega}(r)}.
+\end{equation}
+This is the standard horizon-regular structure underlying the Teukolsky formalism \cite{Teukolsky1972}.
+
+For the retained scalar/perfect-fluid sector there is no linear traceless angular anisotropic stress, so
+\begin{equation}
+\delta T_{\bar m\bar m}^{(1)}=0.
+\end{equation}
+The leading source is generated by \(T_{nn}\) and \(T_{n\bar m}\). The scalar angular ladder gives
+\begin{equation}
+\bar\eth^2Y_{\ell m}=\Lambda_\ell\,{}_{-2}Y_{\ell m},
+\qquad
+\Lambda_\ell=\sqrt{(\ell-1)\ell(\ell+1)(\ell+2)}.
+\end{equation}
+Hence
+\begin{equation}
+\eqbox{\Lambda_2=2\sqrt6}.
+\end{equation}
+Matched \(M,J\) removes the \(\ell=0\) mass and \(\ell=1\) angular-momentum completion sectors, so \(\ell=2\) is the first genuine matched curvature response.
+
+In the static spherical limit,
+\begin{equation}
+\mathcal L_s^\dagger=\partial_\theta+s\cot\theta,
+\qquad
+J_+=\partial_r,
+\end{equation}
+and the explicit leading source differentials reduce to
+\begin{equation}
+\eqbox{\mathfrak D_{nn}^{(2)}[\tau]=-4\sqrt6\,r^4\tau},
+\end{equation}
+\begin{equation}
+\eqbox{\mathfrak D_{\bar mn}^{(2)}[\tau]
+=4\sqrt2\,r^3\left[\Delta_K\tau'+(3r-8M)\tau\right]}.
+\end{equation}
+The radial equation is
+\begin{equation}
+\eqbox{\Delta_KR_{20}''-2(r-M)R_{20}'-4R_{20}=-T_{20}(r)}.
+\end{equation}
+
+\section{Corrected Static Numerical Weyl Response}
+
+For the standard Kinnersley \(s=-2\) Teukolsky variable, the physical future-horizon static branch is
+\begin{equation}
+\eqbox{R\sim C_H\Delta_K^2}.
+\end{equation}
+Using a compact, unit-normalized quadrupole test source supported away from the horizon, IHD-HOR-020 found
+\begin{align}
+C_H^{(D)}&=-1.42865124,\\
+C_H^{(M)}&=+1.59812090,
+\end{align}
+for density/enthalpy and scalar-momentum basis sources respectively. These are unit-source response coefficients, not physical amplitudes.
+
+The Schwarzschild Chandrasekhar/Moncrief reconstruction gives, for the conventions used in HOR-020,
+\begin{equation}
+C_H=-\frac{3\sqrt6}{16M^3}\phi_H,
+\end{equation}
+and the gauge-invariant spin-0 Weyl response gives
+\begin{equation}
+\varepsilon_W^H=\frac{\delta\Psi_2^H}{\Psi_2^{(0)}}
+=\frac{16M^2}{\sqrt6}C_H.
+\end{equation}
+Thus the corresponding unit-source response slopes are
+\begin{align}
+\varepsilon_W^{(D)}&=-9.33191082,\\
+\varepsilon_W^{(M)}&=+10.43888199.
+\end{align}
+Because these exceed unity, physical source amplitudes must be small for a controlled linear response. The static \((2,0)\) mode is parity even and gives \(\Im\varepsilon_W=0\), so it probes the modulus \(\Delta\) but not the unitary angle.
+
+The gauge-invariant Schwarzschild reconstruction is consistent with the Martel--Poisson and spin-0 Weyl frameworks \cite{MartelPoisson2005,Aksteiner2010}.
+
+\section{Rotating \(m=\pm2\) Response and Causal Memory}
+
+For Kerr, the horizon-frame frequency is
+\begin{equation}
+k_H=\omega-m\Omega_H.
+\end{equation}
+The future-horizon branch is
+\begin{equation}
+R^{\rm in}\sim\Delta_K^2e^{-ik_Hr_*}.
+\end{equation}
+A representative \(\chi=a/M=0.5\) calculation in IHD-HOR-021 produced a genuinely complex transfer kernel, with a corotation point at \(\omega=2\Omega_H\) for \(m=+2\). However, the raw Kerr propagation phase is not itself an IHD Horizon Unitary shift. If the same Kerr transfer function multiplies IHD and GR sources, it cancels in the matched ratio.
+
+The inherited stationary causal-memory response is
+\begin{equation}
+\eqbox{B^R(\omega)=D-\sum_j\frac{c_j}{\nu_j^2-(\omega+i0^+)^2}},
+\end{equation}
+with conserved feedback
+\begin{equation}
+\eqbox{B_{\rm eff}^R=\frac{B^R}{1+B^R/(6M^2)}}.
+\end{equation}
+Writing \(B^R=B_R+iB_I\) and \(C_M=6M^2\),
+\begin{equation}
+\Im B_{\rm eff}^R=
+\frac{C_M^2B_I}{(C_M+B_R)^2+B_I^2}.
+\end{equation}
+Thus the feedback dresses, but does not manufacture, a causal phase.
+
+For an ideal discrete undamped spectrum, \(B_I\) is distributional at the resonances; a smooth nonzero phase across a band requires continuum support, finite widths, or another dissipative response. For a continuum spectral density \(\rho_B(\nu)\),
+\begin{equation}
+B_I(\omega)=-\frac{\pi\rho_B(\omega)}{2\omega}
+\qquad(\omega>0).
+\end{equation}
+
+The horizon memory projection coefficient is a horizon-weighted functional, not a free constant:
+\begin{equation}
+\eqbox{\alpha_{2m}^{H}(\omega)=
+\frac{\mathcal H_{2m\omega}[\widehat{\mathcal T}^{\rm mem}_{2m\omega}]}
+{\mathcal H_{2m\omega}[\mathcal T^{\rm GR}_{2m\omega}]}}.
+\end{equation}
+The matched memory correction is then
+\begin{equation}
+\mathcal Q_{W,2m}=
+\left[1+\alpha_{2m}^{H}\frac{B_{\rm eff}^R}{6M^2}\right]^{1/3}.
+\end{equation}
+At first order,
+\begin{equation}
+\delta\Delta=\frac{1}{18M^2}\Re[\alpha_{2m}^{H}B_{\rm eff}^R],
+\qquad
+\delta\theta_H=\frac{1}{18M^2}\Im[\alpha_{2m}^{H}B_{\rm eff}^R].
+\end{equation}
+
+\section{Conserved Memory Stress and Horizon Radial Hamiltonian}
+
+Using ingoing Eddington--Finkelstein coordinates,
+\begin{equation}
+ds^2=-f\,dv^2+2\,dv\,dr+r^2d\Omega^2,
+\qquad
+f=1-\frac{2M}{r},
+\end{equation}
+and the regular infalling congruence
+\begin{equation}
+u^v=A_r\equiv\frac{1}{1+\sqrt{2M/r}},
+\qquad
+u^r=-\sqrt{\frac{2M}{r}},
+\end{equation}
+the retained local \(P(\tau,X)\) stress gives finite radial source profiles on the future horizon.
+
+In the principal density-coordinate basis \(\pi\simeq Q_S\), define
+\begin{equation}
+\mathcal U=Q_S'-i\omega A_rQ_S.
+\end{equation}
+The radial stress block is
+\begin{align}
+\delta T^{vv}&=A_r^2[\delta\rho+\delta p-2\bar w_I\mathcal U],\\
+\delta T^{vr}&=\delta p-sA_r(\delta\rho+\delta p)-\bar w_IA_r(1-s)\mathcal U,\\
+\delta T^{rr}&=s^2(\delta\rho+\delta p)+f\delta p+2\bar w_Is\mathcal U,
+\end{align}
+where \(s=\sqrt{2M/r}\). The angular current is fixed by the same scalar clock; no independent momentum susceptibility is required.
+
+The physical two-field Hamiltonian is covariantized using
+\begin{equation}
+D_u=-i\omega A_r-s\partial_r,
+\qquad
+D_n=-i\omega A_r+\partial_r.
+\end{equation}
+With kinetic matrix \(G={\rm diag}(\widetilde K_Q,T_0)\), spatial-gradient matrix \(C\), and mass matrix \(\mathcal M_\ell^2\), the coupled radial equations are
+\begin{equation}
+\eqbox{\mathfrak D_u[G D_uq]-\mathfrak D_n[C D_nq]+\mathcal M_\ell^2q+
+\begin{pmatrix}\mathfrak D_u[\Xi Y]\\-\Xi D_uQ_S\end{pmatrix}=0}.
+\end{equation}
+Their local flat/WKB limit reproduces exactly the previously derived quartic dispersion. This is a central internal consistency check.
+
+\section{Recovered Coefficients and Local/Nonlocal Closure}
+
+The recovered canonical coefficients include
+\begin{equation}
+\eqbox{\widetilde K_Q
+=-\frac{(\epsilon_IA-2Q_H)(\epsilon_IC-2Q_H)}
+{\epsilon_Iv_S^2(A-C)}},
+\end{equation}
+\begin{equation}
+\eqbox{\Xi
+=-\frac{(\epsilon_IC-2Q_H)(2Q_H-\epsilon_IA+\epsilon_IMr_Sv_S)}
+{\epsilon_Ir_Sv_S^2(A-C)}}.
+\end{equation}
+The zeroth-order \(Y\) potential is
+\begin{equation}
+\eqbox{V_{YY}^{(0)}=\frac{\Xi^2}{K_Q-\widetilde K_Q}}.
+\end{equation}
+The local principal-gradient matrix is
+\begin{equation}
+\eqbox{C_{\rm loc}=\begin{pmatrix}K_Qc_Q^2&0\\0&T_0\end{pmatrix}},
+\end{equation}
+provided the bare mixing carries no principal \(p^2\) term. The metric-mediated mixing remains a pseudodifferential inverse-Laplacian operator and must not be folded into a local gradient coefficient.
+
+The local characteristic speeds are
+\begin{equation}
+c_{Q,{\rm hor}}^2=\frac{K_Qc_Q^2}{\widetilde K_Q},
+\qquad
+c_{Y,{\rm hor}}^2=1.
+\end{equation}
+Hence the \(Y\) branch is luminal in the retained canonical normalization, while the \(Q_S\) sound horizon is
+\begin{equation}
+\eqbox{r_{Q,H}=2M\frac{\widetilde K_Q}{K_Qc_Q^2}}
+\end{equation}
+when the coefficients vary slowly enough for the local expression to apply.
+
+The coefficient-recovery program reduced the original local-input list to only two genuinely residual terms:
+\begin{equation}
+\eqbox{\mu_0},
+\qquad
+\eqbox{\delta M_{YY,0}^2}.
+\end{equation}
+The other coefficients are exact, inherited, or defined by the physical Schur-complement potential. In particular,
+\begin{equation}
+v_S=\sqrt{2\bar X_S}=-\frac{s_S}{r_S},
+\qquad
+r_S=\frac{K_Sv_S}{\rho_S},
+\end{equation}
+and the repaired kinetic coefficient is
+\begin{equation}
+K_Q=-\frac{(\epsilon_IC-2Q_H)\{(\epsilon_IA-2Q_H)[K_S+\epsilon_IB_{II}r_S^2]-\epsilon_I^2M^2r_S^2\}}
+{\det\mathbb C}.
+\end{equation}
+
+\section{Information-Fraction Closure of the Homogeneous Background}
+
+The frozen background satisfies
+\begin{equation}
+E^2=\Omega_{m0}a^{-3}+\Omega_{r0}a^{-4}+\alpha_IF_I(\Delta),
+\end{equation}
+with
+\begin{equation}
+\Delta=[1+x_0E^2]^{-1/2}.
+\end{equation}
+The recovered closure
+\begin{equation}\alpha_I=\frac{\Delta_0^2}{1-\Delta_0^2}=\frac{1}{x_0}
+\end{equation}
+turns \(\Delta\) into a master background coordinate:
+\begin{equation}
+\eqbox{E^2(\Delta)=\alpha_I\frac{1-\Delta^2}{\Delta^2}}.
+\end{equation}
+Define
+\begin{equation}
+\kappa_I(\Delta)=\frac{\Delta^2}{1-\Delta^2}=\frac{\alpha_I}{E^2}.
+\end{equation}
+Then the true instantaneous IHD information fraction is
+\begin{equation}
+\eqbox{\Omega_I(\Delta)=\kappa_I(\Delta)F_I(\Delta)}
+\end{equation}
+or
+\begin{equation}
+\eqbox{\Omega_I(\Delta)=
+\frac{\Delta^2}{1-\Delta^2}
+\left[1-\frac{\operatorname{artanh}\Delta+\Delta}{L_{\log}}\right]}.
+\end{equation}
+This is the \textbf{IHD Information-Fraction Closure}. It plays the homogeneous bookkeeping role usually assigned to a late-time smooth fraction, but it is dynamically dressed by \(F_I(\Delta)\) and is not identified as a cosmological-constant energy density.
+
+For observational comparison one may define an effective separately conserved background equation of state,
+\begin{equation}
+w_I^{\rm eff}=-1-\frac13\frac{d\ln F_I}{d\ln a}.
+\end{equation}
+The frozen branch gives
+\begin{equation}
+w_{I0}^{\rm eff}\simeq-0.997825861,
+\qquad
+q_0\simeq-0.536295.
+\end{equation}
+The acceleration onset occurs near \(z\simeq0.650\), while matter--information equality occurs near \(z\simeq0.312\) in the current frozen calibration.
+
+The future fixed point satisfies
+\begin{equation}
+\Omega_I\to1,
+\qquad
+\Delta_\infty\simeq0.71096324,
+\qquad
+H_\infty\simeq0.8310H_0.
+\end{equation}
+
+\section{Information--Geometry Balance Surface and Stability Test}
+
+The accessibility Hessian coefficients are
+\begin{equation}
+C=\frac{1}{L_{\log}\Delta},
+\qquad
+A=\frac{3\Delta^2-1}{L_{\log}\Delta^3}.
+\end{equation}
+The sharp response-reorganization point is
+\begin{equation}
+A=0
+\iff
+\Delta=\frac{1}{\sqrt3}.
+\end{equation}
+For the frozen background, this occurs near \(z\simeq0.326\), where \(\Omega_I\simeq0.492\), almost a 50/50 information/non-information partition.
+
+A second special point is
+\begin{equation}
+\eqbox{A=C
+\iff
+\Delta=\frac1{\sqrt2}}.
+\end{equation}
+At this \textbf{Information--Geometry Balance} (IGB) surface,
+\begin{equation}
+\eqbox{\kappa_I=1},
+\qquad
+\eqbox{\epsilon_I=Q_H},
+\qquad
+\eqbox{E^2=\alpha_I}.
+\end{equation}
+The frozen background reaches this future surface near \(a\simeq2.727\), about \(16.4\) Gyr from the present frozen background evolution, with \(\Omega_I\simeq0.9785\).
+
+The clean open test is now resolved conditionally. The finite-momentum ADM constraint polynomial remains positive at \(A=C\), so there is no generic finite-\(k\) lapse/shift pole. However, in the canonical two-mode local sector, the invariant frequency product tends to
+\begin{equation}
+\eqbox{\lim_{A\to C}\omega_+^2\omega_-^2
+=-\mathcal R_*\left(c_Q^2p^2+m_Q^2\right)},
+\end{equation}
+with
+\begin{equation}
+\mathcal R_*=\frac{K_Q}{T_0}\left(\frac{x_{-1}}{k_{-1}}\right)^2\ge0
+\end{equation}
+on the healthy branch. Thus for finite momentum and positive local scalar stiffness the product is negative unless the gyroscopic residue cancels. One physical \(\omega^2\) is then negative. The canonical two-mode branch therefore reaches a genuine perturbative instability/branch boundary, not merely a bad coordinate chart.
+
+A possible exceptional cancellation is
+\begin{equation}
+2-C_*+Mr_Sv_S=0,
+\qquad C_*=\frac{\sqrt2}{L_{\log}},
+\end{equation}
+which should be tested independently. The divergence of the canonically normalized gyroscopic mixing also warns of strong coupling, although a full nonlinear strong-coupling claim requires the higher-order interaction action.
+
+\section{Background Complement and Matter Partition}
+
+The exact normalized complement is
+\begin{equation}
+\eqbox{1-\Omega_I=\Omega_m+\Omega_r}.
+\end{equation}
+This is not a new dark component; it is the already-existing material/radiative complement of the information background. At the present frozen epoch,
+\begin{equation}
+1-\Omega_{I0}=0.307601457
+=\Omega_{m0}+\Omega_{r0}.
+\end{equation}
+Radiation contributes only \(9\times10^{-5}\), so the present complement is overwhelmingly pressureless matter.
+
+The complement itself can be written in the same master coordinate:
+\begin{equation}
+\Omega_{\bar I}=\kappa_I\mathcal B_I,
+\qquad
+\mathcal B_I(\Delta)=\frac{1-\Delta^2}{\Delta^2}-F_I(\Delta).
+\end{equation}
+Thus
+\begin{equation}
+\Omega_I+\Omega_{\bar I}=1
+\end{equation}
+is a two-part \(\Delta\)-parametrized background partition.
+
+\section{Baryon Projection Candidate and the Unresolved Matter Remainder}
+
+The closed background exposes a numerically striking candidate law
+\begin{equation}
+\eqbox{\mathcal B_{2\pi}:\qquad \frac{\Omega_b}{\Omega_m}\stackrel{?}{=}\frac1{2\pi}}.
+\end{equation}
+For the frozen IHD matter fraction,
+\begin{equation}
+\Omega_{b0}^{\rm cand}=\frac{0.307511457}{2\pi}=0.04894196844,
+\end{equation}
+with
+\begin{equation}
+\omega_b^{\rm cand}=\Omega_bh^2=0.02248320268
+\end{equation}
+for \(h=0.67777941\). These values lie close to the standard Planck/PDG baryon benchmarks \(\Omega_b\simeq0.0493\) and \(\omega_b\simeq0.02237\) \cite{PDG2026}.
+
+The pressureless matter remainder is
+\begin{equation}
+\eqbox{\Omega_{R0}^{\rm cand}=0.2585694886},
+\end{equation}
+with exact candidate ratio
+\begin{equation}
+\eqbox{\frac{\Omega_R}{\Omega_b}=2\pi-1}.
+\end{equation}
+Numerically this remainder is of the same scale as the standard cold-dark-matter density benchmark, but Rev. 17.2 does not identify its microphysics. Earlier IHD governance explicitly separated deriving the total matter fraction from claiming a dark-matter particle identity.
+
+The scientific status is deliberately provisional. IHD already contains \(1/(2\pi)\) as a standard two-sided angular-frequency PSD normalization, but that Fourier normalization is not by itself a physical baryon projector. A true derivation requires a matter-sector projector, compact orbit measure, state-count quotient, or spectral degeneracy theorem yielding
+\begin{equation}
+\frac{{\rm Tr}(\Pi_bN_m)}{{\rm Tr}N_m}=\frac1{2\pi}
+\end{equation}
+independently of the observational baryon fraction. Until then, \(\mathcal B_{2\pi}\) remains a successful candidate closure rather than a theorem.
+
+\section{Scientific Status of the New Background Results}
+
+The new background relations are exact within the retained frozen/closure branch, but their interpretation must preserve the de-ancestry rules established in the matter-fraction program. In particular, agreement of a frozen calibrated background with its own matter anchor is not a blind prediction. The scientifically stronger route remains: derive the Gamma Energy Floor and bare accessibility scale independently, freeze the theory-side background, and compare against held-out observational inferences.
+
+The present value of Rev. 17.2 is therefore structural: the same \(\Delta\) now organizes the information fraction, the material/radiative complement, Hessian coefficients, perturbative information/geometry ratio, and special horizon-lock surfaces. The baryon candidate adds a sharply falsifiable composition law, but its physical projector remains open.
+
+
+\section{Observational Benchmarks Developed in Parallel}
+
+\subsection{Roman strong lensing: ACT-CL J0330-5227}
+
+The first Roman cluster strong-lensing model by Furtak et al. gives a concrete geometric benchmark. The lens is at \(z_{d}=0.44\), with a spectroscopically measured source at \(z_{s}=1.454\pm0.004\), and the model reproduces image positions with RMS \(0.19''\). The paper reports \(\theta_{E}\simeq7.6''\) for \(z_{s}=2\) and \(M(<200\,{\rm kpc})\simeq1.2\times10^{14}M_{\odot}\).
+
+The frozen IHD versus matched-flat-\(\Lambda\)CDM comparison changes the critical surface density only at the \(\sim5\times10^{-4}\) level for the modeled source redshifts. This is far below present model uncertainties. The appropriate future comparison is therefore a full refit with the chain
+\begin{equation}
+\text{paper cosmology}\rightarrow\text{matched frozen control}\rightarrow\text{frozen IHD},
+\end{equation}
+while separately testing the foreground Abell 3128 multi-plane contribution.
+
+\subsection{SN 2025ogs differential distance}
+
+Greiveldinger et al. report
+\begin{equation}
+\Delta\mu_{0.05}^{2.087}=9.24\pm0.13_{\rm stat}\pm0.01_{\rm sys}\ {\rm mag}.
+\end{equation}
+The frozen predictions computed in IHD-SPC-001 are
+\begin{align}
+\Delta\mu_{\rm IHD}&=9.3206523\ {\rm mag},\\
+\Delta\mu_{\Lambda\rm CDM}&=9.3218351\ {\rm mag},\\
+\Delta\mu_{\rm IHD}-\Delta\mu_{\Lambda\rm CDM}&=-0.001183\ {\rm mag}.
+\end{align}
+The current single-object uncertainty is therefore much larger than the model separation; the useful test is redshift-shape/population behavior rather than a single-object discrimination.
+
+\section{Theorem Status and Scope}
+
+\begin{longtable}{p{0.22\textwidth}p{0.33\textwidth}p{0.36\textwidth}}
+\toprule
+Result & Status in Rev. 17.2 & Scope / caveat\\
+\midrule
+Newtonian Correspondence Theorem & Closed for retained local response & Recheck if future nonminimal principal-order spatial operators are added.\\
+Geometric Horizon Gate Theorem & Closed as IHD corollary of established GR theorem & Axisymmetric stable horizon; DEC matter; nonnegative explicit cosmological constant.\\
+Rotational State Count Inequality & Closed under horizon normalization & Equivalent to GR area-angular-momentum inequality.\\
+Kerr thermodynamic derivatives & Recovered from Horizon Mass State Count & Uses standard BH entropy/area relation plus IHD horizon normalization.\\
+Kerr Weyl-root realization & Exact algebraic correspondence in vacuum Kerr & Principal type-D frame, continuous cube-root branch, pole correspondence.\\
+Kappa Transform Lock & Exact special Kerr curve & General IHD transform remains two-dimensional unless dynamics enforce the lock.\\
+Matched Weyl response & Closed at first perturbative order & Requires matched reference and continuously tracked principal eigenvalue.\\
+Curvature-to-Hamiltonian backreaction & Closed at quadratic order & Mean-scale shift remains a separate coefficient.\\
+Quadrupole source selection & Closed & Matched \(M,J\); retained scalar/perfect-fluid stress; \(\ell=2\) first nontrivial sector.\\
+Static numerical Weyl response & Corrected unit-source calculation & HOR-020 supersedes HOR-019 physical horizon amplitudes.\\
+Causal-memory phase source & Analytic closure & Physical spectral density and horizon overlap still needed numerically.\\
+Horizon stress/radial Hamiltonian & Closed symbolically & Numerical modes require residual local coefficients and background profiles.\\
+Local coefficient closure & Nearly closed & Only \(\mu_0\) and \(\delta M_{YY,0}^2\) remain genuinely residual.\\
+Information-Fraction Closure & Closed on retained frozen/closure branch & Blind-prediction status still requires de-ancestried upstream floor/scale inputs.\\
+IGB stability test & Conditional physical branch-boundary result & Assumes healthy local two-mode branch, finite momentum, positive scalar stiffness, nonzero gyroscopic residue.\\
+Baryon \(2\pi\) Projection & Candidate closure only & Numerically successful; physical projector/symmetry derivation remains open.\\
+\bottomrule
+\end{longtable}
+
+\section{Open Items after Revision 17.2}
+
+\begin{enumerate}
+\item Derive the physical matter-sector projector or symmetry measure that would establish or falsify the candidate \(\Omega_b/\Omega_m=1/(2\pi)\) law without importing the observed baryon abundance.
+\item Determine the microphysical memory spectral density \(\rho_B(\nu)\) and evaluate the horizon overlap \(\alpha_{2,\pm2}^{H}\) from the physical \(Q_S,Y\) radial modes.
+\item Close the two remaining local coefficients \(\mu_0\) and \(\delta M_{YY,0}^2\), then solve the full local \(m=\pm2\) two-mode horizon problem and add the Newtonian-Horizon inverse-Laplacian correction perturbatively.
+\item Test the exceptional IGB cancellation \(2-C_*+Mr_Sv_S=0\) and locate any precursor \(K_Q-\widetilde K_Q=0\) surface on the physical branch.
+\item Derive cubic and higher interactions through the IGB surface to distinguish a quadratic instability boundary from a genuine UV strong-coupling limit.
+\item Recompute the background closure in a fully de-ancestried branch with independently derived Gamma Energy Floor / Norm Energy Trace Product and bare accessibility scale, then freeze the result before comparison with held-out data.
+\item Complete the full \(c_2\) response by deriving \(z_2,\pi_{0,\rm matter},\pi_{0,\rm mem},\pi_{0,\rm contact}\) from the causal response operator.
+\item Continue Roman/Euclid lensing, growth, Weyl, and image-processing tests using the same frozen background and the now-explicit horizon/curvature response hierarchy.
+\end{enumerate}
+
+\appendix
+\section{Equation Ledger}
+
+\begin{longtable}{p{0.31\textwidth}p{0.60\textwidth}}
+\toprule
+Object & Principal equation\\
+\midrule
+Surviving scalar & \(Q_{S}=\pi+(v_{S}/H)\Phi\)\\
+Rank-one kinetic form & \(K_{\rm phys}=K_{Q}(1,v)^{T}(1,v)\)\\
+Physical Hamiltonian & \(H_{k}=\frac12(P-Dq)^{T}G^{-1}(P-Dq)+\frac12q^{T}Vq\)\\
+Metric-mediated mixing & \(\mu_{k}=\mu_{k}^{\rm bare}-\mathcal J_{Q}^{T}\mathcal C_{g}^{-1}\mathcal J_{Y}\)\\
+Newtonian Horizon Kernel & \(U_{k}^{\rm grav}=-(4\pi\GN a^{2}/k^{2})G(k,a)\)\\
+High-\(k\) kernel & \(G(k,a)=1+c_{2}(aH/k)^{2}+c_{4}(aH/k)^{4}+\cdots\)\\
+Minimal \(c_{2}\) & \(c_{2}^{\rm min}=\frac32\Omega_{I}(1+w_{I})/c_{s}^{2}\)\\
+Horizon normalization & \(\GN=c^{3}/(4\hbar\rhoH)\)\\
+Horizon entropy & \(S_{H}=k_{B}\rhoH A=k_{B}\ln W_{H}\)\\
+Horizon Mass State Count & \(M^{2}=(\rhoH/c^{2})[(\hbar^{2}/\pi)\ln W_{H}+4\pi J^{2}/\ln W_{H}]\)\\
+Rotational State Count Inequality & \(\ln W_{H}\ge2\pi|J|/\hbar\)\\
+Geometric Gate parameter & \(n_{H}=2\pi J/(\hbar\ln W_{H})=8\pi\GN J/(c^{3}A)\)\\
+Observer Access Denied Gate & \(\Gamma_{\mathfrak A}^{\rm acc}=W_{\mathfrak A}/W_{H}\)\\
+Horizon Unitary Transform & \(U_{H}=(1+n_{H}^{2})^{-1/2}\begin{psmallmatrix}1&-n_{H}\\n_{H}&1\end{psmallmatrix}\)\\
+Spacetime/Hessian closure & \(\Delta=1-\kappa=e^{-D/2}=(1+u_{I}^{2})^{-1/2}\)\\
+Normalized Hessian & \(\widetilde{\mathbb H}_{I}=I+\Delta P\), \(P^{2}=I\)\\
+Hessian eigenvalues & \(\mu_{\pm}=1\pm\Delta\)\\
+Physical mode scale & \(\Omega_{H}^{2}=\mathcal B_{k}/(2\widetilde K_{Q}T_{0})\)\\
+Physical frequencies & \(\omega_{\pm}^{2}=\Omega_{H}^{2}(1\pm\Delta)\)\\
+One-quantum gap & \(\Delta E_{1}=\hbar\Omega_{H}[\sqrt{1+\Delta}-\sqrt{1-\Delta}]\)\\
+Quadratic invariant subspace & \(\mathcal H_{H}^{(1)}={\rm span}\{|1_{+},0_{-}\rangle,|0_{+},1_{-}\rangle\}\)\\
+Partition function & \(Z_{\mathfrak A}=\int\mu\,\Gamma_{\rm geom}\Gamma_{\mathfrak A}^{\rm acc}e^{s-\beta(E-\Omega J)}Z_{\rm fluc}\,ds\,dJ\)\\
+\bottomrule
+\end{longtable}
+
+\section{Notebook Manifest for this Revision}
+
+The principal computational notebooks incorporated into Rev. 17.2 are:
+\begin{itemize}
+\item IHD-5D-001 through IHD-5D-013: null lift, information coupling, exact row reduction, DOF counting, Hamiltonian, potential matrix, metric-mediated mixing, Newtonian kernel, principal-symbol closure, \(C_2\) test, and first horizon correction.
+\item IHD-GRF-001: reflected entropy and graph cuts.
+\item IHD-HOR-001 through IHD-HOR-010: horizon memory/area/accessibility, Kerr state count, thermodynamic derivatives, Geometric Gate theorem, Hilbert-space conservation, transform/Hessian closure, physical energy scale, invariant horizon subspace, and partition function.
+\item IHD-HOR-011: generalized thermodynamic availability and Ricci--Pauli test.
+\item IHD-HOR-012: Kerr Weyl-root Horizon Unitary transform.
+\item IHD-HOR-013: complex Horizon--Spacetime Transform and one-dimensional Kerr lock curve.
+\item IHD-HOR-014: matched Weyl ratio and Kappa Transform Lock.
+\item IHD-HOR-015: Weyl curvature perturbation and Hamiltonian backreaction.
+\item IHD-HOR-016: horizon-regular multipole response kernel.
+\item IHD-HOR-017: leading quadrupole source and invariant Weyl reconstruction.
+\item IHD-HOR-018: explicit spherical quadrupole source differentials.
+\item IHD-HOR-019: first numerical spherical response; physical horizon-amplitude interpretation superseded by HOR-020.
+\item IHD-HOR-020: corrected future-horizon branch and first numerical Weyl response.
+\item IHD-HOR-021: rotating \(m=\pm2\) complex Kerr transfer.
+\item IHD-HOR-022: exact causal-memory kernel in the matched Weyl ratio.
+\item IHD-HOR-023: conserved memory-stress projection and \(\alpha_{2m}^{H}\) closure.
+\item IHD-HOR-024: \(Q_S,Y\) radial stress from the retained local action.
+\item IHD-HOR-025: Hamiltonian-to-horizon coupled radial modes.
+\item IHD-HOR-026: recovered coefficients and local/nonlocal horizon closure.
+\item IHD-HOR-027: bottom-half coefficient closure.
+\item IHD-HOR-028: upper-half coefficient closure.
+\item IHD-HOR-029: background information-fraction closure and phase structure.
+\item IHD-HOR-030: IGB stability test and background complement.
+\item IHD-HOR-031: baryon \(2\pi\) projection candidate.
+\item IHD-RMN-002: Roman strong-lensing geometry for ACT-CL J0330-5227.
+\item IHD-SPC-001: SN 2025ogs differential-distance comparison.
+\end{itemize}
+
+\clearpage
+\section{Revision 17.3: Research Update and Evidence Ledger (20 December 2026)}
+\label{sec:r173}
+\textbf{Scope and provenance.} This revision retains the full 17.2 mathematical text and appends the independently inspectable work completed after the 19 December 2026 revision: the baryon-fraction posterior and axial-orbit calculations, source and covariance audits HOR-045--047 and HOR-050--055, and the SPT-3G D1 CMB notebooks CMB-001--005. The subsequent Mathematica companion evaluation is \emph{not} represented as completed in this release. The numerical values in this update are those of the identified notebooks and the recorded terminal/figure outputs; they have not been transformed into a new observational likelihood.
+
+\textbf{Decision framework.} The evidence classes used below are: \textbf{(I)} identity within a declared action, convention, or mathematical model; \textbf{(C)} conditional consequence requiring an unselected physical input; \textbf{(N)} computational or numerical control; \textbf{(D)} empirical diagnostic with named data and provenance; and \textbf{(O)} open / unvalidated physical inference. A numerical resemblance is not promoted from (D) to (I) by closeness alone.
+
+\subsection{Summary of the new closure results}
+\begin{enumerate}
+\item The candidate \(f_b=\Omega_b/\Omega_m\stackrel?=1/(2\pi)\) was carried beyond the Rev. 17.2 numerical match into covariance-aware observational comparisons and an exact ACT-chain transformation. The ACT exact-chain mean is \(0.1537805231\) with weighted spread \(0.0027599341\); the ideal candidate is \(0.1591549431\). The exact-chain probability above the candidate is about \(0.022316\) under the stated chain processing. This is evidence \emph{against claiming} an exact universal equality at this stage. [HOR-045, HOR-046]
+\item The closed axial orbit supplies an exact geometric \(2\pi\) factor and the \(m=+2\) with \(m=-2\) angular selection rule suppresses linear orbit-averaged corrections. Mapping that mathematical orbit factor to a cosmological baryon fraction remains conditional on a physical matter projector and second metric-stress vertex. [HOR-047]
+\item The \(Q_S/Y\) quadratic-mode analysis yields several conditional coefficient closures and an explicit missing-mass \emph{response} condition, but the modal energy, mode participation, and gravitational matter source fractions are distinct objects. The \(1/3\) or \(2/3\) hypothesis has not been derived as a universal mass fraction. [HOR-047, HOR-050--055]
+\item The frozen-background, CMB window-projection, physical CAMB reference, covariance, and convergence pipeline ran through CMB-005. Radial-grid and tested cutoff differences became small; the high-\(L\) comparison remains sensitive to CAMB reference accuracy and does not constitute an IHD lensing signal. [CMB-001--005]
+\end{enumerate}
+\section{Frozen Calibration, Fraction Ledger, and \texorpdfstring{$2\pi$}{2pi} Candidate}
+\label{sec:r173-fractions}
+\subsection{Calibrated values and exact algebra}
+The frozen background parameters remain
+\begin{equation}
+\boxed{H_0=67.777941\ \mathrm{km\,s^{-1}\,Mpc^{-1}},\quad
+\Omega_{m0}=0.307511457,\quad \Omega_{I0}=0.692398543,\quad \Omega_{r0}=0.00009.}
+\end{equation}
+The sum of the three density parameters is one at the displayed precision. Let \(h=0.67777941\). The unchanged Rev. 17.2 \emph{candidate}, rather than a derived matter-sector theorem, is
+\begin{equation}
+\boxed{f_{2\pi}=\frac{1}{2\pi}=0.15915494309189535},\qquad
+\Omega_b^{\rm cand}=\Omega_{m0}f_{2\pi},\quad
+\Omega_R^{\rm cand}=\Omega_{m0}(1-f_{2\pi}).
+\end{equation}
+Numerically,
+\begin{align}
+\Omega_b^{\rm cand}&=0.04894196843894,& \Omega_R^{\rm cand}&=0.25856948856106,\\
+\omega_m&=\Omega_{m0}h^2=0.141266128724,&
+\omega_b^{\rm cand}&=0.022483202678,\\
+\omega_R^{\rm cand}&=0.118782926046, &
+\frac{\Omega_R}{\Omega_b}&=2\pi-1=5.28318530718.
+\end{align}
+The last ratio is an \emph{algebraic consequence of the candidate}. It is not a second statistically independent fit. A historical ``mystery mass'' bookkeeping target \(0.259229507\) differs from \(\Omega_R^{\rm cand}\) by \(-0.00066001844\), or \(-0.254608\%\) of the historical target; both quantities have construction dependencies, so numerical proximity alone cannot identify a new mass component. [HOR-047]
+
+\begin{center}
+\begin{tabular}{p{0.36\linewidth}p{0.25\linewidth}p{0.27\linewidth}}
+\toprule
+Quantity & Result & Physical status\\\midrule
+\(f_b\) ideal \(1/(2\pi)\) & 0.1591549431 & Candidate, unproved projector\\
+\(\Omega_b^{\rm cand}\) & 0.04894196844 & Candidate from frozen \(\Omega_m\)\\
+\(\Omega_R^{\rm cand}\) & 0.25856948856 & Unassigned pressureless remainder\\
+\(\omega_b^{\rm cand}\) & 0.02248320268 & Derived from candidate and \(h\)\\
+\(\Omega_R/\Omega_b\) & \(2\pi-1\) & Algebraic, not independent\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Why an angular or Fourier \texorpdfstring{$2\pi$}{2pi} is not yet a baryon projector}
+The factor in a two-sided Fourier spectral convention,
+\begin{equation}
+N_I=\frac{1}{2\pi}\int_{-\infty}^{\infty}d\omega\,\mathscr S_I(\omega),
+\end{equation}
+is a normalization convention. In a separate geometrical derivation, a regular axial \(U(1)\) orbit has period \(2\pi\). Neither mathematical occurrence fixes \(\Omega_b/\Omega_m\). A physical derivation would require a conserved, metric-coupled matter response with a well-defined sector projector, for instance a demonstrated relation of the form
+\begin{equation}
+\boxed{\frac{\mathrm{Tr}(\Pi_bN_m)}{\mathrm{Tr}(N_m)}\longrightarrow\frac1{2\pi}}
+\end{equation}
+for a specified physical measure \(N_m\), operator \(\Pi_b\), and observational baryonic variable; it must survive independent-data comparison without using the measured fraction as an input. [Rev. 17.2, HOR-045--047]
+
+\section{Covariance-Aware Observational Test of the Baryon Candidate}
+\label{sec:r173-act}
+\subsection{Definition and neutrino accounting}
+The CMB-parameter transformation used in HOR-045/046 is
+\begin{equation}
+f_b=\frac{\omega_b}{\omega_b+\omega_c+\omega_\nu},\qquad
+\omega_\nu=0.0006451439\quad\text{(fixed baseline convention)}.
+\end{equation}
+Keeping the neutrino term prevents an unannounced denominator change when comparing surveys. The principal processed observational routes are summarized below. For ACT and Planck, the approximate uncertainties are obtained from the declared covariance propagation, not from pretending the five ACT/Planck combinations are independent samples.
+
+\begin{center}
+\begin{tabular}{p{0.29\linewidth}r p{0.39\linewidth}}
+\toprule
+Route & Central \(f_b\) & Uncertainty/status\\\midrule
+ACT DR6 covariance-delta & 0.15363674 & \(\sigma_f=0.00248172\); \(z_{2\pi}=-2.2235\)\\
+ACT DR6 actual-chain transform & 0.15378052 & weighted \(\sigma_f=0.00275993\), non-Gaussian quantiles below\\
+Planck covariance route & 0.15641700 & \(\sigma_f=0.00188793\); \(z_{2\pi}=-1.4502\)\\
+DESI DR2+BBN central route & 0.15873576 & correlation-envelope \(\sigma_f=0.00451\) to \(0.00820\)\\
+FRB+DESI DR2 central route & 0.16953151 & correlation-envelope \(\sigma_f=0.00349\) to \(0.01246\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the ACT DR6 exact-chain computation (HOR-046), \(87{,}427\) retained rows gave weighted effective sample size \(83{,}272.6\), with no additional post-import burn fraction. The chains were \texttt{actlite\_lcdm\_camb.1--4.txt}; weighted mean \(0.1537805231\), weighted standard deviation \(0.0027599341\), 68\% quantiles \([0.1512327504,0.1563709747]\), 95\% quantiles \([0.1485976054,0.1590002610]\), and
+\begin{equation}
+\boxed{\Pr_{\mathrm{ACT\,chain}}(f_b>1/(2\pi))=0.02231599095.}
+\end{equation}
+The simple standardized mean difference is \(-1.9473\) weighted standard deviations; it is \emph{not} interchangeable with the covariance-Gaussianized \(-2.2235\) value. [HOR-045, HOR-046 exact-chain JSON summary]
+
+The four-route unweighted central-value mean \(\bar f_b=0.15958025\), median \(0.15757638\), and sample standard deviation \(0.00695395\) are descriptive only: routes overlap and are not independent. Removing FRB+DESI reduces that mean to \(0.15626317\), showing that the proximity of the full mean to \(1/(2\pi)\) is not robust under leave-one-route-out analysis. It cannot be interpreted as a detection statistic. [HOR-045]
+
+\subsection{Effective orbit corrections inferred \emph{from} the data}
+Define the diagnostic inverse map, not a theory prediction,
+\begin{equation}
+\boxed{\delta_{\rm eff}=\frac{1/(2\pi)}{f_b}-1,\qquad
+V_{\rm orb,eff}=\frac{1}{f_b}=2\pi(1+\delta_{\rm eff}).}
+\end{equation}
+At the exact ACT-chain mean, \(\delta_{\rm eff}=0.03494864\), with transformed 68\% \([0.01780361,0.05238411]\) and transformed 95\% \([0.00097284,0.07104649]\) intervals. The map is monotonically decreasing in \(f_b\), so the endpoint order is reversed under transformation. The current route centers imply
+\begin{equation}
+V_{\rm orb,eff}^{\rm ACT}=6.50277408,\quad
+V_{\rm orb,eff}^{\rm Planck}=6.39316692,\quad
+V_{\rm orb,eff}^{\rm DESI+BBN}=6.29977774,\quad
+V_{\rm orb,eff}^{\rm FRB+DESI}=5.89860835.
+\end{equation}
+This inverse transformation by construction reproduces the supplied \(f_b\); it does not predict the observational routes. A testable physical \(\delta_\phi^{(2)}\) requires independent mode normalization and the causal metric vertex. [HOR-047]
+
+\section{Horizon-Orbit Completion and Two-Mode Conditional Algebra}
+\label{sec:r173-orbit}
+\subsection{What the axial geometry proves}
+For a regular axisymmetric horizon in the selected coordinates,
+\begin{equation}
+dA_H=R_H^2\,d\zeta\,d\phi,\quad \phi\sim\phi+2\pi,\qquad
+\mathcal C_\phi[F]=\oint F\,d\phi=2\pi\mathcal P_0[F].
+\end{equation}
+Fourier orthogonality supplies the exact selection rule
+\begin{equation}
+\oint e^{i(m+n)\phi}\,d\phi=2\pi\delta_{m+n,0},\qquad (+2)\otimes(-2)\to0.
+\end{equation}
+Therefore the first \(m=\pm2\) rotating correction has zero orbit-average at linear order; a quadratic pair can survive. The spherical reference decomposition tested in HOR-047 is
+\begin{equation}
+Y_{22}Y_{2,-2}=\frac{P_0}{4\pi}-\frac{5P_2}{14\pi}+\frac{3P_4}{28\pi},
+\end{equation}
+with an \(m=0\), \(\ell=0,2,4\) multiplet and correctly normalized angular integral. For distorted horizons, the \(\ell(\ell+1)/R_H^2\) reference term changes to an angular eigenvalue, whereas the axial orbit period remains \(2\pi\). These are geometric identities, not a baryon mass-source identification.
+
+\subsection{Physical correction not yet calculable}
+With \(e_2=(1,R_2)^T\) the second-order correction proposed in HOR-047 is
+\begin{equation}
+\delta_\phi^{(2)}=
+\frac{\displaystyle\int dr\,d\zeta\,\mathcal W_H|Q_2|^2 e_2^\dagger\Gamma_H^{+-}e_2}
+{\displaystyle\int dr\,d\zeta\,\mathcal W_H\mathcal S_0},\qquad
+\frac{\Omega_b}{\Omega_m}\stackrel{\rm cond.}{=}
+\frac{1}{2\pi[1+\delta_\phi^{(2)}+\cdots]}.
+\end{equation}
+Here \(\Gamma_H^{+-}=D_q^2\mathscr H[q_{+2},q_{-2}]\) is the contact-complete, causal second horizon-stress vertex. The physical \(Q_2(r)\) normalization, \(\alpha^H_{2,\pm2}\), spatial response, and memory spectrum remain unavailable. No numerical \(\delta_\phi^{(2)}\) may be reverse-engineered from the measured \(f_b\) and then called a predicted correction.
+
+\subsection{Local two-field closure on a declared minimal branch}
+With \(g=\widetilde K_Q\), \(t=T_0\), and \(c=K_Qc_Q^2\), the kinetic and gradient principal matrices are \(G=\mathrm{diag}(g,t)\) and \(C=\mathrm{diag}(c,t)\). Identifying the principal coarse clock normalization with \(Q_S\simeq\pi\), \emph{conditional on that normalization}, gives
+\begin{equation}
+\boxed{\mathcal K=\tfrac12 c,\qquad
+\mathcal C_2=\tfrac14(g-c),\qquad
+c_s^2=\frac{c}{g}.}
+\end{equation}
+The positivity test is \(\mathcal C_2\geq0\Leftrightarrow c_s^2\leq1\) under the positive-coefficient assumptions. On the further \(y=\delta M_{YY,0}^2=0\) \emph{minimal branch}, HOR-047 derives an algebraic candidate for \(\mu_0^2\):
+\begin{equation}
+\mu_0^2=\frac{V_0}{T_0}\left[2\sqrt{\frac{gT_0K_Qm_Q^2V_0}{1-\Delta^2}}-K_Q(T_0m_Q^2+V_0)\right],
+\end{equation}
+with \(V_0=\Xi^2/(K_Q-g)\). The branch's existence condition is
+\begin{equation}
+\frac{g}{K_Q}\ge(1-\Delta^2)\frac{(1+b)^2}{4b},\quad b=\frac{V_0}{T_0m_Q^2},\qquad
+\frac{g}{K_Q}\ge1-\Delta^2\quad\text{(necessary)}.
+\end{equation}
+At the frozen epoch, \(\Delta_0=0.6432529861\) gives \(1-\Delta_0^2=0.5862255959\). This is a falsifiable consistency gate for the minimal local branch, \emph{not} a determination that the physical branch satisfies it.
+
+\subsection{Compression response and the unresolved gravitating remainder}
+A homogeneous \(X=1\) clock background has no \(\mathcal C_2\) density from \(\tfrac12\mathcal C_2(X-1)^2\), but its linear density response includes
+\begin{equation}
+\delta\rho_{\mathcal C_2}=2\mathcal C_2\,\delta X,\quad
+\mathcal T_X\equiv\frac{\delta X}{\delta_m},\quad
+\boxed{\Omega_{\mathcal C_2}^{\rm eff}=2\frac{\mathcal C_2}{\rho_{c0}}\,\mathcal T_X.}
+\end{equation}
+The physical matching condition for the candidate remainder would be
+\begin{equation}
+\boxed{2\frac{\mathcal C_2}{\rho_{c0}}\,\mathcal T_X=\Omega_R^{\rm cand}},
+\end{equation}
+which must hold with the same metric and matter sources, physical transfer, and conserved perturbations. The stronger \emph{hypothesis} \(\mathcal C_2/\rho_{c0}=\Omega_R\) forces \(\mathcal T_X=1/2\), hence \(v/\delta_m=1/4\) if \(\delta X=2v\). No notebook has yet independently measured or derived that clock-to-matter transfer. The magnitude \(\Omega_R\) is not itself a new species detection. [HOR-047, HOR-050--055]
+
+\section{Eigenmode Ratios, One-Third Hypothesis, and Gravitating Stress}
+\label{sec:r173-modes}
+\subsection{Hessian eigenmode ratios are not cosmic mass fractions}
+For the normalized equal-occupation horizon-Hessian reference \(\omega_\pm\propto\sqrt{1\pm\Delta}\), define
+\begin{equation}
+R_E(\Delta)=\frac{\omega_+}{\omega_-}=\sqrt{\frac{1+\Delta}{1-\Delta}},\qquad
+f_+^{\rm mode}=\frac{R_E}{1+R_E},\quad f_-^{\rm mode}=\frac{1}{1+R_E}.
+\end{equation}
+At \(\Delta_0=0.6432529861\), \(R_E=2.14620915\) and the \emph{conditional equal-occupation energy shares} are \(68.2157\%\) and \(31.7843\%\). Exactly \(2:1\) occurs at \(\Delta=0.6\); the frozen \(\Delta(z)\) curve reaches this around \(z\simeq0.22\). Values at \(z=3,2,1,0.5,0\) are approximately \(54.61/45.39\), \(56.87/43.13\), \(61.22/38.78\), \(64.59/35.41\), and \(68.22/31.78\) percent. These are mathematical mode-energy shares under declared weights, not baryon/dark-matter fractions and not \(\Omega_I/\Omega_m\).
+
+At equal mode weights the exact logarithmic rate is
+\begin{equation}
+\frac{d\ln R_E}{d\ln a}=\epsilon_H\Delta;
+\end{equation}
+with independently conserved dust and information components, the background ratio instead satisfies
+\begin{equation}
+\frac{d\ln(\rho_I/\rho_m)}{d\ln a}=-3w_I.
+\end{equation}
+For time-variable mode occupations \(m_\pm\), identification of the two rates would require
+\begin{equation}
+\frac{d}{d\ln a}\ln\frac{m_+}{m_-}=-3w_I-\epsilon_H\Delta,
+\end{equation}
+which is a demand on state preparation, not a prediction. [HOR-052]
+
+\subsection{A gradient-participation fraction cannot be called a mass fraction}
+The retained local dynamical matrix is
+\begin{equation}
+\mathsf D(\omega,p)=\begin{pmatrix}V_{QQ}-g\omega^2&\mu-i\omega\Xi\\\mu+i\omega\Xi&V_{YY}-t\omega^2\end{pmatrix}.
+\end{equation}
+A direct \(Q_S\) source induces \(Y/Q_S=-(\mu+i\omega\Xi)/(V_{YY}-t\omega^2)\). The two-mode \emph{gradient} participation
+\begin{equation}
+\eta_Q^{\rm grad}=\left[1+\frac{t}{c}\left|\frac{Y}{Q_S}\right|^2\right]^{-1}
+\end{equation}
+becomes \(1/3\) in the static infrared only if
+\begin{equation}
+\boxed{\mu_0^2=\frac{2c}{t}(V_0+\delta M_{YY,0}^2)^2.}
+\end{equation}
+This imposes the desired share; it does not derive it. For a gapped \(Y\) mode with momentum-independent static \(\mu\),
+\begin{equation}
+\eta_Q^{\rm grad}(0,p)=\left[1+\frac{t\mu^2}{c(M_Y^2+tp^2)^2}\right]^{-1}\xrightarrow[p\to\infty]{}1,
+\end{equation}
+so a universal third is incompatible with that particular local two-mode model. Scale-invariant \(1/3\) would require \(|\mu(p)|^2=(2c/t)(M_Y^2+tp^2)^2\), thereby introducing off-diagonal principal-gradient mixing not present in the original diagonal \(C\). [HOR-050, HOR-051]
+
+For state covariance, an independently prepared Gaussian state may have \(\eta_Q^{\rm state}=1/3\) and arbitrary admissible cross-correlation. Canonical uncertainty positivity does not fix that overlap. Rotational covariance of a \emph{three-vector} does permit a 1-longitudinal/2-transverse multiplicity, but the retained two-scalar Hessian does not inherit that multiplicity automatically. The dynamical preservation condition for \(S_{yy}=2S_{xx}\) is, in the HOR-051 conventions,
+\begin{equation}
+\boxed{\Sigma_{Y P_Y}=\frac{2c}{g}(\Sigma_{Q P_Q}-\Xi\Sigma_{QY}).}
+\end{equation}
+A one-third condition thus requires state dynamics and canonical covariance, not only two frequency eigenvalues.
+
+\subsection{Constraint-complete gravitational sourcing}
+For the declared coarse-clock action, WEB-029 and HOR-052 establish the local linear comoving source
+\begin{equation}
+\boxed{\Delta_I=\delta\rho_I-3Hq_I=2\mathcal A v,\quad
+v=\dot\pi-\Psi,\quad\mathcal A=\mathcal K+2\mathcal C_2.}
+\end{equation}
+The explicit expansion-memory density cancels against its momentum contribution in this comoving combination; it can still modify the clock dynamics and therefore the source indirectly. A background-preserving operator addition \(\delta P=f(\tau)(X-1)^2/2\) changes \(\mathcal C_2\mapsto\mathcal C_2+f\) and \(\Delta_I\mapsto\Delta_I+4fv\) at fixed off-shell \(v\). \emph{Therefore the background plus a normalized mode-energy ratio do not uniquely determine gravitational lensing response.} The complete metric vertices, contacts, physical mode measure, and state covariance are needed. [HOR-052]
+
+\section{Causal Kernel, Finite-Wavelength Vertices, and Common S/I Action}
+\label{sec:r173-causal}
+\subsection{Retarded expansion-to-density transfer (HOR-053)}
+Within the retained coarse-clock plus expansion response, define \(M^2=(8\pi G)^{-1}\), \(p=k/a\), and
+\begin{equation}
+J=S-\frac{U}{6M^2},\quad S=\left(\frac{p^2}{3}+\frac{\bar\rho_o+\bar p_o}{2M^2}\right)\pi+\frac{q_o}{2M^2}.
+\end{equation}
+The metric constraint plus clock equation gives the source evolution identity
+\begin{equation}
+\boxed{\dot\Delta_I+3H\Delta_I=-6\mathcal K S-bU,\quad b=\frac{p^2}{3}+\frac{\bar\rho_o+\bar p_o}{2M^2}.}
+\end{equation}
+If \(U=U_{\rm init}+B^R*J\), the causal feedback resolves to
+\begin{equation}
+\boxed{U=U^{\rm eff}_{\rm init}+B^R_{\rm eff}*S,\qquad
+B^R_{\rm eff}=\left(I+\frac{B^R}{6M^2}\right)^{-1}_{\rm ret}B^R.}
+\end{equation}
+The resulting Volterra kernel is
+\begin{equation}
+\boxed{\mathscr K^R_{\Delta\gets S}(t,s;k)=\frac{6a(s)^3\mathcal K(s)}{a(t)^3}+\frac1{a(t)^3}\int_s^t\!du\,a(u)^3b(u,k)B^R_{\rm eff}(u,s;k),\quad t\ge s.}
+\end{equation}
+For a stationary single-pole reference \(B^R=D-c/[\nu^2-(\omega+i0)^2]\), the algebra gives \(D_{\rm eff}=gD/(g+D)\), \(c_{\rm eff}=g^2c/(g+D)^2\), and \(\nu_{\rm eff}^2=\nu^2-c/(g+D)\), with \(g=6M^2\). This is a synthetic verification of the operator composition, \emph{not} a measured IHD memory spectrum. The source \(S\) still contains \(\pi\) and ordinary matter momentum; the matter-to-density response must be solved as a coupled initial-value system. [HOR-053]
+
+\subsection{Finite-spatial-wave-number covariance (HOR-054)}
+An explicitly chosen conditional ADM parent action yields lapse and shift vertices from one Legendre transform. A finite external spatial \(k\) couples \emph{pairs} of internal momentum modes; it cannot be inferred from the eigenfrequency list \(\{\omega_+,\omega_-\}\) alone. For a quadratic Gaussian state,
+\begin{equation}
+\dot\Sigma=A_0\Sigma+\Sigma A_0^T,
+\end{equation}
+with causal first-order response of \(\Sigma\) to each metric source and independent second metric-contact terms. The full retarded kernel is a functional of this evolving covariance. The test runs in HOR-054 demonstrate these identities with a specified synthetic state and the declared candidate action, not a uniquely selected IHD microscopic source. The free addition \(f(\tau)(X-1)^2/2\) preserves homogeneous background stress while altering the perturbed metric response: an explicit non-identifiability result.
+
+\subsection{Common action and current conservation (HOR-055)}
+HOR-055 supplies a conditional covariant family with \(P_I(\tau,X)\), an S-shift-symmetric \(P_S(X_S)\), a \(Y\) scalar, and interactions. The fully conserved shift current must include interaction contributions,
+\begin{equation}
+\boxed{J_\theta^\mu=-[L_{X_S}\nabla^\mu\theta_S+L_C\nabla^\mu\tau],\quad \nabla_\mu J_\theta^\mu=0.}
+\end{equation}
+The interaction's lapse response, shift/momentum vertices, and contact derivatives follow from the \emph{same} parent action. A family of background-invisible couplings keeps frozen expansion fixed while varying gravitational source vertices and kinetic mixing. Positive kinetic matrices occupy a finite open window; stability alone cannot select a unique 1/3 overlap. Directly imposing a single clock \(\tau=F(\theta_S)\) can break the original S shift symmetry when \(P_I\) depends explicitly on \(\tau\). This is an obstruction to treating the two clocks as a harmless field rescaling. The physical S-to-I overlap, principal degree-of-freedom reduction, covariant \(\Psi_S\) composite, and normalized metric-source calculation remain open.
+
+\section{SPT-3G D1 Pipeline: Five-Notebook Executed Audit}
+\label{sec:r173-cmb}
+\subsection{Data version and inference boundaries}
+The Python notebooks are located in the existing Kali project \texttt{IHD\_SPT3G\_D1\_Kali\_Wolfram}, inside its \texttt{notebooks} directory. They refer to the official v3.0.1 GMV files in local storage, plus separate reference/synthetic controls when labeled. The printed guard is \textbf{``OFFICIAL V3.0.1 AUDIT ONLY --- INFERENCE BLOCKED''}. The D1 \(\kappa\kappa\) official likelihood is not used for posterior fitting, confidence intervals, significance tests, or new parameter estimation in these notebooks. CAMB \(\Lambda\)CDM predictions are reference models, not derived IHD perturbation spectra. The displayed window centroids are horizontal visualization coordinates, not substitutions for the full window operator.
+
+\subsection{CMB-001: measured bandpowers and covariance structure}
+The GMV data exhibit 17 bandpower bins with error bars and a 17-by-17 correlation display. The normalization is
+\begin{equation}
+R_{bb'}=\frac{C_{bb'}}{\sqrt{C_{bb}C_{b'b'}}}.
+\end{equation}
+The plotted matrix is diagonal-dominant visually, but a color map alone does not establish positive definiteness, Cholesky stability, precision, or the accuracy of a likelihood. The covariance must be retained, not replaced by only its diagonal.
+
+\subsection{CMB-002: physical \texorpdfstring{$\Lambda$}{Lambda}CDM reference and official window operator}
+The rebuilt notebook produced a CAMB \(\Lambda\)CDM unbinned convergence spectrum from \(C_L^{\phi\phi}\) using
+\begin{equation}
+C_L^{\kappa\kappa}=\tfrac14[L(L+1)]^2 C_L^{\phi\phi},
+\end{equation}
+and forward-projected the theoretical spectrum through all 17 official GMV windows,
+\begin{equation}
+\boxed{t_b=\sum_L W_{bL}C_L^{\kappa\kappa}.}
+\end{equation}
+The resulting observed/reference overlay is a descriptive calculation. It neither constrains IHD parameters nor unblocks the D1 likelihood.
+
+\subsection{CMB-003: frozen information background and comoving distances}
+The reported normalization check is \(E(0)^2=0.9999999999538126\), differing from unity by \(4.62\times10^{-11}\). The posted values include
+\begin{center}
+\begin{tabular}{r r r r}\toprule
+\(z\) & \(E(z)\) & \(\Delta(z)\) & \(\chi(z)\) [Mpc]\\\midrule
+0 & 1.000000 & 0.643253 & 0.000\\
+0.2 & 1.106769 & 0.604623 & 842.377\\
+0.5 & 1.316534 & 0.537942 & 1944.574\\
+1 & 1.777336 & 0.427355 & 3394.763\\
+2 & 3.001786 & 0.269522 & 5311.502\\
+3 & 4.517310 & 0.182846 & 6511.117\\
+10 & 20.281040 & 0.0413892 & 9655.024\\
+1089.9 & 22949.64 & \(3.66078\times10^{-5}\) & 13917.302\\\bottomrule
+\end{tabular}
+\end{center}
+The comoving-distance differential consistency relation is \(d\chi/dz=c/[H_0E(z)]\). The recombination-distance direct and gridded calculations both printed approximately \(13{,}917\) Mpc. These are internal frozen-background results; the computation does not independently establish a CMB perturbation spectrum.
+
+\subsection{CMB-004: Weyl control, observational projection, and inherited discrepancy}
+The rebuilt notebook replaced its synthetic-only default with a physical CAMB \(\Lambda\)CDM Weyl control. It calculated the redshift-dependent potential power, lensing contribution, cumulative line-of-sight integral, and reference spectrum, compared a Weyl--Limber projection against a separate CAMB full-lensing reference, and projected the CAMB reference through the GMV windows. The observed/background geometry comparison was close (about \(-0.05\%\) to \(-0.06\%\) over much of the shown low-redshift range), but this is not a difference in measured IHD lensing power. At the upper displayed multipoles, the original Limber/full-reference discrepancy increased substantially (about 65\% in that configuration). The plotted low-redshift expansion curve appeared flat because a large-redshift \(y\)-range was retained, not because the expansion failed.
+
+\subsection{CMB-005: numerical convergence and correction ledger}
+The final closure notebook corrected the low-redshift display, isolated linear-versus-shape-preserving distance interpolation artifacts, and compared the extended Limber integration against CAMB references. The user-reported maximum absolute deviations across the \emph{seven tested multipoles} were
+\begin{center}
+\begin{tabular}{p{0.56\linewidth}r p{0.19\linewidth}}
+\toprule
+Comparison & Max deviation & Decision\\\midrule
+\(N_\chi=512\) versus \(1024\) & 0.001\% & Grid converged (tested)\\
+\(k_{\max}=25\) versus \(50\ \mathrm{Mpc}^{-1}\) & 0.052\% & Cutoff small (tested)\\
+CAMB lensing accuracy 1 versus 2 & 21.729\% & OPEN\\
+Extended Limber versus full CAMB accuracy 2 & 5.608\% & OPEN\\\bottomrule
+\end{tabular}
+\end{center}
+Thus the \emph{particular} radial quadrature and cutoff choices no longer explain the remaining several-percent high-\(L\) discrepancy. CAMB reference-accuracy sensitivity is much larger and must be converged before physical interpretation. The earlier 65\% comparison and later 5.608\% maximum are \emph{different numerical configurations}, not contradictory measurements of a fixed observable. The numerical checks do not certify the accuracy of a complete nonlinear lensing observable. The official SPT-3G inference gate remains closed.
+
+\section{Selected Figures from the Completed Computational Session}
+\label{sec:r173-figs}
+The figures below are user-supplied notebook outputs dated 20 December 2026; plotted curves and axis labels are retained without post-processing of the numbers. These are not stand-ins for archived raw arrays and scripts.
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.83\textwidth]{figures/001_cov.png}
+\caption{CMB-001: SPT-3G D1 GMV 17-bin descriptive correlation matrix.}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.93\textwidth]{figures/002_projection.png}
+\caption{CMB-002: full-window CAMB \(\Lambda\)CDM reference and uncorrected official GMV points. No likelihood evaluation.}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.89\textwidth]{figures/005_expansion.png}
+\caption{CMB-005: corrected low-redshift frozen IHD expansion display; the original flat-looking CMB-004 panel was an autoscale artifact.}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.89\textwidth]{figures/005_radial.png}
+\caption{CMB-005: radial-grid convergence of the declared Weyl--Limber integral against \(N_\chi=1024\).}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.89\textwidth]{figures/005_highl.png}
+\caption{CMB-005: high-\(L\) extended Limber versus CAMB accuracy-2 residual; not an IHD signal or likelihood.}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.89\textwidth]{figures/005_accuracy.png}
+\caption{CMB-005: dramatic CAMB reference-accuracy sensitivity compared with the small \(k\)-support change.}
+\end{figure}
+\clearpage
+
+\section{Revised Status Matrix and Falsification Protocol}
+\label{sec:r173-ledger}
+\small
+\begin{longtable}{p{0.27\linewidth}p{0.14\linewidth}p{0.49\linewidth}}
+\toprule
+Construction / result & Status & Decisive requirement or limitation\\\midrule
+\endfirsthead
+\toprule Construction / result & Status & Decisive requirement or limitation\\\midrule\endhead
+Frozen \(E(z),\chi(z),\Delta(z)\) numerical branch & I/N & Frozen parameters and internal distance checks; de-ancestried independent parameter determination remains separate.\\
+Kerr Weyl-root, matched response, conserved metric identities & I/C & Exact within specified geometric/field conventions; complete IHD physical source and empirical departure are still model-specific tasks.\\
+Axial \(2\pi\) orbit and \(m=\pm2\) selection & I & Orbit-period and Fourier-selection identity, independent of baryonic identification.\\
+\(f_b\stackrel?=1/(2\pi)\) & C/D/O & Physical matter projector missing; ACT exact-chain posterior sits below the ideal fraction.\\
+Two-mode minimal closure \(\mu_0^2\), \(\mathcal C_2\) & C & Requires chosen principal clock normalization, minimal residual branch, physical positivity, and common covariant parent.\\
+Mode shares near \(68.2/31.8\) at \(z=0\) & I/C & Equal occupation of model Hessian eigenmodes, not observed cosmic mass proportions.\\
+Universal one-third gravitational fraction & O & Neither established by covariance, symmetries, nor static Hamiltonian; source-level vertex needed.\\
+Comoving gravitational source \(\Delta_I=2\mathcal Av\) & I & Identity for declared coarse action; physical \(\mathcal C_2\) and microscopic overlap not fixed.\\
+Retarded \(B^R_{\rm eff}\) and Volterra kernel & I/C & Formal causal closure; requires physical nonstationary memory and complete \(k\)-dependent metric vertices.\\
+Source-normalized S/I common action & C/O & Covariant candidate built; positive kinetic branch non-unique, clock-identification obstruction persists.\\
+SPT-3G 17-bin covariance and window QA & N/D & Descriptive official v3.0.1 data audit, no official likelihood inference.\\
+SPT-3G full IHD Weyl spectrum & O & Needs independent perturbations, radiation transfer, metric response, source normalization and matched predictions.\\
+High-\(L\) CAMB control convergence & O & Accuracy 1 vs 2 moves high-\(L\) result up to 21.729\%; require stable higher-accuracy tests.\\
+Official D1 \(\kappa\kappa\) likelihood & BLOCKED & No fitting until corrected official release and all implementation/provenance checks pass.\\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\subsection{Priority queue before the next observational inference}
+\begin{enumerate}
+\item \textbf{Microscopic action / metric stress:} choose a single physical S/I parent, demonstrate its gauge/shift constraints, calculate lapse, shift, spatial metric contacts and the evolving real-state covariance, and prove source conservation. Do not infer a gravitational mass partition from \(Q_S/Y\) eigenvalues.
+\item \textbf{Compressional transfer:} solve the conserved \(\mathcal T_X(k,z)\), \(\mathcal C_2(k,z)\) and matter transfer under frozen parameters; test the \(v/\delta_m=1/4\) strong-branch condition without imposing it.
+\item \textbf{Orbit correction:} normalize the physical \(m=2\) mode and evaluate \(\Gamma_H^{+-}\) with full causal memory. Produce \(\delta_\phi^{(2)}\) before reexamining any baryon data.
+\item \textbf{True IHD CMB response:} evolve scalar perturbations and the Weyl power \(P_\Phi(k,z)\); generate \(C_L^{\kappa\kappa}\) with independently established initial conditions and background, then convolve through official \(W_{bL}\).
+\item \textbf{Accuracy and release gate:} converge CAMB control settings, radial and \(k\)-support over the intended range, cross-check physically compatible nonlinear choices, and await a corrected official SPT D1 likelihood. Continue only descriptive plots until then.
+\item \textbf{Independent observational routes:} retain the ACT exact chain, full Planck chains, DESI+BBN and FRB+DESI joint covariances and expanded-model tests. Do not combine correlated routes as independent evidence.
+\end{enumerate}
+
+\subsection{Tomorrow's computational companion}
+The Mathematica/Wolfram notebooks are deferred to the next work session. This revision contains no assertion that those companion notebooks have been executed or independently cross-validated against the current five Python notebook outputs.
+
+\section{Revision 17.3 Source and Reproducibility Index}
+\label{sec:r173-sources}
+\begin{enumerate}
+\item \textbf{Inherited 17.2 source:} \texttt{IHD\_Revision\_17.2} archived LaTeX (19 Dec 2026), 36-page PDF package record, mass-fraction candidate and foundational theorem status; full predecessor text reproduced in this integrated document.
+\item \textbf{Baryon/posterior:} HOR-045 \emph{Covariance-Aware Baryon-Fraction Posterior Test}; HOR-046 \emph{ACT DR6 Exact Baryon-Fraction Posterior}; \texttt{ACT\_fb\_exact\_summary.json}; HOR-047 \emph{Horizon Orbit Completion and Q/Y Second-Order Closure}.
+\item \textbf{Mathematical and stress audits:} HOR-050 \emph{Clock Stress Projection}; HOR-051 \emph{S/I Covariance Scale Symmetry}; HOR-052 \emph{Gravitational Source}; HOR-053 \emph{Causal Gravitational Source Kernel}; HOR-054 \emph{Finite-\(k\) Metric Vertices}; HOR-055 \emph{Common S/I Covariant Action}. The listed controls are generally symbolic/synthetic and are not observational detections.
+\item \textbf{CMB notebook chain:} CMB-001 \emph{Data Covariance}; rebuilt CMB-002 \emph{Window Forward Model}; CMB-003 \emph{Frozen Background}; rebuilt CMB-004 \emph{Weyl Lensing Projection}; rebuilt CMB-005 \emph{Likelihood Gate}. Five notebooks' results are represented by user-posted figures/numerical output, not a fresh official likelihood run by the PDF author.
+\item \textbf{Public technical references:} South Pole Telescope \texttt{spt\_candl\_data} collaboration repository; ACT DR6 published Cobaya \(\Lambda\)CDM chains; DESI DR2 public cosmology chains; CAMB Boltzmann-transfer reference. The scientific status of the dataset is whatever is explicit in the audited notebook/release and must be rechecked before new inference.
+\end{enumerate}
+
+\textbf{Revision control.} All coefficients, conditions, figures, and observational candidates above are assigned an evidence class. Revision 17.3 records a newly working computational and validation workflow while preserving open perturbative and release gates. It does not claim the physical mass projector, one-third gravitational fraction, or an independently established IHD CMB spectrum.
+
+\section{Bibliography}
+
+\begin{thebibliography}{99}
+\bibitem{Christodoulou1970} D. Christodoulou, ``Reversible and Irreversible Transformations in Black-Hole Physics,'' \emph{Phys. Rev. Lett.} \textbf{25}, 1596 (1970). DOI: 10.1103/PhysRevLett.25.1596.
+
+\bibitem{ChristodoulouRuffini1971} D. Christodoulou and R. Ruffini, ``Reversible Transformations of a Charged Black Hole,'' \emph{Phys. Rev. D} \textbf{4}, 3552 (1971). DOI: 10.1103/PhysRevD.4.3552.
+
+\bibitem{Bekenstein1973} J. D. Bekenstein, ``Black Holes and Entropy,'' \emph{Phys. Rev. D} \textbf{7}, 2333 (1973). DOI: 10.1103/PhysRevD.7.2333.
+
+\bibitem{Smarr1973} L. Smarr, ``Mass Formula for Kerr Black Holes,'' \emph{Phys. Rev. Lett.} \textbf{30}, 71 (1973); erratum \textbf{30}, 521. DOI: 10.1103/PhysRevLett.30.71.
+
+\bibitem{Hawking1975} S. W. Hawking, ``Particle Creation by Black Holes,'' \emph{Commun. Math. Phys.} \textbf{43}, 199--220 (1975). DOI: 10.1007/BF02345020.
+
+\bibitem{DainReiris2011} S. Dain and M. Reiris, ``Area-Angular Momentum Inequality for Axisymmetric Black Holes,'' arXiv:1102.5215 [gr-qc] (2011).
+
+\bibitem{JaramilloReirisDain2011} J. L. Jaramillo, M. Reiris, and S. Dain, ``Black hole Area-Angular momentum inequality in non-vacuum spacetimes,'' arXiv:1106.3743 [gr-qc] (2011/2012).
+
+\bibitem{Lagos2016} M. Lagos, T. Baker, P. G. Ferreira, and J. Noller, ``A general theory of linear cosmological perturbations: scalar-tensor and vector-tensor theories,'' arXiv:1604.01396 [gr-qc] (2016).
+
+\bibitem{Langlois2019} D. Langlois, ``Dark energy and modified gravity in degenerate higher-order scalar-tensor (DHOST) theories: A review,'' \emph{Int. J. Mod. Phys. D} \textbf{28}, 1942006 (2019), arXiv:1811.06271.
+
+\bibitem{Blake2026} M. Blake, A. Das, and R. A. Davison, ``Dissipative hydrodynamic actions and horizon symmetries in gravity,'' \emph{JHEP} \textbf{2026}, 174 (2026), arXiv:2607.00866. DOI: 10.1007/JHEP12(2026)174.
+
+\bibitem{Cipriani2026} A. Cipriani, L. Donnay, C. Heissenberg, and L. Herres, ``Memory at the Horizon,'' arXiv:2612.02377 [hep-th, gr-qc] (2026).
+
+\bibitem{GETH2026} A. Chakraborty, T. Kibe, A. Mukhopadhyay, and N. Pinochet, ``How Black Holes Hide Information: Geometrized Eigenstate Thermalization,'' arXiv:2612.15638 (2026).
+
+\bibitem{Akers2026} C. Akers, T. Faulkner, S. Lin, and P. Rath, ``Reflected Entropy in Random Tensor Networks IV: The Final Summit,'' arXiv:2612.27376 (2026).
+
+\bibitem{Rath2026} P. Rath, ``Smoothing the Page Curve of Reflected Entropy,'' arXiv:2612.27356 (2026).
+
+\bibitem{RignonBretVilatteI} A. Rignon-Bret and M. Vilatte, ``Black hole thermodynamics at null infinity. I. Dual generalized second law,'' \emph{Phys. Rev. D} \textbf{114}, 065012 (2026). DOI: 10.1103/gksv-yjqd; arXiv:2601.03353.
+
+\bibitem{RignonBretVilatteII} A. Rignon-Bret and M. Vilatte, ``Black hole thermodynamics at null infinity. II. Open systems, Markovian dynamics, and work extraction from nonrotating black holes,'' \emph{Phys. Rev. D} \textbf{114}, 065011 (2026). DOI: 10.1103/py7c-gxvw; arXiv:2601.03356.
+
+\bibitem{Furtak2026} L. J. Furtak, V. Kokorev, P. Rinaldi, J. Chisholm, J. F. V. Allingham, A. Zitrin, M. Golubchik, and S. L. Finkelstein, ``A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy,'' arXiv:2612.25143 (2026).
+
+\bibitem{Greiveldinger2026} A. Greiveldinger, G. Aldering, T. J. Hoyt, X. Huang, S. Perlmutter, and J. Truong, ``A Higher Precision Distance to a z$>$2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization,'' arXiv:2612.29326 (2026).
+
+\bibitem{Siebert2026} M. R. Siebert et al., ``SN 2025ogs: A Spectroscopically Normal Type Ia Supernova at z = 2 as a Benchmark for Redshift Evolution,'' \emph{Astrophys. J. Lett.} \textbf{1002}, L3 (2026). DOI: 10.3847/2041-8213/ae5a37.
+
+\bibitem{Dirac1964} P. A. M. Dirac, \emph{Lectures on Quantum Mechanics}, Belfer Graduate School of Science, Yeshiva University (1964).
+
+\bibitem{Henneaux1992} M. Henneaux and C. Teitelboim, \emph{Quantization of Gauge Systems}, Princeton University Press (1992).
+
+\bibitem{Teukolsky1972} S. A. Teukolsky, ``Rotating Black Holes: Separable Wave Equations for Gravitational and Electromagnetic Perturbations,'' \emph{Phys. Rev. Lett.} \textbf{29}, 1114 (1972). DOI: 10.1103/PhysRevLett.29.1114.
+
+\bibitem{MartelPoisson2005} K. Martel and E. Poisson, ``Gravitational perturbations of the Schwarzschild spacetime: A practical covariant and gauge-invariant formalism,'' \emph{Phys. Rev. D} \textbf{71}, 104003 (2005), arXiv:gr-qc/0502028.
+
+\bibitem{Aksteiner2010} S. Aksteiner and L. Andersson, ``Linearized gravity and gauge conditions,'' \emph{Class. Quantum Grav.} \textbf{28}, 065001 (2011), arXiv:1009.5647.
+
+\bibitem{Chandrasekhar1983} S. Chandrasekhar, \emph{The Mathematical Theory of Black Holes}, Oxford University Press (1983).
+
+\bibitem{PDG2026} Particle Data Group, ``Astrophysical Constants and Parameters'' and ``Cosmological Parameters,'' \emph{Review of Particle Physics} (2026 edition). The standard flat-\(\Lambda\)CDM benchmark table quotes approximately \(\Omega_b=0.0493\), \(\Omega_c=0.264\), and \(\Omega_bh^2=0.02237\) from Planck-era fits.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,13 @@
+{
+  "paper_id": "DESI-LSS-001",
+  "dataset_ids": [
+    "DS-0029",
+    "DS-0030"
+  ],
+  "dataset_groups": [
+    "DESI_DR1_void_catalogues"
+  ],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "review_status": "REVIEWED",
+  "availability_note": "Public BGS/LRG clean void catalogues and reader are local; no paper-specific cosmological covariance is supplied."
+}

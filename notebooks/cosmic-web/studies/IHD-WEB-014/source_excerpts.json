@@ -1,0 +1,196 @@
+{
+  "revision9": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "api_tool_source": "files/read",
+      "results": [
+        {
+          "version_id": null,
+          "name": "IHD_Revision_9_1_Theoretical_Derivation_Addendum_2026-08-23.pdf",
+          "mime_type": "application/pdf",
+          "size_bytes": 349908,
+          "created_at": "2026-08-23T17:09:40.042007Z",
+          "modified_at": "2026-08-23T17:09:40.042007Z",
+          "file_provider": "native",
+          "library_file_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "library_artifact_type": "report",
+          "ref_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "file_id": "file_00000000786081fd9c9cd980a865eaa6",
+          "surface": "library",
+          "requested_file_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "start_line": 435,
+          "end_line": 839,
+          "total_lines": 1939,
+          "has_more": true,
+          "pages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "num_pages": 26,
+          "warnings": [],
+          "api_tool_source": "files/read",
+          "read_index": 0,
+          "mode": "full",
+          "include_text": true,
+          "include_images": false,
+          "requested_start_page": null,
+          "requested_end_page": null,
+          "next_start_line": 840,
+          "next_start_page": null,
+          "next_read": {
+            "ref_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+            "mode": "full",
+            "start_line": 840,
+            "max_lines": 405
+          },
+          "next_image_read": null,
+          "content": [
+            "The total floor is ϵI , not ϵ\nacc\nI\n.\nAnswer to Q19. Accessibility is not counted twice. The Gamma Energy Floor is the total stationary unprojected\nspectral energy density; cosmological accessibility dressing enters later through FI (∆) in ρI = ϵIFI (∆).\n4.2 Stationarity condition\nWith\nϵI = Tr(EANI ),\nstationarity requires\nϵ\n′\nI = Tr(E\n′\nANI + EAN\n′\nI\n) = 0.\nIn the internal log coordinate u, a sufficient local conservation form is\n∂N [EA(u, N)nI (u, N)] + ∂uJE(u, N) = 0.\nIf there is no net energy flux through the fixed global u-support boundaries, integration yields ϵ\n′\nI = 0 even though the\naccessible projected energy may evolve as the internal accessibility boundary moves.\n5 Log-spectral geometry of the Unified Accessibility spectrum\nWrite\nx ≡\nℏcq\naE∗\n, r ≡\nℏH\nE∗\n.\nThen\nAq = x\n2 +\nr\n2\nx\n2\n.\nThe minimum is found from\ndA\ndx\n= 2x − 2\nr\n2\nx\n3\n= 0 =⇒ x\n4\n∗ = r\n2\n.\nThus x\n2\n∗ = r and\nq∗ = a\nr\nHE∗\nℏc\n2\n.\nDefine the internal logarithmic coordinate\nu ≡ ln q\nq∗\n.\nSince x = x∗e\nu =\n√\nr eu\n,\nAq = re2u + re−2u\n.\nTherefore\nAq = 2r cosh(2u).\nInformation Horizon Dynamics - companion to Revision 9 Page 9",
+            "<PARSED TEXT FOR PAGE: 10 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\nThe exact duality is\nu 7→ −u ⇐⇒ q 7→\nq\n2\n∗\nq\n.\nUnder this reflection,\nEu ↔ Eg.\nSo the UV/IR reflection of the scalar spectrum is literally the exchange of the two energy-vector legs.\n6 Deriving the accessibility threshold Ac = ∆−1\nThe established accessibility fraction is log-flat:\nf =\nartanh ∆\nL\nSB\nlog\n.\nWe now derive the threshold that produces that width.\nLet the accessible band satisfy\nAq ≤ Ac.\nIn y = x\n2\n,\ny +\nr\n2\ny\n= Ac =⇒ y\n2 − Acy + r\n2 = 0.\nHence\ny± =\nAc ±\np\nA2\nc − 4r\n2\n2\n.\nThe Spacetime Transform is\n∆ = (1 + 4r\n2\n)\n−1/2\n,\nwhich implies\n4r\n2 =\n1 − ∆2\n∆2\n.\nChoose\nAc = ∆−1\n.\nThen\nA\n2\nc − 4r\n2 =\n1\n∆2\n−\n1 − ∆2\n∆2\n= 1,\nso\ny± =\n1 ± ∆\n2∆ .\nBecause q ∝ x =\n√y,\nln q+\nq−\n=\n1\n2\nln 1 + ∆\n1 − ∆\n= artanh ∆.\nTherefore\nAc = ∆−1\nreproduces exactly the required accessible logarithmic width.\nEquivalently,\n|u| ≤ 1\n2\nartanh ∆,\nInformation Horizon Dynamics - companion to Revision 9 Page 10",
+            "<PARSED TEXT FOR PAGE: 11 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\nwith\nq± = q∗ exp\u0012\n±\n1\n2\nartanh ∆\u0013\n.\nThus\n∆uacc = ln q+\nq−\n= artanh ∆.\nAnswers to Q6-Q7. The threshold Ac = ∆−1\nis not inserted independently. It is the unique simple threshold\non the current branch that turns the quadratic spectral roots into the established accessible log width artanh ∆.\n7 Global spectral support and the resolution of the old absolute-scale\nmismatch\nTreat the full internal support as fixed in the logarithmic coordinate,\n−\nL\nSB\nlog\n2\n≤ u ≤ +\nL\nSB\nlog\n2\n.\nThen the absolute internal endpoints move with the balance scale:\nqSB,±(N) = q∗(N)e\n±L\nSB\nlog/2\n.\nThis is the key correction to the earlier assumption of fixed absolute internal-q endpoints.\nThe physical thermal/Planck construction supplies the width\nL\nSB\nlog = ln\u0014√\n2π\nTP\nTγ\n\u0015\n≃ 73.94740646.\nDefine physical endpoint energies\nEmin = kBTγ, Emax =\n√\n2π kBTP ,\nand their geometric center\nEc =\np\nEminEmax ≃ 2.681 × 1012 eV = 2.681 TeV.\nUse the physical log coordinate\ns ≡ ln E\nEc\n.\nThe physical and internal spectra need only be log-isometric:\n| du| = | ds|.\nThey do not require q = E/(ℏc).\nAnswer to Q8. The earlier many-order absolute mismatch arose from identifying the internal accessibility\ncoordinate q with ordinary photon wavenumber. Rev. 9.1 instead uses a log-isometric map: the thermal/Planck\nconstruction fixes a dimensionless width, while cosmology fixes the internal absolute scale through q∗(N).\nInformation Horizon Dynamics - companion to Revision 9 Page 11",
+            "<PARSED TEXT FOR PAGE: 12 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n8 Quadratic branch selection: why only u = ±s survive exact log-isometry\nAfter normalizing the two log coordinates to the same metric, write the most general symmetric quadratic matching\nkernel\nVquad =\n1\n2\n\nu s\u0001\n\u0012\nκ −λ\n−λ κ \u0013 \u0012u\ns\n\u0013\n.\nStability requires\nκ ≥ |λ|.\nAn exact log-isometry should possess a zero-cost matched direction rather than forcing u = s = 0. Therefore\ndet K = κ\n2 − λ\n2 = 0,\nso\n|λ| = κ.\nThere are exactly two stable branches:\nλ = +κ : Vquad =\nκ\n2\n(u − s)\n2 =⇒ u = s,\nλ = −κ : Vquad =\nκ\n2\n(u + s)\n2 =⇒ u = −s.\nThus the two signs are not arbitrary additions; they are the two zero-cost exact-isometry directions of the minimal\nstable quadratic matching kernel.\n9 Physical branch selection from the two legs of the spectral-energy\nvector\nAt the balance scale,\nEu,∗ = Eg,∗ =\np\nℏHE∗.\nBecause\nEu\nEu,∗\n= e\nu\n,\nEg\nEg,∗\n= e\n−u\n,\nminimal coupling of physical spectral energy to the ordinary internal energy sector defines\nR+ ≡\nEu/Eu,∗\nE/Ec\n= e\nu−s\n.\nTherefore the matching condition R+ = 1 gives\nu = s.\nExponentiating,\nq = q∗(N)\nE\nEc\n.\nThis is the orientation-preserving physical-to-internal spectral map.\nCoupling instead to the inverse/geometric leg gives\nR− ≡\nEg/Eg,∗\nE/Ec\n= e\n−u−s\n,\nwhose matching condition gives\nu = −s, q = q∗(N)\nEc\nE\n.\nAnswer to Q10. The background scalar Aq = 2r cosh 2u is even and cannot choose the sign. The interaction\nsector chooses it. Minimal coupling through the positive Eu ∝ q leg selects u = s; the reflected branch requires\nexplicit coupling to the inverse-q geometric leg.\nInformation Horizon Dynamics - companion to Revision 9 Page 12",
+            "<PARSED TEXT FOR PAGE: 13 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n10 Nonlinear completion and the Confinement Potential\nDefine the orientation-preserving mismatch field\nΦ ≡ ln R+ = u − s.\nWe require a nonlinear mismatch energy that is:\n• dimensionless inside its argument;\n• nonnegative;\n• minimized at spectral matching;\n• symmetric under exchange of the two normalized spectra, R ↔ R−1\n;\n• analytic near R = 1.\nThe minimal reciprocal-symmetric positive expression is\nR + R\n−1 − 2 = 2(cosh Φ − 1) ≥ 0.\nTherefore write\nVmap(Φ) = κmap[cosh Φ − 1].\nNear Φ = 0,\nVmap =\nκmap\n2\nΦ\n2 +\nκmap\n24\nΦ\n4 + O(Φ6\n).\nThus the earlier quadratic mismatch is recovered automatically as the small-mismatch limit.\nThe derivative is\n∂V\n∂Φ\n= κmap sinh Φ,\nand\nV\n′′(0) = κmap > 0,\nso Φ = 0 is a stable confined configuration.\nStatus of the Confinement Potential. cosh Φ − 1 is the minimal analytic reciprocal-symmetric positive\ncompletion. More complicated even reciprocal-symmetric potentials are possible in a complete nonlinear\ntheory; the present form is the minimal closure compatible with the derived map symmetry.\n11 Deriving κmap from the Gamma Energy Floor\nLet dϵI be the local spectral contribution to the unprojected Gamma Energy Floor. Weight the same normalized\nmismatch factor by that spectral-energy measure:\nVmap[Φ] = Z\ndϵI [cosh Φ − 1].\nFor a coherent/global mismatch Φ(t) across the support, Φ is independent of the integration variable and factors out:\nVmap = [cosh Φ − 1] Z\ndϵI .\nBut\nZ\ndϵI = ϵI .\nHence\nVmap = ϵI [cosh Φ − 1].\nInformation Horizon Dynamics - companion to Revision 9 Page 13",
+            "<PARSED TEXT FOR PAGE: 14 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\nComparing with the defining form gives\nκmap = ϵI .\nFor a mode-dependent mismatch, the correct object is instead the local stiffness measure\ndκmap = dϵI , κmap(u) = dϵI\ndu\n.\nOn the current frozen branch,\nϵI = 5.473833394 × 10−10 J m−3 = 3.416498080 × 109\neV m−3\n.\nTherefore the coherent spectral-mismatch stiffness has the same value.\nAnswer to Q12. κmap = ϵI follows once coherent spectral mismatch is normalized by the same unprojected\nenergy measure that defines the Gamma Energy Floor. It is therefore not an additional independent energy￾density parameter in this reduction.\n12 Spectral Mismatch action and second-order ODE\nPromote Φ to a collective dynamical degree of freedom with positive kinetic coefficient ZΦ:\nSΦ =\nZ\ndt d\n3x a3\n\u0014\nZΦ\n2\nΦ˙ 2 − ϵI (cosh Φ − 1)\u0015\n.\nThe Euler-Lagrange equation is\nd\ndt\n(a\n3ZΦΦ) + ˙ a\n3\nϵI sinh Φ = 0.\nIf ZΦ is stationary on the background timescale,"
+          ]
+        }
+      ],
+      "warnings": [],
+      "external_connectors_accessed": false
+    },
+    "isError": false
+  },
+  "additional": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "api_tool_source": "files/read",
+      "results": [
+        {
+          "version_id": null,
+          "name": "IHD_Revision_9_1_Theoretical_Derivation_Addendum_2026-08-23.pdf",
+          "mime_type": "application/pdf",
+          "size_bytes": 349908,
+          "created_at": "2026-08-23T17:09:40.042007Z",
+          "modified_at": "2026-08-23T17:09:40.042007Z",
+          "file_provider": "native",
+          "library_file_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "library_artifact_type": "report",
+          "ref_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "file_id": "file_00000000786081fd9c9cd980a865eaa6",
+          "surface": "library",
+          "requested_file_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "start_line": 830,
+          "end_line": 1059,
+          "total_lines": 1939,
+          "has_more": true,
+          "pages": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "num_pages": 26,
+          "warnings": [],
+          "api_tool_source": "files/read",
+          "read_index": 0,
+          "mode": "full",
+          "include_text": true,
+          "include_images": false,
+          "requested_start_page": null,
+          "requested_end_page": null,
+          "next_start_line": 1060,
+          "next_start_page": null,
+          "next_read": {
+            "ref_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+            "mode": "full",
+            "start_line": 1060,
+            "max_lines": 230
+          },
+          "next_image_read": null,
+          "content": [
+            "Φ˙ 2 − ϵI (cosh Φ − 1)\u0015\n.\nThe Euler-Lagrange equation is\nd\ndt\n(a\n3ZΦΦ) + ˙ a\n3\nϵI sinh Φ = 0.\nIf ZΦ is stationary on the background timescale,\nZΦ(Φ + 3 ¨ HΦ) + ˙ ϵI sinh Φ = 0.\nThis is the nonlinear Spectral Mismatch second-order ODE.\nThe terms have a direct mechanical interpretation:\nZΦΦ¨ spectral inertia,\n3HZΦΦ˙ cosmic drag,\nϵI sinh Φ = dV\ndΦ Confinement restoring force.\nNear Φ = 0,\nΦ + 3 ¨ HΦ +˙ ω\n2\nmapΦ = 0, ω2\nmap ≡\nϵI\nZΦ\n.\n13 Deriving ZΦ: the Spectral-Inertia Integral\nThe local Unified Accessibility mode frequency is\nω\n2\nA(q) = E2\n∗Aq\nℏ\n2\n.\nInformation Horizon Dynamics - companion to Revision 9 Page 14",
+            "<PARSED TEXT FOR PAGE: 15 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\nFor a coherent small mismatch, the local piece of the confinement potential is\ndV ≃\n1\n2\ndϵI Φ\n2\n.\nAssign to the same local contribution a collective kinetic term\ndT =\n1\n2\ndZΦ Φ˙ 2\n.\nIf the coherent displacement is reduced from the same underlying accessibility modes, its local small-oscillation\nfrequency must satisfy\nω\n2\nA(q) = dϵI\ndZΦ\n.\nThus\ndZΦ =\ndϵI\nω\n2\nA(q)\n.\nIntegrating over the spectrum gives the Spectral-Inertia Integral\nZΦ =\nZ\ndϵI\nω\n2\nA(q)\n.\nUsing\ndϵI = E∗\np\nAq dnI , ω2\nA =\nE2\n∗Aq\nℏ\n2\n,\nwe obtain\ndZΦ =\nℏ\n2\nE∗\np\ndnI\nAq\n.\nTherefore\nZΦ =\nℏ\n2\nE∗\nZ\np\ndnI\nAq\n.\nIn density-normalized PSD form,\nZΦ =\nℏ\n2\n2πE∗\nZ\ndω Trh\nA\n−1/2SI (ω)\ni\n.\nSince A > 0 and SI ⪰ 0 on the supported sector,\nZΦ > 0.\nIn log-spectral form, if dnI = nI (u) du/LSB\nlog,\nZΦ =\nℏ\n2\nE∗L\nSB\nlog\nZ\ndu\nnI (u)\np\nA(u)\n.\nStatus. This is the collective-mode reduction of the quadratic spectrum onto one coherent mismatch coordinate.\nA complete nonlinear action should eventually derive the same kinetic metric directly, rather than obtaining it by\nfrequency matching.\nInformation Horizon Dynamics - companion to Revision 9 Page 15",
+            "<PARSED TEXT FOR PAGE: 16 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n14 Expansion Oscillation Frequency\nCombining the Gamma Energy Floor and Spectral-Inertia integrals gives\nω\n2\nmap =\nϵI\nZΦ\n.\nSubstituting the PSD expressions,\nω\n2\nmap =\nE2\n∗\nℏ\n2\nR\ndω Tr[A1/2SI ]\nR\ndω Tr[A−1/2SI ]\n.\nThis is the Expansion Oscillation Frequency. It is a PSD-weighted characteristic frequency of the Unified\nAccessibility spectrum.\n14.1 Balance-mode approximation\nAt q = q∗,\nAmin = 2r =\n2ℏH\nE∗\n.\nIf the floor is dominated by modes near this balance point,\nω\n2\nmap ≃\nE2\n∗\nℏ\n2\nAmin =\n2HE∗\nℏ\n.\nTherefore\nZΦ ≃\nϵIℏ\n2HE∗\n.\nOn the current frozen branch,\nZΦ0 ≃ 3.37603164 × 1025 J s2 m−3\n,\nωmap,0 ≃ 4.02663750 × 10−18 s\n−1\n.\nThe present Hubble damping half-rate is\n3H0\n2\n≃ 3.29480021 × 10−18 s\n−1\n,\nso the balance-mode approximation is underdamped. The damping ratio is\nζΦ =\n3H0\n2ωmap,0\n≃ 0.818251.\nThe damped frequency is\nΩΦ0 =\nr\nω\n2\nmap,0 −\n9H2\n0\n4\n≃ 2.31475724 × 10−18 s\n−1\n.\n15 Particular solution branches of the Spectral Mismatch equation\nThe full equation is\nΦ + 3 ¨ HΦ +˙ ω\n2\nmap sinh Φ = 0.\n15.1 Exact matched solution\nBecause sinh 0 = 0,\nΦ(t) = 0\nis an exact solution. This is the matched physical/internal spectrum u = s.\nInformation Horizon Dynamics - companion to Revision 9 Page 16",
+            "<PARSED TEXT FOR PAGE: 17 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n15.2 Constant-H linearized solutions\nFor |Φ| ≪ 1,\nΦ + 3 ¨ HΦ +˙ ω\n2\nmapΦ = 0.\nWith Φ ∝ e\nλt\n,\nλ± = −"
+          ]
+        },
+        {
+          "version_id": null,
+          "name": "IHD_Revision_15_4_Open_Item_Closure_and_PSD_Gate_Freeze.pdf",
+          "mime_type": "application/pdf",
+          "size_bytes": 350694,
+          "created_at": "2026-09-01T00:11:35.770094Z",
+          "modified_at": "2026-09-01T00:11:35.770094Z",
+          "file_provider": "native",
+          "library_file_id": "libfile_5989e8cde1d88191969e85c635a61cf5",
+          "library_artifact_type": "report",
+          "ref_id": "libfile_5989e8cde1d88191969e85c635a61cf5",
+          "file_id": "file_00000000fcac81fda27f82d2ff1ba34c",
+          "surface": "library",
+          "requested_file_id": "libfile_5989e8cde1d88191969e85c635a61cf5",
+          "start_line": 35,
+          "end_line": 154,
+          "total_lines": 662,
+          "has_more": true,
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "num_pages": 12,
+          "warnings": [],
+          "api_tool_source": "files/read",
+          "read_index": 1,
+          "mode": "full",
+          "include_text": true,
+          "include_images": false,
+          "requested_start_page": null,
+          "requested_end_page": null,
+          "next_start_line": 155,
+          "next_start_page": null,
+          "next_read": {
+            "ref_id": "libfile_5989e8cde1d88191969e85c635a61cf5",
+            "mode": "full",
+            "start_line": 155,
+            "max_lines": 120
+          },
+          "next_image_read": null,
+          "content": [
+            "5.1 Repair of the trial parameterization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\nOpen-item closure, bridge-corrected DESI inference, and PSD gate freeze Page 1 of 12",
+            "<PARSED TEXT FOR PAGE: 2 / 12>",
+            "INFORMATION HORIZON DYNAMICS - REVISION 15.4 31 August 2026\n5.2 Corrected numerical result . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6\n6 D14.6 numerical-rank and degree-of-freedom closure 6\n7 Roman signature governance repair 7\n8 Adiabatic and nonequilibrium closures: degeneracy resolved 7\n9 Historical calibration provenance and closure-pair quarantine 8\n10 Reproducibility package for the DESI profile 8\n11 PSD gate freeze: the sole matter-fraction physics gate 9\n11.1 What the PSD must determine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n11.2 Stationarity and transport . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n11.3 Mismatch PSD is not the Energy-Floor PSD . . . . . . . . . . . . . . . . . . . . . . . . . 9\n11.4 Precision requirement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n12 Append-only compliance matrix 10\n13 Formal Revision 15.4 decisions 10\n14 Execution order after Revision 15.4 11\n15 Source basis and status ledger 12\nOpen-item closure, bridge-corrected DESI inference, and PSD gate freeze Page 2 of 12",
+            "<PARSED TEXT FOR PAGE: 3 / 12>",
+            "INFORMATION HORIZON DYNAMICS - REVISION 15.4 31 August 2026\n1 Revision position and principal finding\nRevision 15.3 resolved the Background Expectation Value fork in favor of the present-branch identity\nSL(z) = H2\n(z) . (1)\nWithin the active background, the BEV therefore carries no independent de-ancestry information. The\nmatter-fraction program has one upstream physical object: the stationary Gamma Energy Floor ϵI .\nRevision 15.4 sharpens that result one step further. The source-level definition of the floor is not the later\nspectral integral. It is the operator trace product\nϵI ≡ TNE ≡ Tr\u0010\nEb\nANb\nI\n\u0011\n, (2)\nwhich is canonically named here the Norm Energy Trace Product. The Energy Floor Integral is\nobtained only after resolving Nb\nI into its PSD representation.\nThe entire blind matter-fraction program therefore reduces to the chain\n|EA⟩ → EA = ∥EA∥ → Eb\nA, Nb\nI → TNE = ϵI → Ω\nblind\nm0\n(H0). (3)\nThe microscopic PSD is an evaluation mechanism for Nb\nI and hence for TNE; it is not the definition of ϵI\nitself.\nPrincipal decision. All currently resolvable bookkeeping, inference, rank, terminology, and prove￾nance defects are closed or quarantined. The one remaining scientific gate in the matter-fraction\nprogram is the independent microscopic determination of the Norm Energy Trace Product, equivalently\nthe Gamma Energy Floor, to better than approximately 0.33% combined precision.\n2 Canonical operator hierarchy: from energy vector to floor\n2.1 Unified Accessibility mode energy\nThe Unified Accessibility mode is a two-component energy vector\n|EA(q)⟩ =\n \nEu(q)\nEg(q)\n!\n, Eu =\nℏcq\na\n, Eg = E∗\naH\ncq\n. (4)\nIts scalar observable energy is the norm,\nEA(q) = ∥EA(q)∥ = E∗\nq\nAq, (5)\nwith operator form\nEb\nA = E∗Ab1/2\n. (6)\nThis is the quadratic-action normal-mode energy carried by Revision 9.1.\nOpen-item closure, bridge-corrected DESI inference, and PSD gate freeze Page 3 of 12",
+            "<PARSED TEXT FOR PAGE: 4 / 12>",
+            "INFORMATION HORIZON DYNAMICS - REVISION 15.4 31 August 2026\n2.2 The Norm Energy Trace Product\nLet Nb\nI denote the stationary spectral occupation/variance operator. The source-level floor is\nTNE ≡ Tr(Eb\nANb\nI ), ϵI ≡ TNE. (7)\nThe name Norm Energy Trace Product records the hierarchy explicitly: the trace is taken with the\npositive norm-energy operator, not directly with either component of |EA⟩.\nThe symmetric placement\nTNE = Tr\u0010\nEb1/2\nA Nb\nIEb1/2\nA\n\u0011\n(8)\nis equivalent by trace cyclicity where the operator products are trace-class.\n2.3 PSD representation: the Energy Floor Integral\nThe PSD representation is\nNb\nI =\n1\n2π\nZ\ndω ScI (ω). (9)\nSubstitution into Eq. (2) gives\nϵI =\n1\n2π\nZ\ndω Trh\nEb\nAScI (ω)\ni\n(10)\n=\nE∗\n2π\nZ\ndω Trh\nAb1/2ScI (ω)"
+          ]
+        }
+      ],
+      "warnings": [],
+      "external_connectors_accessed": false
+    },
+    "isError": false
+  }
+}

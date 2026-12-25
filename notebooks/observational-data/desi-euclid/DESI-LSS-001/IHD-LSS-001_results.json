@@ -1,0 +1,103 @@
+{
+  "notebook_id": "IHD-LSS-001",
+  "paper_id": "DESI-LSS-001",
+  "paper_arxiv_id": "2610.18348",
+  "paper_url": "https://arxiv.org/abs/2610.18348",
+  "source": {
+    "status": "PASS",
+    "sha256": "6eca0d5b1b4d644bebe397d18e8d783e46df8b92fe85bc322def38debb25d7c4",
+    "expected_sha256": "6eca0d5b1b4d644bebe397d18e8d783e46df8b92fe85bc322def38debb25d7c4",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/04_DESI_LSS_GROWTH/2026_Monllor_Berbegal_DESI_DR1_Cosmic_Voids_arxiv261018348v2.pdf",
+    "bytes": 7954634
+  },
+  "sample_overlap": "DESI DR1 BGS/LRG for voids/groups; HETDEX PDR1 is a separate survey",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "PASS",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "void",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {
+      "bgs_voids": 1114,
+      "lrg_voids": 216
+    },
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "geometry": {
+      "rows": [
+        {
+          "z": 0.1,
+          "E_IHD": 1.0489360585119871,
+          "E_LCDM": 1.0487135194512078,
+          "H_ratio_IHD_to_LCDM": 1.000212201956637,
+          "dimensionless_DM_IHD": 0.09768549022964129,
+          "dimensionless_DH_IHD": 0.953346957505296,
+          "dimensionless_DM_LCDM": 0.09769597137925548,
+          "F_AP_IHD": 0.10246583309529117,
+          "F_AP_LCDM": 0.10245508598134348,
+          "AP_ratio_IHD_to_LCDM": 1.0001048958560208
+        },
+        {
+          "z": 0.3,
+          "E_IHD": 1.1672229302378927,
+          "E_LCDM": 1.1665866115241739,
+          "H_ratio_IHD_to_LCDM": 1.0005454534686349,
+          "dimensionless_DM_IHD": 0.27871285806899343,
+          "dimensionless_DH_IHD": 0.8567343684690886,
+          "dimensionless_DM_LCDM": 0.27879342334313995,
+          "F_AP_IHD": 0.3253200388902684,
+          "F_AP_LCDM": 0.32523667505309817,
+          "AP_ratio_IHD_to_LCDM": 1.00025631745607
+        },
+        {
+          "z": 0.4,
+          "E_IHD": 1.2360764902064534,
+          "E_LCDM": 1.235261248029328,
+          "H_ratio_IHD_to_LCDM": 1.0006599755140269,
+          "dimensionless_DM_IHD": 0.3619905296175381,
+          "dimensionless_DH_IHD": 0.8090114227744731,
+          "dimensionless_DM_LCDM": 0.36212148231657926,
+          "F_AP_IHD": 0.4474479833376217,
+          "F_AP_LCDM": 0.4473146341846079,
+          "AP_ratio_IHD_to_LCDM": 1.0002981104189825
+        },
+        {
+          "z": 0.8,
+          "E_IHD": 1.5688268003286903,
+          "E_LCDM": 1.5675282439977936,
+          "H_ratio_IHD_to_LCDM": 1.000828410164773,
+          "dimensionless_DM_IHD": 0.6500457119719892,
+          "dimensionless_DH_IHD": 0.6374189934736496,
+          "dimensionless_DM_LCDM": 0.6503995122165402,
+          "F_AP_IHD": 1.0198091343804012,
+          "F_AP_LCDM": 1.0195196052818147,
+          "AP_ratio_IHD_to_LCDM": 1.0002839858077142
+        }
+      ],
+      "units": "E and F_AP dimensionless; DM and DH in c/H0",
+      "status": "PASS",
+      "interpretation": "Kinematic diagnostic at the existing Rev 15.4 observational IHD fit; not a new fit or perturbation prediction"
+    },
+    "published_count_check": {
+      "total_voids": 1330,
+      "count_ratio_BGS_to_LRG": 5.157407407407407
+    }
+  }
+}

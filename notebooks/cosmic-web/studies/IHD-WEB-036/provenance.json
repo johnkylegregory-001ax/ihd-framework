@@ -1,0 +1,78 @@
+{
+  "study": "IHD-WEB-036",
+  "date_pacific": "2026-12-17",
+  "repository": "johnkylegregory-001ax/IHD",
+  "base_commit": "1be90845320178612e3a3a22f6cde2c65fad2f7b",
+  "base_tree": "876c73268b4f2627ca36a39982afa934774e680b",
+  "source_inputs": [
+    {
+      "path": "corpus/CURRENT_STATUS.md",
+      "git_blob_sha": "8be22c37e626cc4d9c5d6c9178f62a787e99fe63",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/1be90845320178612e3a3a22f6cde2c65fad2f7b/corpus/CURRENT_STATUS.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-027/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "git_blob_sha": "871818026b4c8d8045cf759913c9e09e974afc59",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/1be90845320178612e3a3a22f6cde2c65fad2f7b/analysis/web/studies/IHD-WEB-027/IHD-WEB-027_Coarse_Action_and_Metric_Response.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md",
+      "git_blob_sha": "805d9629f13833ccb0fb65ae8bdd36a1aaa148d2",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/1be90845320178612e3a3a22f6cde2c65fad2f7b/analysis/web/studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-033/IHD-WEB-033_Coarse_State_and_Metric_Energy.md",
+      "git_blob_sha": "7fcb615a2e74bc8e0d9b4152783d2a19357b660f",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/1be90845320178612e3a3a22f6cde2c65fad2f7b/analysis/web/studies/IHD-WEB-033/IHD-WEB-033_Coarse_State_and_Metric_Energy.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-033/coarse_bath_dictionary.py",
+      "git_blob_sha": "44bcdea887a8a54a12330463436a620985be545f",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/1be90845320178612e3a3a22f6cde2c65fad2f7b/analysis/web/studies/IHD-WEB-033/coarse_bath_dictionary.py"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-034/gapped_bath_metric.py",
+      "git_blob_sha": "ea2431c6742a3be48fe6be67dac31bc8da6a3169",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/1be90845320178612e3a3a22f6cde2c65fad2f7b/analysis/web/studies/IHD-WEB-034/gapped_bath_metric.py"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-035/IHD-WEB-035_Logarithmic_Spectral_Measure.md",
+      "git_blob_sha": "f3e0d1c5caba4843ba02e1b75683388513abc61f",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/1be90845320178612e3a3a22f6cde2c65fad2f7b/analysis/web/studies/IHD-WEB-035/IHD-WEB-035_Logarithmic_Spectral_Measure.md"
+    }
+  ],
+  "primary_context": [
+    {
+      "title": "Perturbations in k-inflation",
+      "authors": "J. Garriga and V. F. Mukhanov",
+      "url": "https://arxiv.org/abs/hep-th/9904176",
+      "use": "Standard scalar-action stress and intrinsic sound speed; conventions translated; no inflationary dynamics adopted"
+    }
+  ],
+  "explicit_assumptions": [
+    "A fixed proper-volume multiplicity for the local P=-U matching branch, not a derived IHD mode count",
+    "Zero-temperature unique finite Gaussian ground states for the derivative and retarded controls",
+    "Counterterms and free-bath/uncoupled-retained reference terms varied consistently",
+    "Local P(X) coefficients apply only within a controlled low-frequency and derivative expansion",
+    "Common spectral scaling is a declared candidate law, not selected physics",
+    "Full covariance retained in finite controls; actual cosmological state not selected"
+  ],
+  "conventions": {
+    "metric_signature": "-+++",
+    "clock_norm": "X=-g^{mu nu} partial_mu tau partial_nu tau; no factor 1/2",
+    "hbar": 1,
+    "c": 1
+  },
+  "source_scope": "Coupling-induced excess energy; reference contributions must be restored or counted separately in the total source",
+  "notebook_execution": "Three actual code cells in one local CPython namespace; no Jupyter-kernel execution claim",
+  "open_inputs": [
+    "Physical mode measure",
+    "Physical clock/metric coupling law",
+    "Independent amplitude and band strength",
+    "Cosmological state and bound preparation",
+    "Finite-k causal response",
+    "Full continuum PSD-8"
+  ],
+  "preservation": "Accepted revisions, earlier studies and frozen WEB-001–030 archive unchanged",
+  "ai_assistance": "OpenAI Codex assisted derivation, implementation, numerical checks and documentation"
+}

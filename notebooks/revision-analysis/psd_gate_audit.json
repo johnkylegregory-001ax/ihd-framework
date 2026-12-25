@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "L_log": 73.028468,
+    "M_Z_stress_test": 0.8,
+    "K": 1.396,
+    "K_sigma": 0.007
+  },
+  "shape": {
+    "sech_full_support_edge": 3.847417547567648e-32,
+    "sech_two_bit_edge": 0.47058823529411764,
+    "maximum_energy_weight_outside_two_bits": 0.3777777777777777,
+    "minimum_energy_weight_inside_two_bits": 0.6222222222222222,
+    "center_weight_for_full_support_counterexample": 0.8
+  },
+  "friction_inferred_from_fit": {
+    "gamma_over_H_gamma_cross": 13.156990033234052,
+    "sigma_gamma_over_H_gamma_cross": 0.06597344572538566,
+    "gamma_over_bath_only_friction": 4.385663344411351,
+    "sigma_gamma_over_bath_only_friction": 0.02199114857512855,
+    "twice_fractional_K_uncertainty": 0.01002865329512894
+  }
+}

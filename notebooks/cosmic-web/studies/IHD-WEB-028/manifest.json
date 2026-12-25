@@ -1,0 +1,113 @@
+{
+  "study": "IHD-WEB-028",
+  "ancestor_preservation": {
+    "inputs/IHD-WEB-027_Coarse_Action_and_Metric_Response.md": true,
+    "inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md": true,
+    "inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md": true,
+    "inputs/WEB026_results.json": true,
+    "inputs/WEB027_results.json": true
+  },
+  "notebook_code_cells_executed": 6,
+  "files": [
+    {
+      "path": "01_covariance_and_metric_contact.png",
+      "bytes": 61532,
+      "sha256": "d891af5ce22bcc415291d38faed6421d8930530098b95fe4cd526de2590796e3"
+    },
+    {
+      "path": "02_response_memory_window.png",
+      "bytes": 92223,
+      "sha256": "efc2875f2eb2b1cd42ea7995e5961375d1ea43bd3a75e858c40611661e382ac5"
+    },
+    {
+      "path": "03_evolving_metric_pulse.png",
+      "bytes": 164227,
+      "sha256": "b4edb7133b07653d4aa988e1947d5362b04837134bacbec5a2978f8b160a6c0a"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 2592,
+      "sha256": "16f07a16920532eda78afe6a10a76ef2114d378bc6f8f27dc5402a137307d397"
+    },
+    {
+      "path": "IHD-WEB-028_Executed.ipynb",
+      "bytes": 432580,
+      "sha256": "4e23e9221c2b6c2300e42fdfdf14b37cc89d06482a8a645589334b491cfc3984"
+    },
+    {
+      "path": "IHD-WEB-028_Joint_Metric_Response_Matching.md",
+      "bytes": 15665,
+      "sha256": "cd53635cc18fbf88dea2fff094ad68822ecf8ff9566b9227cc8757fbf6fef391"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1188,
+      "sha256": "60551e20ede34f9ee6b59ae62dfd7a7d6f0882158f8b44668cf439ce03832458"
+    },
+    {
+      "path": "build_package.py",
+      "bytes": 5748,
+      "sha256": "6ab73df5fb892753f68828ad0c6239e4fb65acda6e6fd74ce65682e038f3ba68"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "evolving_lapse_pulse.csv",
+      "bytes": 22595,
+      "sha256": "e71aa12245af18604f03cb0d96d94828b0d95d7c284f4c1a54c801d053e1c6ec"
+    },
+    {
+      "path": "inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "bytes": 31577,
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60"
+    },
+    {
+      "path": "inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "bytes": 22375,
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "path": "inputs/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "bytes": 16755,
+      "sha256": "2b933baeabeac9bc0aea29313183779c10e48c74247d2b5cf5009ef35f701384"
+    },
+    {
+      "path": "inputs/WEB026_results.json",
+      "bytes": 6896,
+      "sha256": "172dc77a3893ef33a5d038b8e8f7b594ffe16b23d56523698d2d4616e008e2a4"
+    },
+    {
+      "path": "inputs/WEB027_results.json",
+      "bytes": 3953,
+      "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+    },
+    {
+      "path": "joint_response.csv",
+      "bytes": 23014,
+      "sha256": "b0d4181e5dd3bec7bce7da2e3c9fdf84d80f8e8bc5690932b6d36d3b30c54c70"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 1236,
+      "sha256": "155e73934fe95a857054c09fd1bb767d04840e1b96d554877c995a265354b7a8"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "response_matching.py",
+      "bytes": 17805,
+      "sha256": "18f02a899a5e70e62bca4002d6209c6ec674cfd055f185cc61c02ee408fa0353"
+    },
+    {
+      "path": "results.json",
+      "bytes": 3203,
+      "sha256": "3e1b575a187ee6b166c37485758e7b87b0f74085bba8ede591ae0209b091a027"
+    }
+  ]
+}

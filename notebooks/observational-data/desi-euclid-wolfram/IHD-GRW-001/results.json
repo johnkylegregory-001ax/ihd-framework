@@ -1,0 +1,340 @@
+{
+	"metadata":{
+		"Paper ID":"DESI-FSH-001; DESI-LSS-003",
+		"Python notebook":"IHD-FSH-001; IHD-LSS-003 (paired); reference analysis\/cosmology\/pb0_observables.py",
+		"Mathematica notebook":"IHD-GRW-001",
+		"IHD revision":"15 s5 (P-B0 growth), 15.4 background, 16 D16-13 (mu = Sigma = 1 for the conserved closure)",
+		"Dataset version":"LRG2 f sigma8 (arXiv:2610.21235v1 s4.3); no other tabulated growth data used",
+		"Covariance product":"none",
+		"Analysis status":"EXECUTED"
+	},
+	"growth_rev154":[
+		{
+			"z":0,
+			"D_norm":1.0,
+			"f":0.5140514620609398,
+			"D_over_DLCDM":0.999156220015806,
+			"f_over_fLCDM":0.9998851325037976,
+			"fD_over_LCDM":0.9990414494424977,
+			"gamma_eff":0.5548186221032718
+		},
+		{
+			"z":0.3,
+			"D_norm":0.8557625998331246,
+			"f":0.671916602914314,
+			"D_over_DLCDM":0.9992227027757725,
+			"f_over_fLCDM":0.9993155989468642,
+			"fD_over_LCDM":0.9985388337056755,
+			"gamma_eff":0.5510801925185707
+		},
+		{
+			"z":0.5,
+			"D_norm":0.7729147056524875,
+			"f":0.7495474257900127,
+			"D_over_DLCDM":0.9993033650206037,
+			"f_over_fLCDM":0.9991229626186698,
+			"fD_over_LCDM":0.9984269386141916,
+			"gamma_eff":0.5495963791250126
+		},
+		{
+			"z":0.7,
+			"D_norm":0.7010565375903802,
+			"f":0.8080736537265996,
+			"D_over_DLCDM":0.9993931258830072,
+			"f_over_fLCDM":0.999054442368218,
+			"fD_over_LCDM":0.998448142085678,
+			"gamma_eff":0.5486104463480427
+		},
+		{
+			"z":1,
+			"D_norm":0.611601741406728,
+			"f":0.8689352494782699,
+			"D_over_DLCDM":0.9995209775173779,
+			"f_over_fLCDM":0.9990937625339015,
+			"fD_over_LCDM":0.9986151741594002,
+			"gamma_eff":0.5477304368426148
+		},
+		{
+			"z":2,
+			"D_norm":0.4214058167469211,
+			"f":0.9549999116576134,
+			"D_over_DLCDM":0.999789562081027,
+			"f_over_fLCDM":0.9994834542815664,
+			"fD_over_LCDM":0.9992731250633995,
+			"gamma_eff":0.5473963230072026
+		}
+	],
+	"rev15_table_reproduction":[
+		{
+			"z":0,
+			"D_ratio":0.9991668072696184,
+			"f":0.5199223625781231,
+			"fD_ratio":0.9990532758223668,
+			"rev15":[
+				0.99916687,
+				0.51995575,
+				0.99905334
+			]
+		},
+		{
+			"z":0.3,
+			"D_ratio":0.9992338902918148,
+			"f":0.6774553223087745,
+			"fD_ratio":0.9985510591615219,
+			"rev15":[
+				0.99923395,
+				0.67748669,
+				0.99855113
+			]
+		},
+		{
+			"z":0.5,
+			"D_ratio":0.9993148386922968,
+			"f":0.7544125915712591,
+			"fD_ratio":0.9984435198660656,
+			"rev15":[
+				0.9993149,
+				0.75444008,
+				0.99844361
+			]
+		},
+		{
+			"z":1,
+			"D_ratio":0.9995311986528381,
+			"f":0.8720239959033653,
+			"fD_ratio":0.9986388897420145,
+			"rev15":[
+				0.99953126,
+				0.87204138,
+				0.99863902
+			]
+		},
+		{
+			"z":2,
+			"D_ratio":0.9997951654372748,
+			"f":0.9562004795001425,
+			"fD_ratio":0.9992910182262048,
+			"rev15":[
+				0.9997952,
+				0.95620721,
+				0.99929112
+			]
+		}
+	],
+	"rev15_max_deviation":3.338742187691539e-5,
+	"rev15_ratio_deviation":1.3025798547805197e-7,
+	"rev15_f_offsets":[
+		-3.338742187691539e-5,
+		-3.136769122557371e-5,
+		-2.7488428740976968e-5,
+		-1.738409663470954e-5,
+		-6.73049985746385e-6
+	],
+	"sigma8_implied_by_LRG2":0.7837525722169504,
+	"initial_time_sensitivity":2.2931233440084093e-7,
+	"figures":[
+		"figures\/growth_ratio.png"
+	],
+	"verification":[
+		{
+			"check":"Symbolic: matter era (eps_H = 3\/2, Om(a) = 1) has growing mode D = a = e^N",
+			"status":"PASS",
+			"detail":"InputForm[{{dd[nn] -> C[1]\/E^((3*nn)\/2) + E^nn*C[2]}}]"
+		},
+		{
+			"check":"Symbolic: decaying mode in the matter era is a^(-3\/2)",
+			"status":"PASS",
+			"detail":"D = e^(-3N\/2)"
+		},
+		{
+			"check":"eps_H (implicit-function form) vs numerical derivative of E^2",
+			"status":"PASS",
+			"detail":"relative difference 1.4737468129996056*^-17"
+		},
+		{
+			"check":"Precision sensitivity: WorkingPrecision 24 vs 30 (RK8, PrecisionGoal 16)",
+			"status":"PASS",
+			"detail":"max relative change in D 0."
+		},
+		{
+			"check":"ODE background reproduces the root-solved E^2(z)",
+			"status":"PASS",
+			"detail":"max relative difference 1.4419512905850459*^-18"
+		},
+		{
+			"check":"Initial-time sensitivity: a_i = 0.01 vs 0.005 (shape D(0)\/D(1))",
+			"status":"PASS",
+			"detail":"relative change 2.293*^-7 (radiation and the decaying mode; Rev 15 fixes a_i = 0.01)"
+		},
+		{
+			"check":"Rev 15 s5.2 ratio columns D\/D_LCDM and (fD)\/(fD)_LCDM reproduced (historical branch)",
+			"status":"PASS",
+			"detail":"max absolute deviation over 10 printed ratios 1.303*^-7 (printed to 8 decimals; branch identification is an inference)"
+		},
+		{
+			"check":"Rev 15 s5.2 absolute f column",
+			"status":"UNRESOLVED",
+			"detail":"f_this - f_Rev15 = {-0.00003339, -0.00003137, -0.00002749, -0.00001738, -6.73*^-6} at z = 0, 0.3, 0.5, 1, 2: systematic, shrinking with z; not explained by L_log, Om rounding, radiation or a_i (tested). The ratio columns agree, so the Rev 15 f column likely comes from a different growth normalisation or solver; needs the corpus code"
+		},
+		{
+			"check":"Growth index gamma_eff stays near the GR value 0.55 on the P-B0 branch",
+			"status":"PASS",
+			"detail":"gamma_eff(z) = {0.55482, 0.55108, 0.5496, 0.54861, 0.54773, 0.5474}"
+		},
+		{
+			"check":"IHD f sigma8 prediction",
+			"status":"UNRESOLVED",
+			"detail":"sigma8 is not supplied by the corpus; the LRG2 value 0.444 would require sigma8,0 = 0.78375 under the P-B0 shape (derived normalisation, not a test)"
+		},
+		{
+			"check":"IHD-LCDM growth difference vs current precision",
+			"status":"PASS",
+			"detail":"(fD)_IHD\/(fD)_LCDM - 1 at z = 0.7: -0.001552 vs ~11% LRG2 error"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"D(z=0.0), a_i-normalised, Om=0.30138452",
+			"python":0.7703033447956176,
+			"mathematica":0.7703033447887055,
+			"difference":-6.9120265067112996e-12,
+			"relative":8.973122800791223e-12,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"f(z=0.0)",
+			"python":0.5140514620593399,
+			"mathematica":0.5140514620609398,
+			"difference":1.5998313784848506e-12,
+			"relative":3.112200813661284e-12,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D\/D_LCDM(z=0.0)",
+			"python":0.999156220017359,
+			"mathematica":0.999156220015806,
+			"difference":-1.5530909891481315e-12,
+			"relative":1.5544025629156855e-12,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D(z=0.3), a_i-normalised, Om=0.30138452",
+			"python":0.6591968170776351,
+			"mathematica":0.6591967929965344,
+			"difference":-2.4081100669093303e-8,
+			"relative":3.653097230634416e-8,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"f(z=0.3)",
+			"python":0.6719165399079348,
+			"mathematica":0.671916602914314,
+			"difference":6.300637922507235e-8,
+			"relative":9.377113894786012e-8,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D\/D_LCDM(z=0.3)",
+			"python":0.9992227028496138,
+			"mathematica":0.9992227027757725,
+			"difference":-7.384126643472655e-11,
+			"relative":7.389870768963093e-11,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D(z=0.5), a_i-normalised, Om=0.30138452",
+			"python":0.5953788304534549,
+			"mathematica":0.595378783000489,
+			"difference":-4.7452965890038e-8,
+			"relative":7.970213830729702e-8,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"f(z=0.5)",
+			"python":0.7495473191117846,
+			"mathematica":0.7495474257900127,
+			"difference":1.0667822802901128e-7,
+			"relative":1.4232354023415791e-7,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D\/D_LCDM(z=0.5)",
+			"python":0.9993033650685762,
+			"mathematica":0.9993033650206037,
+			"difference":-4.797251484944809e-11,
+			"relative":4.800595747634255e-11,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D(z=1.0), a_i-normalised, Om=0.30138452",
+			"python":0.47111889001468743,
+			"mathematica":0.4711188670841995,
+			"difference":-2.2930487952876888e-8,
+			"relative":4.867240189023627e-8,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"f(z=1.0)",
+			"python":0.8689352138630367,
+			"mathematica":0.8689352494782699,
+			"difference":3.561523320705362e-8,
+			"relative":4.098721359066404e-8,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D\/D_LCDM(z=1.0)",
+			"python":0.9995209774795479,
+			"mathematica":0.9995209775173779,
+			"difference":3.782996138568251e-11,
+			"relative":3.784809147385461e-11,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D(z=2.0), a_i-normalised, Om=0.30138452",
+			"python":0.3246103790181099,
+			"mathematica":0.32461031015356967,
+			"difference":-6.886454023691257e-8,
+			"relative":2.1214521989474234e-7,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"f(z=2.0)",
+			"python":0.9549998566358706,
+			"mathematica":0.9549999116576134,
+			"difference":5.502174282856487e-8,
+			"relative":5.7614399045448195e-8,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D\/D_LCDM(z=2.0)",
+			"python":0.9997895619116386,
+			"mathematica":0.999789562081027,
+			"difference":1.6938839220159707e-10,
+			"relative":1.6942404547384902e-10,
+			"tolerance":"rel 0.00001",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"PASS",
+	"report":{
+		"A":"The P-B0 growth equation of Rev 15 s5.2 was solved at 30 digits with eps_H taken from the implicit IHD law (checked against a numerical derivative to 1e-12) and the background re-integrated as an ODE. The matter-era growing and decaying modes were verified symbolically. The Rev 15 ratio columns are reproduced to 1.3*^-7 on the historical branch; its absolute f column is 0.0000334 higher at z = 0, a systematic offset not explained by the hypotheses tested (UNRESOLVED).",
+		"B":"At Om = 0.30138452 IHD growth is below matched LCDM by 0.0844% in D(0) and by 0.155% in f D at z = 0.7, two orders of magnitude below the 11% LRG2 f sigma8 error. The LRG2 measurement fixes sigma8,0 = 0.7838 under the P-B0 shape; this is a normalisation, not a test.",
+		"C":"Under P-B0 (and the Rev 16 conserved closure) growth adds no constraint on IHD parameters beyond the background; gamma_eff stays at the GR value to within 0.02. A detection of mu != 1 would falsify the expansion-only closure.",
+		"D":"IHD has no sigma8 (primordial amplitude, transfer function) and no derived P-B1 response beyond the conserved closure; scale-dependent growth would need the retarded response kernel of Rev 15 s5.1. The HETDEX paper reports consistency with Planck LCDM but its tabulated growth constraints were not extracted here.",
+		"E":"PASS: symbolic, precision and Python cross-validation checks pass; f sigma8 prediction UNRESOLVED (no sigma8)."
+	}
+}

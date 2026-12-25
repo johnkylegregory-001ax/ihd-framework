@@ -1,0 +1,226 @@
+{
+  "spr003": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "api_tool_source": "files/read",
+      "results": [
+        {
+          "version_id": null,
+          "name": "IHD-SPR-003_Derivation.md",
+          "mime_type": "text/markdown",
+          "size_bytes": 15990,
+          "created_at": "2026-12-10T04:19:36.311865Z",
+          "modified_at": "2026-12-10T04:19:36.311865Z",
+          "file_provider": "native",
+          "library_file_id": "libfile_ba04f4fa3f288191ac6c6bcfe9b847df",
+          "library_artifact_type": "report",
+          "ref_id": "libfile_ba04f4fa3f288191ac6c6bcfe9b847df",
+          "file_id": "file_00000000a2688212b5644f1a1d43cce4",
+          "surface": "library",
+          "requested_file_id": "libfile_ba04f4fa3f288191ac6c6bcfe9b847df",
+          "start_line": 1,
+          "end_line": 100,
+          "total_lines": 196,
+          "has_more": true,
+          "pages": [],
+          "num_pages": 0,
+          "warnings": [],
+          "api_tool_source": "files/read",
+          "read_index": 0,
+          "mode": "full",
+          "include_text": true,
+          "include_images": false,
+          "requested_start_page": null,
+          "requested_end_page": null,
+          "next_start_line": 101,
+          "next_start_page": null,
+          "next_read": {
+            "ref_id": "libfile_ba04f4fa3f288191ac6c6bcfe9b847df",
+            "mode": "full",
+            "start_line": 101,
+            "max_lines": 100
+          },
+          "next_image_read": null,
+          "content": [
+            "# IHD-SPR-003 — Local parent diagnostic and spectral normalization\n\n**9 December 2026. Finite task: test a local two-field realization of the SPR-002 spatial scalar and derive its complete spectral response.**\n\nThe result is constructive but conditional. A stable local model produces a positive inverse-momentum correction in its upper dispersion branch, and its full response has finite propagation. It does not reproduce the complete SPR-002 operator: an additional mass term and a second branch remain, and its spatial curvature vertex differs at finite momentum transfer. An exact match is algebraically impossible within the specific two-field class tested here. This is not an exclusion of IHD or of all local parent theories.\n\nThe model fixes canonical spectral weights once its parameters are supplied. It does not fix the occupations, the renormalized Gamma Energy Floor, or the IHD NETP. No observational data or frozen cosmography constants were fitted or altered.\n\n## 1. The test action and its assumptions\n\nWork on a prescribed flat, frozen background with $c=\\hbar=1$. Consider two real local fields:\n\n$$\\mathcal L=\\tfrac12\\dot Q^2+\\tfrac12\\dot X^2\n-\\tfrac12|\\nabla Q|^2-\\tfrac12v^2|\\nabla X|^2\n-\\tfrac12m_Q^2Q^2-\\tfrac12m_X^2X^2-gQX.$$\n\nBoth kinetic terms have positive sign; $0<v<1$. The interaction is local and $g$ has dimensions of squared frequency. The second propagation speed selects a preferred frame. This is a diagnostic matter model, not a derivation of the IHD clock or gravitational action.\n\nFor momentum magnitude $k$, the squared-frequency matrix is\n\n$$K(k)=\\begin{pmatrix}a&g\\\\g&b\\end{pmatrix},\\qquad\na=k^2+m_Q^2,\\quad b=v^2k^2+m_X^2.$$\n\nThe Hamiltonian is positive for all real $k$ if\n\n$$m_Q^2>0,\\qquad m_X^2>0,\\qquad m_Q^2m_X^2>g^2.$$\n\nThese conditions suffice because adding the positive spatial-gradient matrix preserves positivity. They imply real positive normal frequencies and a stable frozen-background initial-value problem.\n\nThe numerical example uses $m_Q^2=m_X^2=2$, $v=0.5$, and $W=0.7(0.7)^2+4(0.7)^4=1.3034$, inherited only as a scaled benchmark from SPR-002. Set $d=1-v^2=0.75$ and $g=\\sqrt{dW}=0.9887112824$. The minimum squared frequency is $1.0112887176$. None of these values is a measured physical parameter.\n\n## 2. Dispersion: the inverse term and the obstruction\n\nSolving $\\det(K-\\lambda I)=0$ gives\n\n$$\\lambda_\\pm=\\omega_\\pm^2=\\frac{a+b\\pm\\sqrt{(a-b)^2+4g^2}}2.$$\n\nWriting $\\Delta=a-b=dk^2+m_Q^2-m_X^2$, the upper root for $\\Delta\\gg g$ is\n\n$$\\lambda_+=k^2+m_Q^2+\\frac{g^2}{\\Delta}-\\frac{g^4}{\\Delta^3}\n+O(g^6/\\Delta^5).$$\n\nConsequently,\n\n$$\\boxed{\\lambda_+=k^2+m_Q^2+\\frac{W}{k^2}+O(k^{-4}),\n\\qquad W=\\frac{g^2}{1-v^2}.}$$\n\nFor equal masses, the $k^{-4}$ term vanishes and the next correction is $-g^4/(d^3k^6)$. Thus positive level repulsion gives precisely the desired sign for the asymptotic inverse term. This differs from eliminating a healthy auxiliary field statically, which subtracts $g^2/b$ from the static stiffness.\n\nThe extra mass term cannot be silently subtracted from the physical dispersion. Setting $m_Q^2=0$ while keeping nonzero $g$ makes the mass determinant negative. In the example the lower squared frequency at $k=0$ becomes $-0.406253889$, an instability. In the controlled regime $dk^2\\gg m_Q^2+m_X^2$, stability also gives\n\n$$\\frac{m_Q^2}{W/k^2}=\\frac{m_Q^2dk^2}{g^2}\n>\\frac{dk^2}{m_X^2}\\gg1.$$\n\nIn this regime the mass contribution exceeds the inverse correction. At $k=10$ the ratio is 153.445. Comparing only the small inverse piece after removing the mass term would overstate agreement with the original dispersion.\n\nThere is an exact obstruction in this class. Set $u=k^2$, $A=m_Q^2$, $B=m_X^2$ and substitute the desired root $\\lambda=u+W/u$ into the characteristic polynomial. Multiplying by $u^2$ gives\n\n$$-Ad\\,u^3+(AB+dW-g^2)u^2-W(A+B)u+W^2.$$\n\nFor equality on any open momentum interval this polynomial must vanish identically. Its constant coefficient is $W^2$, so this is impossible for $W>0$. This proof assumes exactly the canonical two-field action above with constant masses, constant mixing and two gradient speeds. Derivative mixing, constraints, additional fields, nonlocal maps and other constructions are outside its scope.\n\nMore generally, a finite matrix eigenvalue problem with a nonsingular canonical kinetic matrix and spatial coefficients continuous at $k=0$ has bounded eigenvalues near zero. It cannot reproduce a branch diverging as $W/k^2$ all the way to the infrared. A singular constraint reduction or a restricted effective regime changes those assumptions and must be analyzed separately.\n\n## 3. Exact elimination produces memory and initial-state dependence\n\nThe field equations are\n\n$$\\ddot Q+aQ+gX=J_Q,\\qquad \\ddot X+bX+gQ=0.$$\n\nAt fixed $k$, solve the second equation with its actual initial data:\n\n$$X(t)=X_{\\rm hom}(t)-g\\int_0^t\n\\frac{\\sin[\\sqrt b(t-s)]}{\\sqrt b}Q(s)\\,ds.$$\n\nSubstitution yields\n\n$$\\ddot Q+aQ-g^2\\int_0^t\n\\frac{\\sin[\\sqrt b(t-s)]}{\\sqrt b}Q(s)\\,ds\n=J_Q-gX_{\\rm hom}(t).$$\n\nThis is an exact retarded memory equation for this model. It contains both a kernel and an initial-data source. Dropping $X_{\\rm hom}$ without a state prescription discards part of the initial-value problem. In position space the mediator Green function also has its finite spatial cone; the displayed integral is the Fourier-space form.\n\nIn frequency space, with the retarded prescription $z=(\\omega+i0)^2$, the effective inverse response is\n\n$$D_{\\rm eff}=a-z-\\frac{g^2}{b-z}.$$\n\nIts static correction is negative. On the upper dynamical pole, $z>b$, the same frequency-dependent term raises the upper root. Static elimination and dynamical mode projection therefore answer different questions. The numerical reconstruction of $X$ from its homogeneous solution and memory integral agrees with independent coupled evolution to $6.20\\times10^{-13}$ absolute error.\n\n## 4. Finite propagation requires the complete response\n\nFor constant coefficients the local energy density and flux are\n\n$$e=\\tfrac12\\left[\\dot Q^2+\\dot X^2+|\\nabla Q|^2+v^2|\\nabla X|^2\n+m_Q^2Q^2+m_X^2X^2+2gQX\\right],$$\n$$\\mathbf S=-\\dot Q\\nabla Q-v^2\\dot X\\nabla X.$$\n\nDirect substitution of the equations gives $\\partial_te+\\nabla\\cdot\\mathbf S=0$. The positive mass matrix and $v\\le1$ imply $e\\ge0$ and $|\\mathbf S|\\le e$. Integrating this inequality outside a cone expanding at speed 1 proves finite domain of dependence for compact initial data. This is a continuum energy argument; it does not infer causality from group velocity alone.\n\nWe also evolve a smooth compact initial $Q$ bump of radius 1, with $X=\\dot Q=\\dot X=0$, on a periodic interval of length 32. At $t=0.8$ the continuum support lies within $|x|\\le1.8$, well before any periodic wraparound. The upper and lower projected contributions each have tails outside that cone, but their sum cancels."
+          ]
+        }
+      ],
+      "warnings": [],
+      "external_connectors_accessed": false
+    },
+    "isError": false
+  },
+  "web006": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "api_tool_source": "files/read",
+      "results": [
+        {
+          "version_id": null,
+          "name": "IHD-WEB-006_Derivation.md",
+          "mime_type": "text/markdown",
+          "size_bytes": 13574,
+          "created_at": "2026-12-10T14:36:21.704156Z",
+          "modified_at": "2026-12-10T14:36:21.704156Z",
+          "file_provider": "native",
+          "library_file_id": "libfile_ec9559155a9c8191a4f70e8e6e9ceb73",
+          "library_artifact_type": "report",
+          "ref_id": "libfile_ec9559155a9c8191a4f70e8e6e9ceb73",
+          "file_id": "file_0000000000a881fdbeaeb966ed1182a4",
+          "surface": "library",
+          "requested_file_id": "libfile_ec9559155a9c8191a4f70e8e6e9ceb73",
+          "start_line": 1,
+          "end_line": 182,
+          "total_lines": 182,
+          "has_more": false,
+          "pages": [],
+          "num_pages": 0,
+          "warnings": [],
+          "api_tool_source": "files/read",
+          "read_index": 0,
+          "mode": "full",
+          "include_text": true,
+          "include_images": false,
+          "requested_start_page": null,
+          "requested_end_page": null,
+          "next_start_line": null,
+          "next_start_page": null,
+          "next_read": null,
+          "next_image_read": null,
+          "content": [
+            "# IHD-WEB-006 — Covariant clustered response and spectral compressibility\n\nJohn Kyle Gregory / Krazetinks · 10 December 2026\n\n**Result:** we construct a conditional covariant long-wavelength occupation-fluid completion of the WEB-005 target. Its current is identically conserved, its stress tensor follows by metric variation, and its longitudinal sound speed is determined by the first and second density derivatives of the information-energy trace. This closes the mathematics of this explicitly assumed effective completion. It does not establish that the physical IHD spectrum has the assumed transport symmetry, nor determine its amplitude or its initial correlations. The construction is a standard fluid effective-theory method applied as a candidate completion of the existing IHD source, not a claim to have invented fluid dynamics.\n\n## 1. Units and the two alpha parameters\n\nThe symbols must be distinguished:\n\n| Symbol | Definition | Units |\n|---|---|---|\n| $\\alpha_I$ | $H_\\epsilon^2/H_0^2=8\\pi G_{\\rm lab}\\epsilon_I/(3c^2H_0^2)$ in the reviewed background convention | Dimensionless |\n| $\\alpha_{\\rm conf}$ | The former local $\\alpha=0.2$ in $\\widetilde g_{\\mu\\nu}=\\exp(2\\alpha_{\\rm conf}Q/M_{\\rm Pl})g^E_{\\mu\\nu}$ | Dimensionless |\n| $\\alpha_{\\rm conf}/M_{\\rm Pl}$ | Coefficient multiplying a canonically normalized scalar in the matter coupling | Inverse energy in $c=\\hbar=1$ units |\n| $\\epsilon_I$, $\\mathcal E_C$ | Information-source energy density | $\\mathrm{J\\,m^{-3}}$ |\n| $n$ | Physical occupation density, with a fixed normalization of one occupation | $\\mathrm{m^{-3}}$ |\n| $\\mathcal E_C'(n)$ | Energy per incremental occupation | $\\mathrm J$ |\n| $\\mathcal E_C''(n)$ | Density derivative of that energy | $\\mathrm{J\\,m^3}$ |\n| $q_s=c_s^2/c^2$ | Dimensionless squared propagation speed | Dimensionless |\n\nThe cosmological factor enters $E_I^2=\\Omega_m a^{-3}+\\Omega_r a^{-4}+\\alpha_I F_I$. Thus $\\Omega_I(a)=\\alpha_I F_I/E_I^2$; even today $\\Omega_{I0}=\\alpha_I F_I(\\Delta_0)$, not generally $\\alpha_I$ alone. If a source density is instead quoted as a mass density $\\rho_I=\\epsilon_I/c^2$, the same alpha is $8\\pi G\\rho_I/(3H_0^2)$.\n\nThe conformal scalar and reduced Planck mass have the same dimensions in their natural-unit convention, so their ratio and the exponent are dimensionless. The illustrative local coupling 0.2 is not the information-energy fraction. We use the explicit suffixes here to avoid that collision. Neither alpha is being retuned to close the deficit.\n\n## 2. A covariant conserved-current construction\n\nUse signature $(-,+,+,+)$ and $c=1$ through the action derivation. Introduce three material labels $\\varphi^I$ for a proposed transported occupation sector. The labels are scalars under spacetime coordinate changes. Define\n\n$$B^{IJ}=g^{\\mu\\nu}\\partial_\\mu\\varphi^I\\partial_\\nu\\varphi^J,\\qquad\nn=n_*\\sqrt{\\det B},$$\n\non the branch where the three gradients span a spacelike subspace. $n_*$ fixes the physical occupation-density normalization for the chosen labels; it is not determined by a relabeling convention alone.\n\nThe oriented current is\n\n$$J^\\mu=\\frac{n_*}{3!\\sqrt{-g}}\\,\narepsilon^{\\mu\\nu\\rho\\sigma}\n\\varepsilon_{IJK}\\partial_\\nu\\varphi^I\\partial_\\rho\\varphi^J\\partial_\\sigma\\varphi^K.$$\n\nThe four-index epsilon here is the alternating symbol, not an additional tensor carrying a second factor of $\\sqrt{-g}$. Antisymmetry cancels every second derivative in $\\partial_\\mu(\\sqrt{-g}J^\\mu)$, giving\n\n$$\\boxed{\\nabla_\\mu J^\\mu=0},\\qquad J^\\mu\\partial_\\mu\\varphi^I=0.$$\n\nAlso $-J^\\mu J_\\mu=n^2$; choose orientation so $u^\\mu=J^\\mu/n$ is future directed. Current conservation holds off shell. It does not require the material equations of motion.\n\nThis is a **proposed physical description of a sector**, not a proof that arbitrary Shannon information is conserved. Interpreting this transported current as the IHD occupation channel must be justified from its state/symmetry/transport structure. Standard fluid EFT commonly interprets the analogous current as entropy transport in a nondissipative medium [1]. We do not transfer that interpretation automatically to information charge.\n\n## 3. Metric response follows from an action\n\nFor a nondissipative isotropic channel with internal volume-preserving relabeling symmetry, choose the leading derivative-order action\n\n$$S_C=-\\int d^4x\\sqrt{-g}\\,\\mathcal E_C(n).$$\n\nThis is a barotropic constitutive ansatz at fixed entropy per transported occupation. The other retained IHD/background sector remains separate. No new density is added on top of the WEB-005 bookkeeping.\n\nAt fixed labels,\n\n$$\\delta n=\\frac n2(g_{\\mu\\nu}+u_\\mu u_\\nu)\\delta g^{\\mu\\nu}.$$\n\nUsing $T_{\\mu\\nu}=-2\\delta S_C/(\\sqrt{-g}\\delta g^{\\mu\\nu})$ gives\n\n$$\\boxed{T_{\\mu\\nu}=n\\mathcal E_C' u_\\mu u_\\nu+\n(n\\mathcal E_C'-\\mathcal E_C)g_{\\mu\\nu}.}$$\n\nTherefore\n\n$$p_C=n\\mathcal E_C'-\\mathcal E_C,\\qquad\n\\mathcal E_C+p_C=n\\mathcal E_C'.$$\n\nThe material-label equations imply $\\nabla_\\mu T^{\\mu\\nu}=0$. Stress conservation is on shell, unlike the current identity. Density, momentum and pressure now come from one action, so one cannot independently choose a density amplification while discarding its momentum response.\n\nAt this derivative order the stress is that of a perfect fluid and has no intrinsic anisotropic stress. A response requiring viscosity, shear elasticity, nonlocal memory or an extra state variable needs additional terms/degrees of freedom. This action is a conditional local long-wavelength limit, not the full nonequilibrium causal influence functional developed elsewhere in IHD.\n\n## 4. The slow clustering mode and its stability conditions\n\nFor a density perturbation in the local rest frame,\n\n$$\\delta\\mathcal E_C=\\mathcal E_C'\\delta n,\\qquad\n\\delta p_C=n\\mathcal E_C''\\delta n.$$\n\nRestoring units in the speed,\n\n$$\\boxed{q_s\\equiv\\frac{c_s^2}{c^2}=\\frac{n\\mathcal E_C''}{\\mathcal E_C'}.}$$\n\nFor a locally uniform rest state, the quadratic displacement action has the familiar leading form\n\n$$S_C^{(2)}=\\frac12\\int d^4x\\,(\\mathcal E_C+p_C)\n\\left[\\dot{\\boldsymbol\\pi}^{\\,2}-q_s(\\nabla\\!\\cdot\\boldsymbol\\pi)^2\\right],$$\n\nin $c=1$ units. The longitudinal dispersion is $\\omega^2=q_s k^2$ before gravitational feedback. It is a gapless collective mode of the assumed transported medium, not an individual massive oscillator from the earlier local two-field diagnostic.\n\nOn this branch, positive kinetic weight and nonnegative leading gradient energy require\n\n$$\\mathcal E_C'>0,\\qquad\\mathcal E_C''\\ge0,$$\n\nand subluminal leading propagation requires $n\\mathcal E_C''/\\mathcal E_C'\\le1$. These are leading effective-theory conditions, not a proof of a UV completion. The exact dust limit has zero leading pressure-restoring term; its nonlinear evolution and higher derivatives need separate treatment.\n\nThe needed low-pressure regime is stronger than positive source energy:\n\n$$\\boxed{0\\le n\\mathcal E_C''\\ll\\mathcal E_C'.}$$\n\nThe linear choice $\\mathcal E_C=e_Cn$ gives $p_C=q_s=0$ and recovers WEB-005's dust-like target. A constant added to this energy function changes the homogeneous pressure, so it must be assigned to the existing mean budget rather than silently counted twice.\n\n## 5. Second variation of the information-energy trace\n\nNow connect this constitutive condition to IHD. For a candidate clustered channel set\n\n$$\\mathcal E_C(n)=E_*\\operatorname{Tr}[X(n)\\widehat N_C(n)],\\qquad\nX=\\widehat A^{1/2}.$$\n\nHere $\\widehat N_C$ includes the physical-volume normalization. The energy scale $E_*$ and spectral support/measure are held fixed in the formulas below. Derivatives are along the specified constitutive path, not arbitrary partial variations of a detector PSD. A physical decomposition into this channel and the other information-sector contribution remains to be established.\n\nWriting primes for density derivatives,\n\n$$\\mathcal E_C'=E_*\\operatorname{Tr}[X'\\widehat N_C+X\\widehat N_C'],$$\n$$\\boxed{\\mathcal E_C''=E_*\\operatorname{Tr}[X''\\widehat N_C\n+2X'\\widehat N_C'+X\\widehat N_C''].}$$\n\nFor positive-definite $A$, the derivatives of its square root obey\n\n$$XX'+X'X=A',$$\n$$\\boxed{XX''+X''X=A''-2(X')^2.}$$\n\nThe same Sylvester inverse solves each equation. In an eigenbasis of $A$, divide the transformed right-hand side by $\\sqrt{\\lambda_i}+\\sqrt{\\lambda_j}$. This retains noncommuting state/accessibility terms. Near zero eigenvalues the derivative may be singular and requires separate analysis.\n\nCombining the results gives a spectral expression for the response speed:\n\n$$\\boxed{\nq_s=n\\frac{\\operatorname{Tr}[X''N_C+2X'N_C'+XN_C'']}\n{\\operatorname{Tr}[X'N_C+XN_C']}.\n}$$\n\nThe required clustering mode therefore constrains the **curvature of the information-energy trace along compression**. Positivity of $A$ and $N_C$ alone does not fix this curvature or prove stability. For fixed energy weights and $N_C=nN_0$, the curvature vanishes exactly and the mean energy is linear in occupation density. This is a verified mathematical limit, not identification of the physical channel.\n\nIf $E_*$ varies with density, write $\\mathcal E_C=E_*T$: the first derivative gains $E_*'T$ and the second gains $2E_*'T'+E_*''T$. Varying integration limits, measures or normalizations likewise contributes. Such terms cannot be discarded to manufacture a small sound speed.\n\n## 6. Why a present-day pressure test is insufficient\n\nTake the illustrative constitutive law\n\n$$\\mathcal E_C=e_C n\\left(1+\\eta\\frac n{n_0}\\right),\\qquad\\eta\\ge0.$$\n\nWith $x=n/n_0$, this gives\n\n$$w_C=\\frac{\\eta x}{1+\\eta x},\\qquad\nq_s=\\frac{2\\eta x}{1+2\\eta x}.$$\n\nCurrent conservation supplies $x=a^{-3}$. The correction therefore grows toward earlier, denser epochs even though $\\eta$ is constant. Unlike WEB-005's phenomenological $w=0$, independently prescribed rest-frame sound speed, this barotropic action links background pressure and perturbation pressure. The background and coupled perturbations must be recomputed before claiming an equivalent lensing threshold.\n\nAs a **pointwise design illustration only**, use WEB-005's conditional $k=0.1\\,\\mathrm{Mpc}^{-1}$ scale $q_*=4.82865\\times10^{-7}$. Setting $q_s(1)=q_*$ gives\n\n$$\\eta=2.41433\\times10^{-7}.$$\n\nBut at $z=9$, $x=1000$, and the same coefficient yields\n\n$$q_s(z=9)=4.82632\\times10^{-4}.$$\n\nIf instead we require $q_s\\le q_*$ throughout $0.1\\le a\\le1$, this particular quadratic law requires\n\n$$\\boxed{\\eta\\le\\frac{q_*}{2(1000)(1-q_*)}\n=2.41433\\times10^{-10}.}$$\n\nThis is not an observational bound and does not demonstrate a five-percent lensing result for the new action. It is the exact pointwise curvature restriction for the illustrative law. It shows why the full density history must be considered before selecting a constitutive coefficient.\n\n## 7. Verification and remaining physical closure\n\n**19 checks pass.** They include source hashes; an exact symbolic off-shell current-divergence identity for time-dependent material labels; flow orthogonality; five independent finite metric variations of a moving-fluid action; noncommuting first/second trace derivatives; the two Sylvester equations; the pressure/sound-speed relation; the linear trace limit; and the illustrative density-history limits. The noncommuting toy spectrum has $q_s=0.0268450$ and therefore is not presented as a suitable cosmic clustering channel. It is a derivative-validation input.\n\nThe new result is a conditional current/action/stress completion and a calculable spectral-compressibility criterion. The physical work still required is to identify the transported spectral subspace and justify its effective symmetry; evaluate its energy and curvature without using the desired mass fraction as an input; and derive its correlated initial state or earlier causal preparation. The mean source must also reproduce the required budget or predict a different tested expansion history.\n\nThe inferred amplitude $\\Omega_C=0.259229507336$ from WEB-004/005 remains a target. The action does not determine $e_Cn_0$ merely by allowing a conserved current. No new empirical success, fitted matter fraction, current detector, or unique-IHD observable is claimed.\n\n## 8. Sources and execution\n\n[1] G. Ballesteros and B. Bellazzini, *Effective perfect fluids in cosmology*, JCAP 04 (2013) 001, [arXiv:1210.1561](https://arxiv.org/abs/1210.1561). The material-label fluid action, symmetry assumptions and perturbation framework are established antecedents. Their application here as a candidate completion and the matching to the IHD trace are conditional.\n\n[2] [IHD Observable Registry v1.11](https://chatgpt.com/library?file_id=libfile_4200467453ac81919410be6c46352c01&account_id=personal), background/source normalization, P-B1 and spatial-response status; [information-energy trace audit](https://chatgpt.com/library?file_id=libfile_b1c98c1e37088191870b7f57840428d7&account_id=personal), energy-floor section. These govern the source meaning, not a generic fluid citation.\n\n[3] IHD-MAP-002 matter-coupling definition, inspected in the retained WEB-004 source snapshot; [IHD-WEB-005](https://chatgpt.com/library?file_id=libfile_a72f93ef4b0c81919824994b53f6cb16&account_id=personal), source/pressure target and initial-state sensitivity. The WEB-005 derivation and numerical summary are copied and hashed under inputs/.\n\nRun `python run_analysis.py` to reproduce the checks and the standalone constitutive-history plot, or `python build_notebook.py` to regenerate the executed notebook. The operator examples use normalized demonstration units. No new cosmological growth/lensing integration or observational likelihood is performed in this finite step."
+          ]
+        }
+      ],
+      "warnings": [],
+      "external_connectors_accessed": false
+    },
+    "isError": false
+  },
+  "revisions": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "api_tool_source": "files/read",
+      "results": [
+        {
+          "version_id": null,
+          "name": "IHD_Revision_9_1_Theoretical_Derivation_Addendum_2026-08-23.pdf",
+          "mime_type": "application/pdf",
+          "size_bytes": 349908,
+          "created_at": "2026-08-23T17:09:40.042007Z",
+          "modified_at": "2026-08-23T17:09:40.042007Z",
+          "file_provider": "native",
+          "library_file_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "library_artifact_type": "report",
+          "ref_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "file_id": "file_00000000786081fd9c9cd980a865eaa6",
+          "surface": "library",
+          "requested_file_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+          "start_line": 1,
+          "end_line": 408,
+          "total_lines": 408,
+          "has_more": false,
+          "pages": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "num_pages": 26,
+          "warnings": [],
+          "api_tool_source": "files/read",
+          "read_index": 0,
+          "mode": "pages",
+          "include_text": true,
+          "include_images": false,
+          "requested_start_page": 4,
+          "requested_end_page": 9,
+          "next_start_line": null,
+          "next_start_page": null,
+          "next_read": null,
+          "next_image_read": null,
+          "content": [
+            "<PARSED TEXT FOR PAGE: 4 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\nContents\nQuestions actually addressed 2\n1 Starting point: zero-mean fluctuations do not imply zero energy 5\n1.1 Two positivity statements that must not be conflated . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n2 Dimensionally complete Unified Accessibility Operator 6\n2.1 The Unified Accessibility spectrum is a spectral-energy triangle . . . . . . . . . . . . . . . . . . . . . 6\n3 Why the energy is E∗\n√\nA: quadratic action derivation 7\n4 From PSD to the Gamma Energy Floor 7\n4.1 Unprojected floor versus accessible portion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8\n4.2 Stationarity condition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8\n5 Log-spectral geometry of the Unified Accessibility spectrum 8\n6 Deriving the accessibility threshold Ac = ∆−1 9\n7 Global spectral support and the resolution of the old absolute-scale mismatch 10\n8 Quadratic branch selection: why only u = ±s survive exact log-isometry 11\n9 Physical branch selection from the two legs of the spectral-energy vector 11\n10 Nonlinear completion and the Confinement Potential 12\n11 Deriving κmap from the Gamma Energy Floor 12\n12 Spectral Mismatch action and second-order ODE 13\n13 Deriving ZΦ: the Spectral-Inertia Integral 13\n14 Expansion Oscillation Frequency 15\n14.1 Balance-mode approximation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15\n15 Particular solution branches of the Spectral Mismatch equation 15\n15.1 Exact matched solution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15\n15.2 Constant-H linearized solutions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n15.3 Nonlinear overdamped solution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n15.4 Matter era . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n15.5 Radiation era . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n15.6 No-expansion nonlinear energy integral . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17\n16 Expansion, redshift, and the meaning of cosmic drag 17\nInformation Horizon Dynamics - companion to Revision 9 Page 4",
+            "<PARSED TEXT FOR PAGE: 5 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n16.1 Conditional internal accessibility-mode group velocity . . . . . . . . . . . . . . . . . . . . . . . . . . 17\n17 Moving accessibility projectors and boundary transport 18\n18 Principle of Forward Time from open-system accessibility dynamics 18\n18.1 Explicit one-way leakage realization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19\n19 Cosmological dressing of the Gamma Energy Floor 19\n20 GR-IHD Cosmological Constant Equation 19\n21 Exact implicit Hubble derivative on the frozen Rev. 9 branch 20\n22 Scale Factor Ratio and spectral transformation 21\n23 Accessibility geodesics and transmission 22\n24 Finite support and saturation 22\n25 Current numerical registry for the theory addendum 22\n26 Canonical nomenclature introduced or fixed in this derivation sequence 23\n27 Derivation-status ledger 24\n28 Compact equation spine for future synthesis and audit 24\nInformation Horizon Dynamics - companion to Revision 9 Page 5",
+            "<PARSED TEXT FOR PAGE: 6 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n1 Starting point: zero-mean fluctuations do not imply zero energy\nLet the stochastic IHD fluctuation be ηI (t) with stationary mean\n⟨ηI (t)⟩ = 0.\nThe first moment therefore vanishes. The energy question, however, is controlled by the second moment. For the\nautocovariance\nCI (τ ) = ⟨ηI (t)ηI (t + τ )⟩,\nwe have at zero lag\nCI (0) = ⟨η\n2\nI\n⟩ ≡ σ\n2\nI ≥ 0.\nDefine the two-sided angular-frequency power spectral density by the Wiener-Khinchin transform\nSI (ω) = Z ∞\n−∞\nCI (τ )e\n−iωτ dτ.\nThe inverse relation at τ = 0 gives\nPI ≡\n1\n2π\nZ ∞\n−∞\nSI (ω) dω = σ\n2\nI\n.\nThis is the Power Spectral Density Integral.\nAnswer to Q1. Zero mean cancels signed amplitude; it does not cancel variance. A stationary fluctuation can\nsatisfy ⟨ηI ⟩ = 0 while having ⟨η\n2\nI\n⟩ > 0 and therefore nonzero integrated spectral power.\nFor an operator-valued fluctuation, use\nCˆ\nI (τ ) = ⟨|ηI (t)⟩⟨ηI (t + τ )|⟩,\nso\nSˆ\nI (ω) ⪰ 0\nafter density normalization. Introduce\n|ηρ⟩ = V\n−1/2\n|η⟩, Sˆ\nI =\n1\nV\nSˆ\nI .\nThen\nNˆ\nI ≡\n1\n2π\nZ\nSˆ\nI (ω) dω\nacts as the density-normalized modal variance/occupation operator used below.\n1.1 Two positivity statements that must not be conflated\nSpectral positivity is\nSˆ\nI (ω) ⪰ 0.\nForward-time accessibility production will later be\nΓI ≥ 0.\nThe first is positivity of stochastic power. The second is monotonicity of accessibility depth. They are logically\ndistinct.\nInformation Horizon Dynamics - companion to Revision 9 Page 6",
+            "<PARSED TEXT FOR PAGE: 7 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n2 Dimensionally complete Unified Accessibility Operator\nLet the comoving spectral basis satisfy\n−∆¯\nu|q⟩ = q\n2\n|q⟩.\nPhysical FLRW scaling gives\n∆u,phys = a\n−2∆¯\nu, Lu,phys = (−∆u,phys)\n−1/2 = a(−∆¯\nu)\n−1/2\n.\nThe dimensionless Unified Accessibility Operator is\nAˆ =\nEˆ2\nu\nE2\n∗\n+\n1\nc\n2\nLˆ\nu,phys ΞR Lˆ\nu,phys.\nHere\nΞR =\nΘ2\n9\n+\n(3)R\n6\n+\nσµνσ\nµν\n6\nis the Geometric Expansion Scalar. For spatially flat FLRW, ΞR = H2\n.\nFor a q eigenmode,\nEˆ\nu|q⟩ =\nℏcq\na\n|q⟩, Lu,phys|q⟩ =\na\nq\n|q⟩,\nso\nAq =\n\u0012\nℏcq\naE∗\n\u00132\n+\n\u0012\naH\ncq \u00132\n.\nThe distinction is\nAˆ|q⟩ = Aq|q⟩ :\nAˆ is the operator, |q⟩ is the eigenmode, and Aq is the scalar eigenvalue.\n2.1 The Unified Accessibility spectrum is a spectral-energy triangle\nDefine\n|EA(q)⟩ =\n\u0012\nEu(q)\nEg(q)\n\u0013\n, Eu =\nℏcq\na\n, Eg = E∗\naH\ncq\n.\nThen\n⟨EA|EA⟩ = E\n2\nu + E\n2\ng = E\n2\n∗Aq.\nTherefore the scalar mode energy is the vector norm\nEA(q) = ∥EA(q)∥ =\nq\nE2\nu + E2\ng = E∗\np\nAq.\nThe two components are the orthogonal legs of the spectral triangle; the norm is the hypotenuse. At the balance\npoint Eu = Eg, the energy vector is proportional to (1, 1)T\n.\nAnswer to Q5. The Unified Accessibility mode-energy object has two levels: the vector EA carries the\ntwo-sector composition, while the observable scalar mode energy is its norm EA. Calling Aq itself a vector is\nincorrect.\nInformation Horizon Dynamics - companion to Revision 9 Page 7",
+            "<PARSED TEXT FOR PAGE: 8 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n3 Why the energy is E∗\n√\nA: quadratic action derivation\nDefine the stiffness operator\nKˆA ≡ E\n2\n∗A. ˆ\nThe minimal quadratic action for an accessibility fluctuation |χ⟩ is\nS\n(2)\nA =\n1\n2\nZ\ndt\nh\nℏ\n2\n⟨χ˙|χ˙⟩ − ⟨χ|KˆA|χ⟩\ni\n.\nVarying ⟨χ| gives\nℏ\n2\n|χ¨⟩ + KˆA|χ⟩ = 0.\nFor a spectral mode |q⟩ with Aˆ|q⟩ = Aq|q⟩, write |χ⟩ = χq(t)|q⟩. Then\nℏ\n2χ¨q + E\n2\n∗Aqχq = 0.\nHence\nω\n2\nA(q) = E2\n∗Aq\nℏ\n2\n.\nThe positive normal-mode quantum energy is\nEA(q) = ℏωA(q) = E∗\np\nAq.\nOperatorially,\nEˆA = E∗Aˆ1/2\n.\nStatus. The square-root energy is derived from the quadratic fluctuation action once E2\n∗A is identified as the\nsecond-variation stiffness kernel. The deeper action-level task is to derive this quadratic kernel itself from the\ncomplete nonlinear IHD action.\n4 From PSD to the Gamma Energy Floor\nWith the modal occupation/variance density Nˆ\nI and the positive mode-energy operator EˆA, define the stationary\nunprojected spectral energy density by\nϵI = Tr(EˆANˆ\nI ).\nSubstituting the PSD representation,\nϵI =\nE∗\n2π\nZ\ndω Trh\nAˆ1/2Sˆ\nI (ω)\ni\n.\nA symmetric positive placement is\nϵI =\nE∗\n2π\nZ\ndω Trh\nA\n1/4SI (ω)A\n1/4\ni\n.\nTrace cyclicity makes this equal to\nϵI =\nE∗\n2π\nZ\ndω Trh\nA\n1/2SI (ω)\ni\n.\nThis is the Energy Floor Integral.\nInformation Horizon Dynamics - companion to Revision 9 Page 8",
+            "<PARSED TEXT FOR PAGE: 9 / 26>",
+            "IHD Revision 9.1 - Theoretical Derivation Addendum 23 August 2026\n4.1 Unprojected floor versus accessible portion\nBecause the accessibility projector is a spectral function of A,\nPacc = χBacc\n(A), [Pacc, A] = 0.\nThe accessible part of the floor is\nϵ\nacc\nI =\nE∗\n2π\nZ\ndω Trh\nA\n1/4PaccSIPaccA\n1/4\ni\n.\nThe total floor is ϵI , not ϵ\nacc\nI\n.\nAnswer to Q19. Accessibility is not counted twice. The Gamma Energy Floor is the total stationary unprojected\nspectral energy density; cosmological accessibility dressing enters later through FI (∆) in ρI = ϵIFI (∆).\n4.2 Stationarity condition\nWith\nϵI = Tr(EANI ),\nstationarity requires\nϵ\n′\nI = Tr(E\n′\nANI + EAN\n′\nI\n) = 0.\nIn the internal log coordinate u, a sufficient local conservation form is\n∂N [EA(u, N)nI (u, N)] + ∂uJE(u, N) = 0.\nIf there is no net energy flux through the fixed global u-support boundaries, integration yields ϵ\n′\nI = 0 even though the\naccessible projected energy may evolve as the internal accessibility boundary moves.\n5 Log-spectral geometry of the Unified Accessibility spectrum\nWrite\nx ≡\nℏcq\naE∗\n, r ≡\nℏH\nE∗\n.\nThen\nAq = x\n2 +\nr\n2\nx\n2\n.\nThe minimum is found from\ndA\ndx\n= 2x − 2\nr\n2\nx\n3\n= 0 =⇒ x\n4\n∗ = r\n2\n.\nThus x\n2\n∗ = r and\nq∗ = a\nr\nHE∗\nℏc\n2\n.\nDefine the internal logarithmic coordinate\nu ≡ ln q\nq∗\n.\nSince x = x∗e\nu =\n√\nr eu\n,\nAq = re2u + re−2u\n.\nTherefore\nAq = 2r cosh(2u).\nInformation Horizon Dynamics - companion to Revision 9 Page 9"
+          ]
+        },
+        {
+          "version_id": null,
+          "name": "IHD_Revision_15_4_Open_Item_Closure_and_PSD_Gate_Freeze.pdf",
+          "mime_type": "application/pdf",
+          "size_bytes": 350694,
+          "created_at": "2026-09-01T00:11:35.770094Z",
+          "modified_at": "2026-09-01T00:11:35.770094Z",
+          "file_provider": "native",
+          "library_file_id": "libfile_5989e8cde1d88191969e85c635a61cf5",
+          "library_artifact_type": "report",
+          "ref_id": "libfile_5989e8cde1d88191969e85c635a61cf5",
+          "file_id": "file_00000000fcac81fda27f82d2ff1ba34c",
+          "surface": "library",
+          "requested_file_id": "libfile_5989e8cde1d88191969e85c635a61cf5",
+          "start_line": 1,
+          "end_line": 231,
+          "total_lines": 231,
+          "has_more": false,
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "num_pages": 12,
+          "warnings": [],
+          "api_tool_source": "files/read",
+          "read_index": 1,
+          "mode": "pages",
+          "include_text": true,
+          "include_images": false,
+          "requested_start_page": 3,
+          "requested_end_page": 5,
+          "next_start_line": null,
+          "next_start_page": null,
+          "next_read": null,
+          "next_image_read": null,
+          "content": [
+            "<PARSED TEXT FOR PAGE: 3 / 12>",
+            "INFORMATION HORIZON DYNAMICS - REVISION 15.4 31 August 2026\n1 Revision position and principal finding\nRevision 15.3 resolved the Background Expectation Value fork in favor of the present-branch identity\nSL(z) = H2\n(z) . (1)\nWithin the active background, the BEV therefore carries no independent de-ancestry information. The\nmatter-fraction program has one upstream physical object: the stationary Gamma Energy Floor ϵI .\nRevision 15.4 sharpens that result one step further. The source-level definition of the floor is not the later\nspectral integral. It is the operator trace product\nϵI ≡ TNE ≡ Tr\u0010\nEb\nANb\nI\n\u0011\n, (2)\nwhich is canonically named here the Norm Energy Trace Product. The Energy Floor Integral is\nobtained only after resolving Nb\nI into its PSD representation.\nThe entire blind matter-fraction program therefore reduces to the chain\n|EA⟩ → EA = ∥EA∥ → Eb\nA, Nb\nI → TNE = ϵI → Ω\nblind\nm0\n(H0). (3)\nThe microscopic PSD is an evaluation mechanism for Nb\nI and hence for TNE; it is not the definition of ϵI\nitself.\nPrincipal decision. All currently resolvable bookkeeping, inference, rank, terminology, and prove￾nance defects are closed or quarantined. The one remaining scientific gate in the matter-fraction\nprogram is the independent microscopic determination of the Norm Energy Trace Product, equivalently\nthe Gamma Energy Floor, to better than approximately 0.33% combined precision.\n2 Canonical operator hierarchy: from energy vector to floor\n2.1 Unified Accessibility mode energy\nThe Unified Accessibility mode is a two-component energy vector\n|EA(q)⟩ =\n \nEu(q)\nEg(q)\n!\n, Eu =\nℏcq\na\n, Eg = E∗\naH\ncq\n. (4)\nIts scalar observable energy is the norm,\nEA(q) = ∥EA(q)∥ = E∗\nq\nAq, (5)\nwith operator form\nEb\nA = E∗Ab1/2\n. (6)\nThis is the quadratic-action normal-mode energy carried by Revision 9.1.\nOpen-item closure, bridge-corrected DESI inference, and PSD gate freeze Page 3 of 12",
+            "<PARSED TEXT FOR PAGE: 4 / 12>",
+            "INFORMATION HORIZON DYNAMICS - REVISION 15.4 31 August 2026\n2.2 The Norm Energy Trace Product\nLet Nb\nI denote the stationary spectral occupation/variance operator. The source-level floor is\nTNE ≡ Tr(Eb\nANb\nI ), ϵI ≡ TNE. (7)\nThe name Norm Energy Trace Product records the hierarchy explicitly: the trace is taken with the\npositive norm-energy operator, not directly with either component of |EA⟩.\nThe symmetric placement\nTNE = Tr\u0010\nEb1/2\nA Nb\nIEb1/2\nA\n\u0011\n(8)\nis equivalent by trace cyclicity where the operator products are trace-class.\n2.3 PSD representation: the Energy Floor Integral\nThe PSD representation is\nNb\nI =\n1\n2π\nZ\ndω ScI (ω). (9)\nSubstitution into Eq. (2) gives\nϵI =\n1\n2π\nZ\ndω Trh\nEb\nAScI (ω)\ni\n(10)\n=\nE∗\n2π\nZ\ndω Trh\nAb1/2ScI (ω)\ni\n. (11)\nThis is the Energy Floor Integral. Its status is now fixed:\nObject Canonical role\nTr(Eb\nANb\nI ) Source-level definition: Norm Energy Trace Product\nNb\nI = (2π)\n−1\nR\ndω ScI Spectral representation of the occupation/variance operator\nEnergy Floor Integral PSD evaluation of the same Norm Energy Trace Product\nϵI Stationary unprojected Gamma Energy Floor\nNo replacement by representation. Future documents must not write the Energy Floor Integral\nas though it were the primitive definition of ϵI . The integral is a representation of the Norm Energy\nTrace Product after a microscopic PSD has been specified.\n3 Bridge theorem and collapse to one upstream input\nRevision 14.11 gives\nE\n2\n∗\n(z) = 4ℏ\n2H2\n0\nh\nαI + E\n2\n(z)\ni\n, (12)\nwhile the dressed accessibility relation is\nE\n2\n∗,eff = (E\n∗\n0\n)\n2 + 4ℏ\n2SL. (13)\nOpen-item closure, bridge-corrected DESI inference, and PSD gate freeze Page 4 of 12",
+            "<PARSED TEXT FOR PAGE: 5 / 12>",
+            "INFORMATION HORIZON DYNAMICS - REVISION 15.4 31 August 2026\nUsing the active bare identity (E∗\n0\n)\n2 = 4ℏ\n2H2\n0αI yields\nSL(z) = H2\n(z) (14)\nfor the present adopted background branch. The bridge is therefore entailed by the active equation set,\nnot an independent BEV measurement.\nThe present branch also gives\nE\n∗\n0 = 2ℏ\ns\n8πGϵI\n3c\n2\n. (15)\nThe cancellation of H0 is exact, but this does not create a second independent theory input: E∗\n0\nis a\nreparameterization of ϵI unless a future microscopic theory independently predicts E∗\n0\n.\nDefine\nH2\nϵ ≡\n8πGϵI\n3c\n2\n, E∗\n0 = 2ℏHϵ . (16)\nThis is retained as a useful scale identity, not as a second closure equation.\n4 The one-input blind matter-fraction closure\nWith\nαI (H0) = 8πGϵI\n3H2\n0\nc\n2\n, (17)\nand the bridge theorem\n∆2\n0 =\nαI\n1 + αI\n, ∆0 =\nr αI\n1 + αI\n, (18)\nthe present-day matter fraction becomes\nΩ\nblind\nm0\n(H0) = 1 − Ωr0 − αI (H0)FI\n s\nαI (H0)\n1 + αI (H0)\n!\n, (19)\nwhere\nFI (∆) = 1 −\nartanh ∆ + ∆\nLlog\n. (20)\nThe admissible theory-side pipeline is therefore\nEb\nA, Nb\nI → TNE = ϵI → αI (H0) → ∆0 → Ω\nblind\nm0\n(H0). (21)\nNo calibrated Ωm, αI , ∆0, E∗\n0\n, or DESI central value may enter upstream.\n5 Bridge-corrected DESI observational inference\n5.1 Repair of the trial parameterization\nRevision 15 varied Ωm in the IHD expansion law while holding the active ∆0 fixed. After Revision 15.3\nthat parameterization is not internally exact, because the active branch requires\n∆2\n(z) = αI\nαI + E2(z)\n, x0 =\n1\nαI\n. (22)\nOpen-item closure, bridge-corrected DESI inference, and PSD gate freeze Page 5 of 12"
+          ]
+        }
+      ],
+      "warnings": [],
+      "external_connectors_accessed": false
+    },
+    "isError": false
+  }
+}

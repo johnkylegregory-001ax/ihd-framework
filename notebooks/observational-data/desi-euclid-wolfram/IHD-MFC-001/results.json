@@ -1,0 +1,288 @@
+{
+	"metadata":{
+		"Paper ID":"none (theory closure; observational branch uses DESI-BAO-001 and DESI-LYA-004 data)",
+		"Python notebook":"none paper-specific; reference analysis\/desi\/fit_bao.py",
+		"Mathematica notebook":"IHD-MFC-001",
+		"IHD revision":"15.4 eqs (17), (19)-(23); 16.1 s10-12, D16.1-8..10",
+		"Dataset version":"DESI DR2 low-z BAO + Ly-alpha full shape (13 rows)",
+		"Covariance product":"desi_gaussian_bao_ALL_GCcomb_cov.txt + 2x2 Ly-alpha (rho = 0.225)",
+		"Analysis status":"EXECUTED; closure not evaluable"
+	},
+	"categories":[
+		{
+			"category":"1 Historical internal cosmology",
+			"Om":0.307511457,
+			"status":"archival reference (Rev 9\/10 frozen); never a prediction"
+		},
+		{
+			"category":"2 IHD theory-predicted Om",
+			"Om":"UNRESOLVED",
+			"status":"needs a derived eps_I and an H0 not taken from the fitted data"
+		},
+		{
+			"category":"3 IHD-conditioned observational Om",
+			"Om":"computed in s3",
+			"status":"argmin of chi2 with the full law at every trial point"
+		},
+		{
+			"category":"4 Matched flat LCDM",
+			"Om":"comparison only",
+			"status":"same likelihood, LCDM E(z) (IHD-BAO-004)"
+		},
+		{
+			"category":"5 External fiducial cosmologies",
+			"Om":"paper-specific",
+			"status":"used only to undo published conventions (IHD-APG-001)"
+		}
+	],
+	"observational_branch":{
+		"L_hist":{
+			"omega_m":0.3013845223473346,
+			"interval":[
+				0.2937937554157813,
+				0.3092073884951202
+			],
+			"chi2":1.2656993322171127e1,
+			"A":2.964738721886263e1
+		},
+		"L_rev161":{
+			"omega_m":0.3013848343296842,
+			"interval":[
+				0.29379394154321176,
+				0.30920782987560735
+			],
+			"chi2":1.2656661145967844e1,
+			"A":2.964761545132262e1
+		},
+		"historical_benchmark":[
+			0.30138452,
+			7.823e-3,
+			7.591e-3
+		]
+	},
+	"theory_branch":{
+		"status":"UNRESOLVED",
+		"dOm_dln_eps":-0.6936064081747123,
+		"dOm_dL":-1.8381567527691058e-4
+	},
+	"cl_eps_conditional":{
+		"eps_I_J_m3":5.493475068037097e-10,
+		"u_gamma":4.174678388474091e-14,
+		"curve_H0_Om":[
+			[
+				64,
+				0.2214191317503733
+			],
+			[
+				6.45e1,
+				0.23335568966137732
+			],
+			[
+				65,
+				0.24501932703307405
+			],
+			[
+				6.55e1,
+				0.25641831240005564
+			],
+			[
+				66,
+				0.2675606032164778
+			],
+			[
+				6.65e1,
+				0.2784538598041226
+			],
+			[
+				67,
+				0.28910545857597003
+			],
+			[
+				6.75e1,
+				0.29952250457797436
+			],
+			[
+				68,
+				0.3097118433889374
+			],
+			[
+				6.85e1,
+				0.31968007241576224
+			],
+			[
+				69,
+				0.32943355161894994
+			],
+			[
+				6.95e1,
+				0.33897841370095905
+			],
+			[
+				70,
+				0.3483205737879579
+			],
+			[
+				7.05e1,
+				0.3574657386335661
+			],
+			[
+				71,
+				0.36641941537137257
+			],
+			[
+				7.15e1,
+				0.3751869198413419
+			],
+			[
+				72,
+				0.38377338451366294
+			],
+			[
+				7.25e1,
+				0.3921837660321327
+			],
+			[
+				73,
+				0.4004228523978186
+			],
+			[
+				7.35e1,
+				0.40849526981247397
+			],
+			[
+				74,
+				0.4164054892000064
+			]
+		],
+		"H0_matching_obs":6.759055192654962e1,
+		"label":"exploratory; eq (9) is an approximate post hoc reading (D16.1-10); H0 not predicted"
+	},
+	"closure":{
+		"C_Omega":"CLOSURE NOT EVALUABLE",
+		"significance":"not assigned"
+	},
+	"figures":[
+		"figures\/closure_conditional.png"
+	],
+	"verification":[
+		{
+			"check":"Theory map contains no matter-fraction input (Om symbol absent; historical value absent)",
+			"status":"PASS",
+			"detail":"inputs: eps_I, H0, L_log, Or"
+		},
+		{
+			"check":"Eq (19) inverts the present normalisation eq (23)",
+			"status":"PASS",
+			"detail":"residual 0."
+		},
+		{
+			"check":"Symbolic: dOm\/dln eps_I = dOm\/dln alpha = -2 dOm\/dln H0",
+			"status":"PASS",
+			"detail":"exact"
+		},
+		{
+			"check":"Required precision of a derived eps_I for a meaningful closure",
+			"status":"PASS",
+			"detail":"dOm\/dln eps_I = -0.693606 -> to match sigma(Om^obs) = 0.007707 eps_I must be known to 1.11% and H0 to 0.556%; dOm\/dL_log = -0.0001838"
+		},
+		{
+			"check":"Historical benchmark Om^obs|IHD = 0.30138452 +0.007823\/-0.007591 reproduced (benchmark only)",
+			"status":"PASS",
+			"detail":"Om = 0.301384522347334615396 +0.007822866 -0.007590767"
+		},
+		{
+			"check":"Bridge and full law enforced at every trial point (FitOmega re-solves alpha_I and E^2 per point)",
+			"status":"PASS",
+			"detail":"with the active L_log (D16.1-1): Om = 0.3013848343 (shift 3.12*^-7)"
+		},
+		{
+			"check":"Rev 16.1 eq (9) value reproduced: eps_I = 5.4935e-10 J\/m^3",
+			"status":"PASS",
+			"detail":"eps_I = 5.493475*^-10 J\/m^3 (u_gamma = 4.174678*^-14)"
+		},
+		{
+			"check":"Rev 16.1 table row c = pi^2\/4 (DESI + Planck: H0 = 67.90, Om = 0.3077) consistent with eq (9)",
+			"status":"PASS",
+			"detail":"Om(CL-eps, H0 = 67.90) = 0.3076919"
+		},
+		{
+			"check":"H0 at which the CL-eps branch would equal Om^obs|IHD (exploratory)",
+			"status":"PASS",
+			"detail":"H0 = 67.59055 km\/s\/Mpc; this H0 is not predicted by IHD"
+		},
+		{
+			"check":"Matter-fraction closure",
+			"status":"UNRESOLVED",
+			"detail":"CLOSURE NOT EVALUABLE: microscopic eps_I normalisation not derived (D16.1-10); H0 not predicted. No significance assigned."
+		},
+		{
+			"check":"Branch independence: no shared code path from s3 into s2",
+			"status":"PASS",
+			"detail":"s2 and s4 use only eps_I, H0, L_log, Or; s3 uses only data and the law"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"Om^obs|IHD (13 rows, L_hist)",
+			"python":0.3013845222952827,
+			"mathematica":0.3013845223473346,
+			"difference":5.2051918331130764e-11,
+			"relative":1.727093280527946e-10,
+			"tolerance":"abs 1.e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om^obs lower",
+			"python":0.29379375541577785,
+			"mathematica":0.2937937554157813,
+			"difference":3.4416913763379853e-15,
+			"relative":1.1714651223499605e-14,
+			"tolerance":"abs 1.e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om^obs upper",
+			"python":0.30920738849510926,
+			"mathematica":0.3092073884951202,
+			"difference":1.0935696792557792e-14,
+			"relative":3.536686767344423e-14,
+			"tolerance":"abs 1.e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"chi2_min",
+			"python":1.2656993322169832e1,
+			"mathematica":1.2656993322171127e1,
+			"difference":1.2949641359227826e-12,
+			"relative":1.0231214499059104e-13,
+			"tolerance":"abs 1.e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om^obs|IHD (13 rows, L = 73.028468)",
+			"python":0.3013848342770189,
+			"mathematica":0.3013848343296842,
+			"difference":5.2665316552236163e-11,
+			"relative":1.7474441498880683e-10,
+			"tolerance":"abs 1.e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"alpha_I at Om = 0.30138452",
+			"python":0.7121181724534219,
+			"mathematica":0.7121181724534211,
+			"difference":-7.771561172376096e-16,
+			"relative":1.091330269750196e-15,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"UNRESOLVED",
+	"report":{
+		"A":"The theory map Om^theory(eps_I, H0, L_log) = 1 - Or - alpha F_I(sqrt(alpha\/(1+alpha))), alpha = 8 pi G eps_I\/(3 H0^2 c^2), was built from Rev 15.4 eqs (17) and (19); it contains no matter-fraction input, inverts eq (23) exactly, and satisfies dOm\/dln eps_I = -(1\/2) dOm\/dln H0. At the observational point dOm\/dln eps_I = -0.69361, so a closure at the precision of the data needs eps_I to 1.11% and H0 to 0.556%.",
+		"B":"The observational branch reproduces the benchmark Om^obs|IHD = 0.3013845223 (+0.0078229\/-0.0075908) with the full law at every trial point; the active L_log moves it by 3.12*^-7.",
+		"C":"Under the registered candidate CL-eps (Rev 16.1 eq 9, eps_I = 5.49348*^-10 J\/m^3) Om^theory becomes a function of H0 alone; it equals Om^obs|IHD at H0 = 67.5906 and reproduces the Rev 16.1 DESI + Planck row (H0 = 67.90 -> Om = 0.30769). This is a consistency statement about a post hoc reading, not a closure.",
+		"D":"Missing: a derivation of eps_I (the constant K of CL-eps, D16.1-10; PSD gate open), and an IHD prediction of H0 (or of r_d, which would let BAO supply H0 without sharing the Om fit). Until both exist, C_Omega cannot be formed; when they do, the branches' shared DESI inputs must enter a joint covariance.",
+		"E":"CLOSURE NOT EVALUABLE. Supporting checks: all pass; no numerical significance is assigned."
+	}
+}

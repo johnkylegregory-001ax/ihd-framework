@@ -1,0 +1,135 @@
+[
+ {
+  "name": "GW250114_082203",
+  "catalog": "GWTC-5.0",
+  "version": 2,
+  "gps": 1420878141.2,
+  "snr": 78.6,
+  "final_mass_source": 62.9,
+  "mass_error_fraction": 0.0175,
+  "redshift": 0.09,
+  "mass_1_source": 33.76,
+  "mass_2_source": 32.26,
+  "chi_eff": -0.03,
+  "final_spin_fit": 0.677,
+  "kernel_spin": 0.68,
+  "files": {
+   "H1": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1420820480/H-H1_GWOSC_O4b_4KHZ_R1-1420877824-4096.hdf5",
+   "L1": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1420820480/L-L1_GWOSC_O4b_4KHZ_R1-1420877824-4096.hdf5"
+  }
+ },
+ {
+  "name": "GW230814_230901",
+  "catalog": "GWTC-4.1",
+  "version": 3,
+  "gps": 1376089759.8,
+  "snr": 43.0,
+  "final_mass_source": 59.0,
+  "mass_error_fraction": 0.0322,
+  "redshift": 0.06,
+  "mass_1_source": 33.7,
+  "mass_2_source": 28.2,
+  "chi_eff": -0.01,
+  "final_spin_fit": 0.679,
+  "kernel_spin": 0.68,
+  "files": {
+   "H1": "https://gwosc.org/archive/data/O4a_4KHZ_R1/1375731712/H-H1_GWOSC_O4a_4KHZ_R1-1376088064-4096.hdf5",
+   "L1": "https://gwosc.org/archive/data/O4a_4KHZ_R1/1375731712/L-L1_GWOSC_O4a_4KHZ_R1-1376088064-4096.hdf5"
+  }
+ },
+ {
+  "name": "GW240920_124024",
+  "catalog": "GWTC-5.0",
+  "version": 1,
+  "gps": 1410871242.9,
+  "snr": 37.4,
+  "final_mass_source": 65.6,
+  "mass_error_fraction": 0.0534,
+  "redshift": 0.21,
+  "mass_1_source": 37.1,
+  "mass_2_source": 31.9,
+  "chi_eff": -0.04,
+  "final_spin_fit": 0.6709,
+  "kernel_spin": 0.68,
+  "files": {
+   "H1": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1410334720/H-H1_GWOSC_O4b_4KHZ_R1-1410867200-4096.hdf5",
+   "L1": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1410334720/L-L1_GWOSC_O4b_4KHZ_R1-1410867200-4096.hdf5"
+  }
+ },
+ {
+  "name": "GW231226_101520",
+  "catalog": "GWTC-4.1",
+  "version": 2,
+  "gps": 1387620938.3,
+  "snr": 34.7,
+  "final_mass_source": 71.6,
+  "mass_error_fraction": 0.0517,
+  "redshift": 0.23,
+  "mass_1_source": 40.2,
+  "mass_2_source": 35.1,
+  "chi_eff": -0.08,
+  "final_spin_fit": 0.659,
+  "kernel_spin": 0.66,
+  "files": {
+   "H1": "https://gwosc.org/archive/data/O4a_4KHZ_R1/1387266048/H-H1_GWOSC_O4a_4KHZ_R1-1387618304-4096.hdf5",
+   "L1": "https://gwosc.org/archive/data/O4a_4KHZ_R1/1387266048/L-L1_GWOSC_O4a_4KHZ_R1-1387618304-4096.hdf5"
+  }
+ },
+ {
+  "name": "GW240615_113620",
+  "catalog": "GWTC-5.0",
+  "version": 1,
+  "gps": 1402486598.7,
+  "snr": 26.4,
+  "final_mass_source": 57.8,
+  "mass_error_fraction": 0.0571,
+  "redshift": 0.29,
+  "mass_1_source": 34.0,
+  "mass_2_source": 26.4,
+  "chi_eff": -0.07,
+  "final_spin_fit": 0.6555,
+  "kernel_spin": 0.66,
+  "files": {
+   "H1": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1401946112/H-H1_GWOSC_O4b_4KHZ_R1-1402482688-4096.hdf5",
+   "L1": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1401946112/L-L1_GWOSC_O4b_4KHZ_R1-1402482688-4096.hdf5"
+  }
+ },
+ {
+  "name": "GW150914",
+  "catalog": "GWTC-2.1-confident",
+  "version": 4,
+  "gps": 1126259462.4,
+  "snr": 26.0,
+  "final_mass_source": 61.5,
+  "mass_error_fraction": 0.0553,
+  "redshift": 0.1,
+  "mass_1_source": 34.6,
+  "mass_2_source": 30.0,
+  "chi_eff": -0.04,
+  "final_spin_fit": 0.6713,
+  "kernel_spin": 0.68,
+  "files": {
+   "H1": "https://gwosc.org/archive/data/O1/1126170624/H-H1_LOSC_4_V1-1126256640-4096.hdf5",
+   "L1": "https://gwosc.org/archive/data/O1/1126170624/L-L1_LOSC_4_V1-1126256640-4096.hdf5"
+  }
+ },
+ {
+  "name": "GW190521_074359",
+  "catalog": "GWTC-2.1-confident",
+  "version": 2,
+  "gps": 1242459857.4,
+  "snr": 25.9,
+  "final_mass_source": 72.6,
+  "mass_error_fraction": 0.0895,
+  "redshift": 0.21,
+  "mass_1_source": 43.4,
+  "mass_2_source": 33.4,
+  "chi_eff": 0.1,
+  "final_spin_fit": 0.7086,
+  "kernel_spin": 0.7,
+  "files": {
+   "H1": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521_074359/v2/H-H1_GWOSC_4KHZ_R1-1242457810-4096.hdf5",
+   "L1": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521_074359/v2/L-L1_GWOSC_4KHZ_R1-1242457810-4096.hdf5"
+  }
+ }
+]

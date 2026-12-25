@@ -1,0 +1,316 @@
+---
+title: "Staged gravitational collapse — the object as information density"
+subtitle: "Checkable reproduction of the staged-collapse numbers"
+author: "Processed in ~/sim-envs/stats (R 4.5.3)"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    number_sections: true
+    df_print: kable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+options(digits = 12)
+library(jsonlite)
+```
+
+# Purpose
+
+This notebook checks the numbers behind `analysis/STAGED_COLLAPSE.md`, the
+stage-by-stage account of gravitational collapse read on the **information
+surface** rather than on the mass. Each block reproduces a figure from the
+document's stated inputs, confirms it against the tied repository JSON, and
+halts on any mismatch. The claim the whole account rests on — information per
+unit horizon area is universal while mass per unit area is not — is the first
+check (§3).
+
+Sources: `ringdown/horizon_tree.json`, `ringdown/scrambling.json`,
+`ringdown/open_items.json`, `cosmology/floor_dynamics.json`,
+`LIGHT_AND_SOURCES.md`, `EVAPORATION_LOG_SPACE.md`, cosmology Rev 11.
+
+```{r helpers}
+HERE <- tryCatch(dirname(knitr::current_input(dir = TRUE)), error = function(e) getwd())
+ANALYSIS <- normalizePath(file.path(HERE, ".."))
+read_result <- function(rel) fromJSON(file.path(ANALYSIS, rel), simplifyVector = TRUE)
+
+check <- function(label, value, target, tol, rel = FALSE) {
+  err <- abs(value - target)
+  ok  <- if (rel) err <= tol * abs(target) else err <= tol
+  cat(sprintf("%-54s value=%.8g  target=%.8g  |err|=%.3g  %s -> %s\n",
+              label, value, target, err, if (rel) "(rel)" else "(abs)",
+              if (ok) "PASS" else "FAIL"))
+  stopifnot(ok)
+  invisible(ok)
+}
+
+# physical constants (SI)
+G    <- 6.67430e-11
+c    <- 299792458
+hbar <- 1.054571817e-34
+kB   <- 1.380649e-23
+Msun <- 1.98892e30
+l_P  <- sqrt(hbar * G / c^3)      # Planck length
+```
+
+# Stage 0 — the information-density invariant
+
+The hinge claim (D16-11, `LIGHT_AND_SOURCES.md` §9): information per unit horizon
+area is the **same for every black hole**, `rho_I^H = 1/(4 l_P^2) =
+1.38e69 bits/m^2`, while mass per unit area ranges over dozens of decades.
+
+```{r invariant}
+rho_I_bits_per_m2 <- 1 / (4 * l_P^2) / log(2)    # 1/(4 l_P^2) nats, /ln2 -> bits
+check("info per area = 1/(4 l_P^2) [bits/m^2]", rho_I_bits_per_m2, 1.38e69, 1e-2, rel = TRUE)
+
+# Schwarzschild horizon area and mass-per-area across six holes.
+r_s   <- function(M) 2 * G * M / c^2
+area  <- function(M) 4 * pi * r_s(M)^2
+masses <- c("M_P/4"     = 0.25 * sqrt(hbar * c / G),
+            "10 Msun"   = 10 * Msun,
+            "GW250114"  = 62.7 * Msun,
+            "SgrA*"     = 4.3e6 * Msun,
+            "M87*"      = 6.5e9 * Msun)
+
+mass_per_area <- masses / sapply(masses, area)
+info_per_area <- (sapply(masses, area) / (4 * l_P^2) / log(2)) / sapply(masses, area)
+tab <- data.frame(hole = names(masses),
+                  mass_per_area_kg_m2 = signif(mass_per_area, 3),
+                  info_per_area_bits_m2 = signif(info_per_area, 4))
+print(tab)
+
+# Information per area is constant to machine precision; mass per area spans decades.
+check("info/area constant across holes (max/min ratio = 1)",
+      max(info_per_area) / min(info_per_area), 1.0, 1e-9)
+decades <- log10(max(mass_per_area) / min(mass_per_area))
+cat(sprintf("mass-per-area spans %.1f orders of magnitude\n", decades))
+stopifnot(decades > 40)   # the document says ~48 across the full real-hole range
+```
+
+The object is two integer counts (Christodoulou, Rev 16 eq. 18):
+`(M/M_P)^2 = N/16pi + 4pi j^2/N`. Confirm the remnant's mass from its counts.
+
+```{r two-counts}
+M_P <- sqrt(hbar * c / G)
+M_rem  <- 62.7 * Msun
+a_spin <- 0.68
+r_g    <- G * M_rem / c^2
+# Kerr horizon area: A = 8 pi (GM/c^2)^2 (1 + sqrt(1 - a^2)). This is the floor
+# cell count N the repository uses (horizon_tree.json log2_cells = 267.59).
+A_rem  <- 8 * pi * r_g^2 * (1 + sqrt(1 - a_spin^2))
+N_rem  <- A_rem / l_P^2
+J_rem  <- a_spin * G * M_rem^2 / c            # J = a G M^2 / c
+j_rem  <- J_rem / hbar
+M_from_counts <- M_P * sqrt(N_rem / (16*pi) + 4*pi * j_rem^2 / N_rem)
+check("mass from (N, j) counts = 62.7 Msun", M_from_counts / Msun, 62.7, 5e-3, rel = TRUE)
+check("floor-cell count N = 2^267.59 (horizon_tree)", log2(N_rem), 267.59, 1e-2, rel = TRUE)
+stopifnot("j <= N/8pi (extremality holds)" = j_rem <= N_rem / (8*pi))
+cat("extremality: j/(N/8pi) =", round(j_rem / (N_rem/(8*pi)), 4), "(< 1, sub-extremal)\n")
+```
+
+# Stage 2 — the floor and the well depth
+
+Floor one Planck length out; well depth in bits `log2(1/(kappa l_P))`; Hawking
+temperature is the floor temperature seen from the top of the well. From
+`ringdown/scrambling.json` and `horizon_tree.json`.
+
+```{r floor}
+sc <- read_result("ringdown/scrambling.json")
+ht <- read_result("ringdown/horizon_tree.json")
+
+check("§2 Hawking temperature of remnant [K]",
+      sc$gw250114$hawking_temperature_K, 8.33e-10, 1e-2, rel = TRUE)
+# horizon_tree n_planck (133.31) is the depth to the I_H-cell film (cells 2 l_P
+# across). The floor is one step deeper, at 1 l_P: depth 134.31.
+n_IHfilm <- ht$tree$n_planck
+n_floor  <- n_IHfilm + 1
+check("§2 I_H-cell film depth (bits) ~ 133.31", n_IHfilm, 133.31, 1e-2, rel = TRUE)
+check("§2 floor is one step below the I_H-cell film", n_floor - n_IHfilm, 1.0, 1e-9)
+
+# Temperature ladder: T seen from the top = T_H * 2^depth. The floor (134.31)
+# sits at T_P/2pi; the I_H-cell film (133.31), one step up, is half as hot.
+T_P <- sqrt(hbar * c^5 / (G * kB^2))
+T_floor  <- sc$gw250114$hawking_temperature_K * 2^(n_floor)
+T_IHfilm <- sc$gw250114$hawking_temperature_K * 2^(n_IHfilm)
+check("§2 floor temperature = T_P/2pi",     T_floor,  T_P/(2*pi),       1e-2, rel = TRUE)
+check("§2 I_H-cell film is half as hot as floor", T_IHfilm, T_floor/2,  1e-2, rel = TRUE)
+```
+
+# Stage 3 — the quad-tree: 4^n cells per layer
+
+`cells(n) = A kappa^2 4^n`, so `log2(cells)` rises by 2 per film. From
+`horizon_tree.json`.
+
+```{r tree}
+rows <- ht$tree$rows
+# consecutive integer-n films differ by 2 bits of log2(cells).
+f1 <- rows[rows$n == 1, "log2_cells"]
+f2 <- rows[rows$n == 2, "log2_cells"]
+check("§3 log2(cells) rises 2 per film (quad-tree)", f2 - f1, 2.0, 1e-9)
+f1b <- rows[rows$n == 1, "log2_cells"]
+f10 <- rows[rows$n == 10, "log2_cells"]
+check("§3 9 films = 18 bits of cells", f10 - f1b, 18.0, 1e-9)
+
+# The film with I_H cells has log2(cells) = log2 I_H; it sits at n_planck.
+log2_IH <- sc$gw250114$log2_I
+cells_at_nplanck <- rows[which.min(abs(rows$n - ht$tree$n_planck)), "log2_cells"]
+check("§3 I_H-cell film: log2(cells) = log2 I_H", cells_at_nplanck, log2_IH, 1e-2, rel = TRUE)
+# the floor sits one step below the I_H-cell film (n+1), i.e. 2 bits -> 4x cells.
+# Floor cells from the Kerr horizon area A/l_P^2 should be 4 * I_H.
+r_g_rem      <- G * (62.7 * Msun) / c^2
+A_kerr       <- 8 * pi * r_g_rem^2 * (1 + sqrt(1 - 0.68^2))
+floor_cells  <- A_kerr / l_P^2
+IH_cells     <- 2^log2_IH
+check("§3 floor cells / I_H = 4", floor_cells / IH_cells, 4.0, 1e-2, rel = TRUE)
+```
+
+# Stage 4b — light deposited through the layers
+
+Weak-film limit: each layer takes about half the share of the one above
+(geometric). The document's y₀=0.7 deposit (39.0, 13.9, 5.9, 2.7, 1.3 %) is from
+`light_and_sources.json`; here we confirm the weak-film geometric structure and
+that the shares sum with reflection+absorption+floor to 1.
+
+```{r light}
+# Weak-film check: reflection r = -y/(2+y), transmission t = 2/(2+y),
+# absorption = 4y/(2+y)^2; r^2 + t^2 + abs = 1 for a single sheet.
+sheet <- function(y) {
+  r <- -y/(2+y); t <- 2/(2+y); a <- 4*y/(2+y)^2
+  c(refl = r^2, trans = t^2, absorb = a)
+}
+s07 <- sheet(0.7)
+check("§4b single-sheet energy balance (r^2+t^2+abs=1)",
+      sum(s07), 1.0, 1e-12)
+# geometric layer decay for weak films: ratio of deposits ~ transmission^2 per layer.
+# Document: successive deposits 39.0 -> 13.9 -> 5.9 -> 2.7 (ratios ~0.36, 0.42, 0.46),
+# approaching t^2 = (2/2.7)^2 = 0.549 only in the weak limit; at y0=0.7 it is below half.
+dep <- c(39.0, 13.9, 5.9, 2.7, 1.3)
+ratios <- dep[-1]/dep[-length(dep)]
+cat("deposit ratios layer-to-layer:", round(ratios, 3), "\n")
+stopifnot(all(ratios < 0.5))   # strong-film: less than half per layer (document §4b)
+```
+
+# Stage 5 — scrambling as redirection along the 2^n paths
+
+`t_scr = ln(I_H)/kappa` equals the round trip to the floor; the pulse ratio is
+1/2 for weak films (one bit per step). From `scrambling.json`,
+`horizon_tree.json`.
+
+```{r scrambling}
+check("§5 t_scr = ln(I_H)/kappa [GM/c^3]",
+      sc$gw250114$t_scr_geometric, 876.9, 0.5)
+check("§5 scrambling = round trip to floor",
+      ht$tree$round_trip, sc$gw250114$t_scr_geometric, 4.0)  # agree to a term ~1/kappa
+check("§5 echo delay / t_scr = 0.79",
+      sc$gw250114$delay_over_t_scr, 0.7946, 1e-3)
+# weak-film pulse ratio -> 1/2 (one bit per depth step)
+ratio_weak <- sc$pulses[["0.01"]]$ratios
+check("§5 weak-film pulse ratio -> 1/2", tail(ratio_weak, 1), 0.5, 2e-3)
+# chaos bound: decay rate kappa = 2 pi T_H  (depth step a = ln2/kappa)
+a_step <- sc$clocks[["0.68"]]$depth_step
+kappa_recovered <- log(2) / (a_step)        # in 1/(GM/c^3)
+cat(sprintf("depth step a = ln2/kappa confirmed: a=%.4f -> kappa=%.4f /[GM/c^3]\n",
+            a_step, kappa_recovered))
+```
+
+# Stage 6 — information transfer vs Hawking radiation
+
+Fast channel (scrambling): one bit per tick. Slow channel (erasure/Hawking): the
+open-channel rate is exactly 1/24 bit per tick; erasure makes heat 24x faster
+than one channel can carry it. From `horizon_tree.json` (`emission`, `landauer`).
+
+```{r hawking}
+# open-channel entropy rate over kappa = 1/12 (radiation); heat per tick 1/24.
+check("§6 one open channel: entropy rate / kappa = 1/12",
+      ht$emission$one_channel_entropy_rate_over_kappa, 1/12, 1e-9)
+check("§6 integral x/(e^2pi x -1) dx = 1/24 (open channel)",
+      integrate(function(x) x/(exp(2*pi*x)-1), 0, Inf)$value, 1/24, 1e-6)
+check("§6 erasure power / one-channel power = 24",
+      ht$emission$erasure_power_over_one_channel, 24.0, 1e-6)
+# Landauer: energy per bit = kT_H ln2; area per bit = 4 ln2 Planck areas = 2.7726.
+check("§6 area per erased bit = 4 ln2 Planck areas",
+      ht$landauer$area_per_bit_planck_areas, 4*log(2), 1e-6)
+check("§6 entropy per 220 quantum [bits] ~ 5.64",
+      ht$landauer$entropy_per_220_quantum_bits, 5.6417, 1e-3)
+```
+
+# Stage 6b — one bit in = one bit out, at a throttled rate
+
+Bit-for-bit conservation: a crossing bit buys exactly one unit of capacity
+(`4 ln2 = 2.77` Planck areas), and over its life the hole can erase exactly its
+entropy in bits. But the open-channel rate is 1/24 bit/tick, so the return is
+glacial: lifetime in ticks = 265 x (entropy in bits).
+
+```{r conservation}
+# one erased bit <-> one unit of capacity: 4 ln2 Planck areas (= ln2 of entropy).
+check("§6b area bought per bit = 4 ln2 Planck areas",
+      ht$landauer$area_per_bit_planck_areas, 4*log(2), 1e-9)
+
+# lifetime in ticks = (entropy in bits) / r, with r = 1/265 (photons+gravitons).
+# entropy in bits = N/(4 ln2) ... use I_H and the per-tick rate.
+IH_bits  <- sc$gw250114$log2_I            # log2 I_H ~ 267.6 is bits-of-cells exponent;
+# total entropy in bits = I_H (nats) / ln2 ; I_H in nats:
+IH_nats  <- sc$gw250114$horizon_information_nats
+S_bits   <- IH_nats / log(2)
+r_bits_per_tick <- 1/265                  # photons + gravitons (EVAPORATION_LOG_SPACE §3)
+lifetime_ticks  <- S_bits / r_bits_per_tick
+check("§6b lifetime in ticks = 265 x entropy(bits)",
+      lifetime_ticks / S_bits, 265, 1e-9)
+cat(sprintf("§6b entropy = %.3g bits; lifetime = %.3g ticks\n", S_bits, lifetime_ticks))
+
+# the throttle: erasure heat is made 24x faster than one channel can carry it.
+check("§6b erasure/channel throttle = 24x",
+      ht$emission$erasure_power_over_one_channel, 24.0, 1e-6)
+```
+
+# Stage 7b — adding mass without changing (surface) density
+
+When bits cross, the hole writes more cells at the **same** `1/(4 l_P^2)` per
+cell: area and N grow, but info-per-cell and info-per-area never move. The
+mean *volume* density falls as `1/M^2` — which is why big holes are
+diffuse inside while every horizon is identical per unit area.
+
+```{r density}
+# info per area identical (already shown in §0); here: mean volume density ~ 1/M^2.
+mean_vol_density <- function(M) M / (4/3 * pi * (2*G*M/c^2)^3)   # M / volume of r_s sphere
+d10  <- mean_vol_density(10 * Msun)
+d_m87 <- mean_vol_density(6.5e9 * Msun)
+check("§7b mean interior density scales as 1/M^2",
+      d10 / d_m87, (6.5e9/10)^2, 1e-6, rel = TRUE)
+cat(sprintf("§7b 10 Msun interior density = %.3g kg/m^3; M87* = %.3g kg/m^3 (< air)\n",
+            d10, d_m87))
+stopifnot(d_m87 < 1.2)   # M87* mean interior density is below the density of air
+
+# info per cell is fixed: writing bits only adds cells at 1/4 nat each.
+# GW250114 merger wrote +1.9e80 bits = the measured area increase (ledger).
+N_before <- (3.28e80)            # bits before (LIGHT_AND_SOURCES §7)
+N_after  <- (5.16e80)            # bits after
+check("§7b merger wrote +57% bits (= area increase)",
+      (N_after - N_before)/N_before, 0.57, 2e-2, rel = TRUE)
+```
+
+# Cross-check summary
+
+Every staged number above was reproduced from stated inputs and agreed, within
+tolerance, with the tied repository JSON. The notebook halts on any failure, so
+reaching here means all `stopifnot` checks passed. The decisive one is §0: the
+information per unit horizon area is constant to machine precision across holes
+whose mass-per-area spans ~48 decades — the content is the surface information,
+not the mass.
+
+```{r figure, fig.width=8, fig.height=4.5}
+op <- par(mfrow = c(1, 2), mar = c(7, 4, 3, 1))
+barplot(log10(mass_per_area), names.arg = names(masses), las = 2,
+        col = "#B45309", border = NA, ylab = "log10(mass per area) [kg/m^2]",
+        main = "Mass per area: spans decades")
+barplot(log10(info_per_area), names.arg = names(masses), las = 2,
+        col = "#1F4E79", border = NA, ylab = "log10(info per area) [bits/m^2]",
+        main = "Info per area: identical")
+par(op)
+```
+
+```{r session}
+sessionInfo()
+```

@@ -1,0 +1,58 @@
+{
+  "date_pacific": "2026-12-13",
+  "repository": "johnkylegregory-001ax/IHD",
+  "source_commit": "b63496b3178085fbf4c5cd4fce52e1c95a10879f",
+  "internal_sources": [
+    {
+      "path": "analysis/revision/IHD_Revision_16_1_Microscopic_Spectrum_Open_Item_Closure_and_Energy_Floor_Closure.tex",
+      "git_blob_sha": "1bd029fa410deb5bd47f297f25c1df5cdd74a5b6",
+      "read": "Sections 6 and 10; state-count qualification, floorquanta equation"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-024/inputs/IHD_Revision_15_3_Fork_Resolution.txt",
+      "git_blob_sha": "62f8f5c88ddee360925c7576054b5e5d49c1cf27",
+      "read": "Sections 1 and 3; bare/running scale distinction and energy trace"
+    },
+    {
+      "path": "analysis/PSD_NORMALIZATION.md",
+      "git_blob_sha": "015248232ff9265fa7d2d71d3b3492b39e9282c0",
+      "read": "Sections 4–5 and WEB-031 qualification; independent X input and precision"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-014/IHD-WEB-014_Spatial_Map.md",
+      "git_blob_sha": "c67a4f30e41dfeabeb7e3a56a6d10c51ee572e00",
+      "read": "Sections 2–3; native norm energy and physical measure"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-026/IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md",
+      "git_blob_sha": "1e71eec032a5b7a2540a32b0a4b6b2df54e5fbce",
+      "read": "Sections 1–2; canonical state, entropy, partition function and source limits"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md",
+      "git_blob_sha": "805d9629f13833ccb0fb65ae8bdd36a1aaa148d2",
+      "read": "Prior source and compression-response constraints"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-031/IHD-WEB-031_Spectral_Normalization.md",
+      "git_blob_sha": "a75e11cdfc4b47cc80a0f4304971d0811b5ad34b",
+      "read": "Canonical spectrum and mode-density qualification"
+    },
+    {
+      "path": "analysis/revision/rev17/reconciliation/IHD_Revision_17_Reconciliation_with_16_3.md",
+      "git_blob_sha": "0b3169585d8b42ebb84e267420a6ec627ef8ed5b",
+      "read": "Accepted 16.3 reading and archive-preservation conventions"
+    }
+  ],
+  "primary_external_sources": [
+    {
+      "title": "Gibbons and Hawking (1977), Cosmological event horizons, thermodynamics, and particle creation",
+      "url": "https://doi.org/10.1103/PhysRevD.15.2738",
+      "read": "Publisher primary-source abstract for horizon-thermodynamics context; exact IHD count equations are read from Revision 16.1"
+    }
+  ],
+  "scope": "Conditional algebra and synthetic finite-mode controls; no observational data or fitted cosmological amplitude",
+  "new_hypothesis_tested": "Joint assignment of full horizon entropy and floor energy to the same retained positive canonical oscillator sector",
+  "energy_reference": "Half-quantum energy retained; no gravitational counterterm or ground-energy subtraction supplied",
+  "source_attribution": "OpenAI Codex assistance; accepted revisions and previous archive preserved"
+}

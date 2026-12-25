@@ -1,0 +1,137 @@
+{
+	"paper_id":"JWL-LIT-HE2-001",
+	"notebook_id":"JWL-HE2-001",
+	"kind":"screening_diagnostic",
+	"grid_x":[
+		-2,
+		-1,
+		0,
+		0.5,
+		1,
+		2,
+		4
+	],
+	"reference_table":[
+		{
+			"x":-2,
+			"bose_einstein":null,
+			"fermi_dirac":0.8807970779778824,
+			"fd_from_wu_g1":0.8807970779778824,
+			"haldane_wu_g_half":1.9305320089121252,
+			"jewel_selfconsistent":1.325604287584283,
+			"jewel_minimal":2,
+			"entropy_selfconsistent":0.4073960664740698
+		},
+		{
+			"x":-1,
+			"bose_einstein":null,
+			"fermi_dirac":0.7310585786300049,
+			"fd_from_wu_g1":0.7310585786300049,
+			"haldane_wu_g_half":1.6109446226161088,
+			"jewel_selfconsistent":1.113243878789077,
+			"jewel_minimal":2,
+			"entropy_selfconsistent":0.7125321649538754
+		},
+		{
+			"x":0,
+			"bose_einstein":null,
+			"fermi_dirac":0.5,
+			"fd_from_wu_g1":0.5,
+			"haldane_wu_g_half":0.8944271909999159,
+			"jewel_selfconsistent":0.7351912170376909,
+			"jewel_minimal":0.7696456759993028,
+			"entropy_selfconsistent":0.8899206570856204
+		},
+		{
+			"x":0.5,
+			"bose_einstein":1.5414940825367982,
+			"fermi_dirac":0.37754066879814546,
+			"fd_from_wu_g1":0.37754066879814546,
+			"haldane_wu_g_half":0.5804267685105413,
+			"jewel_selfconsistent":0.5240797043828221,
+			"jewel_minimal":0.5322232839469683,
+			"entropy_selfconsistent":0.837805583754189
+		},
+		{
+			"x":1,
+			"bose_einstein":0.5819767068693265,
+			"fermi_dirac":0.2689414213699951,
+			"fd_from_wu_g1":0.2689414213699951,
+			"haldane_wu_g_half":0.3618096536323267,
+			"jewel_selfconsistent":0.3459604993113844,
+			"jewel_minimal":0.34740865111199837,
+			"entropy_selfconsistent":0.7061637140564384
+		},
+		{
+			"x":2,
+			"bose_einstein":0.15651764274966565,
+			"fermi_dirac":0.11920292202211756,
+			"fd_from_wu_g1":0.11920292202211756,
+			"haldane_wu_g_half":0.135026499231385,
+			"jewel_selfconsistent":0.13411888499891964,
+			"jewel_minimal":0.13414843104467106,
+			"entropy_selfconsistent":0.4031645543924451
+		},
+		{
+			"x":4,
+			"bose_einstein":1.8657360363774047e-2,
+			"fermi_dirac":1.798620996209156e-2,
+			"fd_from_wu_g1":1.798620996209156e-2,
+			"haldane_wu_g_half":1.8314870910494926e-2,
+			"jewel_selfconsistent":1.831256785023825e-2,
+			"jewel_minimal":1.831257735443277e-2,
+			"entropy_selfconsistent":9.15648864678579e-2
+		}
+	],
+	"verification":[
+		{
+			"check":"Archived PDF exists and matches the pinned SHA-256",
+			"status":"PASS",
+			"detail":"ff0afe3d3024ff34097b4c23cc02b209d22f9d25409f664206185faae7f2e4b5"
+		},
+		{
+			"check":"Wu's law at g = 1 equals Fermi-Dirac on the grid",
+			"status":"PASS",
+			"detail":"SetAccuracy[0, 29.96226114201313]"
+		},
+		{
+			"check":"Self-consistent kernel lies below Haldane-Wu at every grid point (state space closes faster)",
+			"status":"PASS",
+			"detail":"g = 1\/2, lambda = 1"
+		},
+		{
+			"check":"Minimal kernel: below Haldane-Wu above its jump, saturated at n = 1\/g below it (first-order jump)",
+			"status":"PASS",
+			"detail":"x_t = -0.940296587, n_t = 1.35473319"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"Haldane-Wu n(x = 0), g = 1\/2",
+			"reference":"python",
+			"reference_value":0.89443,
+			"mathematica":0.8944271909999159,
+			"difference":-2.809000084121436e-6,
+			"relative":3.1405477053782146e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"self-consistent n(x = 0), lambda = 1",
+			"reference":"python",
+			"reference_value":0.73519,
+			"mathematica":0.7351912170376909,
+			"difference":1.2170376909058696e-6,
+			"relative":1.6554056650741573e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		}
+	],
+	"gates":{
+		"source_integrity":"PASS",
+		"jewel_reference_laws":"PASS",
+		"reference_reproduction":"UNRESOLVED",
+		"paper_specific_jewel_result":"UNRESOLVED"
+	},
+	"claim":"No paper-specific Jewel result"
+}

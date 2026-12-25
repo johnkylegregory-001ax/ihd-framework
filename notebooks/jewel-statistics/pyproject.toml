@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jewel-statistics"
+version = "0.1.0"
+description = "Reusable occupation statistics routines and notebooks for Jewel statistics."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+notebooks = [
+    "jupyter>=1.0",
+    "matplotlib>=3.7",
+    "openpyxl>=3.1",
+    "pandas>=2.0",
+    "pyarrow>=17.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = [
+    "data_ingest",
+    "dataset_001",
+    "dataset_002",
+    "distributions",
+    "fitting",
+    "haldane_wu",
+    "jewel",
+    "plotting",
+    "statistics",
+    "thermodynamics",
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,248 @@
+=== PDF PAGE 1 ===
+INFORMATION HORIZON DYNAMICS - REVISION 14.11
+
+
+
+Information Horizon Dynamics - Revision
+14.11
+
+ Running E-star Repair and Gate-4 Recomputation
+
+
+
+    Document class            Stage-F numerical correction to Revision 14.10.
+
+
+    Accepts unchanged          Sign-definite K_H; nested S subset A subset N ladder; boundary calibration; invariant mismatch-null test;
+                              rank and nuisance-rank rules; two-fiducial DP-F10 requirement; gate-5 algebraic verdict.
+
+
+    Withdraws                D14.10-1 clause chi_*=0 and every Revision 14.10 gate-4 numerical result derived from it. The historical CSV
+                           and JSON remain superseded evidence, not active results.
+
+
+    Recomputes              Running E_*(z), chi_*(z), three transfer systems, K_H(z), numerical and Abel Wronskians, eigenvalue minima
+                                with redshift, and coherent/general structural geometries.
+
+
+    Prepared for               John Kyle Gregory - 30 August 2026
+
+
+
+
+  Principal decision. Gate 5 remains accepted because its nesting and recovery results are algebraic. Revision 14.10 gate 4 is
+ withdrawn and replaced here. With the corrected running scale, T-B1 remains structurally alive and statistically blocked
+ pending DP-F10.
+
+ 1 - Failure and countermeasure
+
+ Revision 14.10 correctly identified E_* with the dressed effective scale but incorrectly froze it at its z=0 value. That
+  contradicts the defining accessibility relation and altered both transfer coefficients. The small Wronskian residual did not
+ expose the error because Abel’s identity audited the numerical integration of the supplied ODE, not the physical
+ correctness of that ODE.
+
+ Recurring failure class. A construction was evaluated outside the domain of the relation that defines it. Any future solve
+ touching the background must first reproduce at least one published background quantity before producing a new result.
+
+ 2 - Corrected running scale
+                     E_*2(z)=4 hbar2 H02[alpha_I+E2(z)],  E_*(0)=3.7785420249 x 10-33 eV.
+                                 chi_*(z)=d ln E_*/dN = -epsilon_H E2/(alpha_I+E2).
+
+ The single alpha value of record is
+                                  alpha_I=Delta02/(1-Delta02)=0.70579199495.
+
+ The Rev. 12 value 0.7058279389 is not a refinement of alpha_I and must be re-identified at its source or struck from the
+  alpha_I ledger.
+
+ Mandatory published-background preflight
+
+   z              Computed xi=alpha_I/(2E^2)                       Published                        Absolute difference
+
+
+   0              0.3528959971                                 0.35290                         4.00e-06
+
+
+   1              0.1117054032                                 0.11171                         4.60e-06
+
+
+   3              0.0172917913                                 0.01729                         1.79e-06
+
+
+ The preflight passes before the transfer solver is entered.
+
+ 3 - Corrected transfer coefficients and audit scope
+                  B_Phi=3-chi_*+chi_M,  Q_Phi=2E_*/(hbar H M_Z)=4 sqrt(alpha_I+E2)/(E M_Z).
+
+ The same 301-point grid 0<=z<=3 and present-epoch U(0)=I basis are retained. DOP853 uses relative tolerance
+ 5x10^-13, absolute tolerance 5x10^-15 and maximum step 0.01 in N.
+
+                                 W(N)=W(0)e-3N[E_*(N)/E_*(0)][M_Z(0)/M_Z(N)].
+
+  This Wronskian is an integration-consistency check only. It does not validate the definitions of E_*, chi_*, chi_M or Q_Phi.
+
+ 4 - Recomputed numerical results
+
+
+
+Running E-star repair and gate-4 recomputation                                                                                1
+
+=== PDF PAGE 2 ===
+INFORMATION HORIZON DYNAMICS - REVISION 14.11
+
+
+
+
+   Closure                  max |W/W_A-1|                  min_z lambda_min(K_H)                   argmin z
+
+
+   Stationary                     2.983e-13                        -2.220e-16                                2.52 (roundoff only)
+
+
+   Adiabatic                      7.842e-11                      0.0040529846                             0.00
+
+
+   Nonequilibrium                 7.842e-11                      0.0040529846                             0.00
+
+
+  All Wronskian residuals pass the 10^-10 tolerance. Stationary R_H is exactly rank one because eta_M=0, hence K_H has
+ one identically null coefficient direction at every z. Its reported minimum and argmin are numerical roundoff, not a physical
+  localized minimum.
+
+ The adiabatic and nonequilibrium minima are bit-identical because both occur at z=0, exactly where the normalized
+  intrinsic pulse vanishes. Away from z=0 their K_H trajectories and spectra differ.
+
+ 5 - General-ensemble structural geometry
+
+ For a general symmetric G_C, the response design uses columns [K_11, 2K_12, K_22] in the declared Euclidean coefficient
+ geometry. No observational covariance or identity covariance is introduced.
+
+
+   Closure                         General-G_C singular spectrum                                 Raw algebraic rank
+
+
+   Stationary                      63.437380, 4.269249, 0.581346                                   3
+
+
+   Adiabatic                       72.129901, 4.137774, 0.571022                                   3
+
+
+   Nonequilibrium                  77.795663, 3.926013, 0.560822                                   3
+
+
+ Rank three describes the span of an unrestricted ensemble covariance. It is not automatically the physically accessible
+ dimension and it is not a detection significance.
+
+ 6 - Coherent regular rank-one geometry
+
+  Primordial regularity P_Phi(N_i)=0 fixes one unit coefficient direction v for each closure. The physical coherent covariance is
+ G_C=A^2 vv^T, so only the amplitude A^2 remains accessible.
+
+
+   Closure                            Unit regular v=(v1,v2)                            ||v^T K_H(z) v||_2                  Accessible
+                                                                                                                dimension
+
+
+   Stationary                       (0.21404904, -0.97682292)                     1.42931513                   1
+
+
+   Adiabatic                        (0.23629124, -0.97168228)                     1.21175118                   1
+
+
+   Nonequilibrium                  (0.25225903, -0.96765974)                     1.06996996                   1
+
+
+ The ensemble spectrum remains conditional until the microscopic PSD supplies a full phase-space covariance beyond the
+ coherent regular relation. Gate 4 must carry both hypotheses rather than treating the three-component G_C space as
+ automatically populated.
+
+ 7 - L6 repaired
+
+ The former L6 merely observed that the potential entry alpha_I/(4E^2) is independent of M_Z and therefore could not fail.
+ The operative balance-limit test is now
+
+        M_Z -> 1: Q_Phi=4 sqrt(alpha_I+E2)/E is finite, and eta_M/Q_Phi remains nonzero when beta>0.
+
+ At z=0 with beta=0.15, eta_M/Q_Phi=0.02871231644. L6 passes. This tests the kinetic response claimed by the balance
+  limit rather than restating the potential term.
+
+ 8 - Gate verdicts
+
+
+   Gate                                  Verdict
+
+
+   Gate 4 structural                     ALIVE. General ensemble has raw three-dimensional coefficient span; coherent regular realization has
+                                  one accessible amplitude direction.
+
+
+   Gate 4 statistical                 BLOCKED. No observed values or covariance surrogate used. DP-F10 must supply two fiducials, C_obs,
+                                          binning, J_b, nuisance priors and parameter geometry.
+
+
+   Gate 5                          ACCEPTED: eight passes and one conditional microscopic-transport test. Linear-domain wall remains
+                                     pending the PSD variance.
+
+
+ No exclusion or detectability statement is licensed.
+
+ 9 - Stage-F ledger
+
+
+
+
+
+Running E-star repair and gate-4 recomputation                                                                                2
+
+=== PDF PAGE 3 ===
+INFORMATION HORIZON DYNAMICS - REVISION 14.11
+
+
+
+
+   Object                                      Disposition
+
+
+   Rev. 14.10 PDF                          Preserved as superseded audit history; D14.10-1 second clause and numerical sections 6-8
+                                           withdrawn.
+
+
+   Rev. 14.10 CSV/JSON                     Preserved but prohibited for active inference.
+
+
+   Rev. 14.11 CSV/JSON                      Active gate-4 structural results under the running E_* law.
+
+
+   Rev. 12 no-prerequisite F-10 claim        Superseded with source explicitly logged.
+
+
+   alpha_I ledger                         0.70579199495 is the sole T-B1 alpha_I value of record.
+
+ 10 - Formal decisions
+
+ D14.11-1. E_*(z) is running and E_*,eff is its z=0 value, not a frozen constant.
+
+ D14.11-2. Every background-coupled solve must pass a published-background preflight.
+
+ D14.11-3. A Wronskian residual audits integration, not the physical coefficient law.
+
+ D14.11-4. Revision 14.10 gate-4 numerical results are withdrawn and replaced by the Revision 14.11 package.
+
+ D14.11-5. Both coherent rank-one and general-ensemble geometries must be reported; only the former is presently
+ populated by primordial regularity alone.
+
+ D14.11-6. Stationary K_H is rank one at every redshift because eta_M=0.
+
+ D14.11-7. L6 tests finite Q_Phi and nonzero kinetic response at M_Z=1.
+
+ D14.11-8. Gate 4 remains structurally alive and statistically blocked until DP-F10.
+
+ Revision 14.11 acceptance status: corrective recomputation adopted. The running-scale inconsistency is removed, the false
+ numerical layer is withdrawn without erasure, and the surviving structural result is narrower but cleaner: one coherent
+ amplitude direction, a broader conditional ensemble geometry, and no statistical claim before a real design covariance
+  exists.
+
+
+
+
+
+Running E-star repair and gate-4 recomputation                                                                                3

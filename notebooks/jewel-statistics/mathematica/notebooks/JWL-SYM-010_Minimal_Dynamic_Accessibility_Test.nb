@@ -1,0 +1,11 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+Notebook[{
+Cell["JWL M10 - Minimal Dynamic Accessibility Test", "Title"],
+Cell["Mathematica bridge for one-dependence-at-a-time Jewel extensions.", "Subtitle"],
+Cell["Status: stage-gated scaffold.", "Text"],
+Cell["Gate", "Section"],
+Cell["No parameter explosion. Compare each minimal extension against constant-g Haldane-Wu with penalized scores.", "Text"]
+}, WindowTitle -> "JWL M10 - Minimal Dynamic Accessibility Test", StyleDefinitions -> "Default.nb"]

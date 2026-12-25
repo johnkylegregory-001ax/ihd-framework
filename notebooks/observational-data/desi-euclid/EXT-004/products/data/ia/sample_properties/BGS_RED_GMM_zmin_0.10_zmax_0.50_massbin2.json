@@ -1,0 +1,13 @@
+{
+  "n_raw": 55433,
+  "sum_w": 219976.91171267824,
+  "n_eff": 55243.979097633004,
+  "sigma_e": 0.25698437856602235,
+  "z_eff": 0.2152836718354126,
+  "logmstar_median": 10.442723274230957,
+  "logmstar_std": 0.038576649670122594,
+  "r_mean": 0.80076987,
+  "r_mean_source": "parquet",
+  "sample": "BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2",
+  "parquet": "/n09data/rpaviot/DESIxUnions/ia/BGS_RED_GMM_zmin_0.10_zmax_0.50_shapes_massbin2.parquet"
+}

@@ -1,0 +1,96 @@
+{
+  "study": "IHD-WEB-039",
+  "date_pacific": "2026-12-17",
+  "repository": "johnkylegregory-001ax/IHD",
+  "baseline_commit": "2b14404b223f76f393cb20031b9ada9579e770ca",
+  "baseline_tree": "cc5b5914b1bfb298ba63910d030e560199e5b03c",
+  "inputs": [
+    {
+      "path": "corpus/CURRENT_STATUS.md",
+      "git_blob_sha": "8be22c37e626cc4d9c5d6c9178f62a787e99fe63",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-017/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "git_blob_sha": "d36113b8cd6688aa168a43d70de4e40b70f56621",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-018/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "git_blob_sha": "5935a64a7b9d5b754dc220d89f68d693d5cf5d00",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-021/IHD-WEB-021_Expansion_First.md",
+      "git_blob_sha": "7ee5874bbe5d19940947667a07b52b478abae827",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-025/IHD-WEB-025_Covariance_Transport_and_Moving_Accessibility.md",
+      "git_blob_sha": "6b2d6cdc88f513e784983dad7071c251fbaa8e77",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-025/inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "git_blob_sha": "3f2a75b75ef6a7315b0ab1b47d2b427fb631c653",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-026/IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md",
+      "git_blob_sha": "1e71eec032a5b7a2540a32b0a4b6b2df54e5fbce",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-035/IHD-WEB-035_Logarithmic_Spectral_Measure.md",
+      "git_blob_sha": "f3e0d1c5caba4843ba02e1b75683388513abc61f",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-036/IHD-WEB-036_Metric_Completion_and_Compression.md",
+      "git_blob_sha": "8d0e437a6b023c387ddeb619d501b5c668c5b05a",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-037/IHD-WEB-037_State_Dependence_and_Metric_Response.md",
+      "git_blob_sha": "d117308d4e15138a640496394805313c913c5828",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-038/IHD-WEB-038_Coarse_Energy_Exchange_and_Coupling.md",
+      "git_blob_sha": "5bfa0c5361c1ef99f0cfa5a98be3cc087edefe2c",
+      "role": "inherited research source, preserved"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "ae2c8991587da494b5d93104f03ba45918011770",
+      "role": "continuation index before update"
+    },
+    {
+      "path": "Updates/README.md",
+      "git_blob_sha": "10b95f5047626e7162ee444e2a8cf2d387cb6a9b",
+      "role": "continuation index before update"
+    },
+    {
+      "path": "analysis/PSD_NORMALIZATION.md",
+      "git_blob_sha": "63bc3897d1a59f7719a2cfa20157911a90d71c66",
+      "role": "continuation index before update"
+    }
+  ],
+  "external_primary_source": {
+    "title": "Hydro+: hydrodynamics with parametric slowing down and fluctuations",
+    "authors": [
+      "M. Stephanov",
+      "Y. Yin"
+    ],
+    "url": "https://arxiv.org/abs/1712.10305",
+    "role": "Partial-equilibrium and conserved-density context only; no IHD interaction or rate imported"
+  },
+  "numerical_scope": "Independent scaled finite controls. No historical calibration, abundance, physical mode density or rate fitted.",
+  "source_conventions": "Canonical homogeneous kinetic term has no volume factor. A and B are independent off-background coefficients. Logarithmic u is not the older squared-frequency u_q.",
+  "execution": {
+    "engine": "local CPython sequential notebook cells",
+    "jupyter_kernel_used": false,
+    "mathematica_used": false
+  },
+  "authoring": "Prepared with OpenAI Codex assistance."
+}

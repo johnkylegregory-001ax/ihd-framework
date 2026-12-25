@@ -1,0 +1,27 @@
+{
+  "id": "JWL-LIT-EXS-009",
+  "title": "Thermodynamics of an one-dimensional ideal gas with fractional exclusion statistics",
+  "authors": [
+    "M. V. N. Murthy",
+    "R. Shankar"
+  ],
+  "date": "1994-04-29",
+  "updated": "1994-04-29T11:37:10Z",
+  "arxiv_id": "cond-mat/9404096",
+  "doi": "10.1103/PhysRevLett.73.3331",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/cond-mat/9404096v1",
+  "pdf_location": "01_EXCLUSION_STATISTICS/1994_Murthy_Thermodynamics_of_an_one_dimensional_ideal_gas_with_arxivcondmat9404096v1.pdf",
+  "pdf_sha256": "5ef0a2d51b324b0682bb1f6d27cce9dc64f41a7ff077fe573dd419943f65673c",
+  "pdf_pages": 10,
+  "pdf_bytes": 98737,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/cond-mat/9404096",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-009"
+}

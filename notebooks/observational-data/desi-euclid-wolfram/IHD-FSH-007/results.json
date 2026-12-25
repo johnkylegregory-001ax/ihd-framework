@@ -1,0 +1,149 @@
+{
+	"metadata":{
+		"Paper ID":"DESI-FSH-001",
+		"Python notebook":"IHD-FSH-001 (paired)",
+		"Mathematica notebook":"IHD-FSH-007",
+		"IHD revision":"15.4 bridge-corrected law; P-B0 branch for growth statements (Rev 15 s5)",
+		"Dataset version":"DESI DR1 LRG2, published summary values (arXiv:2610.21235v1 s4.2-4.3)",
+		"Covariance product":"none released (1D asymmetric errors only)",
+		"Analysis status":"EXECUTED"
+	},
+	"published":{
+		"single":{
+			"alpha_perp":0.94,
+			"alpha_par":0.967,
+			"alpha_iso":0.95,
+			"alpha_AP":1.028
+		},
+		"multi":{
+			"alpha_iso":0.95,
+			"alpha_AP":1.03,
+			"fsigma8":0.444
+		}
+	},
+	"fiducial_Om":0.31419084749014053,
+	"alpha_AP_IHD":1.0052679495501107,
+	"alpha_iso_shape_ratio":1.0070651291230475,
+	"ruler_ratio_needed":0.9433352149004108,
+	"ap_rsd":{
+		"dR_dbeta":1.0724721675522169,
+		"dR_deps":1.0275140256943198,
+		"eps_IHD_minus_LCDM":3.0791958470251864e-4
+	},
+	"figures":[
+		"figures\/ap_rsd_leakage.png"
+	],
+	"verification":[
+		{
+			"check":"Symbolic: k' = (k\/alpha_perp) sqrt(1 + mu^2(1\/F^2 - 1))",
+			"status":"PASS",
+			"detail":"FullSimplify"
+		},
+		{
+			"check":"Symbolic: mu' = (mu\/F)\/sqrt(1 + mu^2(1\/F^2 - 1))",
+			"status":"PASS",
+			"detail":"FullSimplify"
+		},
+		{
+			"check":"Symbolic: 3D k-space volume Jacobian = 1\/(alpha_par alpha_perp^2)",
+			"status":"PASS",
+			"detail":"InputForm[1\/(ap*at)] (2D slice), 3D determinant checked"
+		},
+		{
+			"check":"Published single-template alpha_iso = (alpha_par alpha_perp^2)^(1\/3)",
+			"status":"PASS",
+			"detail":"from (0.967, 0.940): 0.948915 vs 0.950"
+		},
+		{
+			"check":"Published single-template alpha_AP = alpha_par\/alpha_perp",
+			"status":"PASS",
+			"detail":"from (0.967, 0.940): 1.02872 vs 1.028"
+		},
+		{
+			"check":"Symbolic inverse: alpha_par = alpha_iso alpha_AP^(2\/3), alpha_perp = alpha_iso alpha_AP^(-1\/3)",
+			"status":"PASS",
+			"detail":"InputForm[{{p -> ConditionalExpression[ra*Root[-iso^3 + ra*#1^3 & , 1], ra > 0 && iso > 0], t -> ConditionalExpression[Root[-iso^3 + ra*#1^3 & , 1], ra > 0 && iso > 0]}}]"
+		},
+		{
+			"check":"alpha_AP(IHD, z = 0.7) vs multi-template 1.030 +0.064\/-0.058",
+			"status":"PASS",
+			"detail":"IHD 1.005268, pull 0.4264"
+		},
+		{
+			"check":"alpha_iso: no IHD prediction without an r_d derivation",
+			"status":"\"UNRESOLVED\"",
+			"detail":"alpha_iso = R x 1.007065; the measured 0.950 requires R = (H0 r_d)_fid\/(H0 r_d)_IHD = 0.943335"
+		},
+		{
+			"check":"Symbolic: Kaiser multipoles have rank-2 Jacobian in (b, f, sigma8)",
+			"status":"PASS",
+			"detail":"rank 2; invariant under (b, f, sigma8) -> (c b, c f, sigma8\/c), i.e. at fixed b sigma8 and f sigma8"
+		},
+		{
+			"check":"AP-RSD degeneracy: P2\/P0 responds to both beta and the AP distortion (power law n = -3\/2)",
+			"status":"PASS",
+			"detail":"dR\/dbeta = 1.07247, dR\/deps = 1.02751; a 1% AP error mimics dbeta = 0.009581"
+		},
+		{
+			"check":"IHD-LCDM AP distortion at z = 0.7 (equal Om) as an apparent beta shift",
+			"status":"PASS",
+			"detail":"eps = 0.00030792 -> dbeta ~ -0.000295 (vs measured fsigma8 error ~ 11%)"
+		},
+		{
+			"check":"IHD f sigma8 prediction",
+			"status":"\"UNRESOLVED\"",
+			"detail":"requires sigma8 normalisation (not in corpus) and accepts P-B0 only conditionally; the shape-only P-B0 growth is in IHD-GRW-001"
+		},
+		{
+			"check":"Python attachment alpha_AP central value matches the PDF multi-template value",
+			"status":"PASS",
+			"detail":"attachment {1.03, -0.058, 0.064}"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"IHD-FSH-001 E_IHD(z=0.7)",
+			"python":1.477687024449342,
+			"mathematica":1.4776870244493356,
+			"difference":-6.439293542825908e-15,
+			"relative":4.35768429733996e-15,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-FSH-001 H0 D_M\/c (z=0.7)",
+			"python":0.584359550237399,
+			"mathematica":0.5843595502373993,
+			"difference":2.220446049250313e-16,
+			"relative":3.7997942334445387e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-FSH-001 F_AP_IHD(z=0.7)",
+			"python":0.863500524998858,
+			"mathematica":0.8635005249988547,
+			"difference":-3.3306690738754696e-15,
+			"relative":3.857170873034356e-15,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(z=0.706), Om=0.30138452 (fit_bao)",
+			"python":0.8726247206886769,
+			"mathematica":0.8726247206886732,
+			"difference":-3.6637359812630166e-15,
+			"relative":4.198524170128472e-15,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"PASS",
+	"report":{
+		"A":"The observed-to-true coordinate map (k', mu') and the 1\/(alpha_par alpha_perp^2) volume factor were verified symbolically, as was the inverse map from (alpha_iso, alpha_AP) to (alpha_par, alpha_perp). In linear Kaiser theory the multipoles have a rank-2 Jacobian in (b, f, sigma8), so only b sigma8 and f sigma8 are measurable. An AP distortion leaks into P2\/P0 with dR\/deps = 1.0275 against dR\/dbeta = 1.0725.",
+		"B":"The ruler-free LRG2 alpha_AP = 1.030 (+0.064\/-0.058) is consistent with the IHD value 1.00527. The isotropic dilation alpha_iso = 0.950 cannot be predicted: it needs (H0 r_d)_fid\/(H0 r_d)_IHD = 0.94334, and IHD does not derive r_d.",
+		"C":"Full-shape geometry tests IHD only through F_AP at present, with the same conclusion as IHD-APG-001. The IHD-LCDM AP difference at equal Om (0.0003079) would shift beta by about 0.000295, far below current errors.",
+		"D":"An IHD full-shape likelihood needs: the P-B1 perturbation sector (or acceptance of P-B0), a sigma8 normalisation, an IHD r_d, and the released LRG2 data vector, window and covariance.",
+		"E":"PASS: mapping, consistency and degeneracy checks pass; alpha_iso and f sigma8 predictions are UNRESOLVED."
+	}
+}

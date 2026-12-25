@@ -1,0 +1,16 @@
+{
+  "paper_id": "EUC-009",
+  "dataset_ids": [
+    "DS-0256",
+    "DS-0257",
+    "DS-0258",
+    "DS-0259",
+    "DS-0260"
+  ],
+  "dataset_groups": [
+    "Euclid_CLOE_synthetic_validation"
+  ],
+  "paper_specific_likelihood_status": "METHOD_ONLY",
+  "review_status": "REVIEWED",
+  "availability_note": "Euclid method/forecast products are synthetic; no independent Euclid cosmology observation likelihood is public at this cutoff."
+}

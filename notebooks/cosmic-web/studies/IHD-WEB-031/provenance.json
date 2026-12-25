@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-13",
+  "repository": "johnkylegregory-001ax/IHD",
+  "source_commit": "64d5467055522c339c7defb90bce768a3eae94ad",
+  "normalization_note": {
+    "path": "analysis/PSD_NORMALIZATION.md",
+    "blob_sha": "3e04cae40295ac8a90cf41afe2c51efdb7df6e6d"
+  },
+  "primary_external_sources": [
+    {
+      "title": "Kubo (1957), Statistical-Mechanical Theory of Irreversible Processes. I",
+      "url": "https://doi.org/10.1143/JPSJ.12.570",
+      "read": "Section 3 original paper, displayed page 7"
+    },
+    {
+      "title": "Watzenbock et al. (2022), Long-term memory magnetic correlations in the Hubbard model",
+      "url": "https://arxiv.org/abs/2112.02903v2",
+      "read": "Sections 2.1–2.2 of primary paper"
+    }
+  ],
+  "scope": "Analytic spectral identities and simulated/archival controls; no observational data acquisition or fit",
+  "internal_sources": [
+    {
+      "path": "analysis/web/studies/IHD-WEB-018/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-026/IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md",
+      "sha256": "3528bcb3eabbf9b816f3c60311a4c625e5c28b17b31c3fd86c824b82c878aaf3"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-028/IHD-WEB-028_Joint_Metric_Response_Matching.md",
+      "sha256": "cd53635cc18fbf88dea2fff094ad68822ecf8ff9566b9227cc8757fbf6fef391"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-028/results.json",
+      "sha256": "3e1b575a187ee6b166c37485758e7b87b0f74085bba8ede591ae0209b091a027"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md",
+      "sha256": "a5b16ba8678db338e7ad1271057205eeb688c2c60410ead02f1dcde639b7cbe1"
+    },
+    {
+      "path": "analysis/revision/rev17/reconciliation/IHD_Revision_17_Reconciliation_with_16_3.md",
+      "sha256": "77cf1e8a456aaa95d0c9a1fe5c47a3f172bcbc2b7cf4d532cfab3b388d316ada"
+    }
+  ]
+}

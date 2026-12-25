@@ -1,0 +1,493 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     18072,        483]
+NotebookOptionsPosition[     13282,        393]
+NotebookOutlinePosition[     13726,        410]
+CellTagsIndexPosition[     13683,        407]
+WindowTitle->JWL M06 - EOS Symbolic Consistency
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["JWL M06 - EOS Symbolic Consistency", "Title",ExpressionUUID->"946015ba-0b79-43ac-8776-a00eb191fbcc"],
+
+Cell["\<\
+Equation of state for an ideal fractional-exclusion gas in a 1D harmonic \
+trap, and where g actually enters it.\
+\>", "Subtitle",ExpressionUUID->"d9ba8595-e8ee-4285-9194-6d46cbbe6ee9"],
+
+Cell["\<\
+Status: derived. Semiclassical limit, constant density of states 1/(hbar \
+omega). This notebook derives the EOS and states where g enters; it does not \
+fit data.\
+\>", "Text",ExpressionUUID->"a3e0f930-3aae-4e97-a3e6-8baff2337b5a"],
+
+Cell[CellGroupData[{
+
+Cell["1. Load Kernel", "Section",ExpressionUUID->"459449a1-16ac-4eff-87f1-fe782fe0bc06"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+projectRoot = Quiet@Check[ExpandFileName[FileNameJoin[{NotebookDirectory[], \
+\"..\", \"..\"}]], Directory[]];
+If[!StringQ[projectRoot] || !FileExistsQ[FileNameJoin[{projectRoot, \"data\", \
+\"metadata\", \"JWL_SEQUENCE_LOCK.json\"}]], projectRoot = Directory[]];
+kernelDir = FileNameJoin[{projectRoot, \"mathematica\", \"Kernel\"}];
+Get[FileNameJoin[{kernelDir, \"JewelStatistics.wl\"}]];
+Get[FileNameJoin[{kernelDir, \"JewelThermodynamics.wl\"}]];
+<|\"ProjectRoot\" -> projectRoot, \"KernelDirectory\" -> kernelDir|>\
+\>", "Input",
+ CellLabel->
+  "In[117]:=",ExpressionUUID->"a9c486a1-243a-4db4-ba1a-e7cbac695ffe"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"\<\"ProjectRoot\"\>", 
+    "\[Rule]", "\<\"/path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics\"\>"}], ",", 
+   RowBox[{"\<\"KernelDirectory\"\>", 
+    "\[Rule]", "\<\"/path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics/mathematica/Kernel\"\>"}]}], 
+  "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{3.997498553559119*^9},
+ CellLabel->
+  "Out[122]=",ExpressionUUID->"ec7b3279-3d5a-42aa-a8f9-771f8f7c079f"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["2. The Jacobian Identity", "Section",ExpressionUUID->"a19e9db3-445d-43ba-903c-f1d6f13edfea"],
+
+Cell["\<\
+The Haldane-Wu relation is x = g Log[w] + (1-g) Log[1+w] with n = 1/(w+g). \
+Differentiating, dx/dw = (g+w)/(w(1+w)), so n dx = dw/(w(1+w)). The \
+occupation and the Jacobian cancel, and g disappears from the measure. \
+Everything below follows from this one line.\
+\>", "Text",ExpressionUUID->"e56b5eb5-99e0-476f-b16b-f86e399ac439"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+ClearAll[w, g, x, u, y, w0];
+xOfW = g Log[w] + (1 - g) Log[1 + w];
+jacobian = Simplify[(1/(w + g)) D[xOfW, w] - 1/(w (1 + w)), Assumptions -> {w \
+> 0, 0 < g < 1}]\
+\>", "Input",
+ CellLabel->
+  "In[123]:=",ExpressionUUID->"e2e07773-7e06-48bc-b270-2ce5ce576980"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.997498553599411*^9},
+ CellLabel->
+  "Out[125]=",ExpressionUUID->"bdceeea3-c0fe-4e1b-ae87-bf39b02eefe1"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["3. Particle Number Carries No g", "Section",ExpressionUUID->"b50f63a6-7f77-4bcc-a7cb-121b0ebb3b75"],
+
+Cell["\<\
+With u = Log[w/(1+w)], du = dw/(w(1+w)), so N = t Integrate[du] from u0 to 0 \
+= -t u0. Writing s = Exp[u0] gives s = Exp[-N/t] with t = kB T/(hbar omega). \
+N fixes s outright, for every g.\
+\>", "Text",ExpressionUUID->"24b228a6-1823-47d1-9972-8133f7c92575"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+numberIntegral = Integrate[1/(w (1 + w)), {w, w0, Infinity}, Assumptions -> \
+w0 > 0];
+Simplify[numberIntegral + Log[w0/(1 + w0)], Assumptions -> w0 > 0]\
+\>", "Input",
+ CellLabel->
+  "In[126]:=",ExpressionUUID->"24a6dbc6-c15e-4f64-8b7c-65d726e14704"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.997498553761737*^9},
+ CellLabel->
+  "Out[127]=",ExpressionUUID->"c466d982-2f82-4cb1-88d2-01bfbb3b8aa4"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["4. The Energy Integral Closes on a Dilogarithm", "Section",ExpressionUUID->"360ec1f3-48d4-4b95-a931-25a125732c41"],
+
+Cell["\<\
+In the u variable, x = -Log[1 - Exp[u]] + g u, and D[PolyLog[2, Exp[u]], u] \
+== -Log[1 - Exp[u]]. So the energy integral is elementary in the dilogarithm.\
+\
+\>", "Text",ExpressionUUID->"90f52453-7b49-427d-83e2-542ff4d9eb65"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+Simplify[D[PolyLog[2, E^u], u] + Log[1 - E^u], Assumptions -> u < 0]\
+\>", "Input",
+ CellLabel->
+  "In[128]:=",ExpressionUUID->"679a5f1a-fa8c-42dd-b282-f1c95d42de6e"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.997498553764522*^9},
+ CellLabel->
+  "Out[128]=",ExpressionUUID->"acd9ce7e-0a52-4f20-a393-1c0bb3521df8"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["5. The Equation of State", "Section",ExpressionUUID->"c47cdd4a-baa3-49c7-9620-c561a4be2460"],
+
+Cell["\<\
+Assembling, with y = N/t:
+
+    E/(N kB T) == (g/2) y + Log[1 - Exp[-y]] + (Pi^2/6 - PolyLog[2, Exp[-y]])/y
+
+The second and third terms are universal. g enters ONLY through the linear \
+term (g/2) y.\
+\>", "Text",ExpressionUUID->"524d8213-4ca9-4a4b-b309-984d5534926c"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+eosReduced[yy_, gg_] := gg yy/2 + Log[1 - E^-yy] + (Pi^2/6 - PolyLog[2, \
+E^-yy])/yy;
+universalPart[yy_] := Log[1 - E^-yy] + (Pi^2/6 - PolyLog[2, E^-yy])/yy;
+Simplify[eosReduced[y, g] - universalPart[y] - g y/2]\
+\>", "Input",
+ CellLabel->
+  "In[129]:=",ExpressionUUID->"a334e2a3-e9a9-420c-a054-3d9bed84ce24"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.9974985537710047`*^9},
+ CellLabel->
+  "Out[131]=",ExpressionUUID->"59044c24-8dae-4e44-aa3e-b0ab1d7bd3cb"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["6. Degenerate Limits", "Section",ExpressionUUID->"f58c236e-c4b8-42a5-8c25-0e28312ce50b"],
+
+Cell["\<\
+Bose (g = 0) must give E -> (Pi^2/6) t kB T, i.e. y E/(N kB T) -> Pi^2/6. \
+Fermi (g = 1) must give E -> N^2 hbar omega/2, i.e. E/(N kB T) -> y/2. Both \
+are independent checks on the whole construction.\
+\>", "Text",ExpressionUUID->"982644f4-8000-4e4e-864d-66a195354d35"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+{Limit[y eosReduced[y, 0], y -> Infinity], Limit[eosReduced[y, 1]/y, y -> \
+Infinity]}\
+\>", "Input",
+ CellLabel->
+  "In[132]:=",ExpressionUUID->"63f8b940-bf5a-4c87-9385-f8f8ff18ff3a"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   FractionBox[
+    SuperscriptBox["\[Pi]", "2"], "6"], ",", 
+   FractionBox["1", "2"]}], "}"}]], "Output",
+ CellChangeTimes->{3.997498553809709*^9},
+ CellLabel->
+  "Out[132]=",ExpressionUUID->"6242e463-a0b4-47b2-af8e-671b8f8f2d09"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["7. Gate", "Section",ExpressionUUID->"c2f32c99-e1b6-4c68-bda0-9e4580d233c9"],
+
+Cell["\<\
+Do not assume EOS-inferred g equals occupation-inferred g. Test and report \
+any tension.\
+\>", "Text",ExpressionUUID->"1eb14618-df71-4e6a-8360-831aa494fd90"],
+
+Cell["\<\
+Because g enters only as (g/2) y, the EOS determines g through the SLOPE of \
+E/N against N at fixed T, not through its magnitude. That is a different \
+measurement from the occupation fit, on different data, and the two may \
+disagree. The disagreement is the observable. Note also that with eps_k = k \
+hbar omega the closed form exceeds a direct level sum by exactly 1/(2t) per \
+particle, independent of g -- a constant offset that shifts the intercept and \
+leaves the slope, hence g, untouched.\
+\>", "Text",ExpressionUUID->"3b18e440-e512-45ab-b238-a4d9a90e7f13"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["8. Emit Record", "Section",ExpressionUUID->"aa0a903e-654e-4ad0-a8e5-532a7204f68d"],
+
+Cell["\<\
+Emits the auditable record and the numeric EOS grid under \
+outputs/mathematica/JWL_M06/. The grid is compared against \
+src/thermodynamics.py by tests/test_eos_consistency.py at 1e-10, which is the \
+agreement the Gate 4 pre-registration requires before JWL_04 may run.\
+\>", "Text",ExpressionUUID->"931f6832-3b05-4dd3-8b13-36fc8fb0da84"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+Get[FileNameJoin[{projectRoot, \"mathematica\", \"scripts\", \
+\"JWL_M06_emit_record.wl\"}]]\
+\>", "Input",
+ CellLabel->
+  "In[133]:=",ExpressionUUID->"597dbe29-c1ba-4471-8b14-af34eaffc18e"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"JWL_M06\"\>", "\[InvisibleSpace]", "\<\" emitter\"\>"}],
+  SequenceForm["JWL_M06", " emitter"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997498553812561*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"5fc63dca-7dc0-43f0-8aa1-81acd02cf1eb"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "0", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"root: /path/to/ihd-workspace/Documents/IHD \
+Programs and Builds/Jewel_Statistics\"\>"}],
+  SequenceForm[
+  "  ", 0, ". ", 
+   "root: /path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997498553825407*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"1dbea225-341e-426e-bb9d-40377a39993f"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "1", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"kernel packages loaded\"\>"}],
+  SequenceForm["  ", 1, ". ", "kernel packages loaded"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997498553827342*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"18467048-b2d5-4f14-ab5a-6cd2a9bc836e"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "2", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"Jacobian identity holds: n dx = dw/(w(1+w)), g \
+cancels\"\>"}],
+  SequenceForm[
+  "  ", 2, ". ", "Jacobian identity holds: n dx = dw/(w(1+w)), g cancels"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997498553827736*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"c8e96b6f-f849-47b9-a545-730c9cc2a0b2"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "3", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"N = -t u0, so s = Exp[-N/t] carries no g\"\>"}],
+  SequenceForm["  ", 3, ". ", "N = -t u0, so s = Exp[-N/t] carries no g"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997498553886778*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"50dd5667-32a0-4927-9014-67a76981b65d"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "4", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"energy integral closes on PolyLog[2, s]\"\>"}],
+  SequenceForm["  ", 4, ". ", "energy integral closes on PolyLog[2, s]"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997498553887485*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"16cc1b24-d4d2-4eab-a07f-f4d95476ab63"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "5", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"g separates linearly; limits: Bose -> Pi^2/6, \
+Fermi -> y/2\"\>"}],
+  SequenceForm[
+  "  ", 5, ". ", "g separates linearly; limits: Bose -> Pi^2/6, Fermi -> y/2"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974985539148893`*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"3f97985c-9b9c-4352-83c2-a3dbdca6f0d1"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "6", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"wrote JWL_M06_eos_grid.csv (45 rows)\"\>"}],
+  SequenceForm["  ", 6, ". ", "wrote JWL_M06_eos_grid.csv (45 rows)"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974985539267273`*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"ca99f736-d0d6-4efa-84ba-a74e4f31d4e8"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "7", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"wrote /path/to/ihd-workspace/Documents/IHD \
+Programs and \
+Builds/Jewel_Statistics/outputs/mathematica/JWL_M06/JWL_M06_eos_consistency.\
+json\"\>"}],
+  SequenceForm[
+  "  ", 7, ". ", 
+   "wrote /path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics/outputs/mathematica/JWL_M06/JWL_M06_eos_consistency.\
+json"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997498553927211*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"3ad6c158-8545-4427-add6-1df541bee80c"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"JWL_M06\"\>", 
+   "\[InvisibleSpace]", "\<\" finished. validation_passed = \"\>", "\[InvisibleSpace]",
+    "True"}],
+  SequenceForm["JWL_M06", " finished. validation_passed = ", True],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997498553927498*^9},
+ CellLabel->
+  "During evaluation of \
+In[133]:=",ExpressionUUID->"af347790-ae3d-4e68-aeab-6747b3802795"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{1365, 794},
+WindowMargins->{{Automatic, 14}, {Automatic, 30}},
+WindowTitle->"JWL M06 - EOS Symbolic Consistency",
+FrontEndVersion->"15.0 for Mac OS X ARM (64-bit) (July 2, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"1a0ded0b-92ee-4f58-9be2-f3129a31e25f"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[624, 23, 106, 0, 96, "Title",ExpressionUUID->"946015ba-0b79-43ac-8776-a00eb191fbcc"],
+Cell[733, 25, 195, 3, 52, "Subtitle",ExpressionUUID->"d9ba8595-e8ee-4285-9194-6d46cbbe6ee9"],
+Cell[931, 30, 242, 4, 33, "Text",ExpressionUUID->"a3e0f930-3aae-4e97-a3e6-8baff2337b5a"],
+Cell[CellGroupData[{
+Cell[1198, 38, 88, 0, 66, "Section",ExpressionUUID->"459449a1-16ac-4eff-87f1-fe782fe0bc06"],
+Cell[CellGroupData[{
+Cell[1311, 42, 626, 11, 116, "Input",ExpressionUUID->"a9c486a1-243a-4db4-ba1a-e7cbac695ffe"],
+Cell[1940, 55, 529, 12, 53, "Output",ExpressionUUID->"ec7b3279-3d5a-42aa-a8f9-771f8f7c079f"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2518, 73, 98, 0, 66, "Section",ExpressionUUID->"a19e9db3-445d-43ba-903c-f1d6f13edfea"],
+Cell[2619, 75, 343, 5, 55, "Text",ExpressionUUID->"e56b5eb5-99e0-476f-b16b-f86e399ac439"],
+Cell[CellGroupData[{
+Cell[2987, 84, 271, 7, 64, "Input",ExpressionUUID->"e2e07773-7e06-48bc-b270-2ce5ce576980"],
+Cell[3261, 93, 153, 3, 33, "Output",ExpressionUUID->"bdceeea3-c0fe-4e1b-ae87-bf39b02eefe1"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3463, 102, 105, 0, 66, "Section",ExpressionUUID->"b50f63a6-7f77-4bcc-a7cb-121b0ebb3b75"],
+Cell[3571, 104, 269, 4, 33, "Text",ExpressionUUID->"24b228a6-1823-47d1-9972-8133f7c92575"],
+Cell[CellGroupData[{
+Cell[3865, 112, 261, 6, 46, "Input",ExpressionUUID->"24a6dbc6-c15e-4f64-8b7c-65d726e14704"],
+Cell[4129, 120, 153, 3, 33, "Output",ExpressionUUID->"c466d982-2f82-4cb1-88d2-01bfbb3b8aa4"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4331, 129, 120, 0, 66, "Section",ExpressionUUID->"360ec1f3-48d4-4b95-a931-25a125732c41"],
+Cell[4454, 131, 236, 4, 33, "Text",ExpressionUUID->"90f52453-7b49-427d-83e2-542ff4d9eb65"],
+Cell[CellGroupData[{
+Cell[4715, 139, 176, 4, 29, "Input",ExpressionUUID->"679a5f1a-fa8c-42dd-b282-f1c95d42de6e"],
+Cell[4894, 145, 153, 3, 33, "Output",ExpressionUUID->"acd9ce7e-0a52-4f20-a393-1c0bb3521df8"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5096, 154, 98, 0, 66, "Section",ExpressionUUID->"c47cdd4a-baa3-49c7-9620-c561a4be2460"],
+Cell[5197, 156, 277, 7, 121, "Text",ExpressionUUID->"524d8213-4ca9-4a4b-b309-984d5534926c"],
+Cell[CellGroupData[{
+Cell[5499, 167, 319, 7, 64, "Input",ExpressionUUID->"a334e2a3-e9a9-420c-a054-3d9bed84ce24"],
+Cell[5821, 176, 155, 3, 33, "Output",ExpressionUUID->"59044c24-8dae-4e44-aa3e-b0ab1d7bd3cb"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6025, 185, 94, 0, 66, "Section",ExpressionUUID->"f58c236e-c4b8-42a5-8c25-0e28312ce50b"],
+Cell[6122, 187, 282, 4, 33, "Text",ExpressionUUID->"982644f4-8000-4e4e-864d-66a195354d35"],
+Cell[CellGroupData[{
+Cell[6429, 195, 194, 5, 29, "Input",ExpressionUUID->"63f8b940-bf5a-4c87-9385-f8f8ff18ff3a"],
+Cell[6626, 202, 272, 8, 48, "Output",ExpressionUUID->"6242e463-a0b4-47b2-af8e-671b8f8f2d09"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6947, 216, 81, 0, 66, "Section",ExpressionUUID->"c2f32c99-e1b6-4c68-bda0-9e4580d233c9"],
+Cell[7031, 218, 168, 3, 33, "Text",ExpressionUUID->"1eb14618-df71-4e6a-8360-831aa494fd90"],
+Cell[7202, 223, 579, 8, 77, "Text",ExpressionUUID->"3b18e440-e512-45ab-b238-a4d9a90e7f13"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7818, 236, 88, 0, 66, "Section",ExpressionUUID->"aa0a903e-654e-4ad0-a8e5-532a7204f68d"],
+Cell[7909, 238, 349, 5, 55, "Text",ExpressionUUID->"931f6832-3b05-4dd3-8b13-36fc8fb0da84"],
+Cell[CellGroupData[{
+Cell[8283, 247, 200, 5, 29, "Input",ExpressionUUID->"597dbe29-c1ba-4471-8b14-af34eaffc18e"],
+Cell[CellGroupData[{
+Cell[8508, 256, 322, 8, 23, "Print",ExpressionUUID->"5fc63dca-7dc0-43f0-8aa1-81acd02cf1eb"],
+Cell[8833, 266, 543, 14, 23, "Print",ExpressionUUID->"1dbea225-341e-426e-bb9d-40377a39993f"],
+Cell[9379, 282, 418, 10, 23, "Print",ExpressionUUID->"18467048-b2d5-4f14-ab5a-6cd2a9bc836e"],
+Cell[9800, 294, 487, 12, 23, "Print",ExpressionUUID->"c8e96b6f-f849-47b9-a545-730c9cc2a0b2"],
+Cell[10290, 308, 454, 10, 23, "Print",ExpressionUUID->"50dd5667-32a0-4927-9014-67a76981b65d"],
+Cell[10747, 320, 452, 10, 23, "Print",ExpressionUUID->"16cc1b24-d4d2-4eab-a07f-f4d95476ab63"],
+Cell[11202, 332, 497, 12, 23, "Print",ExpressionUUID->"3f97985c-9b9c-4352-83c2-a3dbdca6f0d1"],
+Cell[11702, 346, 448, 10, 23, "Print",ExpressionUUID->"ca99f736-d0d6-4efa-84ba-a74e4f31d4e8"],
+Cell[12153, 358, 663, 17, 23, "Print",ExpressionUUID->"3ad6c158-8545-4427-add6-1df541bee80c"],
+Cell[12819, 377, 411, 10, 23, "Print",ExpressionUUID->"af347790-ae3d-4e68-aeab-6747b3802795"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

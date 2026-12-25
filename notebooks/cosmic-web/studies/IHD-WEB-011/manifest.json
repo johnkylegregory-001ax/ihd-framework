@@ -1,0 +1,11 @@
+{
+  "01_state_normalization_feedback.png": "d448ffad1d3d231d365d8207efc22830c71de48c4c95092323b49e0b8f152c45",
+  "02_leakage_energy_budget.png": "96886bbefafbfc0a42dd9016e1360f58f53e2d4a6f483e31c93196f5ded4c13d",
+  "IHD-WEB-011.ipynb": "759018543f65c72de69b9ab22624f503d7f36dcfdbb0d7345f74a7d923739fcf",
+  "IHD-WEB-011_Derivation.md": "400e6f91c6930975cae51292eb6733e1ee31ab773a6a1d0af39f4b45c8b171c7",
+  "build_notebook.py": "cf3f54e404f3ea6b4fa4e1138f459cb66ee7623d919d219d071eec9f3ba9eab2",
+  "results.json": "df9f9719ec2ecaf327f69751ebc5a85bb7287a0374bef24aeb5f84c2506ff65a",
+  "source_excerpts.json": "38cafdd73d4e38a095a1f6e541b18122c3732723c837a1436f428c5eb5b7f2ca",
+  "state_closure_audit.py": "8f46eb75e4628c7e7845fc46ffc3e33ee0395f7780dee5ac477f4dc3dd02226a",
+  "threshold_source_excerpt.json": "fd6b923f2c1a5f5b664ce45766980353f40a68d4ad3cfde7de30f9c670248c93"
+}

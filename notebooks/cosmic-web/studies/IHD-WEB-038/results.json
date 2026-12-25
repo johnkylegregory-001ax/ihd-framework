@@ -1,0 +1,738 @@
+{
+  "study": "IHD-WEB-038",
+  "date_pacific": "2026-12-17",
+  "symbolic_residuals": {
+    "metric_exchange_identity": "0",
+    "driver_opposite_exchange": "0",
+    "counterterm_complete_force": "0",
+    "thermal_conserved_projection": "0",
+    "two_sector_rate": "0",
+    "noise_stationary_variance": "0",
+    "universal_vertex_null": "0"
+  },
+  "driver_checks": [
+    {
+      "expanding": false,
+      "max_balance_residual": 1.521295069084605e-11,
+      "energy_drift_fixed_volume": 6.794564910705958e-14,
+      "max_transfer_without_interaction_compensation": 0.6568389491993016,
+      "minimum_uncertainty_eigenvalue": 0.00022061135731024376,
+      "max_power_into_modes": 0.03502070074224704,
+      "min_power_into_modes": -0.03675047531947718,
+      "full_covariance_final": [
+        [
+          0.7250461884303898,
+          0.18713322425862883,
+          0.022086864831317547,
+          0.14584340719791195,
+          -0.30677176647102705,
+          0.1176817083336198
+        ],
+        [
+          0.18713322425862883,
+          0.3141535098584348,
+          0.00680909157151491,
+          0.05032100156183479,
+          -0.13867720113022278,
+          0.04930212586269032
+        ],
+        [
+          0.022086864831317683,
+          0.0068090915715149245,
+          0.14345387186826455,
+          0.017727088953115023,
+          -0.0023320775788197644,
+          0.0037393223070190224
+        ],
+        [
+          0.14584340719791164,
+          0.05032100156183459,
+          0.017727088953114985,
+          1.1881246704411692,
+          0.061200667534285796,
+          -0.03564459468238754
+        ],
+        [
+          -0.30677176647102633,
+          -0.13867720113022267,
+          -0.0023320775788197553,
+          0.0612006675342858,
+          1.3287854639288794,
+          -0.07299448208571781
+        ],
+        [
+          0.11768170833361999,
+          0.04930212586269037,
+          0.003739322307019044,
+          -0.03564459468238751,
+          -0.07299448208571789,
+          1.7753713923830403
+        ]
+      ],
+      "symmetric_normal_real": [
+        [
+          0.9565854294357793,
+          0.1539608753718978,
+          0.011133951594414326
+        ],
+        [
+          0.1539608753718978,
+          0.6463498758406545,
+          -0.004787079000807688
+        ],
+        [
+          0.01113395159441446,
+          -0.004787079000807683,
+          0.5046687603956115
+        ]
+      ],
+      "symmetric_normal_imag": [
+        [
+          -1.5057702965480893e-16,
+          0.14404251961459164,
+          -0.014869586187763573
+        ],
+        [
+          -0.14404251961459152,
+          5.3992676870537576e-17,
+          -0.02017697634784301
+        ],
+        [
+          0.014869586187763588,
+          0.02017697634784304,
+          1.103102636021657e-17
+        ]
+      ],
+      "pair_real": [
+        [
+          -0.23153924100538967,
+          0.11068546834526094,
+          0.030186788878974108
+        ],
+        [
+          0.11068546834526094,
+          -0.018042856123784905,
+          0.02280224195330211
+        ],
+        [
+          0.030186788878974226,
+          0.022802241953302146,
+          -0.002580208856685661
+        ]
+      ],
+      "pair_imag": [
+        [
+          0.14584340719791175,
+          -0.07287787673364748,
+          0.048033932851474274
+        ],
+        [
+          -0.07287787673364708,
+          -0.1386772011302227,
+          0.01709192769200966
+        ],
+        [
+          0.048033932851474365,
+          0.01709192769200968,
+          0.003739322307019033
+        ]
+      ],
+      "covariance_basis_frequencies": [
+        1.0,
+        2.0,
+        3.5
+      ]
+    },
+    {
+      "expanding": true,
+      "max_balance_residual": 9.9377598164474e-12,
+      "energy_drift_fixed_volume": null,
+      "max_transfer_without_interaction_compensation": 0.6515677206933008,
+      "minimum_uncertainty_eigenvalue": 0.00022113597172760156,
+      "max_power_into_modes": 0.03503015633144745,
+      "min_power_into_modes": -0.008961791412891117,
+      "full_covariance_final": [
+        [
+          1.0480772229057593,
+          0.32812101100963675,
+          0.0778964111335713,
+          -0.290930831896806,
+          0.07561636251689695,
+          -0.04114325227953111
+        ],
+        [
+          0.32812101100963675,
+          0.43307434519952304,
+          0.036846688527767846,
+          -0.03241929222907676,
+          0.14920016945271797,
+          -0.022635959729838454
+        ],
+        [
+          0.07789641113357139,
+          0.03684668852776779,
+          0.16577024330512125,
+          -0.0032141496545786546,
+          0.029988138162693502,
+          -0.006341894591486057
+        ],
+        [
+          -0.2909308318968062,
+          -0.03241929222907654,
+          -0.003214149654578731,
+          0.736472389854287,
+          0.1263642383464187,
+          -0.09949601417094193
+        ],
+        [
+          0.07561636251689784,
+          0.14920016945271808,
+          0.02998813816269353,
+          0.12636423834641866,
+          1.2543384763526009,
+          -0.055216852597166334
+        ],
+        [
+          -0.04114325227953101,
+          -0.022635959729838433,
+          -0.0063418945914860735,
+          -0.09949601417094237,
+          -0.055216852597165966,
+          1.5854046868872826
+        ]
+      ],
+      "symmetric_normal_real": [
+        [
+          0.892274806380023,
+          0.27669309685181287,
+          0.046273992217614614
+        ],
+        [
+          0.2766930968518128,
+          0.7466589642876731,
+          0.03830858294380712
+        ],
+        [
+          0.04627399221761458,
+          0.03830858294380711,
+          0.5165843096250025
+        ]
+      ],
+      "symmetric_normal_imag": [
+        [
+          -8.862822935930332e-17,
+          -0.049658322728627406,
+          0.007989435001230814
+        ],
+        [
+          0.04965832272862788,
+          5.819790976388161e-17,
+          0.028390877555429593
+        ],
+        [
+          -0.007989435001230859,
+          -0.028390877555429572,
+          -8.204555142555047e-18
+        ]
+      ],
+      "pair_real": [
+        [
+          0.15580241652573612,
+          0.18734008701758706,
+          0.09945684884293884
+        ],
+        [
+          0.18734008701758706,
+          0.11948972611137294,
+          0.059178591536923265
+        ],
+        [
+          0.09945684884293904,
+          0.05917859153692312,
+          0.06361154194292182
+        ]
+      ],
+      "pair_imag": [
+        [
+          -0.290930831896806,
+          0.003810519975730683,
+          -0.014002558399856523
+        ],
+        [
+          0.003810519975730841,
+          0.149200169452718,
+          0.011279700374736634
+        ],
+        [
+          -0.014002558399856424,
+          0.011279700374736626,
+          -0.006341894591486065
+        ]
+      ],
+      "covariance_basis_frequencies": [
+        1.0,
+        2.0,
+        3.5
+      ]
+    }
+  ],
+  "coupling_force_controls": [
+    {
+      "case": 0,
+      "xi": 0.08342412959454926,
+      "matrix_force": 0.07374860266421071,
+      "correlation_force": 0.07374860266421071,
+      "finite_parameter_derivative": 0.0737486026657538,
+      "error": 1.5430851041386973e-12
+    },
+    {
+      "case": 1,
+      "xi": 0.23191313820157206,
+      "matrix_force": 0.05355372080256988,
+      "correlation_force": 0.0535537208025699,
+      "finite_parameter_derivative": 0.05355372079879616,
+      "error": 3.773717449639946e-12
+    },
+    {
+      "case": 2,
+      "xi": 0.12289529075913797,
+      "matrix_force": 0.1237214723792832,
+      "correlation_force": 0.12372147237928315,
+      "finite_parameter_derivative": 0.1237214723778823,
+      "error": 1.4009071680476382e-12
+    },
+    {
+      "case": 3,
+      "xi": 0.23455314557787393,
+      "matrix_force": -0.00864576791979026,
+      "correlation_force": -0.008645767919790302,
+      "finite_parameter_derivative": -0.008645767926070018,
+      "error": 6.279757963634225e-12
+    },
+    {
+      "case": 4,
+      "xi": 0.13991648267847245,
+      "matrix_force": 0.1750418566371879,
+      "correlation_force": 0.17504185663718794,
+      "finite_parameter_derivative": 0.17504185663712887,
+      "error": 5.90361093344427e-14
+    },
+    {
+      "case": 5,
+      "xi": -0.2327518371118691,
+      "matrix_force": -0.018927085993003228,
+      "correlation_force": -0.01892708599300326,
+      "finite_parameter_derivative": -0.018927085991791374,
+      "error": 1.2118535341887338e-12
+    },
+    {
+      "case": 6,
+      "xi": 0.22011112431176688,
+      "matrix_force": -0.023418095164883863,
+      "correlation_force": -0.023418095164883856,
+      "finite_parameter_derivative": -0.023418095165820267,
+      "error": 9.364037323322805e-13
+    },
+    {
+      "case": 7,
+      "xi": -0.27181465876838834,
+      "matrix_force": 0.0193185016646552,
+      "correlation_force": 0.019318501664655208,
+      "finite_parameter_derivative": 0.01931850166428134,
+      "error": 3.7386066464861756e-13
+    },
+    {
+      "case": 8,
+      "xi": -0.013810863129425754,
+      "matrix_force": 0.027336038087570794,
+      "correlation_force": 0.02733603808757079,
+      "finite_parameter_derivative": 0.027336038086229694,
+      "error": 1.3411008414898618e-12
+    },
+    {
+      "case": 9,
+      "xi": -0.2849791289248726,
+      "matrix_force": 0.11827430595860772,
+      "correlation_force": 0.1182743059586077,
+      "finite_parameter_derivative": 0.11827430595913134,
+      "error": 5.236228117766473e-13
+    },
+    {
+      "case": 10,
+      "xi": -0.13506923536430648,
+      "matrix_force": 0.05531870534616097,
+      "correlation_force": 0.05531870534616096,
+      "finite_parameter_derivative": 0.055318705347783916,
+      "error": 1.6229448340787656e-12
+    },
+    {
+      "case": 11,
+      "xi": 0.2450490643452627,
+      "matrix_force": 0.17502619664273575,
+      "correlation_force": 0.1750261966427358,
+      "finite_parameter_derivative": 0.17502619664796096,
+      "error": 5.225209154247068e-12
+    },
+    {
+      "case": 12,
+      "xi": -0.22610044465869866,
+      "matrix_force": 0.018515699816898008,
+      "correlation_force": 0.01851569981689799,
+      "finite_parameter_derivative": 0.01851569981559144,
+      "error": 1.3065659665301155e-12
+    },
+    {
+      "case": 13,
+      "xi": 0.18903682927703497,
+      "matrix_force": 0.13940388638388804,
+      "correlation_force": 0.13940388638388798,
+      "finite_parameter_derivative": 0.1394038863816193,
+      "error": 2.2687407508215074e-12
+    },
+    {
+      "case": 14,
+      "xi": -0.2566016958279194,
+      "matrix_force": 0.013379712034257283,
+      "correlation_force": 0.013379712034257267,
+      "finite_parameter_derivative": 0.013379712034461389,
+      "error": 2.0410582945995515e-13
+    },
+    {
+      "case": 15,
+      "xi": -0.028658901959054406,
+      "matrix_force": 0.17666695315127082,
+      "correlation_force": 0.1766669531512708,
+      "finite_parameter_derivative": 0.17666695315150016,
+      "error": 2.293443213119417e-13
+    },
+    {
+      "case": 16,
+      "xi": -0.13443000882413972,
+      "matrix_force": -0.02961032017467952,
+      "correlation_force": -0.029610320174679548,
+      "finite_parameter_derivative": -0.029610320170391113,
+      "error": 4.288406435515313e-12
+    },
+    {
+      "case": 17,
+      "xi": 0.11884393436357937,
+      "matrix_force": 0.10182390443846714,
+      "correlation_force": 0.10182390443846712,
+      "finite_parameter_derivative": 0.10182390443654452,
+      "error": 1.922628722894615e-12
+    },
+    {
+      "case": 18,
+      "xi": -0.14982624225043642,
+      "matrix_force": 0.10147955078953906,
+      "correlation_force": 0.10147955078953905,
+      "finite_parameter_derivative": 0.10147955079085795,
+      "error": 1.3188894421034547e-12
+    },
+    {
+      "case": 19,
+      "xi": 0.09994872874293026,
+      "matrix_force": 0.15734401305755968,
+      "correlation_force": 0.15734401305755966,
+      "finite_parameter_derivative": 0.15734401305580917,
+      "error": 1.7505163985021e-12
+    },
+    {
+      "case": 20,
+      "xi": -0.2542839908546047,
+      "matrix_force": 0.06381963603294817,
+      "correlation_force": 0.06381963603294816,
+      "finite_parameter_derivative": 0.0638196360310322,
+      "error": 1.915967384746864e-12
+    },
+    {
+      "case": 21,
+      "xi": 0.011009748150136667,
+      "matrix_force": -0.01244271785852386,
+      "correlation_force": -0.012442717858523888,
+      "finite_parameter_derivative": -0.012442717854233024,
+      "error": 4.290836783105156e-12
+    },
+    {
+      "case": 22,
+      "xi": 0.2815154512506051,
+      "matrix_force": 0.178818145471346,
+      "correlation_force": 0.17881814547134597,
+      "finite_parameter_derivative": 0.17881814546973596,
+      "error": 1.610045430311402e-12
+    },
+    {
+      "case": 23,
+      "xi": 0.21591954671775954,
+      "matrix_force": 0.13140234100266374,
+      "correlation_force": 0.13140234100266363,
+      "finite_parameter_derivative": 0.13140234100271392,
+      "error": 5.0182080713057076e-14
+    }
+  ],
+  "projection_controls": [
+    {
+      "case": 0,
+      "modes": 2,
+      "temperature": 0.820325343681426,
+      "common_coupling": true,
+      "projected_susceptibility": -1.35339354461821e-16,
+      "finite_state_response": -9.073033770694876e-13,
+      "error": 9.071680377150257e-13
+    },
+    {
+      "case": 1,
+      "modes": 3,
+      "temperature": 0.5285145018908031,
+      "common_coupling": false,
+      "projected_susceptibility": 0.007787009529231474,
+      "finite_state_response": 0.007787009545796737,
+      "error": 1.656526305016115e-11
+    },
+    {
+      "case": 2,
+      "modes": 4,
+      "temperature": 0.47133464110144047,
+      "common_coupling": false,
+      "projected_susceptibility": 0.05579969475878334,
+      "finite_state_response": 0.055799694758968836,
+      "error": 1.8549745073315194e-13
+    },
+    {
+      "case": 3,
+      "modes": 5,
+      "temperature": 1.743877934475389,
+      "common_coupling": false,
+      "projected_susceptibility": 2.1180536222888144,
+      "finite_state_response": 2.118053623059809,
+      "error": 7.7099437945094e-10
+    },
+    {
+      "case": 4,
+      "modes": 6,
+      "temperature": 1.416299989611391,
+      "common_coupling": true,
+      "projected_susceptibility": -1.254223577229322e-15,
+      "finite_state_response": 1.6861736407407465e-11,
+      "error": 1.6862990630984694e-11
+    },
+    {
+      "case": 5,
+      "modes": 2,
+      "temperature": 1.650413476666332,
+      "common_coupling": false,
+      "projected_susceptibility": 0.004438650141595835,
+      "finite_state_response": 0.004438650138485791,
+      "error": 3.1100434727537873e-12
+    },
+    {
+      "case": 6,
+      "modes": 3,
+      "temperature": 0.9460573570678961,
+      "common_coupling": false,
+      "projected_susceptibility": 1.0097052387234347,
+      "finite_state_response": 1.0097052393130617,
+      "error": 5.896270138805448e-10
+    },
+    {
+      "case": 7,
+      "modes": 4,
+      "temperature": 1.1906131016043449,
+      "common_coupling": false,
+      "projected_susceptibility": 0.28653842541556895,
+      "finite_state_response": 0.28653842562083964,
+      "error": 2.0527068933517967e-10
+    },
+    {
+      "case": 8,
+      "modes": 5,
+      "temperature": 1.9581101894014865,
+      "common_coupling": true,
+      "projected_susceptibility": 0.0,
+      "finite_state_response": 9.79484200996929e-11,
+      "error": 9.79484200996929e-11
+    },
+    {
+      "case": 9,
+      "modes": 6,
+      "temperature": 1.2475490922194767,
+      "common_coupling": false,
+      "projected_susceptibility": 1.5490031074221406,
+      "finite_state_response": 1.5490031081074784,
+      "error": 6.853377865212451e-10
+    },
+    {
+      "case": 10,
+      "modes": 2,
+      "temperature": 0.8435564556659939,
+      "common_coupling": false,
+      "projected_susceptibility": 0.036550644771033494,
+      "finite_state_response": 0.03655064477308416,
+      "error": 2.050665193209511e-12
+    },
+    {
+      "case": 11,
+      "modes": 3,
+      "temperature": 1.4133334403433304,
+      "common_coupling": false,
+      "projected_susceptibility": 1.0274792813890128,
+      "finite_state_response": 1.0274792819387082,
+      "error": 5.496954003092469e-10
+    },
+    {
+      "case": 12,
+      "modes": 4,
+      "temperature": 0.8322030953606152,
+      "common_coupling": true,
+      "projected_susceptibility": 0.0,
+      "finite_state_response": 1.692273547723354e-11,
+      "error": 1.692273547723354e-11
+    },
+    {
+      "case": 13,
+      "modes": 5,
+      "temperature": 0.9998383388735075,
+      "common_coupling": false,
+      "projected_susceptibility": 0.6654684769683237,
+      "finite_state_response": 0.6654684770409528,
+      "error": 7.26291249364408e-11
+    },
+    {
+      "case": 14,
+      "modes": 6,
+      "temperature": 1.5922038449622504,
+      "common_coupling": false,
+      "projected_susceptibility": 3.481122531782736,
+      "finite_state_response": 3.481122533465908,
+      "error": 1.6831718241405724e-09
+    },
+    {
+      "case": 15,
+      "modes": 2,
+      "temperature": 1.7176863927203958,
+      "common_coupling": false,
+      "projected_susceptibility": 0.7784574411773418,
+      "finite_state_response": 0.7784574415655255,
+      "error": 3.8818370740045793e-10
+    },
+    {
+      "case": 16,
+      "modes": 3,
+      "temperature": 0.5550961426253027,
+      "common_coupling": true,
+      "projected_susceptibility": -2.000055376667555e-16,
+      "finite_state_response": -4.6170251515531505e-12,
+      "error": 4.616825146015484e-12
+    },
+    {
+      "case": 17,
+      "modes": 4,
+      "temperature": 1.6585391953788258,
+      "common_coupling": false,
+      "projected_susceptibility": 1.784890748329427,
+      "finite_state_response": 1.7848907490139723,
+      "error": 6.845453093262677e-10
+    },
+    {
+      "case": 18,
+      "modes": 5,
+      "temperature": 0.9006337468415924,
+      "common_coupling": false,
+      "projected_susceptibility": 0.9208537293976774,
+      "finite_state_response": 0.9208537301264049,
+      "error": 7.287275227696455e-10
+    },
+    {
+      "case": 19,
+      "modes": 6,
+      "temperature": 0.7782591189008605,
+      "common_coupling": false,
+      "projected_susceptibility": 0.42539487261951964,
+      "finite_state_response": 0.4253948727142049,
+      "error": 9.468525963285401e-11
+    },
+    {
+      "case": 20,
+      "modes": 2,
+      "temperature": 1.040230930329618,
+      "common_coupling": true,
+      "projected_susceptibility": 4.2691406004370977e-16,
+      "finite_state_response": 3.6202737569959245e-12,
+      "error": 3.6198468429358808e-12
+    },
+    {
+      "case": 21,
+      "modes": 3,
+      "temperature": 1.629522377785218,
+      "common_coupling": false,
+      "projected_susceptibility": 2.0291143301249024,
+      "finite_state_response": 2.029114330722502,
+      "error": 5.97599747464983e-10
+    },
+    {
+      "case": 22,
+      "modes": 4,
+      "temperature": 1.574900860558174,
+      "common_coupling": false,
+      "projected_susceptibility": 2.500457836066836,
+      "finite_state_response": 2.500457837313376,
+      "error": 1.246539760302312e-09
+    },
+    {
+      "case": 23,
+      "modes": 5,
+      "temperature": 1.153388126837525,
+      "common_coupling": false,
+      "projected_susceptibility": 0.5418596128635194,
+      "finite_state_response": 0.5418596129835296,
+      "error": 1.2001022398067107e-10
+    }
+  ],
+  "exchange_control": {
+    "T": 0.7,
+    "heat_capacity_retained": 2.0,
+    "heat_capacity_unresolved": 5.0,
+    "conductance": 0.3,
+    "d_retained": 1.2,
+    "d_unresolved": 0.4,
+    "exchange_rate": 0.21,
+    "effective_heat_capacity": 1.4285714285714286,
+    "closed_redistribution_susceptibility": 0.6399999999999999,
+    "fixed_temperature_susceptibility": 2.5759999999999996,
+    "conserved_mode_subtraction": 1.9360000000000002,
+    "exchange_variance": 0.7,
+    "noise_current_covariance": [
+      [
+        0.294,
+        -0.294
+      ],
+      [
+        -0.294,
+        0.294
+      ]
+    ],
+    "stationary_energy_covariance": [
+      [
+        0.7,
+        -0.6999999999999998
+      ],
+      [
+        -0.6999999999999998,
+        0.7
+      ]
+    ],
+    "lyapunov_residual": 5.551115123125783e-17,
+    "forced_time_response_error": 6.534051077977665e-11,
+    "conserved_energy_residual": 0.0,
+    "scope": "Conditional near-equilibrium, low-frequency classical noise; no physical IHD conductance is inferred"
+  },
+  "max_projection_error": 1.6831718241405724e-09,
+  "scope": "Coarse coupling and conserved energy exchange; conditional controls, no cosmological fit",
+  "open_inputs": [
+    "Native resolved/unresolved coupling and metric vertices",
+    "Physical mode measure",
+    "Actual coarse initial covariance",
+    "Irreversible exchange kernel and noise",
+    "Independent gravitational amplitude and finite-k response"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "local_sources": [
+    {
+      "source": "IHD-WEB-017/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+    },
+    {
+      "source": "IHD-WEB-012/IHD-WEB-012_Derivation.md",
+      "sha256": "db0fd3201d304466a1831e28cfc3070e621b2ce81b300c26053ae28b99fd0bfa"
+    },
+    {
+      "source": "IHD-WEB-013/IHD-WEB-013_Derivation.md",
+      "sha256": "d4b453910e1abb0a39d55a55f365be599451d93dca966d38e9e7ccac12fdb2e4"
+    },
+    {
+      "source": "IHD-WEB-015/IHD-WEB-015_Metric_Mixing.md",
+      "sha256": "d9fec299bc33a7f2214b0f27c18c933a60660762eb423dd61a2b40f87dadc342"
+    },
+    {
+      "source": "IHD-WEB-014/IHD-WEB-014_Spatial_Map.md",
+      "sha256": "ba42a3399c6e0e95a99ec20503feb42540f876a26ddd24aa5ddb7518bef1ff1c"
+    }
+  ],
+  "native_quadratic_source": {
+    "library_file_id": "libfile_74bb7f46b7788191abdad40a84532b9d",
+    "pages": [
+      6,
+      7,
+      8
+    ],
+    "read_in_preceding_turn": true
+  },
+  "external_primary_sources": [
+    "https://doi.org/10.1103/PhysRev.166.1272",
+    "https://arxiv.org/abs/2403.16806",
+    "https://arxiv.org/abs/1012.3144"
+  ]
+}

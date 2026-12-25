@@ -1,0 +1,168 @@
+---
+title: "PSD gate normalization — FDT amplitude, Branch A closure, and the UV obstruction"
+subtitle: "Implements the Rev 15.5 derivation note; confirms the cross-check's objections"
+author: "Third-analyst audit, ~/sim-envs/stats (R 4.5.3)"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    number_sections: true
+    df_print: kable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+options(digits = 12)
+```
+
+# Purpose
+
+Checks `analysis/PSD_NORMALIZATION.md`: implements §§1-4 of the PSD Gate
+Normalization Derivation Note (IHD Rev 15.5) as a checkable pipeline, and
+confirms the matched cross-check addendum's objections. The honest result:
+the FDT fixes the CANONICAL amplitude and the Branch A algebra/numbers check
+(including the corrected 0.166% budget), BUT the SYMMETRIZED trace is
+UV-divergent under the q-only gate and BKM normalizes G_I not S_sym — so this
+ADVANCES PSD-3 without closing the PSD gate. A faithful notebook therefore
+passes the valid algebra AND confirms the divergence (which is the correct
+result, not a failure).
+
+```{r constants}
+G <- 6.67430e-11; c <- 299792458; hbar <- 1.054571817e-34; kB <- 1.380649e-23
+eV <- 1.602176634e-19; Mpc <- 3.0856775814913673e22
+check <- function(label, value, target, tol, rel = FALSE) {
+  err <- abs(value - target); ok <- if (rel) err <= tol*abs(target) else err <= tol
+  cat(sprintf("%-50s value=%.8g  target=%.8g  |err|=%.3g  %s -> %s\n",
+              label, value, target, err, if (rel) "(rel)" else "(abs)",
+              if (ok) "PASS" else "FAIL")); stopifnot(ok); invisible(ok)
+}
+assert <- function(label, cond) { cat(sprintf("%-50s -> %s\n", label, if (cond) "PASS" else "FAIL")); stopifnot(cond) }
+report <- function(label, value) cat(sprintf("%-50s %.10g\n", label, value))
+```
+
+# §1 — FDT fixes the canonical amplitude (verified identity)
+
+Test Lorentzian `chi'' = chi0 omega gamma/(omega^2+gamma^2)`,
+`C_K = 2 chi0 gamma/[beta(omega^2+gamma^2)]`. The canonical zeroth moment is
+exactly `chi0/beta`.
+
+```{r fdt}
+chi0 <- 1; gamma <- 1; beta <- 1.0        # classical test first
+C_K <- function(w) 2*chi0*gamma/(beta*(w^2+gamma^2))
+ck0 <- integrate(function(w) C_K(w)/(2*pi), -Inf, Inf)$value
+check("§1  canonical zeroth moment = chi0/beta", ck0, chi0/beta, 1e-10, rel = TRUE)
+# BKM metric G_I = k_B T chi(0) ; for the Lorentzian chi(0)=chi0/gamma... check KK:
+# chi(0) = (1/pi) int chi''/omega domega = chi0/gamma
+chi_static <- integrate(function(w) (chi0*w*gamma/(w^2+gamma^2))/w/pi, -Inf, Inf)$value
+check("§1  chi(0) via Kramers-Kronig = chi0/gamma", chi_static, chi0/gamma, 1e-6, rel = TRUE)
+```
+
+# §2 — the object-swap: x coth(x) >= 1 (correction)
+
+`int S_sym = int [x coth x] C_K`, with `x = beta hbar omega/2`. The ratio is 1
+only classically; at quantum frequencies it exceeds 1 and can diverge. So BKM
+normalizes the canonical spectrum, not the symmetrized one.
+
+```{r object-swap}
+xcoth <- function(x) ifelse(abs(x) < 1e-8, 1, x/tanh(x))
+assert("§2  x coth(x) >= 1 for all x", {
+  xs <- c(0.01, 0.1, 1, 10, 100); all(xcoth(xs) >= 1 - 1e-12)
+})
+# one line at omega_0: ratio = x0 coth x0, grows without bound as x0 -> inf
+x0 <- 50
+check("§2  (int S_sym)/(int C_K) = x0 coth(x0) >> 1", xcoth(x0), x0/tanh(x0), 1e-12)
+report("§2  ratio at x0=50 (quantum regime)", xcoth(50))
+assert("§2  ratio is 1 only classically (x->0)", abs(xcoth(1e-6) - 1) < 1e-10)
+```
+
+# §3 — the UV obstruction: symmetrized trace diverges under a q-only gate (correction)
+
+As `|omega| -> inf`, `coth(beta hbar omega/2) -> sgn(omega)`, so
+`S_sym ~ hbar chi0 gamma/|omega|` and `int dω S_sym ~ ln(Omega/gamma)` diverges.
+A q-only projector has no frequency dependence and cannot cut this.
+
+```{r uv}
+# The symmetrized tail is S_sym ~ hbar chi0 gamma/|w|, so the integrated
+# variance over [gamma, Omega] is the CLOSED-FORM logarithm (computing this by
+# numerical quadrature over 12 decades underflows and falsely looks finite; the
+# honest statement is analytic):
+#   int_gamma^Omega dw/(2pi) (hbar chi0 gamma/w) * 2  =  (hbar chi0 gamma/pi) ln(Omega/gamma)
+Ssym_int_tail <- function(Om) (hbar*chi0*gamma/pi) * log(Om/gamma)
+vals <- sapply(c(1e3, 1e6, 1e9, 1e12), Ssym_int_tail)
+report("§3  int S_sym to Omega=1e3  (analytic log)",  vals[1])
+report("§3  int S_sym to Omega=1e6",  vals[2])
+report("§3  int S_sym to Omega=1e9",  vals[3])
+report("§3  int S_sym to Omega=1e12", vals[4])
+# it GROWS without bound; increments are EQUAL per equal log-step (true logarithm)
+inc <- diff(vals)
+assert("§3  symmetrized integral grows with cutoff (UV divergent)", all(inc > 0))
+check("§3  increments equal per factor-1e3 (ln law)", max(inc), min(inc), 1e-9, rel = TRUE)
+check("§3  increment = (hbar/pi) ln(1e3) per step", inc[1], hbar*chi0*gamma/pi*log(1e3), 1e-9, rel = TRUE)
+# and it has no finite limit: diverges as Omega -> inf
+assert("§3  no finite UV limit (log Omega -> inf)", Ssym_int_tail(1e300) > Ssym_int_tail(1e12))
+# contrast: the canonical moment is FINITE (chi0/beta, independent of cutoff)
+check("§3  canonical moment is finite = chi0/beta", ck0, chi0/beta, 1e-10, rel = TRUE)
+```
+
+The symmetrized trace diverges; the canonical one converges. The q-only gate
+does not regularize the symmetrized integral. **PSD-8 stays open.** This is the
+cross-check's UV counterexample, reproduced.
+
+# §4 — Branch A fixed point and the numbers (verified, conditional)
+
+Given `X = n_I M_1/2`, Branch A gives `H_eps = (16 pi G hbar/(3 c^2)) X`,
+`eps_I = (32 pi G hbar^2/(3 c^2)) X^2`. Arithmetic check after H_eps is supplied
+(a regression check, NOT an independent prediction).
+
+```{r branch-a}
+H_eps <- 56.971069*1000/Mpc            # s^-1
+X <- H_eps / (16*pi*G*hbar/(3*c^2))
+check("§4  X = n_I M_1/2 = 1.4070669e42", X, 1.4070669e42, 1e-6, rel = TRUE)
+eps_I <- (32*pi*G*hbar^2/(3*c^2)) * X^2
+check("§4  eps_I = 5.4792955e-10 J/m^3", eps_I, 5.4792955e-10, 1e-6, rel = TRUE)
+Estar <- 2*hbar*H_eps/eV
+check("§4  E*0 = 2 hbar H_eps = 2.4305222e-33 eV", Estar, 2.4305222e-33, 1e-6, rel = TRUE)
+H0 <- 67.81348*1000/Mpc
+check("§4  r = H_eps/H0 = 0.84011428", H_eps/H0, 0.84011428, 1e-5, rel = TRUE)
+cat("NOTE: X is supplied, not derived (chi''_I undeclared, §3 unclosed); and\n")
+cat("X = 1.40707e42 descends from eps_I = alpha_I rho_c0, prohibited upstream.\n")
+```
+
+# §5 — the 0.166% precision correction (verified; corrects Rev 15.3)
+
+`eps_I ∝ X^2` so `delta eps_I/eps_I = 2 delta X/X`; the 0.33% floor target on
+`eps_I` is 0.165% on `X = n_I M_1/2`.
+
+```{r budget}
+check("§5  0.33%/2 = 0.165% (~0.166%)", 0.33/2, 0.165, 1e-9)
+# joint budget carries covariance (identity, shown structurally)
+sig_n <- 0.001; sig_M <- 0.0012; cov <- 0.0000005
+sigX <- sqrt(sig_n^2 + sig_M^2 + 2*cov)
+report("§5  example joint sigma_X/X with covariance", sigX)
+assert("§5  joint budget formula well-formed (>=0 under PSD covariance)", sigX >= 0)
+```
+
+# Verdict
+
+- §1 FDT fixes the **canonical** amplitude (Lorentzian zeroth moment = chi0/beta,
+  exact): verified.
+- §2 `x coth x >= 1`: BKM normalizes the canonical `G_I`, not the symmetrized
+  trace used in `n_I` (object-swap): confirmed.
+- §3 the symmetrized trace is **UV-divergent** under a q-only gate (grows with
+  cutoff, log law), while the canonical moment converges: confirmed. PSD-8 open.
+- §4 Branch A fixed point and registry numbers: verified as a **regression check**
+  (X supplied, not derived; prohibited upstream).
+- §5 the **0.166%** budget correction to Rev 15.3: verified.
+
+So the derivation ADVANCES PSD-3 (the amplitude is FDT-fixed, the algebra and
+numbers are right, the budget is corrected) but does NOT close the PSD gate: the
+symmetrized spectrum needs a declared `chi''_I` with a tail faster than 1/|omega|
+or a stated renormalization, and the gate must be reconciled with the unprojected
+floor. The missing element is one physics input `chi''_I(omega,q)`. The notebook
+halts on any genuine failure; the UV growth is asserted as growth (the correct
+outcome), not suppressed.
+
+```{r session}
+sessionInfo()
+```

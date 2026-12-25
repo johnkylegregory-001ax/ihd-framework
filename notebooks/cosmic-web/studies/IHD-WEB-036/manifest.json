@@ -1,0 +1,78 @@
+{
+  "study": "IHD-WEB-036",
+  "date_pacific": "2026-12-17",
+  "algorithm": "SHA-256",
+  "scope": "Every regular study file except manifest.json; generated __pycache__ excluded",
+  "files": [
+    {
+      "path": "01_metric_curvature_and_compression.png",
+      "bytes": 118356,
+      "sha256": "8cfa0f69811a7de0a9229c4103adf4912a4dfde228389d4cdc219db7c5d4aec8"
+    },
+    {
+      "path": "02_metric_source_frequency_response.png",
+      "bytes": 111883,
+      "sha256": "8e32b5f6ef27251f0e710eb0d4059df82a5e241b95843a9822d4c31a039caea2"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 1921,
+      "sha256": "2dc1bbce0fdc6a814b71fb4609a598bbfa6872f6413bf6cdc10ce004a3d7ad92"
+    },
+    {
+      "path": "IHD-WEB-036_Metric_Completion_and_Compression.ipynb",
+      "bytes": 319882,
+      "sha256": "d3fcea6586c146b57ce01bbe1c6af85a1ed7b5f063d895b30f5c466b697215bf"
+    },
+    {
+      "path": "IHD-WEB-036_Metric_Completion_and_Compression.md",
+      "bytes": 19805,
+      "sha256": "7babf6f9bf6d536fd307a53f842539d433d8e52f9b416fd2ac7c4ea84e22393e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2534,
+      "sha256": "2b6a3b5ba4c4c6148a53c2729f2171fa2a402671b7b94662e795a92db729cadc"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 6570,
+      "sha256": "cc4e297ec8594a0d9f237b485844195658516fc5feca266750085207a9e7a38f"
+    },
+    {
+      "path": "coupling_candidates.csv",
+      "bytes": 361,
+      "sha256": "d0389f5a731b3d4a78e18d69554e0f282f4578417566f57383aa074034d07cd7"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 146,
+      "sha256": "b6dfe4e22f8b199bacc4cb8b63b9b3e5393f2af7105286a2e9863905792e5acf"
+    },
+    {
+      "path": "gaussian_metric_controls.csv",
+      "bytes": 7083,
+      "sha256": "ccdd5ac29575ecd6aedfb6a108e297887a8e6a8521e20c14160433d15864a9de"
+    },
+    {
+      "path": "metric_completion.py",
+      "bytes": 14748,
+      "sha256": "ace2678abe363dbbcd273972405cf0b4d86541ab8fdd52a1a3a6def8b594b225"
+    },
+    {
+      "path": "metric_frequency_response.csv",
+      "bytes": 16485,
+      "sha256": "a64ceb6da730f0db2c747e53de216fc5ce97597fad493b8da08349c1aee59741"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 4349,
+      "sha256": "f4b15b2935d9677df3297c23416b93486635b684d7955b69d54a3c90a1abfc8a"
+    },
+    {
+      "path": "results.json",
+      "bytes": 76154,
+      "sha256": "e1ddcdbe86184ddc0618bc4c5037553524de2c1fe9892e900ab4d86b018d1fb8"
+    }
+  ]
+}

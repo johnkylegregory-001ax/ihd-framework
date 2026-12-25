@@ -1,0 +1,107 @@
+{
+  "study": "IHD-WEB-029",
+  "ancestor_preservation": {
+    "inputs/IHD-WEB-027_Coarse_Action_and_Metric_Response.md": true,
+    "inputs/IHD-WEB-028_Joint_Metric_Response_Matching.md": true,
+    "inputs/WEB027_results.json": true,
+    "inputs/WEB028_results.json": true
+  },
+  "notebook_code_cells_executed": 6,
+  "files": [
+    {
+      "path": "01_density_momentum_cancellation.png",
+      "bytes": 107310,
+      "sha256": "fc9d7f08694e3202712f26d4a9d1d544363de7bd6ff04191e5c634c4ee9b59d9"
+    },
+    {
+      "path": "02_constraint_reduced_jeans_control.png",
+      "bytes": 93615,
+      "sha256": "e3778075a4770aedf362c9b14ca225f14c00919a9ce7ed1a0dcceb504b9b7f89"
+    },
+    {
+      "path": "03_retarded_constraint_response.png",
+      "bytes": 140220,
+      "sha256": "f3caa87078fff9f096893d6c59038b3dc25746d9d0cabf60bba1b33a76fab2c7"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 3121,
+      "sha256": "d85e011732beab173933420e2ceab03316541a410dcf42b7f4f1b7fc6d95482a"
+    },
+    {
+      "path": "IHD-WEB-029_Constraint_Reduction_and_Causal_Response.md",
+      "bytes": 17160,
+      "sha256": "6d075ae72e28003b1878ca3a4c0fecc81b2ac4e56b7a685a7bc93ab6e2c118a5"
+    },
+    {
+      "path": "IHD-WEB-029_Executed.ipynb",
+      "bytes": 467426,
+      "sha256": "46b89b450339b0706d9f2e8881ca1c17b7080d050847e0e500b6cce744115244"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1493,
+      "sha256": "be623d9e7c95ce75a8a0d203d0d69391bf2d65b01f710c85bb18f9f881a0c779"
+    },
+    {
+      "path": "build_package.py",
+      "bytes": 6085,
+      "sha256": "8244e6da7b0f79e306df66eef9e76a03ab9ca359e04bc80ae4ebfdb14e0897b7"
+    },
+    {
+      "path": "constraint_controls.csv",
+      "bytes": 110266,
+      "sha256": "8a8aabb81f01aab2b3afe5e5d4db6e8d955481780bac65bf6febe6764779dffa"
+    },
+    {
+      "path": "constraint_response.py",
+      "bytes": 16728,
+      "sha256": "22dfaa2083daf8d2c07434a56439a13fec346b33bc0ed4bae124f3714e9359a3"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "inputs/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "bytes": 16755,
+      "sha256": "2b933baeabeac9bc0aea29313183779c10e48c74247d2b5cf5009ef35f701384"
+    },
+    {
+      "path": "inputs/IHD-WEB-028_Joint_Metric_Response_Matching.md",
+      "bytes": 15665,
+      "sha256": "cd53635cc18fbf88dea2fff094ad68822ecf8ff9566b9227cc8757fbf6fef391"
+    },
+    {
+      "path": "inputs/WEB027_results.json",
+      "bytes": 3953,
+      "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+    },
+    {
+      "path": "inputs/WEB028_results.json",
+      "bytes": 3203,
+      "sha256": "3e1b575a187ee6b166c37485758e7b87b0f74085bba8ede591ae0209b091a027"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 951,
+      "sha256": "666d245ab1b87ba98f0275179cecc86be9034d03884e36f7e5dd16a833081be4"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "results.json",
+      "bytes": 5791,
+      "sha256": "bc5075bbc7bbe4604d017dcfa2a831e2061cce5aeaf9f1500e7c7710ae96b48f"
+    },
+    {
+      "path": "retarded_constraint_pulse.csv",
+      "bytes": 47855,
+      "sha256": "772afaf4b9cbb5ba428a931eccd7fb50138acf5a9563a49e879c8c8c25934fec"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "notebook_id": "IHD-FSH-001",
+  "paper_id": "DESI-FSH-001",
+  "paper_arxiv_id": "2610.21235",
+  "paper_url": "https://arxiv.org/abs/2610.21235",
+  "source": {
+    "status": "PASS",
+    "sha256": "136449b1f54fff9d3c70c83ad544bf6e5a57d088e804da7669d582846bcd9c94",
+    "expected_sha256": "136449b1f54fff9d3c70c83ad544bf6e5a57d088e804da7669d582846bcd9c94",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/02_DESI_FULL_SHAPE_AP/2026_Song_DESI_LRG2_Varying_Power_Spectrum_Shape_arxiv261021235v1.pdf",
+    "bytes": 1361740
+  },
+  "sample_overlap": "DESI DR1 full-shape; joint papers include correlated DR2 BAO",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "PASS",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "full_shape",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {
+      "alpha_iso": [
+        0.95,
+        -0.016,
+        0.017
+      ],
+      "alpha_AP": [
+        1.03,
+        -0.058,
+        0.064
+      ],
+      "f_sigma8": [
+        0.444,
+        -0.047,
+        0.05
+      ]
+    },
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "geometry": {
+      "rows": [
+        {
+          "z": 0.7,
+          "E_IHD": 1.477687024449342,
+          "E_LCDM": 1.476475304480722,
+          "H_ratio_IHD_to_LCDM": 1.0008206842098495,
+          "dimensionless_DM_IHD": 0.584359550237399,
+          "dimensionless_DH_IHD": 0.6767332888861554,
+          "dimensionless_DM_LCDM": 0.584659096908125,
+          "F_AP_IHD": 0.863500524998858,
+          "F_AP_LCDM": 0.8632347181248478,
+          "AP_ratio_IHD_to_LCDM": 1.0003079195825066
+        }
+      ],
+      "units": "E and F_AP dimensionless; DM and DH in c/H0",
+      "status": "PASS",
+      "interpretation": "Kinematic diagnostic at the existing Rev 15.4 observational IHD fit; not a new fit or perturbation prediction"
+    },
+    "published_LRG2": {
+      "alpha_iso": [
+        0.95,
+        -0.016,
+        0.017
+      ],
+      "alpha_AP": [
+        1.03,
+        -0.058,
+        0.064
+      ],
+      "f_sigma8": [
+        0.444,
+        -0.047,
+        0.05
+      ],
+      "note": "Paper's DR1 LRG2 constraints; joint covariance absent, so no chi-square or IHD growth fit"
+    }
+  }
+}

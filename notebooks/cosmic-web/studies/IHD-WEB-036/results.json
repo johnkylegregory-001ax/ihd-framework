@@ -1,0 +1,2092 @@
+{
+  "study": "IHD-WEB-036",
+  "date_pacific": "2026-12-17",
+  "scope": "Conditional covariant local completion and finite Gaussian metric-source checks",
+  "physical_measure": "Fixed proper-volume multiplicity for P=-U branch; not derived or fitted",
+  "symbolic_residuals": {
+    "lapse_density": "0",
+    "volume_pressure": "0",
+    "lapse_hessian": "0",
+    "spatial_clock_quadratic": "0",
+    "clock_conservation_identity": "0",
+    "common_scale_density": "0",
+    "common_scale_compression": "0",
+    "square_root_density": "0",
+    "square_root_kinetic_coefficient": "0",
+    "conserved_count_pressure": "0",
+    "contact_state_cancellation": "0",
+    "lapse_contact_state_cancellation": "0"
+  },
+  "gaussian_controls": [
+    {
+      "case": 0,
+      "bath_modes": 1,
+      "shift": 0.02406768477864296,
+      "E_X": 0.02154516377706553,
+      "contact": 0.04189148532294662,
+      "static_susceptibility": 0.020557142359260108,
+      "E_XX": 0.021334342963686526,
+      "rho_per_multiplicity": -0.019022642775488097,
+      "C2_per_multiplicity": -0.021334342963686526,
+      "A_per_multiplicity": -0.06421384970443858,
+      "purity_residual": 2.7755575615628914e-17,
+      "ground_gradient": 5.337154329598803e-13,
+      "ground_hessian": 1.836612459338305e-11,
+      "lapse_density": 1.9408433193923713e-12,
+      "lapse_hessian": 1.1502826469111938e-11
+    },
+    {
+      "case": 1,
+      "bath_modes": 2,
+      "shift": 0.012617277177831676,
+      "E_X": 0.0032561777735747865,
+      "contact": 0.011686262766970018,
+      "static_susceptibility": 0.0013274192394180234,
+      "E_XX": 0.010358843527552064,
+      "rho_per_multiplicity": 0.006104921630682103,
+      "C2_per_multiplicity": -0.010358843527552064,
+      "A_per_multiplicity": -0.023973864828678915,
+      "purity_residual": 1.6653345369377348e-16,
+      "ground_gradient": 1.15985042750677e-12,
+      "ground_hessian": 3.0608713653956787e-10,
+      "lapse_density": 6.993277484879101e-13,
+      "lapse_hessian": 1.1709239133850247e-10
+    },
+    {
+      "case": 2,
+      "bath_modes": 3,
+      "shift": 0.0027667963957243025,
+      "E_X": 0.0005687139854970991,
+      "contact": 0.01173984680227233,
+      "static_susceptibility": 0.007877648732629958,
+      "E_XX": 0.0038621980696424973,
+      "rho_per_multiplicity": 0.0016293684247301043,
+      "C2_per_multiplicity": -0.0038621980696424973,
+      "A_per_multiplicity": -0.008293110124782094,
+      "purity_residual": 4.163336342344337e-16,
+      "ground_gradient": 1.1925987974947816e-11,
+      "ground_hessian": 1.2827197823882253e-09,
+      "lapse_density": 1.1486425092327446e-11,
+      "lapse_hessian": 1.066876056249333e-09
+    },
+    {
+      "case": 3,
+      "bath_modes": 4,
+      "shift": 0.017617565219534836,
+      "E_X": -0.008303194887642668,
+      "contact": 0.042441942698591695,
+      "static_susceptibility": 0.02763016265101774,
+      "E_XX": 0.014811780047573955,
+      "rho_per_multiplicity": 0.03422395499482017,
+      "C2_per_multiplicity": -0.014811780047573955,
+      "A_per_multiplicity": -0.021320365207505243,
+      "purity_residual": 2.498001805406602e-16,
+      "ground_gradient": 3.453817093435063e-13,
+      "ground_hessian": 8.259990139786177e-10,
+      "lapse_density": 9.533346334578141e-14,
+      "lapse_hessian": 1.7479286282262585e-09
+    },
+    {
+      "case": 4,
+      "bath_modes": 1,
+      "shift": 0.002977289271293704,
+      "E_X": -0.0027373584984978216,
+      "contact": 0.00677303204450788,
+      "static_susceptibility": 0.002347116258276591,
+      "E_XX": 0.004425915786231277,
+      "rho_per_multiplicity": 0.008452006268289347,
+      "C2_per_multiplicity": -0.004425915786231277,
+      "A_per_multiplicity": -0.006114473073964732,
+      "purity_residual": 8.326672684688674e-17,
+      "ground_gradient": 1.9930368119758235e-13,
+      "ground_hessian": 1.29113987730467e-10,
+      "lapse_density": 2.7783331191244542e-14,
+      "lapse_hessian": 4.856490903870636e-11
+    },
+    {
+      "case": 5,
+      "bath_modes": 2,
+      "shift": 0.060404480818740725,
+      "E_X": 0.05181324937896001,
+      "contact": 0.1121936531066984,
+      "static_susceptibility": 0.08653912164013693,
+      "E_XX": 0.025654531466561534,
+      "rho_per_multiplicity": -0.04322201793917929,
+      "C2_per_multiplicity": -0.025654531466561534,
+      "A_per_multiplicity": -0.10312231231208308,
+      "purity_residual": 2.220446049250313e-16,
+      "ground_gradient": 1.4574799700461938e-12,
+      "ground_hessian": 1.204952006228499e-10,
+      "lapse_density": 3.3832381340914708e-12,
+      "lapse_hessian": 5.124095592279332e-10
+    },
+    {
+      "case": 6,
+      "bath_modes": 3,
+      "shift": 0.026142625142484555,
+      "E_X": 0.00858764252425958,
+      "contact": 0.009055879876534709,
+      "static_susceptibility": 0.013505042481159026,
+      "E_XX": -0.004449162604624204,
+      "rho_per_multiplicity": 0.008967340093965395,
+      "C2_per_multiplicity": 0.004449162604624204,
+      "A_per_multiplicity": 0.00031068268498882917,
+      "purity_residual": 1.6653345369377348e-16,
+      "ground_gradient": 1.585690259653383e-11,
+      "ground_hessian": 8.780856736168019e-10,
+      "lapse_density": 8.998392309056413e-13,
+      "lapse_hessian": 6.915173572652478e-10
+    },
+    {
+      "case": 7,
+      "bath_modes": 4,
+      "shift": 0.04054257670012529,
+      "E_X": 0.008533320584159988,
+      "contact": 0.0060376752992275795,
+      "static_susceptibility": 0.010827141423616229,
+      "E_XX": -0.004789466124388596,
+      "rho_per_multiplicity": 0.02347593553180531,
+      "C2_per_multiplicity": 0.004789466124388596,
+      "A_per_multiplicity": 0.0010456116646172034,
+      "purity_residual": 5.551115123125783e-16,
+      "ground_gradient": 7.439958371602273e-12,
+      "ground_hessian": 5.444663444056919e-10,
+      "lapse_density": 6.345320102685292e-12,
+      "lapse_hessian": 7.84373043946629e-12
+    },
+    {
+      "case": 8,
+      "bath_modes": 1,
+      "shift": 0.07694913536827669,
+      "E_X": 0.014470366990454578,
+      "contact": -0.08861910288369962,
+      "static_susceptibility": -0.0035761286549742186,
+      "E_XX": -0.08504297422872542,
+      "rho_per_multiplicity": 0.04800840138736753,
+      "C2_per_multiplicity": 0.08504297422872542,
+      "A_per_multiplicity": 0.15561558146699628,
+      "purity_residual": 5.551115123125783e-17,
+      "ground_gradient": 9.669452738503281e-13,
+      "ground_hessian": 5.784443757317348e-11,
+      "lapse_density": 1.677893934903807e-13,
+      "lapse_hessian": 7.135719792827899e-11
+    },
+    {
+      "case": 9,
+      "bath_modes": 2,
+      "shift": 0.01983601963019066,
+      "E_X": 0.0010207982995457249,
+      "contact": 0.003658880214066327,
+      "static_susceptibility": 0.005555982788217739,
+      "E_XX": -0.0018971025741513561,
+      "rho_per_multiplicity": 0.01779442303109921,
+      "C2_per_multiplicity": 0.0018971025741513561,
+      "A_per_multiplicity": 0.0027734068487569874,
+      "purity_residual": 1.6653345369377348e-16,
+      "ground_gradient": 4.255017779092318e-12,
+      "ground_hessian": 1.0065581723152361e-09,
+      "lapse_density": 2.3572289953310843e-12,
+      "lapse_hessian": 2.117851493135814e-10
+    },
+    {
+      "case": 10,
+      "bath_modes": 3,
+      "shift": 0.021614406371640138,
+      "E_X": 0.004623481366400589,
+      "contact": 0.026996177025376378,
+      "static_susceptibility": 0.014478332074677955,
+      "E_XX": 0.012517844950698423,
+      "rho_per_multiplicity": 0.01236744363883896,
+      "C2_per_multiplicity": -0.012517844950698423,
+      "A_per_multiplicity": -0.029659171267797435,
+      "purity_residual": 2.9289253000823586e-16,
+      "ground_gradient": 6.494554893876625e-12,
+      "ground_hessian": 1.4638223081592239e-09,
+      "lapse_density": 2.4064136100454547e-12,
+      "lapse_hessian": 5.194001756470001e-10
+    },
+    {
+      "case": 11,
+      "bath_modes": 4,
+      "shift": 0.04319500769474793,
+      "E_X": -0.029188581191108495,
+      "contact": 0.08447634028554644,
+      "static_susceptibility": 0.07414618465747874,
+      "E_XX": 0.010330155628067654,
+      "rho_per_multiplicity": 0.10157217007696492,
+      "C2_per_multiplicity": -0.010330155628067654,
+      "A_per_multiplicity": 0.008528269934973187,
+      "purity_residual": 5.551115123125783e-16,
+      "ground_gradient": 1.461726573115385e-12,
+      "ground_hessian": 1.1697932726650873e-10,
+      "lapse_density": 1.2145701111521134e-12,
+      "lapse_hessian": 1.839742403558775e-09
+    },
+    {
+      "case": 12,
+      "bath_modes": 1,
+      "shift": 0.01416888003980915,
+      "E_X": 0.011404396559848207,
+      "contact": 0.04188757053973394,
+      "static_susceptibility": 0.03264261666894934,
+      "E_XX": 0.009244953870784597,
+      "rho_per_multiplicity": -0.008639913079887263,
+      "C2_per_multiplicity": -0.009244953870784597,
+      "A_per_multiplicity": -0.0298943043014174,
+      "purity_residual": 5.551115123125783e-17,
+      "ground_gradient": 4.046589452411098e-14,
+      "ground_hessian": 4.73644231474557e-11,
+      "lapse_density": 2.6873642200442305e-13,
+      "lapse_hessian": 9.929765343308361e-13
+    },
+    {
+      "case": 13,
+      "bath_modes": 2,
+      "shift": 0.042061222959980826,
+      "E_X": -0.003734357542099276,
+      "contact": 0.06414907432692801,
+      "static_susceptibility": 0.05881967828069585,
+      "E_XX": 0.005329396046232164,
+      "rho_per_multiplicity": 0.04952993804417938,
+      "C2_per_multiplicity": -0.005329396046232164,
+      "A_per_multiplicity": -0.006924434550365052,
+      "purity_residual": 2.220446049250313e-16,
+      "ground_gradient": 1.4488041842619648e-12,
+      "ground_hessian": 2.368466230431854e-10,
+      "lapse_density": 1.2801149029684211e-12,
+      "lapse_hessian": 3.529725487588786e-10
+    },
+    {
+      "case": 14,
+      "bath_modes": 3,
+      "shift": 0.07898188186947197,
+      "E_X": -0.002902400766417355,
+      "contact": -0.0460190546072381,
+      "static_susceptibility": 0.006040124051932846,
+      "E_XX": -0.052059178659170945,
+      "rho_per_multiplicity": 0.08478668340230668,
+      "C2_per_multiplicity": 0.052059178659170945,
+      "A_per_multiplicity": 0.10702075808475925,
+      "purity_residual": 6.106226635438361e-16,
+      "ground_gradient": 6.82610478558443e-12,
+      "ground_hessian": 1.3389220079873532e-09,
+      "lapse_density": 1.0652867477034533e-12,
+      "lapse_hessian": 8.258798367410947e-10
+    },
+    {
+      "case": 15,
+      "bath_modes": 4,
+      "shift": 0.005646450188719787,
+      "E_X": 0.0017299845836641486,
+      "contact": 0.01982602349857615,
+      "static_susceptibility": 0.01576826602592487,
+      "E_XX": 0.004057757472651274,
+      "rho_per_multiplicity": 0.00218648102139149,
+      "C2_per_multiplicity": -0.004057757472651274,
+      "A_per_multiplicity": -0.009845499528966697,
+      "purity_residual": 6.38378239159465e-16,
+      "ground_gradient": 9.392324808524255e-12,
+      "ground_hessian": 2.1050763909791215e-10,
+      "lapse_density": 1.8865919677174547e-11,
+      "lapse_hessian": 1.5343278522705894e-09
+    },
+    {
+      "case": 16,
+      "bath_modes": 1,
+      "shift": 0.005696138452462307,
+      "E_X": 0.005370300779632756,
+      "contact": 0.018495483600263103,
+      "static_susceptibility": 0.015357924972778268,
+      "E_XX": 0.003137558627484837,
+      "rho_per_multiplicity": -0.005044463106803204,
+      "C2_per_multiplicity": -0.003137558627484837,
+      "A_per_multiplicity": -0.01164541803460243,
+      "purity_residual": 5.551115123125783e-17,
+      "ground_gradient": 3.1902692293472867e-13,
+      "ground_hessian": 1.0315129436375137e-10,
+      "lapse_density": 1.4673861084557593e-12,
+      "lapse_hessian": 9.89341039647762e-11
+    },
+    {
+      "case": 17,
+      "bath_modes": 2,
+      "shift": 0.0022990275169081364,
+      "E_X": 0.0007121471062521145,
+      "contact": 0.0015285122595058709,
+      "static_susceptibility": 0.0019259268470226548,
+      "E_XX": -0.00039741458751678393,
+      "rho_per_multiplicity": 0.0008747333044039074,
+      "C2_per_multiplicity": 0.00039741458751678393,
+      "A_per_multiplicity": 8.268206878145334e-05,
+      "purity_residual": 1.6653345369377348e-16,
+      "ground_gradient": 2.6460311806225656e-13,
+      "ground_hessian": 1.1123689700473852e-09,
+      "lapse_density": 2.3383085832190398e-12,
+      "lapse_hessian": 6.292117087774995e-10
+    },
+    {
+      "case": 18,
+      "bath_modes": 3,
+      "shift": 0.015230411101739671,
+      "E_X": 0.014242660318102271,
+      "contact": 0.07645681235613337,
+      "static_susceptibility": 0.05749895333949269,
+      "E_XX": 0.018957859016640717,
+      "rho_per_multiplicity": -0.01325490953446487,
+      "C2_per_multiplicity": -0.018957859016640717,
+      "A_per_multiplicity": -0.052158378351383705,
+      "purity_residual": 2.220446049250313e-16,
+      "ground_gradient": 9.286894170346116e-13,
+      "ground_hessian": 6.15160943018278e-11,
+      "lapse_density": 2.5944645737352445e-12,
+      "lapse_hessian": 4.946514864379026e-10
+    },
+    {
+      "case": 19,
+      "bath_modes": 4,
+      "shift": 0.03264559254003918,
+      "E_X": 0.005191325300140288,
+      "contact": 0.03179403848563728,
+      "static_susceptibility": 0.021679858316695156,
+      "E_XX": 0.010114180168942109,
+      "rho_per_multiplicity": 0.022262941939758606,
+      "C2_per_multiplicity": -0.010114180168942109,
+      "A_per_multiplicity": -0.025419685638024506,
+      "purity_residual": 6.106226635438361e-16,
+      "ground_gradient": 3.071616745675687e-12,
+      "ground_hessian": 2.081299372430623e-09,
+      "lapse_density": 6.6543680288244644e-12,
+      "lapse_hessian": 2.0153023694291505e-10
+    },
+    {
+      "case": 20,
+      "bath_modes": 1,
+      "shift": 0.0007011450963440025,
+      "E_X": -0.0007512516316128814,
+      "contact": 0.002561885374520831,
+      "static_susceptibility": 0.0017827808057801833,
+      "E_XX": 0.0007791045687406406,
+      "rho_per_multiplicity": 0.0022036483595697653,
+      "C2_per_multiplicity": -0.0007791045687406406,
+      "A_per_multiplicity": -0.0008069575058683998,
+      "purity_residual": 5.551115123125783e-17,
+      "ground_gradient": 1.6039206638188142e-12,
+      "ground_hessian": 2.327664727630463e-10,
+      "lapse_density": 2.6151953866349054e-13,
+      "lapse_hessian": 6.932244014934419e-11
+    },
+    {
+      "case": 21,
+      "bath_modes": 2,
+      "shift": 0.002826379962465264,
+      "E_X": 0.0019426938444408095,
+      "contact": 0.005797118104892099,
+      "static_susceptibility": 0.0023827504566420726,
+      "E_XX": 0.0034143676482500385,
+      "rho_per_multiplicity": -0.0010590077264163548,
+      "C2_per_multiplicity": -0.0034143676482500385,
+      "A_per_multiplicity": -0.008771429140940886,
+      "purity_residual": 3.608224830031759e-16,
+      "ground_gradient": 3.9871246495376544e-12,
+      "ground_hessian": 2.437009300956805e-10,
+      "lapse_density": 6.7637171904944e-13,
+      "lapse_hessian": 5.760400004217736e-10
+    },
+    {
+      "case": 22,
+      "bath_modes": 3,
+      "shift": 0.025925022655386987,
+      "E_X": -0.005589942707502932,
+      "contact": 0.06861021039813421,
+      "static_susceptibility": 0.047057524787976784,
+      "E_XX": 0.021552685610157545,
+      "rho_per_multiplicity": 0.03710490807039285,
+      "C2_per_multiplicity": -0.021552685610157545,
+      "A_per_multiplicity": -0.03751542851281216,
+      "purity_residual": 6.661338147750939e-16,
+      "ground_gradient": 1.2802565431402346e-11,
+      "ground_hessian": 9.581619282716947e-10,
+      "lapse_density": 9.637311781940383e-12,
+      "lapse_hessian": 2.152439060321143e-10
+    },
+    {
+      "case": 23,
+      "bath_modes": 4,
+      "shift": 0.026589364242931346,
+      "E_X": -0.016107538237304528,
+      "contact": 0.023390361424609554,
+      "static_susceptibility": 0.018727616630557865,
+      "E_XX": 0.004662744794051606,
+      "rho_per_multiplicity": 0.0588044407175404,
+      "C2_per_multiplicity": -0.004662744794051606,
+      "A_per_multiplicity": 0.0067820486492013166,
+      "purity_residual": 5.828670879282072e-16,
+      "ground_gradient": 2.0459259286731424e-12,
+      "ground_hessian": 1.3685026462734173e-10,
+      "lapse_density": 3.5887195992678755e-12,
+      "lapse_hessian": 1.1402990530984258e-09
+    }
+  ],
+  "full_covariance_example": {
+    "QQ": [
+      [
+        0.5193358191131069,
+        0.007952120861078302,
+        0.052167630219287046,
+        0.032551796495601276,
+        0.011734806603552856
+      ],
+      [
+        0.007952120861078302,
+        0.09331424066271254,
+        0.0008849573278265872,
+        0.0005486087201662523,
+        0.000194187195983536
+      ],
+      [
+        0.052167630219287046,
+        0.0008849573278265874,
+        0.14752922030965288,
+        0.0036770781371717005,
+        0.001291181669743193
+      ],
+      [
+        0.032551796495601276,
+        0.0005486087201662524,
+        0.0036770781371717005,
+        0.12215457620058658,
+        0.0008015043215786053
+      ],
+      [
+        0.011734806603552854,
+        0.000194187195983536,
+        0.0012911816697431925,
+        0.0008015043215786051,
+        0.0767877278533774
+      ]
+    ],
+    "PP": [
+      [
+        0.5094878694210545,
+        -0.04083247183498288,
+        -0.17603639395667464,
+        -0.12980422730672017,
+        -0.0734424499164738
+      ],
+      [
+        -0.04083247183498288,
+        2.6826221485936954,
+        -0.0016208421759041584,
+        -0.0011147745151472376,
+        -0.0005050730836300422
+      ],
+      [
+        -0.17603639395667464,
+        -0.0016208421759041586,
+        1.7570082528943631,
+        -0.005954768151896337,
+        -0.002575623706809556
+      ],
+      [
+        -0.12980422730672014,
+        -0.0011147745151472372,
+        -0.005954768151896341,
+        2.0813735140528835,
+        -0.0017854050897819092
+      ],
+      [
+        -0.07344244991647382,
+        -0.0005050730836300423,
+        -0.0025756237068095566,
+        -0.0017854050897819097,
+        3.267015376623964
+      ]
+    ],
+    "normal_half_quantum_matrix_N": [
+      [
+        0.5147160737963563,
+        -1.1277240852560627e-05,
+        1.2537909407854542e-05,
+        -1.1207671902234428e-05,
+        -2.8422992365316826e-05
+      ],
+      [
+        -1.1277240852560627e-05,
+        0.5003268901055802,
+        0.0017400277401924604,
+        0.0011798511105563395,
+        0.0005323403771719277
+      ],
+      [
+        1.2537909407847603e-05,
+        0.001740027740192461,
+        0.5092624881063018,
+        0.0062804656297002605,
+        0.0028335839109778624
+      ],
+      [
+        -1.120767190222055e-05,
+        0.0011798511105563397,
+        0.00628046562970026,
+        0.5042585207832656,
+        0.0019213664769051793
+      ],
+      [
+        -2.8422992365320296e-05,
+        0.0005323403771719277,
+        0.002833583910977861,
+        0.0019213664769051784,
+        0.5008669230172157
+      ]
+    ],
+    "pair_matrix_M": [
+      [
+        -0.018366726174282172,
+        0.018019569314068548,
+        0.09583006658803755,
+        0.0650027762266277,
+        0.029357005196842402
+      ],
+      [
+        0.018019569314068548,
+        0.00038494379610726215,
+        0.0021123618765391634,
+        0.0014154941409662946,
+        0.0006176285315984246
+      ],
+      [
+        0.09583006658803755,
+        0.002112361876539164,
+        0.011756877352868872,
+        0.007832011000318542,
+        0.003369687804373146
+      ],
+      [
+        0.06500277622662767,
+        0.0014154941409662948,
+        0.007832011000318542,
+        0.005230321048606407,
+        0.002263329192539976
+      ],
+      [
+        0.029357005196842402,
+        0.0006176285315984246,
+        0.0033696878043731446,
+        0.002263329192539975,
+        0.0009934484049161363
+      ]
+    ],
+    "vertex_in_normal_basis": [
+      [
+        -0.4821927528024718,
+        -0.9425651285256551,
+        0.08082404180393528,
+        0.28550947743001,
+        -0.5728748279007787
+      ],
+      [
+        -0.9425651285256551,
+        2.3301274549722617,
+        0.037649073376598084,
+        0.045055932269109505,
+        -0.09901456842379579
+      ],
+      [
+        0.08082404180393525,
+        0.03764907337659808,
+        1.8235477785789027,
+        -0.046720287652298784,
+        0.09003793272971676
+      ],
+      [
+        0.28550947743001004,
+        0.04505593226910951,
+        -0.04672028765229878,
+        -6.8097870205353965,
+        -0.0329549845004338
+      ],
+      [
+        -0.5728748279007787,
+        -0.0990145684237958,
+        0.09003793272971675,
+        -0.0329549845004338,
+        -23.798415463107553
+      ]
+    ],
+    "pure_global_gaussian_residual": 2.498001805406602e-16,
+    "note": "Full matrices retained; the reduced state is generally mixed."
+  },
+  "finite_common_scaling": [
+    {
+      "scale": 0.6,
+      "shift": 0.10623058987490536,
+      "homogeneity_residual": 5.551115123125783e-17
+    },
+    {
+      "scale": 0.8,
+      "shift": 0.14164078649987377,
+      "homogeneity_residual": 1.1102230246251565e-16
+    },
+    {
+      "scale": 1.0,
+      "shift": 0.17705098312484235,
+      "homogeneity_residual": 0.0
+    },
+    {
+      "scale": 1.3,
+      "shift": 0.23016627806229473,
+      "homogeneity_residual": 3.3306690738754696e-16
+    },
+    {
+      "scale": 1.7,
+      "shift": 0.30098667131223145,
+      "homogeneity_residual": 5.551115123125783e-16
+    }
+  ],
+  "wide_band_common_scaling": [
+    {
+      "scale": 0.6,
+      "shift": 20.921048439655333,
+      "homogeneity_residual": 3.552713678800501e-15
+    },
+    {
+      "scale": 0.8,
+      "shift": 27.894731252873793,
+      "homogeneity_residual": 1.0658141036401503e-14
+    },
+    {
+      "scale": 1.0,
+      "shift": 34.86841406609223,
+      "homogeneity_residual": 0.0
+    },
+    {
+      "scale": 1.3,
+      "shift": 45.328938285919904,
+      "homogeneity_residual": 7.105427357601002e-15
+    },
+    {
+      "scale": 1.7,
+      "shift": 59.27630391235679,
+      "homogeneity_residual": 0.0
+    }
+  ],
+  "common_reference_shift": 0.17705098312484235,
+  "candidate_couplings": [
+    {
+      "a": -0.01,
+      "b": 0.0,
+      "rho_over_U0": 1.02,
+      "pressure_over_U0": -1.0,
+      "K_over_U0": 0.01,
+      "C2_over_U0": -0.0,
+      "A_over_U0": 0.01,
+      "intrinsic_cs_squared": 1.0,
+      "local_kinetic_gradient_signs": "positive"
+    },
+    {
+      "a": -0.01,
+      "b": -0.02,
+      "rho_over_U0": 1.02,
+      "pressure_over_U0": -1.0,
+      "K_over_U0": 0.01,
+      "C2_over_U0": 0.02,
+      "A_over_U0": 0.05,
+      "intrinsic_cs_squared": 0.19999999999999998,
+      "local_kinetic_gradient_signs": "positive"
+    },
+    {
+      "a": -0.01,
+      "b": -0.05,
+      "rho_over_U0": 1.02,
+      "pressure_over_U0": -1.0,
+      "K_over_U0": 0.01,
+      "C2_over_U0": 0.05,
+      "A_over_U0": 0.11,
+      "intrinsic_cs_squared": 0.09090909090909091,
+      "local_kinetic_gradient_signs": "positive"
+    },
+    {
+      "a": -0.01,
+      "b": 0.01,
+      "rho_over_U0": 1.02,
+      "pressure_over_U0": -1.0,
+      "K_over_U0": 0.01,
+      "C2_over_U0": -0.01,
+      "A_over_U0": -0.01,
+      "intrinsic_cs_squared": -1.0,
+      "local_kinetic_gradient_signs": "fails kinetic sign"
+    }
+  ],
+  "dynamic_source": {
+    "a": -0.1,
+    "b": -0.02,
+    "ground_shift": 0.17705098312484235,
+    "first_pair_pole": 1.55132632851769,
+    "normal_frequencies": [
+      0.775663164258845,
+      2.5784388019908397
+    ],
+    "contact": -0.0017705098312484294,
+    "static_susceptibility": 0.0017705098312484312,
+    "E_XX": -0.0035410196624968606,
+    "C2_per_multiplicity": 0.0035410196624968606,
+    "contact_only_C2_error": -0.0017705098312484312,
+    "reference_rule": "total minus free bath minus uncoupled retained oscillator",
+    "frequency_scope": "Ground-state source response below the first pair pole; no damping parameter",
+    "rows": [
+      {
+        "omega_over_first_pair_pole": 0.0,
+        "probe_frequency": 0.0,
+        "chi_over_static": 1.0,
+        "C2_over_reference_density": 0.020000000000000077,
+        "A_over_reference_density": 0.14000000000000054
+      },
+      {
+        "omega_over_first_pair_pole": 0.005,
+        "probe_frequency": 0.007756631642588449,
+        "chi_over_static": 1.0000075213543855,
+        "C2_over_reference_density": 0.02000007521354392,
+        "A_over_reference_density": 0.14000015042708824
+      },
+      {
+        "omega_over_first_pair_pole": 0.01,
+        "probe_frequency": 0.015513263285176899,
+        "chi_over_static": 1.0000300936696962,
+        "C2_over_reference_density": 0.020000300936697038,
+        "A_over_reference_density": 0.14000060187339447
+      },
+      {
+        "omega_over_first_pair_pole": 0.015,
+        "probe_frequency": 0.023269894927765346,
+        "chi_over_static": 1.0000677417111719,
+        "C2_over_reference_density": 0.020000677417111777,
+        "A_over_reference_density": 0.14000135483422393
+      },
+      {
+        "omega_over_first_pair_pole": 0.02,
+        "probe_frequency": 0.031026526570353798,
+        "chi_over_static": 1.0001205067835188,
+        "C2_over_reference_density": 0.02000120506783526,
+        "A_over_reference_density": 0.1400024101356709
+      },
+      {
+        "omega_over_first_pair_pole": 0.025,
+        "probe_frequency": 0.03878315821294225,
+        "chi_over_static": 1.0001884467749258,
+        "C2_over_reference_density": 0.02000188446774934,
+        "A_over_reference_density": 0.14000376893549907
+      },
+      {
+        "omega_over_first_pair_pole": 0.03,
+        "probe_frequency": 0.04653978985553069,
+        "chi_over_static": 1.000271636218769,
+        "C2_over_reference_density": 0.02000271636218777,
+        "A_over_reference_density": 0.14000543272437593
+      },
+      {
+        "omega_over_first_pair_pole": 0.035,
+        "probe_frequency": 0.054296421498119155,
+        "chi_over_static": 1.0003701663731417,
+        "C2_over_reference_density": 0.020003701663731464,
+        "A_over_reference_density": 0.1400074033274633
+      },
+      {
+        "omega_over_first_pair_pole": 0.04,
+        "probe_frequency": 0.062053053140707595,
+        "chi_over_static": 1.0004841453183053,
+        "C2_over_reference_density": 0.020004841453183125,
+        "A_over_reference_density": 0.14000968290636664
+      },
+      {
+        "omega_over_first_pair_pole": 0.045,
+        "probe_frequency": 0.06980968478329605,
+        "chi_over_static": 1.0006136980722466,
+        "C2_over_reference_density": 0.020006136980722546,
+        "A_over_reference_density": 0.1400122739614455
+      },
+      {
+        "omega_over_first_pair_pole": 0.05,
+        "probe_frequency": 0.0775663164258845,
+        "chi_over_static": 1.0007589667245054,
+        "C2_over_reference_density": 0.02000758966724514,
+        "A_over_reference_density": 0.14001517933449067
+      },
+      {
+        "omega_over_first_pair_pole": 0.055,
+        "probe_frequency": 0.08532294806847295,
+        "chi_over_static": 1.0009201105885248,
+        "C2_over_reference_density": 0.02000920110588531,
+        "A_over_reference_density": 0.140018402211771
+      },
+      {
+        "omega_over_first_pair_pole": 0.06,
+        "probe_frequency": 0.09307957971106139,
+        "chi_over_static": 1.001097306372732,
+        "C2_over_reference_density": 0.020010973063727407,
+        "A_over_reference_density": 0.1400219461274552
+      },
+      {
+        "omega_over_first_pair_pole": 0.065,
+        "probe_frequency": 0.10083621135364985,
+        "chi_over_static": 1.0012907483706865,
+        "C2_over_reference_density": 0.020012907483706925,
+        "A_over_reference_density": 0.14002581496741426
+      },
+      {
+        "omega_over_first_pair_pole": 0.07,
+        "probe_frequency": 0.10859284299623831,
+        "chi_over_static": 1.0015006486705555,
+        "C2_over_reference_density": 0.02001500648670561,
+        "A_over_reference_density": 0.1400300129734116
+      },
+      {
+        "omega_over_first_pair_pole": 0.075,
+        "probe_frequency": 0.11634947463882674,
+        "chi_over_static": 1.0017272373843116,
+        "C2_over_reference_density": 0.020017272373843195,
+        "A_over_reference_density": 0.14003454474768678
+      },
+      {
+        "omega_over_first_pair_pole": 0.08,
+        "probe_frequency": 0.12410610628141519,
+        "chi_over_static": 1.0019707628969727,
+        "C2_over_reference_density": 0.02001970762896982,
+        "A_over_reference_density": 0.14003941525794003
+      },
+      {
+        "omega_over_first_pair_pole": 0.085,
+        "probe_frequency": 0.13186273792400366,
+        "chi_over_static": 1.0022314921363997,
+        "C2_over_reference_density": 0.02002231492136407,
+        "A_over_reference_density": 0.14004462984272853
+      },
+      {
+        "omega_over_first_pair_pole": 0.09,
+        "probe_frequency": 0.1396193695665921,
+        "chi_over_static": 1.0025097108639816,
+        "C2_over_reference_density": 0.020025097108639877,
+        "A_over_reference_density": 0.14005019421728016
+      },
+      {
+        "omega_over_first_pair_pole": 0.095,
+        "probe_frequency": 0.14737600120918054,
+        "chi_over_static": 1.0028057239868076,
+        "C2_over_reference_density": 0.02002805723986816,
+        "A_over_reference_density": 0.1400561144797367
+      },
+      {
+        "omega_over_first_pair_pole": 0.1,
+        "probe_frequency": 0.155132632851769,
+        "chi_over_static": 1.0031198558917842,
+        "C2_over_reference_density": 0.02003119855891792,
+        "A_over_reference_density": 0.14006239711783622
+      },
+      {
+        "omega_over_first_pair_pole": 0.105,
+        "probe_frequency": 0.16288926449435745,
+        "chi_over_static": 1.0034524508022662,
+        "C2_over_reference_density": 0.020034524508022733,
+        "A_over_reference_density": 0.14006904901604586
+      },
+      {
+        "omega_over_first_pair_pole": 0.11,
+        "probe_frequency": 0.1706458961369459,
+        "chi_over_static": 1.0038038731578967,
+        "C2_over_reference_density": 0.02003803873157906,
+        "A_over_reference_density": 0.1400760774631585
+      },
+      {
+        "omega_over_first_pair_pole": 0.115,
+        "probe_frequency": 0.17840252777953436,
+        "chi_over_static": 1.0041745080181506,
+        "C2_over_reference_density": 0.020041745080181587,
+        "A_over_reference_density": 0.14008349016036356
+      },
+      {
+        "omega_over_first_pair_pole": 0.12,
+        "probe_frequency": 0.18615915942212277,
+        "chi_over_static": 1.0045647614904532,
+        "C2_over_reference_density": 0.02004564761490461,
+        "A_over_reference_density": 0.14009129522980962
+      },
+      {
+        "omega_over_first_pair_pole": 0.125,
+        "probe_frequency": 0.19391579106471124,
+        "chi_over_static": 1.004975061183453,
+        "C2_over_reference_density": 0.020049750611834595,
+        "A_over_reference_density": 0.1400995012236696
+      },
+      {
+        "omega_over_first_pair_pole": 0.13,
+        "probe_frequency": 0.2016724227072997,
+        "chi_over_static": 1.0054058566863773,
+        "C2_over_reference_density": 0.02005405856686386,
+        "A_over_reference_density": 0.14010811713372812
+      },
+      {
+        "omega_over_first_pair_pole": 0.135,
+        "probe_frequency": 0.20942905434988815,
+        "chi_over_static": 1.0058576200752019,
+        "C2_over_reference_density": 0.0200585762007521,
+        "A_over_reference_density": 0.1401171524015046
+      },
+      {
+        "omega_over_first_pair_pole": 0.14,
+        "probe_frequency": 0.21718568599247662,
+        "chi_over_static": 1.0063308464465928,
+        "C2_over_reference_density": 0.02006330846446601,
+        "A_over_reference_density": 0.1401266169289324
+      },
+      {
+        "omega_over_first_pair_pole": 0.145,
+        "probe_frequency": 0.22494231763506503,
+        "chi_over_static": 1.0068260544805465,
+        "C2_over_reference_density": 0.020068260544805545,
+        "A_over_reference_density": 0.14013652108961147
+      },
+      {
+        "omega_over_first_pair_pole": 0.15,
+        "probe_frequency": 0.23269894927765347,
+        "chi_over_static": 1.0073437870327222,
+        "C2_over_reference_density": 0.020073437870327306,
+        "A_over_reference_density": 0.140146875740655
+      },
+      {
+        "omega_over_first_pair_pole": 0.155,
+        "probe_frequency": 0.24045558092024194,
+        "chi_over_static": 1.007884611757548,
+        "C2_over_reference_density": 0.020078846117575547,
+        "A_over_reference_density": 0.14015769223515148
+      },
+      {
+        "omega_over_first_pair_pole": 0.16,
+        "probe_frequency": 0.24821221256283038,
+        "chi_over_static": 1.0084491217632185,
+        "C2_over_reference_density": 0.020084491217632266,
+        "A_over_reference_density": 0.14016898243526493
+      },
+      {
+        "omega_over_first_pair_pole": 0.165,
+        "probe_frequency": 0.2559688442054188,
+        "chi_over_static": 1.0090379362997857,
+        "C2_over_reference_density": 0.020090379362997905,
+        "A_over_reference_density": 0.1401807587259962
+      },
+      {
+        "omega_over_first_pair_pole": 0.17,
+        "probe_frequency": 0.2637254758480073,
+        "chi_over_static": 1.009651701481585,
+        "C2_over_reference_density": 0.020096517014815928,
+        "A_over_reference_density": 0.14019303402963224
+      },
+      {
+        "omega_over_first_pair_pole": 0.17500000000000002,
+        "probe_frequency": 0.27148210749059576,
+        "chi_over_static": 1.0102910910453622,
+        "C2_over_reference_density": 0.0201029109104537,
+        "A_over_reference_density": 0.1402058218209078
+      },
+      {
+        "omega_over_first_pair_pole": 0.18,
+        "probe_frequency": 0.2792387391331842,
+        "chi_over_static": 1.0109568071455024,
+        "C2_over_reference_density": 0.020109568071455093,
+        "A_over_reference_density": 0.14021913614291057
+      },
+      {
+        "omega_over_first_pair_pole": 0.185,
+        "probe_frequency": 0.28699537077577264,
+        "chi_over_static": 1.011649581187821,
+        "C2_over_reference_density": 0.020116495811878257,
+        "A_over_reference_density": 0.1402329916237569
+      },
+      {
+        "omega_over_first_pair_pole": 0.19,
+        "probe_frequency": 0.2947520024183611,
+        "chi_over_static": 1.0123701747035792,
+        "C2_over_reference_density": 0.02012370174703586,
+        "A_over_reference_density": 0.1402474034940721
+      },
+      {
+        "omega_over_first_pair_pole": 0.195,
+        "probe_frequency": 0.3025086340609495,
+        "chi_over_static": 1.0131193802652714,
+        "C2_over_reference_density": 0.020131193802652797,
+        "A_over_reference_density": 0.140262387605306
+      },
+      {
+        "omega_over_first_pair_pole": 0.2,
+        "probe_frequency": 0.310265265703538,
+        "chi_over_static": 1.0138980224460907,
+        "C2_over_reference_density": 0.020138980224460982,
+        "A_over_reference_density": 0.14027796044892235
+      },
+      {
+        "omega_over_first_pair_pole": 0.20500000000000002,
+        "probe_frequency": 0.31802189734612646,
+        "chi_over_static": 1.0147069588247866,
+        "C2_over_reference_density": 0.020147069588247944,
+        "A_over_reference_density": 0.14029413917649627
+      },
+      {
+        "omega_over_first_pair_pole": 0.21,
+        "probe_frequency": 0.3257785289887149,
+        "chi_over_static": 1.015547081038018,
+        "C2_over_reference_density": 0.020155470810380223,
+        "A_over_reference_density": 0.14031094162076083
+      },
+      {
+        "omega_over_first_pair_pole": 0.215,
+        "probe_frequency": 0.33353516063130334,
+        "chi_over_static": 1.0164193158821824,
+        "C2_over_reference_density": 0.02016419315882192,
+        "A_over_reference_density": 0.14032838631764424
+      },
+      {
+        "omega_over_first_pair_pole": 0.22,
+        "probe_frequency": 0.3412917922738918,
+        "chi_over_static": 1.0173246264669775,
+        "C2_over_reference_density": 0.020173246264669858,
+        "A_over_reference_density": 0.14034649252934012
+      },
+      {
+        "omega_over_first_pair_pole": 0.225,
+        "probe_frequency": 0.3490484239164802,
+        "chi_over_static": 1.0182640134229861,
+        "C2_over_reference_density": 0.020182640134229903,
+        "A_over_reference_density": 0.1403652802684602
+      },
+      {
+        "omega_over_first_pair_pole": 0.23,
+        "probe_frequency": 0.3568050555590687,
+        "chi_over_static": 1.0192385161657653,
+        "C2_over_reference_density": 0.0201923851616577,
+        "A_over_reference_density": 0.14038477032331578
+      },
+      {
+        "omega_over_first_pair_pole": 0.23500000000000001,
+        "probe_frequency": 0.36456168720165716,
+        "chi_over_static": 1.020249214219002,
+        "C2_over_reference_density": 0.020202492142190102,
+        "A_over_reference_density": 0.14040498428438059
+      },
+      {
+        "omega_over_first_pair_pole": 0.24,
+        "probe_frequency": 0.37231831884424554,
+        "chi_over_static": 1.021297228599514,
+        "C2_over_reference_density": 0.02021297228599522,
+        "A_over_reference_density": 0.14042594457199084
+      },
+      {
+        "omega_over_first_pair_pole": 0.245,
+        "probe_frequency": 0.38007495048683404,
+        "chi_over_static": 1.0223837232669646,
+        "C2_over_reference_density": 0.020223837232669694,
+        "A_over_reference_density": 0.1404476744653398
+      },
+      {
+        "omega_over_first_pair_pole": 0.25,
+        "probe_frequency": 0.3878315821294225,
+        "chi_over_static": 1.0235099066413829,
+        "C2_over_reference_density": 0.02023509906641388,
+        "A_over_reference_density": 0.14047019813282816
+      },
+      {
+        "omega_over_first_pair_pole": 0.255,
+        "probe_frequency": 0.3955882137720109,
+        "chi_over_static": 1.024677033191696,
+        "C2_over_reference_density": 0.020246770331917033,
+        "A_over_reference_density": 0.14049354066383446
+      },
+      {
+        "omega_over_first_pair_pole": 0.26,
+        "probe_frequency": 0.4033448454145994,
+        "chi_over_static": 1.025886405098753,
+        "C2_over_reference_density": 0.020258864050987608,
+        "A_over_reference_density": 0.1405177281019756
+      },
+      {
+        "omega_over_first_pair_pole": 0.265,
+        "probe_frequency": 0.41110147705718786,
+        "chi_over_static": 1.0271393739964185,
+        "C2_over_reference_density": 0.02027139373996426,
+        "A_over_reference_density": 0.1405427874799289
+      },
+      {
+        "omega_over_first_pair_pole": 0.27,
+        "probe_frequency": 0.4188581086997763,
+        "chi_over_static": 1.028437342794609,
+        "C2_over_reference_density": 0.020284373427946173,
+        "A_over_reference_density": 0.14056874685589274
+      },
+      {
+        "omega_over_first_pair_pole": 0.275,
+        "probe_frequency": 0.42661474034236474,
+        "chi_over_static": 1.029781767588338,
+        "C2_over_reference_density": 0.02029781767588346,
+        "A_over_reference_density": 0.1405956353517673
+      },
+      {
+        "omega_over_first_pair_pole": 0.28,
+        "probe_frequency": 0.43437137198495324,
+        "chi_over_static": 1.0311741596570325,
+        "C2_over_reference_density": 0.020311741596570437,
+        "A_over_reference_density": 0.14062348319314127
+      },
+      {
+        "omega_over_first_pair_pole": 0.28500000000000003,
+        "probe_frequency": 0.4421280036275417,
+        "chi_over_static": 1.032616087558745,
+        "C2_over_reference_density": 0.020326160875587525,
+        "A_over_reference_density": 0.14065232175117545
+      },
+      {
+        "omega_over_first_pair_pole": 0.29,
+        "probe_frequency": 0.44988463527013006,
+        "chi_over_static": 1.034109179324021,
+        "C2_over_reference_density": 0.02034109179324028,
+        "A_over_reference_density": 0.14068218358648096
+      },
+      {
+        "omega_over_first_pair_pole": 0.295,
+        "probe_frequency": 0.4576412669127185,
+        "chi_over_static": 1.0356551247546029,
+        "C2_over_reference_density": 0.02035655124754612,
+        "A_over_reference_density": 0.14071310249509264
+      },
+      {
+        "omega_over_first_pair_pole": 0.3,
+        "probe_frequency": 0.46539789855530694,
+        "chi_over_static": 1.0372556778323296,
+        "C2_over_reference_density": 0.020372556778323368,
+        "A_over_reference_density": 0.14074511355664712
+      },
+      {
+        "omega_over_first_pair_pole": 0.305,
+        "probe_frequency": 0.47315453019789544,
+        "chi_over_static": 1.0389126592440499,
+        "C2_over_reference_density": 0.020389126592440562,
+        "A_over_reference_density": 0.14077825318488152
+      },
+      {
+        "omega_over_first_pair_pole": 0.31,
+        "probe_frequency": 0.4809111618404839,
+        "chi_over_static": 1.040627959028595,
+        "C2_over_reference_density": 0.02040627959028603,
+        "A_over_reference_density": 0.14081255918057245
+      },
+      {
+        "omega_over_first_pair_pole": 0.315,
+        "probe_frequency": 0.4886677934830723,
+        "chi_over_static": 1.0424035393523108,
+        "C2_over_reference_density": 0.020424035393523176,
+        "A_over_reference_density": 0.14084807078704675
+      },
+      {
+        "omega_over_first_pair_pole": 0.32,
+        "probe_frequency": 0.49642442512566076,
+        "chi_over_static": 1.0442414374200222,
+        "C2_over_reference_density": 0.02044241437420029,
+        "A_over_reference_density": 0.14088482874840097
+      },
+      {
+        "omega_over_first_pair_pole": 0.325,
+        "probe_frequency": 0.5041810567682492,
+        "chi_over_static": 1.0461437685287098,
+        "C2_over_reference_density": 0.020461437685287173,
+        "A_over_reference_density": 0.14092287537057474
+      },
+      {
+        "omega_over_first_pair_pole": 0.33,
+        "probe_frequency": 0.5119376884108376,
+        "chi_over_static": 1.0481127292716659,
+        "C2_over_reference_density": 0.020481127292716752,
+        "A_over_reference_density": 0.1409622545854339
+      },
+      {
+        "omega_over_first_pair_pole": 0.335,
+        "probe_frequency": 0.5196943200534262,
+        "chi_over_static": 1.050150600901339,
+        "C2_over_reference_density": 0.02050150600901347,
+        "A_over_reference_density": 0.14100301201802734
+      },
+      {
+        "omega_over_first_pair_pole": 0.34,
+        "probe_frequency": 0.5274509516960146,
+        "chi_over_static": 1.0522597528596533,
+        "C2_over_reference_density": 0.02052259752859664,
+        "A_over_reference_density": 0.14104519505719368
+      },
+      {
+        "omega_over_first_pair_pole": 0.34500000000000003,
+        "probe_frequency": 0.5352075833386031,
+        "chi_over_static": 1.0544426464850785,
+        "C2_over_reference_density": 0.020544426464850878,
+        "A_over_reference_density": 0.14108885292970214
+      },
+      {
+        "omega_over_first_pair_pole": 0.35000000000000003,
+        "probe_frequency": 0.5429642149811915,
+        "chi_over_static": 1.0567018389063687,
+        "C2_over_reference_density": 0.020567018389063742,
+        "A_over_reference_density": 0.14113403677812789
+      },
+      {
+        "omega_over_first_pair_pole": 0.355,
+        "probe_frequency": 0.5507208466237798,
+        "chi_over_static": 1.0590399871335203,
+        "C2_over_reference_density": 0.02059039987133529,
+        "A_over_reference_density": 0.14118079974267098
+      },
+      {
+        "omega_over_first_pair_pole": 0.36,
+        "probe_frequency": 0.5584774782663684,
+        "chi_over_static": 1.061459852357131,
+        "C2_over_reference_density": 0.020614598523571386,
+        "A_over_reference_density": 0.14122919704714315
+      },
+      {
+        "omega_over_first_pair_pole": 0.365,
+        "probe_frequency": 0.5662341099089568,
+        "chi_over_static": 1.0639643044681628,
+        "C2_over_reference_density": 0.020639643044681705,
+        "A_over_reference_density": 0.1412792860893638
+      },
+      {
+        "omega_over_first_pair_pole": 0.37,
+        "probe_frequency": 0.5739907415515453,
+        "chi_over_static": 1.0665563268108047,
+        "C2_over_reference_density": 0.020665563268108145,
+        "A_over_reference_density": 0.14133112653621668
+      },
+      {
+        "omega_over_first_pair_pole": 0.375,
+        "probe_frequency": 0.5817473731941337,
+        "chi_over_static": 1.069239021182032,
+        "C2_over_reference_density": 0.02069239021182039,
+        "A_over_reference_density": 0.14138478042364117
+      },
+      {
+        "omega_over_first_pair_pole": 0.38,
+        "probe_frequency": 0.5895040048367222,
+        "chi_over_static": 1.0720156130923435,
+        "C2_over_reference_density": 0.02072015613092355,
+        "A_over_reference_density": 0.1414403122618475
+      },
+      {
+        "omega_over_first_pair_pole": 0.385,
+        "probe_frequency": 0.5972606364793106,
+        "chi_over_static": 1.0748894573031333,
+        "C2_over_reference_density": 0.020748894573031407,
+        "A_over_reference_density": 0.1414977891460632
+      },
+      {
+        "omega_over_first_pair_pole": 0.39,
+        "probe_frequency": 0.605017268121899,
+        "chi_over_static": 1.0778640436572011,
+        "C2_over_reference_density": 0.020778640436572102,
+        "A_over_reference_density": 0.1415572808731446
+      },
+      {
+        "omega_over_first_pair_pole": 0.395,
+        "probe_frequency": 0.6127738997644876,
+        "chi_over_static": 1.0809430032199985,
+        "C2_over_reference_density": 0.02080943003220007,
+        "A_over_reference_density": 0.14161886006440053
+      },
+      {
+        "omega_over_first_pair_pole": 0.4,
+        "probe_frequency": 0.620530531407076,
+        "chi_over_static": 1.0841301147505038,
+        "C2_over_reference_density": 0.020841301147505105,
+        "A_over_reference_density": 0.1416826022950106
+      },
+      {
+        "omega_over_first_pair_pole": 0.405,
+        "probe_frequency": 0.6282871630496645,
+        "chi_over_static": 1.0874293115217772,
+        "C2_over_reference_density": 0.020874293115217858,
+        "A_over_reference_density": 0.1417485862304361
+      },
+      {
+        "omega_over_first_pair_pole": 0.41000000000000003,
+        "probe_frequency": 0.6360437946922529,
+        "chi_over_static": 1.0908446885128287,
+        "C2_over_reference_density": 0.02090844688512839,
+        "A_over_reference_density": 0.14181689377025716
+      },
+      {
+        "omega_over_first_pair_pole": 0.41500000000000004,
+        "probe_frequency": 0.6438004263348414,
+        "chi_over_static": 1.0943805099947836,
+        "C2_over_reference_density": 0.02094380509994791,
+        "A_over_reference_density": 0.1418876101998962
+      },
+      {
+        "omega_over_first_pair_pole": 0.42,
+        "probe_frequency": 0.6515570579774298,
+        "chi_over_static": 1.098041217536065,
+        "C2_over_reference_density": 0.02098041217536072,
+        "A_over_reference_density": 0.14196082435072183
+      },
+      {
+        "omega_over_first_pair_pole": 0.425,
+        "probe_frequency": 0.6593136896200182,
+        "chi_over_static": 1.1018314384530445,
+        "C2_over_reference_density": 0.02101831438453053,
+        "A_over_reference_density": 0.14203662876906145
+      },
+      {
+        "omega_over_first_pair_pole": 0.43,
+        "probe_frequency": 0.6670703212626067,
+        "chi_over_static": 1.1057559947345013,
+        "C2_over_reference_density": 0.021057559947345098,
+        "A_over_reference_density": 0.14211511989469058
+      },
+      {
+        "omega_over_first_pair_pole": 0.435,
+        "probe_frequency": 0.6748269529051951,
+        "chi_over_static": 1.10981991247032,
+        "C2_over_reference_density": 0.021098199124703267,
+        "A_over_reference_density": 0.1421963982494069
+      },
+      {
+        "omega_over_first_pair_pole": 0.44,
+        "probe_frequency": 0.6825835845477836,
+        "chi_over_static": 1.1140284318170597,
+        "C2_over_reference_density": 0.02114028431817067,
+        "A_over_reference_density": 0.14228056863634173
+      },
+      {
+        "omega_over_first_pair_pole": 0.445,
+        "probe_frequency": 0.690340216190372,
+        "chi_over_static": 1.1183870175354478,
+        "C2_over_reference_density": 0.021183870175354554,
+        "A_over_reference_density": 0.1423677403507095
+      },
+      {
+        "omega_over_first_pair_pole": 0.45,
+        "probe_frequency": 0.6980968478329604,
+        "chi_over_static": 1.122901370137448,
+        "C2_over_reference_density": 0.021229013701374554,
+        "A_over_reference_density": 0.1424580274027495
+      },
+      {
+        "omega_over_first_pair_pole": 0.455,
+        "probe_frequency": 0.7058534794755489,
+        "chi_over_static": 1.1275774376834309,
+        "C2_over_reference_density": 0.02127577437683441,
+        "A_over_reference_density": 0.1425515487536692
+      },
+      {
+        "omega_over_first_pair_pole": 0.46,
+        "probe_frequency": 0.7136101111181374,
+        "chi_over_static": 1.1324214282729312,
+        "C2_over_reference_density": 0.02132421428272939,
+        "A_over_reference_density": 0.14264842856545917
+      },
+      {
+        "omega_over_first_pair_pole": 0.465,
+        "probe_frequency": 0.7213667427607259,
+        "chi_over_static": 1.1374398232759844,
+        "C2_over_reference_density": 0.021374398232759922,
+        "A_over_reference_density": 0.14274879646552024
+      },
+      {
+        "omega_over_first_pair_pole": 0.47000000000000003,
+        "probe_frequency": 0.7291233744033143,
+        "chi_over_static": 1.1426393913554223,
+        "C2_over_reference_density": 0.0214263939135543,
+        "A_over_reference_density": 0.142852787827109
+      },
+      {
+        "omega_over_first_pair_pole": 0.47500000000000003,
+        "probe_frequency": 0.7368800060459028,
+        "chi_over_static": 1.1480272033346917,
+        "C2_over_reference_density": 0.021480272033347004,
+        "A_over_reference_density": 0.1429605440666944
+      },
+      {
+        "omega_over_first_pair_pole": 0.48,
+        "probe_frequency": 0.7446366376884911,
+        "chi_over_static": 1.1536106479697896,
+        "C2_over_reference_density": 0.021536106479697982,
+        "A_over_reference_density": 0.14307221295939637
+      },
+      {
+        "omega_over_first_pair_pole": 0.485,
+        "probe_frequency": 0.7523932693310796,
+        "chi_over_static": 1.1593974486887468,
+        "C2_over_reference_density": 0.021593974486887522,
+        "A_over_reference_density": 0.14318794897377543
+      },
+      {
+        "omega_over_first_pair_pole": 0.49,
+        "probe_frequency": 0.7601499009736681,
+        "chi_over_static": 1.1653956813670827,
+        "C2_over_reference_density": 0.02165395681367089,
+        "A_over_reference_density": 0.14330791362734216
+      },
+      {
+        "omega_over_first_pair_pole": 0.495,
+        "probe_frequency": 0.7679065326162565,
+        "chi_over_static": 1.1716137932131678,
+        "C2_over_reference_density": 0.02171613793213178,
+        "A_over_reference_density": 0.14343227586426396
+      },
+      {
+        "omega_over_first_pair_pole": 0.5,
+        "probe_frequency": 0.775663164258845,
+        "chi_over_static": 1.178060622843508,
+        "C2_over_reference_density": 0.021780606228435136,
+        "A_over_reference_density": 0.14356121245687067
+      },
+      {
+        "omega_over_first_pair_pole": 0.505,
+        "probe_frequency": 0.7834197959014334,
+        "chi_over_static": 1.184745421634489,
+        "C2_over_reference_density": 0.021847454216344972,
+        "A_over_reference_density": 0.14369490843269034
+      },
+      {
+        "omega_over_first_pair_pole": 0.51,
+        "probe_frequency": 0.7911764275440218,
+        "chi_over_static": 1.191677876444394,
+        "C2_over_reference_density": 0.02191677876444401,
+        "A_over_reference_density": 0.1438335575288884
+      },
+      {
+        "omega_over_first_pair_pole": 0.515,
+        "probe_frequency": 0.7989330591866103,
+        "chi_over_static": 1.1988681338073113,
+        "C2_over_reference_density": 0.021988681338073197,
+        "A_over_reference_density": 0.14397736267614678
+      },
+      {
+        "omega_over_first_pair_pole": 0.52,
+        "probe_frequency": 0.8066896908291988,
+        "chi_over_static": 1.2063268257091633,
+        "C2_over_reference_density": 0.0220632682570917,
+        "A_over_reference_density": 0.14412653651418378
+      },
+      {
+        "omega_over_first_pair_pole": 0.525,
+        "probe_frequency": 0.8144463224717873,
+        "chi_over_static": 1.2140650970656186,
+        "C2_over_reference_density": 0.02214065097065626,
+        "A_over_reference_density": 0.14428130194131292
+      },
+      {
+        "omega_over_first_pair_pole": 0.53,
+        "probe_frequency": 0.8222029541143757,
+        "chi_over_static": 1.2220946350318829,
+        "C2_over_reference_density": 0.022220946350318925,
+        "A_over_reference_density": 0.14444189270063823
+      },
+      {
+        "omega_over_first_pair_pole": 0.535,
+        "probe_frequency": 0.8299595857569642,
+        "chi_over_static": 1.230427700285829,
+        "C2_over_reference_density": 0.02230427700285839,
+        "A_over_reference_density": 0.14460855400571718
+      },
+      {
+        "omega_over_first_pair_pole": 0.54,
+        "probe_frequency": 0.8377162173995526,
+        "chi_over_static": 1.239077160438356,
+        "C2_over_reference_density": 0.022390771604383637,
+        "A_over_reference_density": 0.14478154320876765
+      },
+      {
+        "omega_over_first_pair_pole": 0.545,
+        "probe_frequency": 0.845472849042141,
+        "chi_over_static": 1.2480565257386398,
+        "C2_over_reference_density": 0.022480565257386485,
+        "A_over_reference_density": 0.14496113051477336
+      },
+      {
+        "omega_over_first_pair_pole": 0.55,
+        "probe_frequency": 0.8532294806847295,
+        "chi_over_static": 1.2573799872570623,
+        "C2_over_reference_density": 0.022573799872570712,
+        "A_over_reference_density": 0.14514759974514183
+      },
+      {
+        "omega_over_first_pair_pole": 0.555,
+        "probe_frequency": 0.860986112327318,
+        "chi_over_static": 1.267062457745223,
+        "C2_over_reference_density": 0.022670624577452288,
+        "A_over_reference_density": 0.14534124915490496
+      },
+      {
+        "omega_over_first_pair_pole": 0.56,
+        "probe_frequency": 0.8687427439699065,
+        "chi_over_static": 1.2771196153909086,
+        "C2_over_reference_density": 0.022771196153909185,
+        "A_over_reference_density": 0.14554239230781876
+      },
+      {
+        "omega_over_first_pair_pole": 0.5650000000000001,
+        "probe_frequency": 0.8764993756124949,
+        "chi_over_static": 1.2875679507061126,
+        "C2_over_reference_density": 0.0228756795070612,
+        "A_over_reference_density": 0.14575135901412278
+      },
+      {
+        "omega_over_first_pair_pole": 0.5700000000000001,
+        "probe_frequency": 0.8842560072550834,
+        "chi_over_static": 1.2984248168087185,
+        "C2_over_reference_density": 0.022984248168087255,
+        "A_over_reference_density": 0.1459684963361749
+      },
+      {
+        "omega_over_first_pair_pole": 0.5750000000000001,
+        "probe_frequency": 0.8920126388976718,
+        "chi_over_static": 1.30970848338323,
+        "C2_over_reference_density": 0.02309708483383242,
+        "A_over_reference_density": 0.14619416966766524
+      },
+      {
+        "omega_over_first_pair_pole": 0.58,
+        "probe_frequency": 0.8997692705402601,
+        "chi_over_static": 1.3214381946335225,
+        "C2_over_reference_density": 0.02321438194633533,
+        "A_over_reference_density": 0.14642876389267104
+      },
+      {
+        "omega_over_first_pair_pole": 0.585,
+        "probe_frequency": 0.9075259021828486,
+        "chi_over_static": 1.3336342315710863,
+        "C2_over_reference_density": 0.02333634231571096,
+        "A_over_reference_density": 0.1466726846314223
+      },
+      {
+        "omega_over_first_pair_pole": 0.59,
+        "probe_frequency": 0.915282533825437,
+        "chi_over_static": 1.3463179790161173,
+        "C2_over_reference_density": 0.02346317979016125,
+        "A_over_reference_density": 0.14692635958032288
+      },
+      {
+        "omega_over_first_pair_pole": 0.595,
+        "probe_frequency": 0.9230391654680254,
+        "chi_over_static": 1.3595119977265564,
+        "C2_over_reference_density": 0.023595119977265655,
+        "A_over_reference_density": 0.1471902399545317
+      },
+      {
+        "omega_over_first_pair_pole": 0.6,
+        "probe_frequency": 0.9307957971106139,
+        "chi_over_static": 1.373240102112115,
+        "C2_over_reference_density": 0.023732401021121247,
+        "A_over_reference_density": 0.14746480204224288
+      },
+      {
+        "omega_over_first_pair_pole": 0.605,
+        "probe_frequency": 0.9385524287532023,
+        "chi_over_static": 1.3875274440370835,
+        "C2_over_reference_density": 0.02387527444037093,
+        "A_over_reference_density": 0.14775054888074224
+      },
+      {
+        "omega_over_first_pair_pole": 0.61,
+        "probe_frequency": 0.9463090603957909,
+        "chi_over_static": 1.4024006032679974,
+        "C2_over_reference_density": 0.024024006032680078,
+        "A_over_reference_density": 0.14804801206536056
+      },
+      {
+        "omega_over_first_pair_pole": 0.615,
+        "probe_frequency": 0.9540656920383793,
+        "chi_over_static": 1.417887685180485,
+        "C2_over_reference_density": 0.024178876851804962,
+        "A_over_reference_density": 0.14835775370361032
+      },
+      {
+        "omega_over_first_pair_pole": 0.62,
+        "probe_frequency": 0.9618223236809678,
+        "chi_over_static": 1.4340184264050106,
+        "C2_over_reference_density": 0.024340184264050217,
+        "A_over_reference_density": 0.14868036852810082
+      },
+      {
+        "omega_over_first_pair_pole": 0.625,
+        "probe_frequency": 0.9695789553235562,
+        "chi_over_static": 1.4508243091643322,
+        "C2_over_reference_density": 0.024508243091643414,
+        "A_over_reference_density": 0.14901648618328722
+      },
+      {
+        "omega_over_first_pair_pole": 0.63,
+        "probe_frequency": 0.9773355869661446,
+        "chi_over_static": 1.468338685137647,
+        "C2_over_reference_density": 0.02468338685137656,
+        "A_over_reference_density": 0.1493667737027535
+      },
+      {
+        "omega_over_first_pair_pole": 0.635,
+        "probe_frequency": 0.9850922186087331,
+        "chi_over_static": 1.486596909778699,
+        "C2_over_reference_density": 0.024865969097787075,
+        "A_over_reference_density": 0.14973193819557454
+      },
+      {
+        "omega_over_first_pair_pole": 0.64,
+        "probe_frequency": 0.9928488502513215,
+        "chi_over_static": 1.5056364881189617,
+        "C2_over_reference_density": 0.025056364881189713,
+        "A_over_reference_density": 0.15011272976237983
+      },
+      {
+        "omega_over_first_pair_pole": 0.645,
+        "probe_frequency": 1.00060548189391,
+        "chi_over_static": 1.5254972332041876,
+        "C2_over_reference_density": 0.025254972332041964,
+        "A_over_reference_density": 0.15050994466408432
+      },
+      {
+        "omega_over_first_pair_pole": 0.65,
+        "probe_frequency": 1.0083621135364984,
+        "chi_over_static": 1.5462214384448412,
+        "C2_over_reference_density": 0.025462214384448522,
+        "A_over_reference_density": 0.15092442876889745
+      },
+      {
+        "omega_over_first_pair_pole": 0.655,
+        "probe_frequency": 1.016118745179087,
+        "chi_over_static": 1.5678540653104638,
+        "C2_over_reference_density": 0.025678540653104723,
+        "A_over_reference_density": 0.15135708130620984
+      },
+      {
+        "omega_over_first_pair_pole": 0.66,
+        "probe_frequency": 1.0238753768216753,
+        "chi_over_static": 1.5904429479674664,
+        "C2_over_reference_density": 0.025904429479674758,
+        "A_over_reference_density": 0.1518088589593499
+      },
+      {
+        "omega_over_first_pair_pole": 0.665,
+        "probe_frequency": 1.0316320084642638,
+        "chi_over_static": 1.614039016652183,
+        "C2_over_reference_density": 0.026140390166521924,
+        "A_over_reference_density": 0.15228078033304424
+      },
+      {
+        "omega_over_first_pair_pole": 0.67,
+        "probe_frequency": 1.0393886401068524,
+        "chi_over_static": 1.638696541789536,
+        "C2_over_reference_density": 0.026386965417895446,
+        "A_over_reference_density": 0.15277393083579127
+      },
+      {
+        "omega_over_first_pair_pole": 0.675,
+        "probe_frequency": 1.0471452717494407,
+        "chi_over_static": 1.6644734011167228,
+        "C2_over_reference_density": 0.02664473401116735,
+        "A_over_reference_density": 0.1532894680223351
+      },
+      {
+        "omega_over_first_pair_pole": 0.68,
+        "probe_frequency": 1.0549019033920293,
+        "chi_over_static": 1.6914313723553767,
+        "C2_over_reference_density": 0.026914313723553882,
+        "A_over_reference_density": 0.15382862744710815
+      },
+      {
+        "omega_over_first_pair_pole": 0.685,
+        "probe_frequency": 1.0626585350346176,
+        "chi_over_static": 1.7196364543004623,
+        "C2_over_reference_density": 0.02719636454300474,
+        "A_over_reference_density": 0.15439272908600987
+      },
+      {
+        "omega_over_first_pair_pole": 0.6900000000000001,
+        "probe_frequency": 1.0704151666772062,
+        "chi_over_static": 1.7491592195663737,
+        "C2_over_reference_density": 0.027491592195663855,
+        "A_over_reference_density": 0.1549831843913281
+      },
+      {
+        "omega_over_first_pair_pole": 0.6950000000000001,
+        "probe_frequency": 1.0781717983197945,
+        "chi_over_static": 1.7800752026576885,
+        "C2_over_reference_density": 0.027800752026577006,
+        "A_over_reference_density": 0.1556015040531544
+      },
+      {
+        "omega_over_first_pair_pole": 0.7000000000000001,
+        "probe_frequency": 1.085928429962383,
+        "chi_over_static": 1.8124653275236486,
+        "C2_over_reference_density": 0.028124653275236586,
+        "A_over_reference_density": 0.15624930655047356
+      },
+      {
+        "omega_over_first_pair_pole": 0.705,
+        "probe_frequency": 1.0936850616049714,
+        "chi_over_static": 1.8464163793217794,
+        "C2_over_reference_density": 0.02846416379321793,
+        "A_over_reference_density": 0.15692832758643627
+      },
+      {
+        "omega_over_first_pair_pole": 0.71,
+        "probe_frequency": 1.1014416932475597,
+        "chi_over_static": 1.8820215257709227,
+        "C2_over_reference_density": 0.028820215257709347,
+        "A_over_reference_density": 0.1576404305154191
+      },
+      {
+        "omega_over_first_pair_pole": 0.715,
+        "probe_frequency": 1.1091983248901482,
+        "chi_over_static": 1.9193808942320758,
+        "C2_over_reference_density": 0.029193808942320872,
+        "A_over_reference_density": 0.15838761788464215
+      },
+      {
+        "omega_over_first_pair_pole": 0.72,
+        "probe_frequency": 1.1169549565327368,
+        "chi_over_static": 1.9586022115359423,
+        "C2_over_reference_density": 0.029586022115359524,
+        "A_over_reference_density": 0.15917204423071943
+      },
+      {
+        "omega_over_first_pair_pole": 0.725,
+        "probe_frequency": 1.1247115881753251,
+        "chi_over_static": 1.9998015146007406,
+        "C2_over_reference_density": 0.029998015146007525,
+        "A_over_reference_density": 0.15999603029201545
+      },
+      {
+        "omega_over_first_pair_pole": 0.73,
+        "probe_frequency": 1.1324682198179137,
+        "chi_over_static": 2.043103941079762,
+        "C2_over_reference_density": 0.030431039410797743,
+        "A_over_reference_density": 0.16086207882159587
+      },
+      {
+        "omega_over_first_pair_pole": 0.735,
+        "probe_frequency": 1.140224851460502,
+        "chi_over_static": 2.0886446106772953,
+        "C2_over_reference_density": 0.030886446106773068,
+        "A_over_reference_density": 0.16177289221354652
+      },
+      {
+        "omega_over_first_pair_pole": 0.74,
+        "probe_frequency": 1.1479814831030906,
+        "chi_over_static": 2.136569609413488,
+        "C2_over_reference_density": 0.03136569609413501,
+        "A_over_reference_density": 0.1627313921882704
+      },
+      {
+        "omega_over_first_pair_pole": 0.745,
+        "probe_frequency": 1.155738114745679,
+        "chi_over_static": 2.187037091050606,
+        "C2_over_reference_density": 0.031870370910506186,
+        "A_over_reference_density": 0.16374074182101275
+      },
+      {
+        "omega_over_first_pair_pole": 0.75,
+        "probe_frequency": 1.1634947463882674,
+        "chi_over_static": 2.2402185121733953,
+        "C2_over_reference_density": 0.03240218512173409,
+        "A_over_reference_density": 0.16480437024346858
+      },
+      {
+        "omega_over_first_pair_pole": 0.755,
+        "probe_frequency": 1.171251378030856,
+        "chi_over_static": 2.2963000201158335,
+        "C2_over_reference_density": 0.032963000201158464,
+        "A_over_reference_density": 0.1659260004023173
+      },
+      {
+        "omega_over_first_pair_pole": 0.76,
+        "probe_frequency": 1.1790080096734443,
+        "chi_over_static": 2.3554840161328614,
+        "C2_over_reference_density": 0.033554840161328765,
+        "A_over_reference_density": 0.1671096803226579
+      },
+      {
+        "omega_over_first_pair_pole": 0.765,
+        "probe_frequency": 1.1867646413160329,
+        "chi_over_static": 2.4179909200367504,
+        "C2_over_reference_density": 0.03417990920036764,
+        "A_over_reference_density": 0.16835981840073566
+      },
+      {
+        "omega_over_first_pair_pole": 0.77,
+        "probe_frequency": 1.1945212729586212,
+        "chi_over_static": 2.4840611670868684,
+        "C2_over_reference_density": 0.03484061167086883,
+        "A_over_reference_density": 0.16968122334173805
+      },
+      {
+        "omega_over_first_pair_pole": 0.775,
+        "probe_frequency": 1.2022779046012098,
+        "chi_over_static": 2.5539574734059367,
+        "C2_over_reference_density": 0.03553957473405951,
+        "A_over_reference_density": 0.17107914946811942
+      },
+      {
+        "omega_over_first_pair_pole": 0.78,
+        "probe_frequency": 1.210034536243798,
+        "chi_over_static": 2.627967412802215,
+        "C2_over_reference_density": 0.0362796741280223,
+        "A_over_reference_density": 0.172559348256045
+      },
+      {
+        "omega_over_first_pair_pole": 0.785,
+        "probe_frequency": 1.2177911678863866,
+        "chi_over_static": 2.70640635586788,
+        "C2_over_reference_density": 0.037064063558678945,
+        "A_over_reference_density": 0.17412812711735828
+      },
+      {
+        "omega_over_first_pair_pole": 0.79,
+        "probe_frequency": 1.2255477995289752,
+        "chi_over_static": 2.789620831927654,
+        "C2_over_reference_density": 0.03789620831927668,
+        "A_over_reference_density": 0.17579241663855374
+      },
+      {
+        "omega_over_first_pair_pole": 0.795,
+        "probe_frequency": 1.2333044311715635,
+        "chi_over_static": 2.87799238624731,
+        "C2_over_reference_density": 0.03877992386247327,
+        "A_over_reference_density": 0.17755984772494693
+      },
+      {
+        "omega_over_first_pair_pole": 0.8,
+        "probe_frequency": 1.241061062814152,
+        "chi_over_static": 2.971942019411726,
+        "C2_over_reference_density": 0.03971942019411743,
+        "A_over_reference_density": 0.17943884038823524
+      },
+      {
+        "omega_over_first_pair_pole": 0.805,
+        "probe_frequency": 1.2488176944567404,
+        "chi_over_static": 3.071935313629846,
+        "C2_over_reference_density": 0.040719353136298625,
+        "A_over_reference_density": 0.18143870627259764
+      },
+      {
+        "omega_over_first_pair_pole": 0.81,
+        "probe_frequency": 1.256574326099329,
+        "chi_over_static": 3.178488372801084,
+        "C2_over_reference_density": 0.041784883728011,
+        "A_over_reference_density": 0.1835697674560224
+      },
+      {
+        "omega_over_first_pair_pole": 0.8150000000000001,
+        "probe_frequency": 1.2643309577419173,
+        "chi_over_static": 3.292174730626657,
+        "C2_over_reference_density": 0.042921747306266744,
+        "A_over_reference_density": 0.18584349461253385
+      },
+      {
+        "omega_over_first_pair_pole": 0.8200000000000001,
+        "probe_frequency": 1.2720875893845058,
+        "chi_over_static": 3.413633415363719,
+        "C2_over_reference_density": 0.04413633415363736,
+        "A_over_reference_density": 0.18827266830727513
+      },
+      {
+        "omega_over_first_pair_pole": 0.8250000000000001,
+        "probe_frequency": 1.2798442210270944,
+        "chi_over_static": 3.5435784029602724,
+        "C2_over_reference_density": 0.04543578402960291,
+        "A_over_reference_density": 0.1908715680592062
+      },
+      {
+        "omega_over_first_pair_pole": 0.8300000000000001,
+        "probe_frequency": 1.2876008526696827,
+        "chi_over_static": 3.6828097448726185,
+        "C2_over_reference_density": 0.04682809744872637,
+        "A_over_reference_density": 0.19365619489745312
+      },
+      {
+        "omega_over_first_pair_pole": 0.835,
+        "probe_frequency": 1.295357484312271,
+        "chi_over_static": 3.832226726314831,
+        "C2_over_reference_density": 0.04832226726314852,
+        "A_over_reference_density": 0.19664453452629743
+      },
+      {
+        "omega_over_first_pair_pole": 0.84,
+        "probe_frequency": 1.3031141159548596,
+        "chi_over_static": 3.992843499674415,
+        "C2_over_reference_density": 0.049928434996744354,
+        "A_over_reference_density": 0.1998568699934891
+      },
+      {
+        "omega_over_first_pair_pole": 0.845,
+        "probe_frequency": 1.310870747597448,
+        "chi_over_static": 4.165807752652063,
+        "C2_over_reference_density": 0.051658077526520865,
+        "A_over_reference_density": 0.20331615505304212
+      },
+      {
+        "omega_over_first_pair_pole": 0.85,
+        "probe_frequency": 1.3186273792400365,
+        "chi_over_static": 4.352423119959946,
+        "C2_over_reference_density": 0.05352423119959968,
+        "A_over_reference_density": 0.20704846239919975
+      },
+      {
+        "omega_over_first_pair_pole": 0.855,
+        "probe_frequency": 1.3263840108826248,
+        "chi_over_static": 4.554176243023204,
+        "C2_over_reference_density": 0.05554176243023227,
+        "A_over_reference_density": 0.21108352486046494
+      },
+      {
+        "omega_over_first_pair_pole": 0.86,
+        "probe_frequency": 1.3341406425252134,
+        "chi_over_static": 4.772769640621955,
+        "C2_over_reference_density": 0.0577276964062198,
+        "A_over_reference_density": 0.21545539281243997
+      },
+      {
+        "omega_over_first_pair_pole": 0.865,
+        "probe_frequency": 1.3418972741678017,
+        "chi_over_static": 5.010161898076649,
+        "C2_over_reference_density": 0.06010161898076674,
+        "A_over_reference_density": 0.22020323796153388
+      },
+      {
+        "omega_over_first_pair_pole": 0.87,
+        "probe_frequency": 1.3496539058103902,
+        "chi_over_static": 5.268617146562784,
+        "C2_over_reference_density": 0.06268617146562812,
+        "A_over_reference_density": 0.22537234293125663
+      },
+      {
+        "omega_over_first_pair_pole": 0.875,
+        "probe_frequency": 1.3574105374529788,
+        "chi_over_static": 5.550766435169642,
+        "C2_over_reference_density": 0.0655076643516967,
+        "A_over_reference_density": 0.23101532870339378
+      },
+      {
+        "omega_over_first_pair_pole": 0.88,
+        "probe_frequency": 1.3651671690955671,
+        "chi_over_static": 5.859684465996608,
+        "C2_over_reference_density": 0.06859684465996635,
+        "A_over_reference_density": 0.2371936893199331
+      },
+      {
+        "omega_over_first_pair_pole": 0.885,
+        "probe_frequency": 1.3729238007381557,
+        "chi_over_static": 6.198986369801802,
+        "C2_over_reference_density": 0.07198986369801832,
+        "A_over_reference_density": 0.24397972739603707
+      },
+      {
+        "omega_over_first_pair_pole": 0.89,
+        "probe_frequency": 1.380680432380744,
+        "chi_over_static": 6.5729509008213975,
+        "C2_over_reference_density": 0.07572950900821426,
+        "A_over_reference_density": 0.25145901801642895
+      },
+      {
+        "omega_over_first_pair_pole": 0.895,
+        "probe_frequency": 1.3884370640233326,
+        "chi_over_static": 6.9866788595493015,
+        "C2_over_reference_density": 0.07986678859549333,
+        "A_over_reference_density": 0.25973357719098705
+      },
+      {
+        "omega_over_first_pair_pole": 0.9,
+        "probe_frequency": 1.3961936956659209,
+        "chi_over_static": 7.446299076040883,
+        "C2_over_reference_density": 0.08446299076040918,
+        "A_over_reference_density": 0.26892598152081876
+      },
+      {
+        "omega_over_first_pair_pole": 0.905,
+        "probe_frequency": 1.4039503273085094,
+        "chi_over_static": 7.959239479268047,
+        "C2_over_reference_density": 0.08959239479268086,
+        "A_over_reference_density": 0.2791847895853621
+      },
+      {
+        "omega_over_first_pair_pole": 0.91,
+        "probe_frequency": 1.4117069589510978,
+        "chi_over_static": 8.534588567534682,
+        "C2_over_reference_density": 0.09534588567534719,
+        "A_over_reference_density": 0.2906917713506948
+      },
+      {
+        "omega_over_first_pair_pole": 0.915,
+        "probe_frequency": 1.4194635905936863,
+        "chi_over_static": 9.18358450833426,
+        "C2_over_reference_density": 0.10183584508334305,
+        "A_over_reference_density": 0.3036716901666865
+      },
+      {
+        "omega_over_first_pair_pole": 0.92,
+        "probe_frequency": 1.4272202222362749,
+        "chi_over_static": 9.920287710729287,
+        "C2_over_reference_density": 0.1092028771072933,
+        "A_over_reference_density": 0.318405754214587
+      },
+      {
+        "omega_over_first_pair_pole": 0.925,
+        "probe_frequency": 1.4349768538788632,
+        "chi_over_static": 10.762522496918459,
+        "C2_over_reference_density": 0.11762522496918508,
+        "A_over_reference_density": 0.33525044993837055
+      },
+      {
+        "omega_over_first_pair_pole": 0.93,
+        "probe_frequency": 1.4427334855214518,
+        "chi_over_static": 11.733222429913692,
+        "C2_over_reference_density": 0.1273322242991375,
+        "A_over_reference_density": 0.3546644485982754
+      },
+      {
+        "omega_over_first_pair_pole": 0.935,
+        "probe_frequency": 1.45049011716404,
+        "chi_over_static": 12.862396659400948,
+        "C2_over_reference_density": 0.13862396659401002,
+        "A_over_reference_density": 0.3772479331880205
+      },
+      {
+        "omega_over_first_pair_pole": 0.9400000000000001,
+        "probe_frequency": 1.4582467488066286,
+        "chi_over_static": 14.190079556998029,
+        "C2_over_reference_density": 0.15190079556998093,
+        "A_over_reference_density": 0.4038015911399622
+      },
+      {
+        "omega_over_first_pair_pole": 0.9450000000000001,
+        "probe_frequency": 1.466003380449217,
+        "chi_over_static": 15.770889383439242,
+        "C2_over_reference_density": 0.16770889383439316,
+        "A_over_reference_density": 0.4354177876687867
+      },
+      {
+        "omega_over_first_pair_pole": 0.95,
+        "probe_frequency": 1.4737600120918053,
+        "chi_over_static": 17.68132232591671,
+        "C2_over_reference_density": 0.18681322325916788,
+        "A_over_reference_density": 0.4736264465183362
+      }
+    ]
+  },
+  "max_errors": {
+    "ground_gradient": 1.585690259653383e-11,
+    "ground_hessian": 2.081299372430623e-09,
+    "lapse_density": 1.8865919677174547e-11,
+    "lapse_hessian": 1.839742403558775e-09,
+    "purity_residual": 6.661338147750939e-16
+  },
+  "open_inputs": [
+    "Physical selection of mode measure",
+    "Physical functions of clock norm and geometry",
+    "Cosmological state and bound-mode preparation",
+    "Independent amplitude and band strength",
+    "Finite-k causal response beyond the declared local truncation",
+    "Full continuum PSD-8"
+  ],
+  "interpretation": "C2 is computed for declared candidates; no unique IHD coupling, clustered density or lensing prediction is selected"
+}

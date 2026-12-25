@@ -1,0 +1,190 @@
+{
+  "study": "IHD-WEB-026",
+  "symbolic_checks": {
+    "squeezed_uncertainty": true,
+    "squeezed_action": true,
+    "unsqueezed_source_gate": true,
+    "required_phase_covariance": true,
+    "thermal_weight_derivative": true
+  },
+  "state_postulate": "Maximum von Neumann entropy at one specified initial energy; subsequently evolve, do not reset to Gibbs.",
+  "diagnostic_normalization": {
+    "q": [
+      1.0470396591563293,
+      1.6108302448558913,
+      2.416245367283837
+    ],
+    "volume_coordinate": 1.0,
+    "initial_z": 3.0,
+    "vacuum_energy": 15.225015767296878,
+    "chosen_energy": 30.450031534593755,
+    "energy_over_vacuum": 2.0,
+    "beta": 0.10829419686526877,
+    "energy_constraint_error": 0.0,
+    "below_vacuum_rejected": true
+  },
+  "fock_checks": {
+    "rows": [
+      {
+        "energy": 10.761240935824471,
+        "probability_sum": 0.9999999999999999,
+        "fock_action": 0.9530747764697682,
+        "analytic_action": 0.9530747764697685,
+        "error": 2.220446049250313e-16
+      },
+      {
+        "energy": 9.1122319158239,
+        "probability_sum": 0.9999999999999999,
+        "fock_action": 1.094303759729521,
+        "analytic_action": 1.094303759729521,
+        "error": 0.0
+      },
+      {
+        "energy": 10.576558682945384,
+        "probability_sum": 1.0,
+        "fock_action": 0.9664972224486718,
+        "analytic_action": 0.9664972224486718,
+        "error": 0.0
+      }
+    ],
+    "same_energy_non_Gaussian_control": {
+      "energy_error": 1.942890293094024e-16,
+      "entropy_loss": 0.0007825287399743086,
+      "relative_entropy": 0.0007825287399743008,
+      "identity_error": 7.806255641895632e-18
+    }
+  },
+  "native_evolution": {
+    "initial_beta": 0.10829419686526877,
+    "initial_eigenfrequencies": [
+      9.1122319158239,
+      10.576558682945384,
+      10.761240935824471
+    ],
+    "initial_symplectic_weights": [
+      1.094303759729521,
+      0.9664972224486718,
+      0.9530747764697685
+    ],
+    "initial_energy": 30.45003153459375,
+    "errors": {
+      "independent_covariance": 4.440892098500626e-14,
+      "symplectic": 9.992007221626409e-16,
+      "entropy_conservation": 2.6645352591003757e-15,
+      "squeezed_reconstruction": 7.105427357601002e-15,
+      "reduced_covariance_blocks": 0.0
+    },
+    "min_full_uncertainty_eigenvalue": 0.06403702039629028,
+    "min_reduced_uncertainty_eigenvalue": 0.09477981789287677,
+    "max_initial_correlation_contribution": 0.0,
+    "initial": {
+      "N": -1.3862943611198906,
+      "a": 0.25,
+      "z": 3.0,
+      "full_entropy_over_kB": 2.871776543641258,
+      "central_reduced_entropy_over_kB": 1.052897168482331,
+      "canonical_energy": 30.45003153459375,
+      "rho_over_canonical_density": 0.007047785715942609,
+      "pressure_over_canonical_density": -0.7638598144404772,
+      "central_action": 1.094303759729521,
+      "central_pair_abs": 0.0,
+      "central_symplectic_weight": 1.094303759729521,
+      "central_squeeze_r": 0.0,
+      "central_phase_theta": 0.0,
+      "accessible_energy_share": 0.3274725556091765
+    },
+    "final": {
+      "N": 0.0,
+      "a": 1.0,
+      "z": 0.0,
+      "full_entropy_over_kB": 2.8717765436412575,
+      "central_reduced_entropy_over_kB": 1.0528971684823305,
+      "canonical_energy": 8.110733823344237,
+      "rho_over_canonical_density": 0.10585141761559237,
+      "pressure_over_canonical_density": -0.2257771328685564,
+      "central_action": 1.1436427079913565,
+      "central_pair_abs": 0.3322919273524987,
+      "central_symplectic_weight": 1.094303759729521,
+      "central_squeeze_r": 0.14958655751231031,
+      "central_phase_theta": 2.2193046454063627,
+      "accessible_energy_share": 0.322289791264522
+    }
+  },
+  "coupled_probe_evolution": {
+    "initial_beta": 0.10829419686526877,
+    "initial_eigenfrequencies": [
+      9.112231915823552,
+      10.57655868294541,
+      10.761240935824738
+    ],
+    "initial_symplectic_weights": [
+      1.0943037597295568,
+      0.9664972224486696,
+      0.9530747764697493
+    ],
+    "initial_energy": 30.45003153459375,
+    "errors": {
+      "independent_covariance": 3.8191672047105385e-14,
+      "symplectic": 1.5543122344752192e-15,
+      "entropy_conservation": 6.661338147750939e-15,
+      "squeezed_reconstruction": 0.0,
+      "reduced_covariance_blocks": 3.552713678800501e-15
+    },
+    "min_full_uncertainty_eigenvalue": 0.06403702039628642,
+    "min_reduced_uncertainty_eigenvalue": 0.09477981789287918,
+    "max_initial_correlation_contribution": 1.3147457364341942e-09,
+    "initial": {
+      "N": -1.3862943611198906,
+      "a": 0.25,
+      "z": 3.0,
+      "full_entropy_over_kB": 2.8717765436412663,
+      "central_reduced_entropy_over_kB": 1.0528971684823412,
+      "canonical_energy": 30.45003153459375
+    },
+    "final": {
+      "N": 0.0,
+      "a": 1.0,
+      "z": 0.0,
+      "full_entropy_over_kB": 2.871776543641265,
+      "central_reduced_entropy_over_kB": 1.0529172429858817,
+      "canonical_energy": 8.110848565832198
+    }
+  },
+  "reduced_channel_check": {
+    "cp_identity_error": 1.591134450758258e-16,
+    "min_cp_eigenvalue": 2.380239714080533e-06,
+    "status": "Product-preparation channel identity; not asserted for arbitrary inputs correlated with their environment."
+  },
+  "retarded_metric_state_response": {
+    "volterra_vs_tangent_error": 2.862293735361732e-17,
+    "finite_response_vs_tangent_error": 3.422435945754643e-14,
+    "quadrature_error_estimate": 8.100217870548096e-16,
+    "max_response": 0.006521082562492041,
+    "status": "Initial state held fixed; inherited expansion stiffness probe only, not a completed finite-k metric action."
+  },
+  "source_test": {
+    "today": {
+      "z": 0.0,
+      "a": 1.0,
+      "F_I": 0.9809739087435605,
+      "w_unsqueezed_if_density_matched": 0.33714653500053116,
+      "w_I_target": -0.9978256306777565,
+      "required_power_lower_over_H_epsilon": 2.9968290249375977
+    },
+    "thermal_slow_channel": {
+      "omega": 9.1122319158239,
+      "beta": 0.10829419686526877,
+      "action": 1.094303759729521,
+      "slope": -0.1026088293455216,
+      "static_kernel": -0.0006178815228178355,
+      "finite_difference_error": 6.703497891329124e-12,
+      "zero_temperature_limit": 0.0
+    },
+    "decoherence_scaling_counterexample": {
+      "archived_survival": 0.7764671218924962,
+      "scaled_vacuum_uncertainty_min_eigenvalue": -0.11176643905375189,
+      "conclusion": "Multiplying all covariance by the survival fraction is not a valid universal quantum decoherence map."
+    }
+  },
+  "conclusion": "A normalized admissible dynamical Gaussian candidate is constructed. Its initial spectral weights are fixed by energy once the physical mode content and measure are specified. Entropy maximization is an added state-selection postulate, and the conditional canonical source still fails to supply a stationary IHD floor without the missing exchange/completed stress."
+}

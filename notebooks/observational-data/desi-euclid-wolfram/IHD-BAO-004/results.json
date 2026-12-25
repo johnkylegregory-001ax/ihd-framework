@@ -1,0 +1,707 @@
+{
+	"metadata":{
+		"Paper ID":"DESI-BAO-001; DESI-BAO-003",
+		"Python notebook":"IHD-BAO-001; IHD-BAO-003 (paired); likelihood reference analysis\/desi\/fit_bao.py",
+		"Mathematica notebook":"IHD-BAO-004",
+		"IHD revision":"15.4 (bridge-corrected law, D15.4-4); L_log = 73.94740646 (D14.4-1) for reproduction",
+		"Dataset version":"DESI DR2 Gaussian BAO, desi_gaussian_bao_ALL_GCcomb (sha256 mean 9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585)",
+		"Covariance product":"desi_gaussian_bao_ALL_GCcomb_cov.txt (sha256 252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509)",
+		"Analysis status":"EXECUTED"
+	},
+	"covariance":{
+		"n":13,
+		"symmetric":true,
+		"maxAsymmetry":0,
+		"minEigenvalue":5.78998687e-3,
+		"maxEigenvalue":0.6764084362676287,
+		"condition":1.1682382904395578e2,
+		"rank":13,
+		"positiveDefinite":true,
+		"choleskyOK":true
+	},
+	"fit_all13":{
+		"omega_m":0.2970700705551119,
+		"interval":[
+			0.28858348227715847,
+			0.30583798126905326
+		],
+		"chi2":1.0202009349002692e1,
+		"A":2.9537561316627826e1
+	},
+	"fit_lowz11":{
+		"omega_m":0.29846782062377053,
+		"interval":[
+			0.286169976413905,
+			0.31126475111456686
+		],
+		"chi2":1.011494007632247e1,
+		"A":2.9558603820663766e1
+	},
+	"lcdm_all13":{
+		"omega_m":0.29714363679583716,
+		"chi2":1.0283725232038774e1
+	},
+	"delta_chi2_IHD_minus_LCDM_all13":-8.171588303608272e-2,
+	"historical_branch":{
+		"chi2_A_profiled":1.1611437066413856e1,
+		"A":2.9774795814543186e1,
+		"rd_Mpc_derived":1.4855372271344675e2
+	},
+	"h_rd_Mpc":1.0149533158353033e2,
+	"residuals_all13":[
+		{
+			"z":0.295,
+			"q":"DV",
+			"data":7.94167639,
+			"model":7.90358582877507,
+			"signed":3.809056122493001e-2,
+			"pull":0.5005858648154496,
+			"whitened":0.5005858648154496
+		},
+		{
+			"z":0.51,
+			"q":"DM",
+			"data":1.358758434e1,
+			"model":1.32580295095975e1,
+			"signed":0.32955483040249994,
+			"pull":1.9573624983861113,
+			"whitened":1.9573624983861113
+		},
+		{
+			"z":0.51,
+			"q":"DH",
+			"data":2.186294686e1,
+			"model":2.2465463204286152e1,
+			"signed":-0.6025163442861515,
+			"pull":-1.4048982157742236,
+			"whitened":-0.5839501253717869
+		},
+		{
+			"z":0.706,
+			"q":"DM",
+			"data":1.735069094e1,
+			"model":1.7414891006764755e1,
+			"signed":-6.42000667647557e-2,
+			"pull":-0.35680337463244804,
+			"whitened":-0.35680337463244804
+		},
+		{
+			"z":0.706,
+			"q":"DH",
+			"data":1.945534918e1,
+			"model":1.999518433274879e1,
+			"signed":-0.5398351527487878,
+			"pull":-1.61690209259921,
+			"whitened":-1.913768952452145
+		},
+		{
+			"z":0.934,
+			"q":"DM",
+			"data":2.157563956e1,
+			"model":2.16788448920413e1,
+			"signed":-0.10320533204130149,
+			"pull":-0.6379300298090945,
+			"whitened":-0.6379300298090945
+		},
+		{
+			"z":0.934,
+			"q":"DH",
+			"data":1.764149464e1,
+			"model":1.747277308566641e1,
+			"signed":0.16872155433358957,
+			"pull":0.8392301433868623,
+			"whitened":0.658704970306653
+		},
+		{
+			"z":1.321,
+			"q":"DM",
+			"data":2.760085612e1,
+			"model":2.7744220436480983e1,
+			"signed":-0.14336431648098416,
+			"pull":-0.44172460744687886,
+			"whitened":-0.44172460744687886
+		},
+		{
+			"z":1.321,
+			"q":"DH",
+			"data":1.417602155e1,
+			"model":1.4039892661063757e1,
+			"signed":0.13612888893624378,
+			"pull":0.6062260965187326,
+			"whitened":0.4690925052077623
+		},
+		{
+			"z":1.484,
+			"q":"DM",
+			"data":3.051190063e1,
+			"model":2.993549704588754e1,
+			"signed":0.5764035841124581,
+			"pull":0.7548920346807356,
+			"whitened":0.7548920346807356
+		},
+		{
+			"z":1.484,
+			"q":"DH",
+			"data":1.281699964e1,
+			"model":1.2871293902664618e1,
+			"signed":-5.429426266461816e-2,
+			"pull":-0.10481279749970647,
+			"whitened":0.3078771151767474
+		},
+		{
+			"z":2.33,
+			"q":"DH",
+			"data":8.631545674846294,
+			"model":8.638142415999782,
+			"signed":-6.596741153488347e-3,
+			"pull":-6.527390697263001e-2,
+			"whitened":-6.527390697263001e-2
+		},
+		{
+			"z":2.33,
+			"q":"DM",
+			"data":3.8988973961958784e1,
+			"model":3.885224459797544e1,
+			"signed":0.136729363983344,
+			"pull":0.25716378729792794,
+			"whitened":0.2537929024030564
+		}
+	],
+	"p_value_all13":0.5123131364016108,
+	"convergence":{
+		"chi_2.33_reference":1.3030193523829785,
+		"chi_by_precision_goal":[
+			1.3030193523829785,
+			1.3030193523829785,
+			1.3030193523829785,
+			1.3030193523829785
+		],
+		"gauss_kronrod":1.3030193523829785,
+		"ode_rk8":1.3030193523829787,
+		"machine":1.303019352382976
+	},
+	"figures":[
+		"figures\/bao_pulls.png"
+	],
+	"verification":[
+		{
+			"check":"DR2 mean file = Rev 15.4 frozen blob",
+			"status":"PASS",
+			"detail":"8aff444fdb42c0946342aa0011ab287eda097c4c"
+		},
+		{
+			"check":"DR2 covariance file = Rev 15.4 frozen blob",
+			"status":"PASS",
+			"detail":"fd8e5697ab61379b07b52efb781ea6713417a4d9"
+		},
+		{
+			"check":"Covariance symmetric (exact)",
+			"status":"PASS",
+			"detail":"max |C - C^T| = 0."
+		},
+		{
+			"check":"Covariance positive definite (eigenvalues, Cholesky)",
+			"status":"PASS",
+			"detail":"min eigenvalue 0.00578999, condition number 116.824, rank 13"
+		},
+		{
+			"check":"Observable ordering recorded",
+			"status":"PASS",
+			"detail":"rows: 0.295:DV, 0.51:DM, 0.51:DH, 0.706:DM, 0.706:DH, 0.934:DM, 0.934:DH, 1.321:DM, 1.321:DH, 1.484:DM, 1.484:DH, 2.33:DH, 2.33:DM (note DH precedes DM at z = 2.33)"
+		},
+		{
+			"check":"No covariance between different effective redshifts",
+			"status":"PASS",
+			"detail":"max cross-z |C_ij| = 0."
+		},
+		{
+			"check":"Flat branch: E(0) = 1 at the historical point",
+			"status":"PASS",
+			"detail":"E^2(0) - 1 = 0."
+		},
+		{
+			"check":"Historical OI0 reproduced: alpha_I F_I(Delta0) = 0.692398543",
+			"status":"PASS",
+			"detail":"alpha_I = 0.70582793774204240093 (Rev 9 prints 0.7058279389 with L = 73.9474)"
+		},
+		{
+			"check":"Symbolic: sqrt(alpha\/(alpha+E^2)) = (1 + x0 E^2)^(-1\/2), x0 = 1\/alpha",
+			"status":"PASS",
+			"detail":"True"
+		},
+		{
+			"check":"Symbolic: dG\/dE^2 = 1 - Delta^3 (2-Delta^2)\/(2 L (1-Delta^2))",
+			"status":"PASS",
+			"detail":"1 - (dd^3*(-2 + dd^2))\/(2*(-1 + dd^2)*ll)"
+		},
+		{
+			"check":"Units: D\/r_d dimensionless, A = c\/(H0 r_d), h r_d = c\/(100 km\/s) \/ A in Mpc",
+			"status":"PASS",
+			"detail":"c = 299792.458 km\/s exact"
+		},
+		{
+			"check":"Quadrature converges with PrecisionGoal (8,12,16,20)",
+			"status":"PASS",
+			"detail":"relative steps:         -20         -26       -29\n{5.12 10   , 2.27 10   , 0. 10   }"
+		},
+		{
+			"check":"Independent integral: Gauss-Kronrod vs adaptive default",
+			"status":"PASS",
+			"detail":"rel diff 0."
+		},
+		{
+			"check":"Independent integral: RK8 ODE (dE^2\/dz, dchi\/dz) vs quadrature",
+			"status":"PASS",
+			"detail":"rel diff           -17\n8.97692 10"
+		},
+		{
+			"check":"Precision sensitivity: machine quadrature vs 30-digit",
+			"status":"PASS",
+			"detail":"machine result differs by           -15\n1.87449 10 (relative)"
+		},
+		{
+			"check":"Fit converged inside prior bracket (0.15, 0.5)",
+			"status":"PASS",
+			"detail":"Om = 0.29707007055511191742"
+		},
+		{
+			"check":"Goodness of fit (conventional diagnostic only)",
+			"status":"PASS",
+			"detail":"chi2 = 10.202009349002691402 for 11 dof, p = 0.5123"
+		},
+		{
+			"check":"Whitened residuals reproduce chi2",
+			"status":"PASS",
+			"detail":"sum w^2 - chi2 = 0."
+		},
+		{
+			"check":"Sound horizon: no IHD prediction exists",
+			"status":"UNRESOLVED",
+			"detail":"h r_d (all 13) = 101.49533 Mpc; with the frozen H0 = 67.777941 and Om = 0.307511457, r_d = 148.5537 Mpc (derived, not predicted)"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"E(z=0.295), Om=0.30138452",
+			"python":1.1639451806132806,
+			"mathematica":1.1639451806132803,
+			"difference":-2.220446049250313e-16,
+			"relative":1.9076895426298033e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H0 D_M\/c (z=0.295)",
+			"python":0.27442315556098423,
+			"mathematica":0.27442315556098434,
+			"difference":1.1102230246251565e-16,
+			"relative":4.0456608785639996e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP (z=0.295)",
+			"python":0.3194135093638962,
+			"mathematica":0.31941350936389623,
+			"difference":5.551115123125783e-17,
+			"relative":1.737908685885167e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"E(z=0.51), Om=0.30138452",
+			"python":1.3188038522653975,
+			"mathematica":1.3188038522653973,
+			"difference":-2.220446049250313e-16,
+			"relative":1.6836818041106752e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H0 D_M\/c (z=0.51)",
+			"python":0.44817037155617706,
+			"mathematica":0.4481703715561772,
+			"difference":1.6653345369377348e-16,
+			"relative":3.7158514766498555e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP (z=0.51)",
+			"python":0.5910488124795008,
+			"mathematica":0.591048812479501,
+			"difference":2.220446049250313e-16,
+			"relative":3.756789629498366e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"E(z=0.706), Om=0.30138452",
+			"python":1.4830148828636678,
+			"mathematica":1.4830148828636607,
+			"difference":-7.105427357601002e-15,
+			"relative":4.791204349804356e-15,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H0 D_M\/c (z=0.706)",
+			"python":0.5884126523421387,
+			"mathematica":0.588412652342139,
+			"difference":3.3306690738754696e-16,
+			"relative":5.660430754875776e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP (z=0.706)",
+			"python":0.8726247206886769,
+			"mathematica":0.8726247206886732,
+			"difference":-3.6637359812630166e-15,
+			"relative":4.198524170128472e-15,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"E(z=0.934), Om=0.30138452",
+			"python":1.6984272986908384,
+			"mathematica":1.6984272986908386,
+			"difference":2.220446049250313e-16,
+			"relative":1.30735419229416e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H0 D_M\/c (z=0.934)",
+			"python":0.7321495604349486,
+			"mathematica":0.7321495604349483,
+			"difference":-3.3306690738754696e-16,
+			"relative":4.549164889065585e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP (z=0.934)",
+			"python":1.2435028001672146,
+			"mathematica":1.2435028001672142,
+			"difference":-4.440892098500626e-16,
+			"relative":3.5712763155044416e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"E(z=1.321), Om=0.30138452",
+			"python":2.1155906457972384,
+			"mathematica":2.115590645797239,
+			"difference":4.440892098500626e-16,
+			"relative":2.0991263632795663e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H0 D_M\/c (z=1.321)",
+			"python":0.9364391485100264,
+			"mathematica":0.9364391485100262,
+			"difference":-2.220446049250313e-16,
+			"relative":2.3711589298496087e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP (z=1.321)",
+			"python":1.9811219029461429,
+			"mathematica":1.9811219029461427,
+			"difference":-2.220446049250313e-16,
+			"relative":1.1208023322281527e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"E(z=1.484), Om=0.30138452",
+			"python":2.3082648671405233,
+			"mathematica":2.3082648671405233,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H0 D_M\/c (z=1.484)",
+			"python":1.0102031381740062,
+			"mathematica":1.010203138174006,
+			"difference":-2.220446049250313e-16,
+			"relative":2.198019354071581e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP (z=1.484)",
+			"python":2.331816412522162,
+			"mathematica":2.331816412522161,
+			"difference":-8.881784197001252e-16,
+			"relative":3.808955177305082e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"E(z=2.33), Om=0.30138452",
+			"python":3.44201827849223,
+			"mathematica":3.4420182784922297,
+			"difference":-4.440892098500626e-16,
+			"relative":1.290200033582027e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H0 D_M\/c (z=2.33)",
+			"python":1.310201881556772,
+			"mathematica":1.310201881556772,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP (z=2.33)",
+			"python":4.509738824833321,
+			"mathematica":4.50973882483332,
+			"difference":-8.881784197001252e-16,
+			"relative":1.969467532818715e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H(z=0.51) km\/s\/Mpc, historical branch",
+			"python":8.97698753683116e1,
+			"mathematica":8.976987536831157e1,
+			"difference":-2.842170943040401e-14,
+			"relative":3.166063149112576e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D_M(z=0.51) Mpc, historical",
+			"python":1.978070460051873e3,
+			"mathematica":1.9780704600518743e3,
+			"difference":1.3642420526593924e-12,
+			"relative":6.896832444601677e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D_H(z=0.51) Mpc, historical",
+			"python":3.339566383154693e3,
+			"mathematica":3.3395663831546944e3,
+			"difference":1.3642420526593924e-12,
+			"relative":4.0850873920064817e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H(z=1.321) km\/s\/Mpc, historical branch",
+			"python":1.4451467446123397e2,
+			"mathematica":1.4451467446123397e2,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D_M(z=1.321) Mpc, historical",
+			"python":4.124388055416873e3,
+			"mathematica":4.124388055416874e3,
+			"difference":9.094947017729282e-13,
+			"relative":2.2051627770049902e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D_H(z=1.321) Mpc, historical",
+			"python":2.0744776204745854e3,
+			"mathematica":2.0744776204745854e3,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"H(z=2.33) km\/s\/Mpc, historical branch",
+			"python":2.354495228653589e2,
+			"mathematica":2.354495228653589e2,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D_M(z=2.33) Mpc, historical",
+			"python":5.763458858575553e3,
+			"mathematica":5.763458858575555e3,
+			"difference":1.8189894035458565e-12,
+			"relative":3.15607250468935e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"D_H(z=2.33) Mpc, historical",
+			"python":1.2732769824784712e3,
+			"mathematica":1.2732769824784714e3,
+			"difference":2.2737367544323206e-13,
+			"relative":1.7857361640249123e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"chi2 at historical point, all 13",
+			"python":1.161143706641221e1,
+			"mathematica":1.1611437066413856e1,
+			"difference":1.6466827901240322e-12,
+			"relative":1.4181558929405082e-13,
+			"tolerance":"abs      -6\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om best fit, all 13",
+			"python":0.29707007053522755,
+			"mathematica":0.2970700705551119,
+			"difference":1.988437192679271e-11,
+			"relative":6.693495541630053e-11,
+			"tolerance":"abs      -6\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om lower (dchi2=1), all 13",
+			"python":0.2885834822771657,
+			"mathematica":0.28858348227715847,
+			"difference":-7.216449660063518e-15,
+			"relative":2.5006454295719486e-14,
+			"tolerance":"abs      -6\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om upper (dchi2=1), all 13",
+			"python":0.30583798126905554,
+			"mathematica":0.30583798126905326,
+			"difference":-2.275957200481571e-15,
+			"relative":7.441708812743366e-15,
+			"tolerance":"abs      -6\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"chi2_min, all 13",
+			"python":1.0202009349001681e1,
+			"mathematica":1.0202009349002692e1,
+			"difference":1.0107470416187425e-12,
+			"relative":9.907333026681153e-14,
+			"tolerance":"abs      -6\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"A best fit, all 13",
+			"python":2.9537561316171757e1,
+			"mathematica":2.9537561316627826e1,
+			"difference":4.560689603749779e-10,
+			"relative":1.5440305159020728e-11,
+			"tolerance":"rel      -8\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om best fit, low-z 11",
+			"python":0.2984678200200796,
+			"mathematica":0.29846782062377053,
+			"difference":6.036909305784377e-10,
+			"relative":2.02263322906243e-9,
+			"tolerance":"abs      -6\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"chi2_min, low-z 11",
+			"python":1.0114940076321448e1,
+			"mathematica":1.011494007632247e1,
+			"difference":1.0231815394945443e-12,
+			"relative":1.011554721801822e-13,
+			"tolerance":"abs      -6\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-BAO-001 E_IHD(z=0.295)",
+			"python":1.1639451817701951,
+			"mathematica":1.163945181770195,
+			"difference":-2.220446049250313e-16,
+			"relative":1.9076895407336368e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-BAO-001 F_AP(z=0.295)",
+			"python":0.31941350952418646,
+			"mathematica":0.3194135095241865,
+			"difference":5.551115123125783e-17,
+			"relative":1.7379086850130376e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-BAO-001 E_IHD(z=0.706)",
+			"python":1.4830148859331505,
+			"mathematica":1.4830148859331436,
+			"difference":-6.8833827526759706e-15,
+			"relative":4.641479204266228e-15,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-BAO-001 F_AP(z=0.706)",
+			"python":0.872624721573875,
+			"mathematica":0.8726247215738713,
+			"difference":-3.774758283725532e-15,
+			"relative":4.325752170895799e-15,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-BAO-001 E_IHD(z=1.321)",
+			"python":2.115590652035902,
+			"mathematica":2.115590652035902,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-BAO-001 F_AP(z=1.321)",
+			"python":1.9811219056030194,
+			"mathematica":1.9811219056030194,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-BAO-001 E_IHD(z=2.33)",
+			"python":3.4420182904673773,
+			"mathematica":3.4420182904673773,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-BAO-001 F_AP(z=2.33)",
+			"python":4.509738831164947,
+			"mathematica":4.509738831164946,
+			"difference":-8.881784197001252e-16,
+			"relative":1.9694675300536034e-16,
+			"tolerance":"rel      -9\n1. 10",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"PASS",
+	"report":{
+		"A":"The bridge-corrected IHD law was implemented from Rev 15.4 eqs (20)-(23) with every trial point re-solving alpha_I. Symbolic checks confirm the bridge form of Delta equals the Rev 9 form with x0 = zeta_I\/alpha_I and give the exact implicit-function denominator 1 - Delta^3(2-Delta^2)\/(2L(1-Delta^2)). The flat branch has E(0) = 1 exactly; the comoving-distance integral agrees across adaptive quadrature, Gauss-Kronrod and an RK8 ODE formulation to better than 1e-13 (relative).",
+		"B":"Against all 13 DESI DR2 BAO rows with A = c\/(H0 r_d) profiled, IHD gives Om = 0.29707007 (0.2885835-0.3058380), chi2 = 10.20201 for 11 dof. Matched flat LCDM through the same likelihood gives chi2 = 10.28373; the difference -0.08172 carries no discriminating weight. The largest diagonal pull is 1.96 sigma.",
+		"C":"The DR2 BAO data constrain the IHD observational matter fraction and the combination h r_d = 101.4953 Mpc. They do not test r_d, which IHD does not predict, and they do not distinguish IHD from LCDM at current precision.",
+		"D":"An intrinsic IHD sound-horizon derivation (Rev 9 open item) and an early-universe treatment are needed before BAO can test the ruler. The DR2 BAO vector includes the Ly-alpha BAO rows; the Rev 15.4 joint fit replaces them by the Ly-alpha full-shape block (IHD-LYA-008) to avoid double counting.",
+		"E":"PASS: all data, covariance, symbolic and convergence checks pass and every Python comparison is inside its predeclared tolerance; the sound-horizon prediction is UNRESOLVED (no IHD derivation)."
+	}
+}

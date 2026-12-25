@@ -1,0 +1,63 @@
+{
+  "checks_passed": 20,
+  "checks": [
+    "exchanging-sector comoving density invariant",
+    "old separate-conservation combination acquires exchange term",
+    "clock energy-transfer lapse cancellation",
+    "parallel dust transfer preserves velocity equation",
+    "total comoving density invariant for conserved sum",
+    "four-dimensional perturbed energy divergence",
+    "four-dimensional perturbed momentum divergence",
+    "symplectic propagation",
+    "orthonormal covariance basis",
+    "homogeneous state rank is six of ten",
+    "one spatial mixing channel supplies remaining four",
+    "both indistinguishable states are quantum admissible",
+    "same homogeneous work-inferred variances",
+    "spatial mixing distinguishes the states",
+    "initial covariance reconstructed",
+    "absolute Gaussian number normalization",
+    "box-to-continuum energy convergence",
+    "absolute map scale enters cubically",
+    "local scalar ADM lapse and spatial vertices",
+    "finite-wavevector gradient vertex"
+  ],
+  "state_observability": {
+    "homogeneous_rank": 6,
+    "with_spatial_probe_rank": 10,
+    "covariance_dimension": 10,
+    "full_design_condition_number": 21.043847161558226,
+    "homogeneous_state_difference": 0.0,
+    "spatial_state_difference": 0.21288734772803763,
+    "reconstruction_error": 2.294931717686934e-15,
+    "initial_state_min_uncertainty_eigenvalue": 0.2563077879598753
+  },
+  "physical_measure_control": {
+    "number_density": 0.049319113413623876,
+    "energy_density": 0.08383243585822805,
+    "k0": 1.3,
+    "mass": 0.8,
+    "box_results": [
+      {
+        "L": 4.0,
+        "number_density": 0.0496629422669525,
+        "energy_density": 0.0812368539844593,
+        "relative_energy_error": 0.030961546651921634
+      },
+      {
+        "L": 8.0,
+        "number_density": 0.04931911341415825,
+        "energy_density": 0.0838256911379588,
+        "relative_energy_error": 8.045478101881276e-05
+      },
+      {
+        "L": 16.0,
+        "number_density": 0.04931911341362388,
+        "energy_density": 0.08383243447078853,
+        "relative_energy_error": 1.6550151582528372e-08
+      }
+    ],
+    "internal_map_cubic_scaling_verified": true
+  },
+  "scope": "Finite Gaussian state observability, conditional physical mode measure, local scalar metric-vertex control, and exchanging-sector spatial conservation interface. Not a completed causal IHD spatial theory or a cosmological normalization."
+}

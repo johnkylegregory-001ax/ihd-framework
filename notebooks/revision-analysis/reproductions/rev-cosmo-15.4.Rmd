@@ -1,0 +1,486 @@
+---
+title: "IHD Revision 15.4 — Open-Item Closure, Bridge-Corrected DESI Inference, Norm Energy Trace Product, PSD Gate Freeze"
+subtitle: "Independent R reproduction of the checkable numbers"
+author: "Processed in ~/sim-envs/stats (R 4.5.3)"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    number_sections: true
+    df_print: kable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+options(digits = 12)
+library(jsonlite)
+```
+
+# Purpose and provenance
+
+This notebook reproduces, independently in R, the checkable numbers of **IHD
+Revision 15.4** (*Open-Item Closure, Bridge-Corrected DESI Inference, Norm Energy
+Trace Product, and PSD Gate Freeze*, 31 August 2026).
+
+- Source of record: `corpus/cosmology/rev15/IHD_Revision_15_4_Open_Item_Closure_and_PSD_Gate_Freeze.pdf`
+  (text: `corpus/text/IHD_Revision_15_4_..._PSD_Gate_Freeze.txt`).
+- Steering context: `.kiro/steering/rev-cosmo-15.4.md`.
+- The DESI profile is **recomputed from the data files in R**, not read from the
+  Python output. The Python result (`analysis/desi/results.json`) is used only as
+  a second, independent cross-check.
+- Every check states its target and tolerance and halts on failure. No tolerance
+  is loosened to force a pass. Items the document does not declare well enough to
+  reproduce are listed as such, not faked.
+
+**Scope.** Rev 15.4 contains no PSD model: the PSD gate is *open* (§11). So this
+notebook reproduces the bookkeeping, the bridge-corrected fit, the rank
+accounting and the closure-vector separation, and **tabulates** the gate's
+precision target. It does not model a spectrum and does not close anything.
+
+**Band convention.** Rev 15.4 was written with the original band
+`L_log = 73.94740646` (carried unchanged under D14.4-1; the value is not printed
+in 15.4 itself and comes from `fit_bao.py`). Rev 16.1 (D16.1-1) replaces it by
+`73.028468`. Pass 1 reproduces Rev 15.4 as printed; pass 2 repeats the fit with
+the 16.1 value and checks the shift 16.1 reports.
+
+```{r helpers}
+HERE <- tryCatch(dirname(knitr::current_input(dir = TRUE)), error = function(e) getwd())
+ANALYSIS <- normalizePath(file.path(HERE, ".."))
+REPO <- normalizePath(file.path(ANALYSIS, ".."))
+read_result <- function(rel) {
+  txt <- paste(readLines(file.path(ANALYSIS, rel), warn = FALSE), collapse = "\n")
+  txt <- gsub("\\bNaN\\b", "null", txt)
+  fromJSON(txt, simplifyVector = TRUE)
+}
+check <- function(label, value, target, tol, rel = FALSE) {
+  err <- abs(value - target)
+  ok  <- if (rel) err <= tol * abs(target) else err <= tol
+  cat(sprintf("%-56s value=%.10g  target=%.10g  |err|=%.3g  tol=%.3g %s -> %s\n",
+              label, value, target, err, tol, if (rel) "(rel)" else "(abs)",
+              if (ok) "PASS" else "FAIL"))
+  stopifnot(ok)
+  invisible(ok)
+}
+assert <- function(label, cond) {
+  cat(sprintf("%-56s -> %s\n", label, if (isTRUE(cond)) "PASS" else "FAIL"))
+  stopifnot(isTRUE(cond))
+  invisible(TRUE)
+}
+report <- function(label, value) cat(sprintf("%-56s %s\n", label, format(value, digits = 10)))
+```
+
+# Inputs
+
+Radiation density `Omega_r = 9e-5` and the band `L_log` are the corpus values
+used in `fit_bao.py`. The DESI DR2 Gaussian BAO vector and covariance are the
+repository data files; the Lyman-alpha full-shape/AP block at `z = 2.33` is
+`D_M = 39.32 +/- 0.33`, `D_H = 8.600 +/- 0.066`, correlation 0.225 (Rev 15 §9.3,
+as coded). The fit uses the 11 low-z BAO rows (`z < 2`) plus the 2 Lyman-alpha
+rows: 13 retained non-duplicated rows.
+
+```{r inputs}
+OMEGA_R  <- 9.0e-5
+LLOG_15  <- 73.94740646     # as coded in fit_bao.py (Rev 14.4 / 15.4 as printed)
+LLOG_161 <- 73.028468       # Rev 16.1 D16.1-1 (hbar band)
+
+dd <- file.path(ANALYSIS, "desi", "data")
+raw <- read.table(file.path(dd, "desi_gaussian_bao_ALL_GCcomb_mean.txt"),
+                  comment.char = "#", stringsAsFactors = FALSE)
+names(raw) <- c("z", "value", "quantity")
+raw$q <- sub("_.*$", "", raw$quantity)
+C_BAO <- as.matrix(read.table(file.path(dd, "desi_gaussian_bao_ALL_GCcomb_cov.txt")))
+dimnames(C_BAO) <- NULL
+assert("data: 13 BAO rows and a 13x13 covariance", nrow(raw) == 13 && all(dim(C_BAO) == 13))
+
+low <- raw$z < 2
+s_lya <- c(0.33, 0.066); rho_lya <- 0.225
+C_LYA <- matrix(c(s_lya[1]^2, rho_lya*s_lya[1]*s_lya[2],
+                  rho_lya*s_lya[1]*s_lya[2], s_lya[2]^2), 2)
+Z_ALL <- c(raw$z[low], 2.33, 2.33)
+Q_ALL <- c(raw$q[low], "DM", "DH")
+D_ALL <- c(raw$value[low], 39.32, 8.600)
+n_low <- sum(low)
+C_ALL <- rbind(cbind(C_BAO[low, low], matrix(0, n_low, 2)),
+               cbind(matrix(0, 2, n_low), C_LYA))
+assert("fit data: 11 low-z rows + 2 Lya rows = 13", length(D_ALL) == 13 && n_low == 11)
+```
+
+## Data provenance (§10 hashes)
+
+The document freezes git blob SHAs for the DESI mean and covariance files.
+
+```{r hashes}
+blob <- function(f) trimws(system2("git", c("hash-object", shQuote(f)), stdout = TRUE))
+h_mean <- blob(file.path(dd, "desi_gaussian_bao_ALL_GCcomb_mean.txt"))
+h_cov  <- blob(file.path(dd, "desi_gaussian_bao_ALL_GCcomb_cov.txt"))
+assert("§10 DESI mean blob = 8aff444fdb42c0946342aa0011ab287eda097c4c",
+       h_mean == "8aff444fdb42c0946342aa0011ab287eda097c4c")
+assert("§10 DESI covariance blob = fd8e5697ab61379b07b52efb781ea6713417a4d9",
+       h_cov == "fd8e5697ab61379b07b52efb781ea6713417a4d9")
+```
+
+The document also freezes the **script** SHA-256 `24910be5...8758050`. The
+repository reproducer is `analysis/desi/fit_bao.py`; its hash is compared below.
+A mismatch is a provenance finding to record, not something to fix here.
+
+```{r script-hash}
+h_script <- trimws(strsplit(system2("sha256sum", shQuote(file.path(ANALYSIS, "desi", "fit_bao.py")),
+                                    stdout = TRUE), " ")[[1]][1])
+frozen <- "24910be5beafa63dec146767512ffb3a30ed78a2920006d80916ebadd8758050"
+report("frozen script SHA-256 (§10)", frozen)
+report("repo analysis/desi/fit_bao.py SHA-256", h_script)
+script_match <- identical(h_script, frozen)
+cat("script hash identical:", script_match, "\n")
+```
+
+The script that produced the frozen hash is not the file in the repository (see
+`DISCREPANCIES.md`). The numbers it produced are reproduced independently below,
+which is the stronger statement; the hash itself cannot be verified here.
+
+# §4 eqs. 17–20 — the closure functions
+
+`F_I(Delta) = 1 - (artanh Delta + Delta)/L_log` (eq. 20); the present-day
+normalisation solves `1 - Om - Or = alpha_I F_I(sqrt(alpha_I/(1+alpha_I)))`
+(eq. 23); the bridge gives `Delta^2(z) = alpha_I/(alpha_I + E^2(z))` and
+`x0 = 1/alpha_I` (eq. 22). The implicit expansion law is
+`E^2 = Om(1+z)^3 + Or(1+z)^4 + alpha_I F_I(Delta(z))`.
+
+```{r definitions}
+F_I <- function(delta, Llog) 1 - (atanh(delta) + delta) / Llog
+
+alpha_I_of_Om <- function(Om, Llog) {
+  g <- function(a) a * F_I(sqrt(a / (1 + a)), Llog) - (1 - Om - OMEGA_R)
+  uniroot(g, c(1e-6, 5), tol = 1e-14)$root
+}
+
+E_ihd_factory <- function(Om, Llog) {
+  alpha <- alpha_I_of_Om(Om, Llog)
+  e <- function(z) {
+    base <- Om * (1 + z)^3 + OMEGA_R * (1 + z)^4
+    g <- function(e2) base + alpha * F_I(sqrt(alpha / (alpha + e2)), Llog) - e2
+    sqrt(uniroot(g, c(base, base + 2 * alpha + 1), tol = 1e-13)$root)
+  }
+  list(E = e, alpha = alpha)
+}
+
+E_lcdm_factory <- function(Om) {
+  list(E = function(z) sqrt(Om * (1 + z)^3 + OMEGA_R * (1 + z)^4 + 1 - Om - OMEGA_R),
+       alpha = NA_real_)
+}
+
+# Model vector divided by the ruler scale A (DM/(c/H0 ...), DH, DV in units of c/H0).
+shape_vec <- function(Efun, z, q) {
+  zu <- sort(unique(z))
+  chi <- vapply(zu, function(zz)
+    integrate(function(t) vapply(t, function(tt) 1 / Efun(tt), 1.0), 0, zz,
+              rel.tol = 1e-10, abs.tol = 1e-11, subdivisions = 400L)$value, 1.0)
+  names(chi) <- as.character(zu)
+  vapply(seq_along(z), function(i) {
+    c_i <- chi[[as.character(z[i])]]; e <- Efun(z[i])
+    switch(q[i], DM = c_i, DH = 1 / e, DV = (z[i] * c_i^2 / e)^(1 / 3))
+  }, 1.0)
+}
+
+Cinv <- solve(C_ALL)
+chi2_prof <- function(Om, factory, Llog = NA) {
+  mod <- if (is.na(Llog)) factory(Om) else factory(Om, Llog)
+  s <- shape_vec(mod$E, Z_ALL, Q_ALL)
+  A <- drop(s %*% Cinv %*% D_ALL) / drop(s %*% Cinv %*% s)   # profiled analytically
+  r <- D_ALL - A * s
+  list(chi2 = drop(r %*% Cinv %*% r), A = A, s = s)
+}
+```
+
+## Self-consistency of eq. 23 and eqs. 17–18
+
+Before any fitting: at a given `alpha_I`, the closure `Omega_blind` of eq. 19
+returns exactly the `Om` that eq. 23 was solved for, and `Delta_0^2 = alpha/(1+alpha)`.
+
+```{r eq19-identity}
+for (Om in c(0.28, 0.30138452, 0.33)) {
+  a <- alpha_I_of_Om(Om, LLOG_15)
+  Om_blind <- 1 - OMEGA_R - a * F_I(sqrt(a / (1 + a)), LLOG_15)    # eq. 19
+  check(sprintf("eq.19/23  Omega_blind(alpha(Om=%.5f)) = Om", Om), Om_blind, Om, 1e-12)
+  d0 <- sqrt(a / (1 + a))
+  check(sprintf("eq.18  Delta0^2 = alpha/(1+alpha) at Om=%.5f", Om), d0^2, a / (1 + a), 1e-14)
+}
+```
+
+# §5 eqs. 24–29 — the bridge-corrected DESI profile (pass 1, as printed)
+
+```{r fit-pass1}
+f1 <- function(Om) chi2_prof(Om, E_ihd_factory, LLOG_15)$chi2
+opt <- optimize(f1, c(0.15, 0.50), tol = 1e-12)
+Om1 <- opt$minimum; chi2_1 <- opt$objective
+lo1 <- uniroot(function(v) f1(v) - chi2_1 - 1, c(0.15, Om1), tol = 1e-12)$root
+hi1 <- uniroot(function(v) f1(v) - chi2_1 - 1, c(Om1, 0.50), tol = 1e-12)$root
+fit1 <- chi2_prof(Om1, E_ihd_factory, LLOG_15)
+alpha1 <- alpha_I_of_Om(Om1, LLOG_15)
+delta1 <- sqrt(alpha1 / (1 + alpha1))
+
+check("eq.24  Omega_m0^{DESI|IHD} = 0.30138452", Om1,    0.30138452, 1e-7)
+check("eq.25  interval lower = 0.29379376",      lo1,    0.29379376, 1e-7)
+check("eq.25  interval upper = 0.30920739",      hi1,    0.30920739, 1e-7)
+check("eq.26  alpha_I = 0.7121181707",           alpha1, 0.7121181707, 1e-8)
+check("eq.27  Delta_0 = 0.6449249305",           delta1, 0.6449249305, 1e-8)
+check("eq.28  A_BAO = 29.64738721",              fit1$A, 29.64738721, 1e-6)
+check("eq.29  chi2_min = 12.65699332",           chi2_1, 12.65699332, 1e-6)
+check("eq.22  x0 = 1/alpha_I", 1 / alpha1, 1 / 0.7121181707, 1e-7)
+```
+
+Cross-check against the Python reproducer's stored result (an independent
+implementation of the same law):
+
+```{r fit-json}
+pj <- read_result("desi/results.json")
+row <- pj[["Low-z BAO + Lya full-shape, 13"]]$IHD
+check("JSON  Omega_m",  Om1,    row$omega_m,      1e-7)
+check("JSON  lower",    lo1,    row$interval[1],  1e-7)
+check("JSON  upper",    hi1,    row$interval[2],  1e-7)
+check("JSON  chi2",     chi2_1, row$chi2,         1e-6)
+check("JSON  A",        fit1$A, row$A,            1e-6)
+bd <- pj$background_difference
+check("JSON  alpha_I",  alpha1, bd$alpha_I,       1e-8)
+check("JSON  Delta_0",  delta1, bd$delta_0,       1e-8)
+```
+
+The document's eq. 30 (`Delta Omega_m0 ~ -3.5e-7` relative to the earlier
+fixed-Delta0 reconstruction) is **not reproduced**: the document does not state
+which Delta0 value the earlier reconstruction held fixed, so there is no
+declared target to compute. Recorded, not faked.
+
+## Like-for-like flat LCDM and the H(z) difference (Rev 16 verification record)
+
+Flat LCDM through the identical likelihood: the document-family result is that
+the chi-square differs by under 0.1 and `H(z)` by at most 0.083% (Rev 16
+"Verification record"; `results.json`).
+
+```{r lcdm}
+f_l <- function(Om) chi2_prof(Om, function(om) E_lcdm_factory(om))$chi2
+opt_l <- optimize(f_l, c(0.15, 0.50), tol = 1e-12)
+d_chi2 <- chi2_1 - opt_l$objective
+check("JSON  chi2(IHD) - chi2(LCDM)", d_chi2,
+      pj[["Low-z BAO + Lya full-shape, 13"]]$delta_chi2_IHD_minus_LCDM, 1e-5)
+assert("Rev16 record: |chi2(IHD) - chi2(LCDM)| < 0.1", abs(d_chi2) < 0.1)
+
+zs <- seq(0, 3, by = 0.01)
+Ei <- E_ihd_factory(Om1, LLOG_15)$E
+El <- E_lcdm_factory(Om1)$E
+dev <- vapply(zs, function(z) Ei(z) / El(z) - 1, 1.0)
+check("H(z) max |fractional difference| 0-3 = 0.083% (JSON value)",
+      max(abs(dev)), bd$max_abs_fractional_H_difference_0_to_3, 1e-6)
+check("  ... printed as 0.083%", 100 * max(abs(dev)), 0.083, 5e-4)
+check("  ... located at z = 0.8", zs[which.max(abs(dev))], bd$at_z, 1e-9)
+```
+
+# §5 pass 2 — the Rev 16.1 band (`L_log = 73.028468`)
+
+Rev 16.1 reports that replacing the band moves the profile
+`0.30138452 -> 0.30138483` and changes chi-square by about 0.001 (largest case).
+Cross-checked against `cosmology/candidate_tests.json$desi_refit`.
+
+```{r fit-pass2}
+f2 <- function(Om) chi2_prof(Om, E_ihd_factory, LLOG_161)$chi2
+opt2 <- optimize(f2, c(0.15, 0.50), tol = 1e-12)
+Om2 <- opt2$minimum; chi2_2 <- opt2$objective
+check("16.1  Omega_m0 with hbar band = 0.30138483", Om2, 0.30138483, 1e-7)
+
+rf <- read_result("cosmology/candidate_tests.json")$desi_refit[["Low-z BAO + Lya full-shape, 13"]]
+check("JSON desi_refit  omega_m (h band, as printed)", Om1, rf$omega_m_h,    1e-7)
+check("JSON desi_refit  omega_m (hbar band)",          Om2, rf$omega_m_hbar, 1e-7)
+check("JSON desi_refit  chi2 (h band)",                chi2_1, rf$chi2_h,    1e-6)
+check("JSON desi_refit  chi2 (hbar band)",             chi2_2, rf$chi2_hbar, 1e-6)
+report("shift in Omega_m0 from the band change", Om2 - Om1)
+report("shift in chi2 from the band change",      chi2_2 - chi2_1)
+assert("band change moves chi2 by less than 0.001 here", abs(chi2_2 - chi2_1) < 1e-3)
+```
+
+The `0.001` quoted in Rev 16.1 is the largest chi-square change among the three
+fits it lists (the all-13 BAO fit, `10.2020 -> 10.2010`); for this 13-row fit the
+change is smaller, which the last line confirms.
+
+# §6 eqs. 31–34 — ranks, singular values and the fit probability
+
+The covariance-whitened model Jacobian with respect to `(Om, A_BAO)` is built at
+the best fit with the document's step `Delta Om = 1e-5` (§10); the model vector is
+`A * s(Om)`, so the columns are `A ds/dOm` and `s`. Singular values do not depend
+on which square root of the covariance whitens the residuals.
+
+```{r jacobian}
+dOm <- 1e-5
+s_p <- chi2_prof(Om1 + dOm, E_ihd_factory, LLOG_15)$s
+s_m <- chi2_prof(Om1 - dOm, E_ihd_factory, LLOG_15)$s
+A1  <- fit1$A
+J   <- cbind(A1 * (s_p - s_m) / (2 * dOm), fit1$s)         # d model / d (Om, A)
+Lc  <- t(chol(C_ALL))                                       # C = Lc Lc'
+Jw  <- solve(Lc, J)                                         # whitened Jacobian
+sv  <- svd(Jw)$d
+report("whitened Jacobian singular values (raw)", sv)
+check("eq.32  s_J[1] = 313.9471",  sv[1], 313.9471, 1e-3, rel = TRUE)
+check("eq.32  s_J[2] = 5.10592",   sv[2], 5.10592,  1e-3, rel = TRUE)
+
+Jlog <- Jw %*% diag(c(Om1, A1))                             # fiducial/log column scaling
+svl  <- svd(Jlog)$d
+report("whitened Jacobian singular values (log scaling)", svl)
+check("eq.33  s_J,log[1] = 375.6565", svl[1], 375.6565, 1e-3, rel = TRUE)
+check("eq.33  s_J,log[2] = 38.1282",  svl[2], 38.1282,  1e-3, rel = TRUE)
+```
+
+Ranks `r_C` (supported covariance space) and `r_J` (whitened Jacobian), with the
+numerical-rank sweep from `0.1 tau_num` to `1e6 tau_num`.
+
+```{r ranks}
+num_rank <- function(M, mult = 1) {
+  d <- svd(M)$d
+  tau <- max(dim(M)) * .Machine$double.eps * d[1]
+  sum(d > mult * tau)
+}
+rC <- num_rank(C_ALL)
+rJ <- num_rank(Jw)
+nu <- rC - rJ
+check("eq.31  r_C = 13", rC, 13, 0)
+check("eq.31  r_J = 2",  rJ, 2,  0)
+check("eq.31  nu = r_C - r_J = 11", nu, 11, 0)
+for (m in c(0.1, 1, 1e2, 1e4, 1e6)) {
+  assert(sprintf("sweep %.0e tau_num: r_J = 2 (raw) and (log)", m),
+         num_rank(Jw, m) == 2 && num_rank(Jlog, m) == 2)
+}
+p_fit <- pchisq(12.65699332, df = 11, lower.tail = FALSE)
+check("eq.34  p = 0.316 (conventional fit diagnostic only)", p_fit, 0.316, 1e-3)
+```
+
+`r_R = 13` ("rank of the declared residual construction on the 13 retained
+rows") is **not independently reproduced**: the document does not define that
+construction beyond this phrase, so there is no computation to run. It is
+carried as printed and listed under "not reproduced" below.
+
+# §8 eqs. 35–38 — adiabatic and nonequilibrium closure vectors
+
+The coherent regular coefficient vectors `v_A`, `v_N` come from the Rev 14.11
+response kernels, not from the DESI fit; they are inputs here. What this notebook
+checks is the arithmetic the document draws from them: the separation, the angle,
+and that the vectors differ.
+
+```{r vectors}
+vA <- c(0.23629124, -0.97168228)
+vN <- c(0.25225903, -0.96765974)
+sep <- sqrt(sum((vN - vA)^2))
+ang <- acos(sum(vA * vN) / (sqrt(sum(vA^2)) * sqrt(sum(vN^2)))) * 180 / pi
+check("eq.37  ||v_N - v_A|| = 0.01647", sep, 0.01647, 5e-6)
+check("eq.37  angle = 0.9435 deg",      ang, 0.9435,  5e-4)
+assert("eq.38  v_A != v_N", sep > 1e-3)
+report("|v_A|, |v_N| (printed 8-digit vectors; not claimed unit)", c(sqrt(sum(vA^2)), sqrt(sum(vN^2))))
+```
+
+The two stationarity-type reference vectors for 14.11 are also stored as printed
+constants in `analysis/response/check_published.py`; they are identical to the
+values above, so the notebook and that script agree on the inputs.
+
+# §3 eqs. 12–16 — bridge theorem and the scale identity
+
+On the active branch `E_*^2(z) = 4 hbar^2 H0^2 [alpha_I + E^2(z)]` (eq. 12) and
+`E_{*,eff}^2 = (E_*^0)^2 + 4 hbar^2 S_L` (eq. 13) with
+`(E_*^0)^2 = 4 hbar^2 H0^2 alpha_I` give `S_L = H^2` (eq. 14). Algebraically:
+
+```{r bridge}
+set.seed(1)  # inputs below are random positive numbers; the identity is algebraic
+H0 <- runif(5, 0.5, 2); aI <- runif(5, 0.1, 2); E2 <- runif(5, 1, 20); hb <- 1
+Estar2   <- 4 * hb^2 * H0^2 * (aI + E2)           # eq. 12
+E0star2  <- 4 * hb^2 * H0^2 * aI                  # active bare identity
+SL       <- (Estar2 - E0star2) / (4 * hb^2)       # eq. 13 rearranged: E*_eff^2 = Estar2
+check("eq.14  S_L = H^2 = H0^2 E^2 (max error over 5 draws)",
+      max(abs(SL - H0^2 * E2)), 0, 1e-12)
+```
+
+Scale identity (eqs. 15–17): `E_*^0 = 2 hbar H_eps` with
+`H_eps^2 = 8 pi G eps_I/(3 c^2)`, and `alpha_I = H_eps^2/H0^2`. For the
+`pi^2/4` closure value of `eps_I` (Rev 16.1 eq. 9) this gives the Hubble rate at
+which the best-fit `alpha_I` is reached. This is an **informational** line: it
+uses the closure value the author is pursuing, which Rev 15.4 itself forbids
+feeding upstream as a blind prediction, so nothing is asserted against it.
+
+```{r scale-identity}
+G <- 6.67430e-11; cc <- 299792458; hbar <- 1.054571817e-34; kB <- 1.380649e-23
+Mpc <- 3.0856775814913673e22; T_gamma <- 2.72548
+u_gamma <- (pi^2 / 15) * (kB * T_gamma)^4 / (hbar * cc)^3
+eps_closure <- (pi * LLOG_161 / 2)^2 * u_gamma                 # Rev 16.1 eq. 9
+H_eps <- sqrt(8 * pi * G * eps_closure / (3 * cc^2))
+report("eps_I (pi^2/4 closure, J/m^3)", eps_closure)
+check("Rev16.1 eq.9  eps_I = 5.4935e-10 J/m^3", eps_closure, 5.4935e-10, 1e-4, rel = TRUE)
+report("H_eps (km/s/Mpc)", H_eps * Mpc / 1e3)
+H0_implied <- H_eps / sqrt(alpha1) * Mpc / 1e3
+report("H0 at which alpha_I = best-fit alpha (km/s/Mpc), informational", H0_implied)
+check("eq.16  alpha_I H0^2 = H_eps^2 (identity)",
+      alpha1 * (H0_implied * 1e3 / Mpc)^2, H_eps^2, 1e-12, rel = TRUE)
+```
+
+# §11 eq. 45 — the PSD gate's precision target, tabulated
+
+The gate is **open**; the document gives only the requirement
+`sigma_eps/eps <~ 3.3e-3`. What that means for the matter fraction, at fixed
+`H0`, follows from eq. 19 (`alpha_I ∝ eps_I`). This is an auditor tabulation,
+not a printed number; the identity `Omega_blind(alpha*) = Om*` at the best fit
+is the only thing checked.
+
+```{r eq45}
+Om_blind <- function(a) 1 - OMEGA_R - a * F_I(sqrt(a / (1 + a)), LLOG_15)
+check("eq.19  Omega_blind(alpha*) = best-fit Omega_m0", Om_blind(alpha1), Om1, 1e-10)
+tab <- data.frame(rel_err_eps = c(1e-3, 3.3e-3, 1e-2, 3.3e-2))
+tab$dOmega_blind <- vapply(tab$rel_err_eps, function(d) Om_blind(alpha1 * (1 + d)) - Om_blind(alpha1), 1.0)
+tab$over_DESI_halfwidth <- abs(tab$dOmega_blind) / ((hi1 - lo1) / 2)
+tab
+report("DESI profile half-width on Omega_m0", (hi1 - lo1) / 2)
+```
+
+At the target `3.3e-3` the closure's matter fraction moves by about the size
+shown, a fraction of the observational half-width; that is what "discrimination
+target" buys at fixed `H0`. The `H0` uncertainty enters separately and is not
+tabulated here.
+
+# §12–14 — what stays open, and what is not reproduced
+
+```{r open-items}
+cat("PSD gate (D15.4-12)            : OPEN. No PSD model exists in Rev 15.4; none is modelled here.\n")
+cat("Horizon-waveform instrument    : separately open at 15.4 (D15.4-11); Rev 16 delivers it, source excitation open.\n")
+cat("CS-ROMAN-WEYL                  : inactive at 15.4; Rev 16 closed it as null.\n")
+cat("D15.1-5 (historical likelihood): PARTIAL; Omega_m0^R10.2 = 0.307546469 is an archival anchor, not a posterior.\n")
+cat("C_Omega / Z_Omega              : not active until section 14 step 7; none quoted.\n")
+cat("\nNot reproduced, and why:\n")
+cat(" - eq. 30 (Delta Omega_m0 ~ -3.5e-7): earlier fixed-Delta0 reconstruction is not specified.\n")
+cat(" - r_R = 13: 'declared residual construction' is not defined beyond the phrase.\n")
+cat(" - vectors v_A, v_N: inputs from Rev 14.11 kernels; only their arithmetic is checked.\n")
+cat(" - frozen script SHA-256: the frozen script is not the repository fit_bao.py (hash differs).\n")
+assert("repo fit_bao.py is not hash-identical to the frozen script (recorded finding)", !script_match)
+```
+
+# Resurrection-watch note
+
+- **BEV de-ancestry leg** (DORMANT in `RESURRECTION_WATCH.md`): the bridge
+  `S_L = H^2` (eq. 14) is a theorem of the active equations, not a BEV
+  measurement, as 15.4 states. Nothing here re-opens the second leg.
+- **Frozen-Delta0 inference** is retired by eq. 22 and D15.4-4. This notebook
+  solves eq. 23 at every trial point and never freezes `Delta0`.
+- **Old closure pair** (`Omega_m0^R10.2 = 0.307546469`): quarantined (§9). It is
+  not used as an input anywhere above.
+
+# Cross-check summary
+
+Every reproducible number of Rev 15.4 was recomputed from the repository data in
+R and agreed, within the declared tolerance, with the printed value and, where a
+stored result exists, with the Python reproducer. The notebook halts on any
+failure, so reaching this point means every `stopifnot` passed.
+
+```{r figure, fig.width=8, fig.height=4}
+grid <- seq(0.27, 0.34, length.out = 36)
+prof <- vapply(grid, f1, 1.0)
+plot(grid, prof - chi2_1, type = "l", lwd = 2, col = "#1F4E79",
+     xlab = expression(Omega[m0]), ylab = expression(Delta * chi^2),
+     main = "Bridge-corrected DESI profile (Rev 15.4, eqs. 24-25)", ylim = c(0, 4))
+abline(h = 1, lty = 2, col = "grey40")
+abline(v = c(lo1, Om1, hi1), lty = c(3, 1, 3), col = "firebrick")
+```
+
+```{r session}
+sessionInfo()
+```

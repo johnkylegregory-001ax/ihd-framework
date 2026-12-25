@@ -1,0 +1,41 @@
+{
+  "artifact": "IHD_MS04_accessibility_mapping_and_K_scenarios",
+  "best_score": {
+    "accessibility_source": true,
+    "horizon_domain_valid": true,
+    "information_cutoff_valid": true,
+    "kt_positive": true,
+    "recommendation": "BEST",
+    "roots_nonnegative": true,
+    "scenario": "best_accessibility_aligned",
+    "score": 8,
+    "source_priority": 3
+  },
+  "branch_setup": {
+    "Delta_E_over_E_star": 3.0,
+    "E_minus": 1.0,
+    "E_plus": 4.0,
+    "E_star": 1.0,
+    "accessibility_singular_ratio": 2.618033988749895,
+    "entropy_split_Delta_S": 1.9248473002384137,
+    "eta_atanh_alignment": 0.9624236501192069,
+    "required_abs_alignment": 0.7453559924999299
+  },
+  "mapping_answer": {
+    "best_scenario": "best_accessibility_aligned",
+    "claim": "The accessibility construct can generate rho, K_t, and K_x in one scenario family if A is treated as a horizon-to-branch projection/channel and K operators are normalized Gram operators.",
+    "holographic_projection": "g_plus/g_minus = exp(Delta_S) and a=tanh(Delta_S/2)",
+    "kinetic_maps": [
+      "K_t = Q_t / q_t0 with Q_t=A_t A_t^dagger = q_t0(I+p_t.sigma)",
+      "K_x = Q_x / q_x0 with Q_x=A_x A_x^dagger = q_x0(I+p_x.sigma)"
+    ],
+    "remaining_open_gate": "derive A, A_t, A_x, and M2 from source-backed IHD horizon dynamics",
+    "second_law_role": "maximum entropy selects the least-assumptive rho inside a supplied accessible shell constraint",
+    "state_map": "rho_A = A A^dagger / Tr(A A^dagger)"
+  },
+  "provenance": {
+    "python": "/path/to/ihd-workspace/miniforge3/envs/physics-core/bin/python",
+    "source_context": "Continuation from MS03; exploratory and not canonical IHD promotion."
+  },
+  "status": "best_scenario_identified_physical_source_still_open"
+}

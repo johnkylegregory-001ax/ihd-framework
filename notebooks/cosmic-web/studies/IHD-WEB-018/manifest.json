@@ -1,0 +1,30 @@
+{
+  "01_weights_and_metric_vertex.png": {
+    "size": 188469,
+    "sha256": "f14020c447502598f408c899a2b65f25755a2a02a2076a4436571d1b8fc41efe"
+  },
+  "IHD-WEB-018.ipynb": {
+    "size": 285297,
+    "sha256": "4ac953aeb313203190dd137054d77033d09c08f7a582c6fe900902bfa7411649"
+  },
+  "IHD-WEB-018_Weighted_Covariance_and_Metric.md": {
+    "size": 22375,
+    "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+  },
+  "build_notebook.py": {
+    "size": 3593,
+    "sha256": "66c49b2bb1a269b0672664a27108569df65920006474496d97db0ffe8e2cf5aa"
+  },
+  "results.json": {
+    "size": 3420,
+    "sha256": "6e5f7b177407576f3392d7bb1c3f21f85fe30e1304a869ab92f5ca814713da73"
+  },
+  "source_provenance.json": {
+    "size": 1158,
+    "sha256": "8b5463650444b6aef5c94e60befca356a09676750ab9d5095a3cfe4d0a43561f"
+  },
+  "weighted_metric.py": {
+    "size": 8747,
+    "sha256": "2c963b79dd576e9b2829d56252239e7f36b24e98e5391bc45b04bc46aea75273"
+  }
+}

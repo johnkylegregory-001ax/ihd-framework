@@ -1,0 +1,309 @@
+{
+	"metadata":{
+		"Paper ID":"DESI-LYA-004 (primary); DESI-LYA-001; DESI-LYA-005",
+		"Python notebook":"IHD-LYA-004 (paired); IHD-LYA-001; IHD-LYA-005; reference analysis\/desi\/fit_bao.py",
+		"Mathematica notebook":"IHD-LYA-008",
+		"IHD revision":"15.4 bridge-corrected law; L_log = 73.94740646 (D14.4-1)",
+		"Dataset version":"DESI DR2 Ly-alpha full shape + BAO, eq. (26) of arXiv:2607.27410v3",
+		"Covariance product":"2x2 rebuilt from quoted sigma and rho = 0.225 (no released file archived)",
+		"Analysis status":"EXECUTED"
+	},
+	"data":{
+		"values":[
+			3.932e1,
+			8.6
+		],
+		"sigma":[
+			0.33,
+			6.6e-2
+		],
+		"rho":0.225,
+		"cov":[
+			[
+				0.1089,
+				4.9005e-3
+			],
+			[
+				4.9005e-3,
+				4.356e-3
+			]
+		]
+	},
+	"covariance":{
+		"n":2,
+		"symmetric":true,
+		"maxAsymmetry":0,
+		"minEigenvalue":4.126791592478561e-3,
+		"maxEigenvalue":0.10912920840752142,
+		"condition":2.6444080337475476e1,
+		"rank":2,
+		"positiveDefinite":true,
+		"choleskyOK":true
+	},
+	"joint_point":{
+		"fit":{
+			"omega_m":0.3013845223473346,
+			"interval":[
+				0.2937937554157813,
+				0.3092073884951202
+			],
+			"chi2":1.2656993322171127e1,
+			"A":2.964738721886263e1
+		},
+		"lya_block":{
+			"chi2":2.372717552819057,
+			"A":2.964738721886263e1,
+			"model":[
+				3.8844062434962076e1,
+				8.613372944191358
+			],
+			"resid":[
+				0.4759375650379223,
+				-1.3372944191357573e-2
+			]
+		}
+	},
+	"lya_only_fit":{
+		"omega_m":0.32482698811218014,
+		"interval":[
+			0.30751757352186526,
+			0.3432511660499088
+		],
+		"chi2":7.847185501805145e-28,
+		"A":3.0635121480104864e1
+	},
+	"historical_branch":{
+		"chi2":1.0007291363220125,
+		"A":3.0006298634236796e1,
+		"model":[
+			3.909878781379348e1,
+			8.637796813980739
+		],
+		"resid":[
+			0.22121218620651856,
+			-3.779681398073897e-2
+		]
+	},
+	"lcdm_historical_Om":{
+		"chi2":0.9573567182169808,
+		"A":2.999238205126927e1
+	},
+	"rho_sensitivity":{
+		"rho":[
+			0,
+			0.1,
+			0.225,
+			0.35,
+			0.5
+		],
+		"joint":[
+			[
+				0.0,
+				2.1210969396038166
+			],
+			[
+				0.1,
+				2.2015577558753594
+			],
+			[
+				0.225,
+				2.372717552819057
+			],
+			[
+				0.35,
+				2.650319401821742
+			],
+			[
+				0.5,
+				3.217764177557017
+			]
+		],
+		"historical":[
+			[
+				0.0,
+				0.7766749581914456
+			],
+			[
+				0.1,
+				0.862499794691309
+			],
+			[
+				0.225,
+				1.0007291363220125
+			],
+			[
+				0.35,
+				1.1917215053740735
+			],
+			[
+				0.5,
+				1.5457307082735308
+			]
+		],
+		"dchi2_drho_joint":1.7402767988376229
+	},
+	"F_AP":{
+		"observed":4.572093023255814,
+		"sigma_delta_method":4.580080248248722e-2,
+		"sigma_mc":4.579382888900609e-2,
+		"mc_seed":20261024,
+		"IHD_joint":4.509738831308534,
+		"IHD_historical":4.5264769079205465,
+		"LCDM_historical_Om":4.527472098744744
+	},
+	"figures":[
+		"figures\/rho_sensitivity.png"
+	],
+	"verification":[
+		{
+			"check":"Covariance symmetric, positive definite, Cholesky",
+			"status":"PASS",
+			"detail":"eigenvalues {0.10912920840752142, 0.004126791592478561}, condition 26.444080337475476"
+		},
+		{
+			"check":"Ordering (D_M\/r_d, D_H\/r_d) matches eq. (26) and fit_bao.py",
+			"status":"PASS",
+			"detail":"data vector {39.32, 8.600}"
+		},
+		{
+			"check":"Symbolic: positive definite iff -1 < rho < 1",
+			"status":"(s2 > 0 && s1 > 0 && Inequality[-1, Less, r, Less, 1]) == (-1 < r < 1 && s1 > 0 && s2 > 0)",
+			"detail":"s2 > 0 && s1 > 0 && Inequality[-1, Less, r, Less, 1]"
+		},
+		{
+			"check":"Symbolic: chi2 = (x^2 - 2 rho x y + y^2)\/(1 - rho^2) with x, y the pulls",
+			"status":"PASS",
+			"detail":"(x^2 - 2*r*x*y + y^2)\/(1 - r^2)"
+		},
+		{
+			"check":"Ly-alpha-only fit has zero residual dof (chi2 ~ 0 expected)",
+			"status":"PASS",
+			"detail":"chi2 = 7.847185501805145*^-28"
+		},
+		{
+			"check":"Joint-fit residual of the Ly-alpha block (not an independent test: block is inside the fit)",
+			"status":"PASS",
+			"detail":"chi2_Lya = 2.372718"
+		},
+		{
+			"check":"Correlation sensitivity quantified at joint point",
+			"status":"PASS",
+			"detail":"chi2(rho) for rho = 0..0.5: {2.1210969396038166, 2.2015577558753594, 2.372717552819057, 2.650319401821742, 3.217764177557017}; dchi2\/drho at 0.225 = 1.74028"
+		},
+		{
+			"check":"Delta-method sigma(F_AP) vs paper eq. (25) 4.572 +- 0.046",
+			"status":"PASS",
+			"detail":"F_AP = 4.572093 +- 0.0458 (difference from eq. 25 reflects that eq. 25 precedes the isotropic combination)"
+		},
+		{
+			"check":"Monte Carlo (seed 20261024, 2e5 draws) confirms linear propagation",
+			"status":"PASS",
+			"detail":"MC sigma = 0.04579382888900609, mean = 4.572235111944268"
+		},
+		{
+			"check":"IHD F_AP(2.33) vs data (derived quantity, not an extra datum)",
+			"status":"PASS",
+			"detail":"IHD joint point 4.509739 (pull 1.361), historical 4.526477 (pull 0.996), matched LCDM at historical Om 4.527472"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"chi2 Lya-2, historical Om, A profiled",
+			"python":1.00072913632207,
+			"mathematica":1.0007291363220125,
+			"difference":-5.750955267558311e-14,
+			"relative":5.746765092395041e-14,
+			"tolerance":"\"abs\" 1.*^-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"A Lya-2, historical Om",
+			"python":3.00062986342368e1,
+			"mathematica":3.0006298634236796e1,
+			"difference":-3.552713678800501e-15,
+			"relative":1.1839893090802276e-16,
+			"tolerance":"\"rel\" 1.*^-8",
+			"status":"PASS"
+		},
+		{
+			"quantity":"chi2 Lya-2, Om=0.30138452, A profiled",
+			"python":1.8759052506815321,
+			"mathematica":1.8759052506815614,
+			"difference":2.930988785010413e-14,
+			"relative":1.562439672230546e-14,
+			"tolerance":"\"abs\" 1.*^-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om best fit, Lya-2",
+			"python":0.32482698818382233,
+			"mathematica":0.32482698811218014,
+			"difference":-7.164219217870027e-11,
+			"relative":2.2055492549823893e-10,
+			"tolerance":"\"abs\" 1.*^-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om lower, Lya-2",
+			"python":0.3075175735218659,
+			"mathematica":0.30751757352186526,
+			"difference":-6.106226635438361e-16,
+			"relative":1.9856512801874657e-15,
+			"tolerance":"\"abs\" 1.*^-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Om upper, Lya-2",
+			"python":0.3432511660499047,
+			"mathematica":0.3432511660499088,
+			"difference":4.107825191113079e-15,
+			"relative":1.1967403456732466e-14,
+			"tolerance":"\"abs\" 1.*^-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(2.33), historical",
+			"python":4.526476907920546,
+			"mathematica":4.5264769079205465,
+			"difference":8.881784197001252e-16,
+			"relative":1.9621848023701786e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-LYA-004 E_IHD(2.33)",
+			"python":3.4420182904673773,
+			"mathematica":3.4420182904673773,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-LYA-004 H0 D_M\/c (2.33)",
+			"python":1.3102018788379501,
+			"mathematica":1.3102018788379501,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-LYA-004 F_AP_IHD(2.33)",
+			"python":4.509738831164947,
+			"mathematica":4.509738831164946,
+			"difference":-8.881784197001252e-16,
+			"relative":1.9694675300536034e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"PASS",
+	"report":{
+		"A":"The 2x2 covariance is positive definite exactly when |rho| < 1 (Reduce), and the closed-form chi2 = (x^2 - 2 rho x y + y^2)\/(1 - rho^2) in the pulls was verified symbolically. The ruler-free ratio F_AP = D_M\/D_H has sigma 0.0458 by linear propagation, confirmed by a seeded Monte Carlo.",
+		"B":"At the Rev 15.4 joint point the Ly-alpha block contributes chi2 = 2.3727 (2 numbers, but the block is part of that fit). With the frozen historical cosmology and the ruler profiled on these two numbers alone, chi2 = 1.0007 for 1 dof; matched LCDM gives 0.95736. Fitted alone, the block prefers Om = 0.324827 (0.30752-0.34325), above the low-z BAO value, as the paper reports for LCDM.",
+		"C":"The Ly-alpha AP measurement constrains the IHD expansion history at z = 2.33 only through Om (H0 and r_d cancel in F_AP). IHD and LCDM differ in F_AP(2.33) by -0.02198 % at equal Om, far below the 1% measurement precision.",
+		"D":"The released Ly-alpha full-shape likelihood (posterior or covariance file) is not archived; with it the rebuilt 2x2 Gaussian could be checked for non-Gaussianity. chi2 changes by 1.74 per unit rho at the joint point, so the result is insensitive to plausible errors in rho.",
+		"E":"PASS: covariance, symbolic, propagation and Python cross-validation checks pass."
+	}
+}

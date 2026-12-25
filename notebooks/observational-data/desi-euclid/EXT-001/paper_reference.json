@@ -1,0 +1,30 @@
+{
+  "id": "EXT-001",
+  "arxiv_id": "2606.18455",
+  "research_category": "08_EXTERNAL_COSMOLOGY",
+  "secondary_categories": [],
+  "ihd_relevance": "Compressed CMB quantities are external priors; their validity under IHD must be checked.",
+  "verification_status": "VERIFIED",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/EXT-001",
+  "associated_datasets": [],
+  "associated_code": [],
+  "canonical_source_url": "https://arxiv.org/abs/2606.18455",
+  "title": "CMBComp: A Simple and Accurate Compressed CMB Likelihood for Dark Energy, Curvature, and Massive Neutrinos",
+  "authors": [
+    "Amogh Srivastav",
+    "Prakhar Bansal",
+    "Dragan Huterer"
+  ],
+  "date": "2026-06-16",
+  "updated": "2026-06-19T07:30:10Z",
+  "arxiv_version": "v2",
+  "doi": "",
+  "pdf_source_url": "https://arxiv.org/pdf/2606.18455v2",
+  "associated_dataset_ids": [],
+  "paper_specific_likelihood_status": "UNAVAILABLE",
+  "product_availability_note": "Compressed-CMB method paper is archived; its paper-specific data/code were not acquired.",
+  "pdf_location": "08_EXTERNAL_COSMOLOGY/2026_Srivastav_CMBComp_Compressed_CMB_Likelihood_arxiv260618455v2.pdf",
+  "pdf_sha256": "3e3f7e7210bdfd4afac1cb053bd2d19104c374f7fd10bb287a0428af6f774005",
+  "pdf_pages": 10,
+  "pdf_bytes": 2128428
+}

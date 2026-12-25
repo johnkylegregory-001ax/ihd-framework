@@ -1,0 +1,147 @@
+{
+  "study": "IHD-WEB-026",
+  "ancestor_preservation": {
+    "ancestor/covariance_transport.py": true,
+    "ancestor/vendor/ihd_observation_extensions.py": true,
+    "ancestor/vendor/ihd_metric_stress.py": true,
+    "ancestor/vendor/ihd_core_integrals.py": true,
+    "inputs/IHD-WEB-025_Covariance_Transport_and_Moving_Accessibility.md": true,
+    "inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md": true,
+    "inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md": true,
+    "inputs/IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md": true,
+    "inputs/IHD-WEB-017_Coarse_Grained_Closure.md": true
+  },
+  "notebook_code_cells_executed": 7,
+  "files": [
+    {
+      "path": "01_dynamical_state.png",
+      "sha256": "5bf16b95667bd67379e7beaddb827d8fa69f983a2a845d09de3fb57ebc216850",
+      "bytes": 108309
+    },
+    {
+      "path": "02_passive_state_source_test.png",
+      "sha256": "0955ba994b84aabe5acd2393295dfbdd1f3755f5b181bc1ff0ee7057b73b6c1b",
+      "bytes": 86130
+    },
+    {
+      "path": "Continuation_Record.md",
+      "sha256": "fa7d15165dbfa2c2f35cb494e04e7bd1610a9ce53def2144b65b14103214eff8",
+      "bytes": 3618
+    },
+    {
+      "path": "IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md",
+      "sha256": "3528bcb3eabbf9b816f3c60311a4c625e5c28b17b31c3fd86c824b82c878aaf3",
+      "bytes": 29627
+    },
+    {
+      "path": "IHD-WEB-026_Executed.ipynb",
+      "sha256": "6aea00d172d3b6310485d0a87e0e6563e0d6e9daba930b321d7d1f706969045d",
+      "bytes": 275804
+    },
+    {
+      "path": "README.md",
+      "sha256": "da40da0de45df93bb8ddb474a24ab48bfc0cb353fb4046d02d3618e850306069",
+      "bytes": 1540
+    },
+    {
+      "path": "ancestor/covariance_transport.py",
+      "sha256": "3b724bd63f04d31059bd5d554af5629d3a8254c8b89510885950a8e84b422801",
+      "bytes": 21743
+    },
+    {
+      "path": "ancestor/vendor/ihd_core_integrals.py",
+      "sha256": "b96b71a14f8db32beab5c499960bccf76405a7953a7fedf4ca527be40316a13d",
+      "bytes": 16147
+    },
+    {
+      "path": "ancestor/vendor/ihd_metric_stress.py",
+      "sha256": "891931c63d2e71f4b3b58928ab423ec51110d8dc68719ed9d55edc0fb12d2dcd",
+      "bytes": 12967
+    },
+    {
+      "path": "ancestor/vendor/ihd_observation_extensions.py",
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582",
+      "bytes": 13073
+    },
+    {
+      "path": "build_package.py",
+      "sha256": "39e57e088ba7cd82247a3666dabe6ca50b772f31ddd80708640a3ebf93e1d303",
+      "bytes": 7278
+    },
+    {
+      "path": "environment.json",
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80",
+      "bytes": 167
+    },
+    {
+      "path": "inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60",
+      "bytes": 31577
+    },
+    {
+      "path": "inputs/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e",
+      "bytes": 22113
+    },
+    {
+      "path": "inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684",
+      "bytes": 22375
+    },
+    {
+      "path": "inputs/IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md",
+      "sha256": "48539723aa390ac92adc64ae00abe858f552e966184575a75f6e4b16fc033d7b",
+      "bytes": 20594
+    },
+    {
+      "path": "inputs/IHD-WEB-025_Covariance_Transport_and_Moving_Accessibility.md",
+      "sha256": "8226f1a63efe9fe7903b90cfe14ebaf1cc89a0c6f2f0f5a3cbb7b6ea2e781784",
+      "bytes": 19100
+    },
+    {
+      "path": "matrix_form_check.py",
+      "sha256": "bf273b1f4d4903a47d25545038dacdd3e49bbe2926e9dbc268de7cff6504fa36",
+      "bytes": 4793
+    },
+    {
+      "path": "matrix_form_results.json",
+      "sha256": "35a1b2dd0380218e5fe8a0b520cce15df59591b8398d30392ac866bd402d9b68",
+      "bytes": 1252
+    },
+    {
+      "path": "passive_source_gate.csv",
+      "sha256": "09d32a88fe283c762e778b0138876ed25e471d0ce9180b2f0bf7c4838bbd8bf8",
+      "bytes": 13037
+    },
+    {
+      "path": "physical_state.py",
+      "sha256": "4003fcb1558c9d38520238c756777cdfc845db82b6e606761810c6022b736a42",
+      "bytes": 17691
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "b691c090307e0a192fc54a1a0940e7012450711d295b34b7f33f0a1f07b6ddaf",
+      "bytes": 2330
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a",
+      "bytes": 37
+    },
+    {
+      "path": "results.json",
+      "sha256": "172dc77a3893ef33a5d038b8e8f7b594ffe16b23d56523698d2d4616e008e2a4",
+      "bytes": 6896
+    },
+    {
+      "path": "state_native_history.csv",
+      "sha256": "0e2a11bbb7a8fd77d9717f35647452e631956c624821b3480237594c5aa6de5d",
+      "bytes": 43369
+    },
+    {
+      "path": "state_probe_history.csv",
+      "sha256": "eacedb4842efb7d1a3bdc3380cc45a96815cc6f6424bf6a56e62a0997fc1ac2d",
+      "bytes": 18498
+    }
+  ]
+}

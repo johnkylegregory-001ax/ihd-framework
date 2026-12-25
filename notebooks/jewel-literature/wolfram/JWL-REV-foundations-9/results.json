@@ -1,0 +1,1239 @@
+{
+	"metadata":{
+		"Supplement":"JWL-REV-foundations-9",
+		"Owner":"Claude (Mathematica); Python reference and JWL-REF-000 read only",
+		"Jewel revision":"Foundations Rev9 (14 Aug 2026), corpus\/jewel-statistics\/Jewel_Accessibility_Statistics_Foundations_Rev9.pdf",
+		"Corpus PDF sha256":"57faac04a507fad06680a9d17275d8046b6cd38cbbc0cfff756c328df3d7ab5f",
+		"Python reference":"analysis\/jewel\/results.json (sha256 bffa5d4c7374ac9f6d8dbd1a6a34e2f8498405419eb38543aaf426773fb7d3b6)",
+		"Working precision":"30-60 digits (onset solver 40 digits, eps-parametrised)",
+		"Analysis status":"EXECUTED"
+	},
+	"onset_table":{
+		"g":[
+			0.1,
+			1.0e-2,
+			1.0e-3,
+			1.0e-4,
+			1.0e-6,
+			1.0e-12
+		],
+		"mu_0.5":[
+			0.5456799673153812,
+			0.3778110317130521,
+			0.2921362065947214,
+			0.24329385630218284,
+			0.19111977069915725,
+			0.13582976813787576
+		],
+		"mu_2":[
+			0.7502378251117362,
+			0.5374504250345323,
+			0.4324053707281743,
+			0.37381568645288665,
+			0.3121723725342149,
+			0.2478628444353585
+		]
+	},
+	"min_chi_c_g001":{
+		"chi_c":0.3486106539949754,
+		"mu":0.2562873147213992,
+		"ceiling":0.29433217426048147
+	},
+	"rev3_grid":{
+		"min":[
+			0.1,
+			5.0e-2,
+			0.5372282156304876
+		],
+		"max":[
+			0.2,
+			5,
+			1.3651177474351899
+		],
+		"median":0.9018273981579988
+	},
+	"edge_cases_sec_9_4":[
+		{
+			"g":0.3,
+			"lam":0.1,
+			"eps_onset":2.1983817084873826e-2,
+			"dPhidn_at_1e-6":1.656758084820172e4,
+			"dPhidn_at_1e-40":1.6589718287999864e31
+		},
+		{
+			"g":0.3,
+			"lam":0.5,
+			"eps_onset":0.23186289048834632,
+			"dPhidn_at_1e-6":2.053884183586133,
+			"dPhidn_at_1e-40":3.112294981274061e-5
+		},
+		{
+			"g":0.3,
+			"lam":2,
+			"eps_onset":0.4560579090456676,
+			"dPhidn_at_1e-6":1.8630472451669497e-18,
+			"dPhidn_at_1e-40":2.8204078428029046e-142
+		},
+		{
+			"g":0.5,
+			"lam":0.1,
+			"eps_onset":7.763588487936035e-5,
+			"dPhidn_at_1e-6":3.6568918503118526e4,
+			"dPhidn_at_1e-40":2.7628604433872366e36
+		},
+		{
+			"g":0.5,
+			"lam":0.5,
+			"eps_onset":8.83903526956911e-2,
+			"dPhidn_at_1e-6":5.538578133756466e3,
+			"dPhidn_at_1e-40":4.184091436459566e21
+		},
+		{
+			"g":0.5,
+			"lam":2,
+			"eps_onset":0.2960221296050194,
+			"dPhidn_at_1e-6":4.282644079050592e-4,
+			"dPhidn_at_1e-40":3.031397487028575e-37
+		},
+		{
+			"g":0.8,
+			"lam":0.1,
+			"eps_onset":5.1543574084434876e-18,
+			"dPhidn_at_1e-6":-3.171410043123897e5,
+			"dPhidn_at_1e-40":9.013624899417728e38
+		},
+		{
+			"g":0.8,
+			"lam":0.5,
+			"eps_onset":3.6257482436781907e-4,
+			"dPhidn_at_1e-6":1.2042959083649122e5,
+			"dPhidn_at_1e-40":9.659300243750183e35
+		},
+		{
+			"g":0.8,
+			"lam":2,
+			"eps_onset":7.394930244842704e-2,
+			"dPhidn_at_1e-6":1.380680656306274e4,
+			"dPhidn_at_1e-40":1.067407863825599e22
+		}
+	],
+	"negative_lambda":[
+		{
+			"g":0.3,
+			"lam":-0.5,
+			"n_end":null,
+			"a_zero_at":2.857142857142857,
+			"max_dPhidn":0.20899602683430776
+		},
+		{
+			"g":0.3,
+			"lam":-1,
+			"n_end":null,
+			"a_zero_at":1.4285714285714286,
+			"max_dPhidn":0.28434355096391206
+		},
+		{
+			"g":0.3,
+			"lam":-5,
+			"n_end":null,
+			"a_zero_at":0.2857142857142857,
+			"max_dPhidn":0.3968320093515604
+		},
+		{
+			"g":0.5,
+			"lam":-0.5,
+			"n_end":4,
+			"a_zero_at":4,
+			"max_dPhidn":7.982334620619143
+		},
+		{
+			"g":0.5,
+			"lam":-1,
+			"n_end":null,
+			"a_zero_at":2,
+			"max_dPhidn":0.4406864658129388
+		},
+		{
+			"g":0.5,
+			"lam":-5,
+			"n_end":null,
+			"a_zero_at":0.4,
+			"max_dPhidn":0.8148439816942274
+		},
+		{
+			"g":0.7,
+			"lam":-0.5,
+			"n_end":1.6271403598769694,
+			"a_zero_at":6.666666666666667,
+			"max_dPhidn":-1.7409275977850236
+		},
+		{
+			"g":0.7,
+			"lam":-1,
+			"n_end":2.073451756635909,
+			"a_zero_at":3.3333333333333335,
+			"max_dPhidn":-0.7654836251764326
+		},
+		{
+			"g":0.7,
+			"lam":-5,
+			"n_end":null,
+			"a_zero_at":0.6666666666666666,
+			"max_dPhidn":0.8903531650342419
+		}
+	],
+	"lambda_crit":{
+		"g=0.3":-0.20528796340711414,
+		"g=0.5":-0.4839110198076814,
+		"g=0.7":-1.1355905698233595
+	},
+	"small_omega":[
+		{
+			"omega":0.2,
+			"n_end":1.4708175347433534,
+			"turnover":4.301667945096899,
+			"min_aprime":0.21793885539990426,
+			"max_dPhidn":-2.3043695825896866
+		},
+		{
+			"omega":0.5,
+			"n_end":1.509142485318179,
+			"turnover":1.7206671780387595,
+			"min_aprime":5.2925460055582706e-2,
+			"max_dPhidn":-2.2378548529429363
+		}
+	],
+	"peaks":[
+		[
+			0.1,
+			0.5087008074588963,
+			1.2936859568842376e-3
+		],
+		[
+			0.5,
+			0.5538519362720533,
+			3.811614296658069e-2
+		],
+		[
+			0.9,
+			0.6393809142538064,
+			0.1586375215489617
+		],
+		[
+			0.99,
+			0.6781300024642153,
+			0.20951204240769253
+		]
+	],
+	"benchmark":{
+		"U_meV":4.453199535071703,
+		"kT_meV":6.635346611851786,
+		"x":0.6711329182288048
+	},
+	"figures":[
+		"figures\/onset_chi_c_vs_g.png",
+		"figures\/negative_lambda_stability.png"
+	],
+	"verification":[
+		{
+			"check":"Eqs. 2-3: g_I = 1 - e^-D with D = -ln f equals 1 - f, and depth adds over multiplied fractions",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 9: K = -d ln(1 - g n)\/dn = g\/(1 - g n) (Haldane-Wu pole kernel)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 10: minimal kernel minus the pole kernel is K^J = lam g (1 - g) n\/(1 - g n)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 8, 11: y_g = (1 - g n) e^-chi solves dy\/dn = -K_g y with y(0) = 1",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 11 endpoint clamps: chi = 0 at g = 1 and chi -> 0 as g -> 0 (fixed n)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 16 table row: Fermi-Dirac kernel is K = 1\/(1 - n) (pole kernel at g = 1)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 12: chi = lam Lambda(g) h(g n), Lambda = (1 - g)\/g, h(x) = -ln(1 - x) - x",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 13: (y_HW - y_g)\/y_HW = 1 - e^-chi",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 14: chi = (lam\/2) g (1 - g) n^2 + O(n^3)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sign (Sec. 21.1): h(0) = 0 and h'(x) = x\/(1 - x) > 0 on (0, 1), so chi > 0 for lam > 0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 7.1: at low filling the deficit peaks at g = 1\/2 (stationary point of g (1 - g))",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 7.1: the peak drifts monotonically toward Fermi with filling",
+			"status":"PASS",
+			"detail":"0.50870 < 0.55385 < 0.63938 < 0.67813"
+		},
+		{
+			"check":"Sec. 7.2 design rule: deficit at the peak (lam = 1) is ~0.1% at n = 0.1 and ~14% at n = 0.9 (printed with '~'; checked to within a factor 1.5)",
+			"status":"PASS",
+			"detail":"1 - e^-chi* = 0.129% and 14.7%; the linear-in-lam slope chi*\/lam is 0.129% and 15.9%"
+		},
+		{
+			"check":"Sec. 8: d ln W\/dN = (1 - a) psi(N + d) - psi(N + 1) + a psi(d), with d = G y(N\/G) and a = -y'",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 8: with psi(z) -> ln z the ln G terms cancel and the shell Phi = a ln(y\/n) + (1 - a) ln(1 + y\/n) remains (eq. 15)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 17 (Lemma 1): a_g = -y_g' = [g + lam g (1 - g) n] e^-chi (conditioning denominator cancels)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 18 (Lemma 2): dPhi\/dn = a' ln[w\/(1 + w)] + w' [a\/w + (1 - a)\/(1 + w)]",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Lemma 2: w = y\/n has w' = -(a n + y)\/n^2 with a = -y'",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Lemma 2 signs: L = ln[w\/(1 + w)] < 0 and B = a\/w + (1 - a)\/(1 + w) > 0 for w > 0, 0 <= a <= 1",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Lemma 3 \/ proof sketch: at n = (1 - eps)\/g, a_g = g [1 + mu (1 - eps)] eps^mu e^(mu (1 - eps)) and y_g = eps^(1 + mu) e^(mu (1 - eps))",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 19 (Lemma 3): a_g -> 0 as n -> 1\/g for every lam > 0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Theorem proof sketch: a' = da\/dn ~ -C eps^(mu - 1) with C = g^2 mu (1 + mu) e^mu > 0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Theorem (Sec. 9.4): every lam > 0 case turns unstable at the edge (dPhi\/dn > 0 at eps = 1e-40, all 9 cases)",
+			"status":"PASS",
+			"detail":"min dPhi\/dn at eps = 1e-40: 2.820e-142"
+		},
+		{
+			"check":"Sec. 9.4: at lam = 0 dPhi\/dn < 0 and grows more negative as eps -> 0 (eps = 1e-3 -> 1e-6)",
+			"status":"PASS",
+			"detail":"-90.15 -> -90000; -250.4 -> -250000; -640.8 -> -640000"
+		},
+		{
+			"check":"Two implementations agree: JewelCore JDPhi and the eps-parametrised dPhi\/dn at g = 0.8, lam = 0.1, eps = 1e-6",
+			"status":"PASS",
+			"detail":"JewelCore -317141.00, eps form -317141.00"
+		},
+		{
+			"check":"Sec. 9.4: 'at eps down to 1e-6 every lam > 0 turns positive'",
+			"status":"DISCREPANCY",
+			"detail":"printed: every lam > 0 case (g in {0.3, 0.5, 0.8}, lam in {0.1, 0.5, 2}) turns positive by eps = 1e-6; recomputed: g = 0.80, lam = 0.10 has its onset at eps = 5.154e-18 and dPhi\/dn = -317100 < 0 at eps = 1e-6; reason: onset depth scales like exp(-c\/mu) with mu = lam (1 - g)\/g = 0.025 here; the theorem itself is unaffected (dPhi\/dn > 0 at eps = 1e-40)"
+		},
+		{
+			"check":"Eq. 16: the continuous maximum on the lam = 5 edge also rounds to 1.37 (the range does not depend on the unprinted grid)",
+			"status":"PASS",
+			"detail":"max chi_c = 1.3653 at g = 0.1896"
+		},
+		{
+			"check":"Eq. 16: the Rev3 'chi_c ~ 0.8' was the median of an unprinted scan grid",
+			"status":"UNRESOLVED",
+			"detail":"median on the 9 x 7 grid g = 0.1..0.9, lam = {0.05, 0.1, 0.2, 0.5, 1, 2, 5} is 0.902; the grid is not printed, so the median cannot be reproduced; the deepest onset on this grid lies at eps = 7.41e-79 (g = 0.9, lam = 0.05)"
+		},
+		{
+			"check":"Sec. 9.6: d\/ds[(1 + mu s) e^-chi] = mu e^-chi [1 - (1 + mu s) s\/(1 - s)]",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 21: s* = (sqrt(1 + mu) - 1)\/mu = 1\/(1 + sqrt(1 + mu)) solves mu s^2 + 2 s - 1 = 0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 21: s* -> 1\/2 as mu -> 0 and s* sqrt(mu) -> 1 as mu -> infinity",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 22: chi(s*) = mu [ln(1 + 1\/u) - 1\/(1 + u)], u = sqrt(1 + mu)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 22: chi_safe\/mu -> ln 2 - 1\/2 as mu -> 0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 9.6 box: chi is strictly increasing in s (dchi\/ds = mu s\/(1 - s) > 0)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Two implementations agree: JewelCore JInstabilityOnset and the eps-parametrised solver (g = 1e-1..1e-3, both mu)",
+			"status":"PASS",
+			"detail":"max |difference| 3.66e-28"
+		},
+		{
+			"check":"Sec. 9.6: the true onset always exceeds chi_safe (12 table entries and the 63-point Rev3 grid)",
+			"status":"PASS",
+			"detail":"min chi_c\/chi_safe = 1.381"
+		},
+		{
+			"check":"Sec. 9.6: 'conservative ... typically by a factor of 3-8'",
+			"status":"DISCREPANCY",
+			"detail":"printed: chi_c exceeds chi_safe typically by a factor 3-8; recomputed: on the Sec. 9.7 table the ratio runs 1.38-7.40 with 7 of 12 entries below 3, and on the Rev3 grid it reaches 930 (small mu, where chi_safe ~ 0.19 mu); reason: wording; the proved guarantee chi <= chi_safe => stable is unaffected"
+		},
+		{
+			"check":"Sec. 9.7: decrement per decade falls off 'roughly as k^-3\/2' (log-log slope within [1, 2])",
+			"status":"PASS",
+			"detail":"fitted exponents 1.64, 1.68 for mu = 0.5, 2"
+		},
+		{
+			"check":"Sec. 9.7: infimum of chi_c as g -> 0 (positive near 0.1, or zero)",
+			"status":"UNRESOLVED",
+			"detail":"left open by Rev9; continuing the table: chi_c(1e-24), chi_c(1e-48) = 0.1064, 0.09072 (mu = 0.50); 0.2144, 0.1972 (mu = 2.0) - still decreasing"
+		},
+		{
+			"check":"Eq. 23: location of the minimum 'mu ~ 0.28'",
+			"status":"DISCREPANCY",
+			"detail":"printed: min chi_c ~ 0.35 at g = 0.01, mu ~ 0.28; recomputed: minimum 0.34861 at mu = 0.2563 (chi_c(0.01, 0.28) = 0.34927); reason: the minimum is flat (both values round to 0.35), so the printed location is that of an imprecise optimiser; the 0.35 threshold is unaffected"
+		},
+		{
+			"check":"Eq. 23: over g in [0.01, 0.99], mu in [0.05, 50] the minimum sits at the g = 0.01 boundary (grid minima increase with g)",
+			"status":"PASS",
+			"detail":"per-g grid minima 0.352, 0.391, 0.458, 0.522, 0.600, 0.653, 0.727, 0.781, 0.824, 0.841"
+		},
+		{
+			"check":"Sec. 14 \/ 21.1: the ceiling rises toward 55% near g ~ 0.5 (g-dependent, between the g = 0.01 value and 55%)",
+			"status":"PASS",
+			"detail":"ceiling at g = 0.5: 1 - e^-0.7270 = 51.7% (mu = 0.299); at g = 0.01: 29.4%"
+		},
+		{
+			"check":"Rev3 residue: 'admissible domain chi <~ 0.8' and '~55% ceiling' (Sec. 8 eq. 16, C4 in Sec. 9.5, Sec. 19 table, Sec. 21.1 box)",
+			"status":"DISCREPANCY",
+			"detail":"printed: the minimal kernel is admissible for chi <~ 0.8 and the deficit cannot exceed ~55%; recomputed: chi_c = 0.5457 at g = 0.1, mu = 0.5, and 0.3486 at g = 0.01, so the law is already unstable below 0.8; ceiling 29.4% on g >= 0.01; reason: Sec. 9.7 supersedes the Rev3 figure but these passages were not updated (known; steering file)"
+		},
+		{
+			"check":"Eq. 25: K = g\/y gives y = 1 - g n (Haldane-Wu is the fixed point)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 26-27: dy\/dn = -[g + lam g (1 - g) n], y(0) = 1 integrates to y = 1 - g n - (lam\/2) g (1 - g) n^2",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 10.3: Bose (y = 1 at g = 0), Fermi (y = 1 - n at g = 1), dilute O(n^2), sign y < 1 - g n",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 28: a = g + lam g (1 - g) n and a' = lam g (1 - g) > 0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 29: y vanishes at n_max = (sqrt(g^2 + 2B) - g)\/B and a_max = g + B n_max = sqrt(g^2 + 2 lam g (1 - g))",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 30: 1 - a_max^2 = 2 g (1 - g) [(1 + g)\/(2g) - lam], so a_max <= 1 iff lam <= (1 + g)\/(2g)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 31-32: g(u) = g0 (1 + beta u) integrates to 1 - g0 n - (g0 beta\/2) n^2, which is eq. 27 with lam = beta\/(1 - g0)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 11.3: for lam < 0, a = 0 at n0 = 1\/(|lam|(1 - g)) and y(n0) = 1 - g\/[2 |lam| (1 - g)], so a vanishes inside the domain only if |lam| >= g\/[2(1 - g)]",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Two implementations agree on max dPhi\/dn for g = 0.7, lam = -0.5 (JewelCore vs y(n) built here, same grid)",
+			"status":"PASS",
+			"detail":"-1.74092759779 vs -1.74092759779"
+		},
+		{
+			"check":"Sec. 11.3: polished supremum of dPhi\/dn on the domain for g = 0.7, lam = -0.5, -1 is negative",
+			"status":"PASS",
+			"detail":"sup dPhi\/dn = -1.74093, -0.765484"
+		},
+		{
+			"check":"Sec. 11.3: small negative lam is stable (lam = -0.001 at g = 0.3, 0.5, 0.7)",
+			"status":"PASS",
+			"detail":"max dPhi\/dn -0.5188, -1.298, -2.287"
+		},
+		{
+			"check":"Sec. 11.3: 'lambda < 0 is thermodynamically inadmissible ... stability fails throughout lam in [-5, -0.5], g in {0.3, 0.5, 0.7}'",
+			"status":"DISCREPANCY",
+			"detail":"printed: for lam < 0 the slope reaches zero before the domain ends and stability fails throughout the tested range, so 0 < lam is forced; recomputed: g = 0.70, lam = -0.50: y = 0 at n = 1.6271 before a = 0 at n = 6.667, max dPhi\/dn = -1.741 < 0 on the whole domain; g = 0.70, lam = -1.0: y = 0 at n = 2.0735 before a = 0 at n = 3.333, max dPhi\/dn = -0.7655 < 0 on the whole domain; the stable interval is lam_crit < lam < 0 with lam_crit = -0.2053 (g = 0.30), -0.4839 (g = 0.50), -1.136 (g = 0.70); reason: Lemma 2 makes a' < 0 necessary for instability, not sufficient, and a reaches zero inside the domain only when |lam| >= g\/[2(1 - g)]; the lower bound 0 < lam and the in-branch sign argument (Secs. 11.3, 13.5, 14, 21.1) need this restriction"
+		},
+		{
+			"check":"Sec. 11.1: P = 1 - kappa Pi gives P^dag P = 1 - (2 kappa - kappa^2) Pi for a rank-1 projector (so one filter removes g = 2 kappa - kappa^2)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 11.1 calibration: fitted g = 0.7504 at negligible overlap",
+			"status":"UNRESOLVED",
+			"detail":"G, N range and fit window are not printed; the analytic value 3\/4 is reproduced exactly above"
+		},
+		{
+			"check":"Sec. 11.2 rows sigma^2 = 0.025, 0.1: implied lam from the n^2 coefficient",
+			"status":"UNRESOLVED",
+			"detail":"at g = 3\/4 the rows give lam = -10.83 and -28.37 against printed -11.1 and -25.7; the fitted linear coefficient is not printed. Back-solving gives g = 0.7591 and 0.7074 (row 2 needs g > 0.7504, the zero-overlap calibration, even with all rounding allowed); c\/sigma^2 = 38.6, 40.6, 26.6"
+		},
+		{
+			"check":"Sec. 11.5 ordering control: reversing the filter order leaves Tr(S^dag S) exactly unchanged (S_rev = S^dag for Hermitian filters)",
+			"status":"PASS",
+			"detail":"exact difference 0; printed 2e-14 is round-off of this identity"
+		},
+		{
+			"check":"Sec. 11.5: a non-reversal reordering does change Tr(S^dag S) (the reversal control cannot probe noncommutativity)",
+			"status":"PASS",
+			"detail":"exact difference 0.00575893"
+		},
+		{
+			"check":"Sec. 11.5: for N = 2, Tr(S^dag S) = G - 2g + g^2 |<1|2>|^2 depends on the overlap modulus only",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 11.5 \/ Sec. 14 'dimension observable is phase-blind: Tr(S^dag S) depends on |<phi_i|phi_j>|^2 only' (graded proved)",
+			"status":"DISCREPANCY",
+			"detail":"printed: Tr(S^dag S) depends on |<phi_i|phi_j>|^2 only, so phases cannot enter; recomputed: three kappa = 1\/2 filters in C^3 with all pairwise moduli fixed at {1\/2, 1\/2, 2\/5} give Tr(S^dag S) = (1803 - 90*Cos[psi])\/1600 while the Bargmann invariant <1|2><2|3><3|1> = E^(I*psi)\/10 (values 1.07062 at psi = 0 and 1.18312 at psi = pi); reason: for N >= 3 the trace contains Re of triple products, a geometric phase; N = 2 is phase-blind (check above). The negative numerical result may stand; the structural reason, and the Sec. 12 relocation argument built on it, need restating"
+		},
+		{
+			"check":"Eq. 34: y solves dy\/dn = -[g + Re(lam e^(i om n)) g (1 - g) n], lam = |lam| e^(i phi), with y(0) = 1",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 12.1: endpoints survive (y = 1 at g = 0, y = 1 - n at g = 1)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 12.1: dilute limit y = 1 - g n - (|lam| cos phi\/2) g (1 - g) n^2",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 12.1: omega -> 0 recovers eq. 27 with lam -> |lam| cos phi",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 35: a' = g (1 - g) |lam| [cos(om n + phi) - om n sin(om n + phi)]",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 12.2: the turnover n = t*\/omega (t* = root of cos t = t sin t) is independent of g and |lam|; phi = 0 is implied, not stated",
+			"status":"UNRESOLVED",
+			"detail":"t* = 0.8603335890; with phi != 0 the turnover moves (phi is not printed for the quoted values)"
+		},
+		{
+			"check":"Sec. 12.2 \/ Sec. 14: 'omega = 0 is the only case with a' > 0 throughout the domain' (graded proved)",
+			"status":"DISCREPANCY",
+			"detail":"printed: any oscillatory kernel forfeits unconditional stability; recomputed at g = 1\/2, |lam| = 1, phi = 0: omega = 0.20: domain ends at n = 1.4708 before the turnover n = 4.302, min a' = 0.2179 > 0, max dPhi\/dn = -2.304; omega = 0.50: domain ends at n = 1.5091 before the turnover n = 1.721, min a' = 0.05293 > 0, max dPhi\/dn = -2.238; reason: a' < 0 needs omega n ~ t* inside the domain, so the occupation-sector condition is omega < t*\/n_max, not omega = 0"
+		},
+		{
+			"check":"Eq. 36: g = 1 - e^-D gives g' = (1 - g) D'",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 36-37: g(n) = g0 (1 + beta n) + O(n^2) gives D'(0) = g0 beta\/(1 - g0), i.e. lam = beta\/(1 - g0) = D'(0)\/g0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 13.2: spectral evaluation K0' = -rho0' L(p_i, p_j) reconstructs V_c = k_B T K0' (4-level Gibbs model, 30 digits; corpus 8.8e-10 in its own model)",
+			"status":"PASS",
+			"detail":"max |K0' - beta (V - <V>0)| = 0"
+		},
+		{
+			"check":"Eqs. 38-39: g0 lam from the s-integral, from the spectral kernel and from the interaction contrast agree",
+			"status":"PASS",
+			"detail":"s-quadrature -0.602981786922, spectral -0.602981786922, Gibbs contrast -0.602981786922"
+		},
+		{
+			"check":"Eq. 40 (centering): sum_i p_i J_i = 0 exactly",
+			"status":"PASS",
+			"detail":"exact zero: True"
+		},
+		{
+			"check":"Eqs. 41-42: J_I = Cov_p(w, J)\/<w>_p, complement balance f0 J_P + (1 - f0) J_Q = 0, and J_I = 0 for w = 1 (all exact)",
+			"status":"PASS",
+			"detail":"J_I = -0.092843618 for gate w = {1, 3\/4, 1\/4, 0}"
+		},
+		{
+			"check":"Eq. 43: J_I(0) = x\/2, both as the modular response -p_phi'\/p_phi and as the Gibbs contrast x [1 - p_phi(0)] (eq. 39)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 13.2 closure: 1 - e^-(D0 + k_phi(n) - k_phi(0)) with e^-D0 = 1 - g0 equals 1 - (1 - g0) p_phi(n)\/p_phi(0)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 44: integrating the running burden g(n) = 1 - (1 - g0) e^-(k_phi(n) - k_phi(0)), k_phi = -ln p_phi, gives eq. 44 at g0 = 3\/4",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 44: series 1 - (3\/4) n - (x\/16) n^2 + (x^3\/384) n^4 (no n^3 term)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 13.6: for any g0 the n^2 coefficient equals the Jewel curvature -(lam\/2) g0 (1 - g0) with lam g0 = x\/2 (so only J_I is closed, not g0)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 30 bound is attained in the Python table: a_max = 1 exactly at lam = 3\/2, g = 1\/2",
+			"status":"PASS",
+			"detail":"sqrt(1\/4 + 3\/4) = 1"
+		},
+		{
+			"check":"Repository finding (README, NOT in the corpus): g_sat = [g + a_max]\/2 = 1\/n_max and lam = 2 g_sat (g_sat - g)\/[g (1 - g)] inverts it",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"Sec. 7.1 peak location g* at n = 0.1",
+			"reference":"corpus Rev9",
+			"reference_value":0.509,
+			"mathematica":0.5087008074588963,
+			"difference":-2.991925411036576e-4,
+			"relative":5.878045994177948e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 7.1 chi at the peak (lam = 1), n = 0.1",
+			"reference":"corpus Rev9",
+			"reference_value":1.3e-3,
+			"mathematica":1.2936859568842376e-3,
+			"difference":-6.314043115762465e-6,
+			"relative":4.856956242894204e-3,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 7.1 peak location g* at n = 0.5",
+			"reference":"corpus Rev9",
+			"reference_value":0.554,
+			"mathematica":0.5538519362720533,
+			"difference":-1.4806372794668655e-4,
+			"relative":2.6726304683517425e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 7.1 chi at the peak (lam = 1), n = 0.5",
+			"reference":"corpus Rev9",
+			"reference_value":3.8e-2,
+			"mathematica":3.811614296658069e-2,
+			"difference":1.1614296658068592e-4,
+			"relative":3.0563938573864714e-3,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 7.1 peak location g* at n = 0.9",
+			"reference":"corpus Rev9",
+			"reference_value":0.639,
+			"mathematica":0.6393809142538064,
+			"difference":3.809142538063872e-4,
+			"relative":5.961099433589784e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 7.1 chi at the peak (lam = 1), n = 0.9",
+			"reference":"corpus Rev9",
+			"reference_value":0.159,
+			"mathematica":0.1586375215489617,
+			"difference":-3.624784510382957e-4,
+			"relative":2.2797386857754446e-3,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 7.1 peak location g* at n = 0.99",
+			"reference":"corpus Rev9",
+			"reference_value":0.678,
+			"mathematica":0.6781300024642153,
+			"difference":1.3000246421528684e-4,
+			"relative":1.917440475151723e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 7.1 chi at the peak (lam = 1), n = 0.99",
+			"reference":"corpus Rev9",
+			"reference_value":0.21,
+			"mathematica":0.20951204240769253,
+			"difference":-4.879575923074684e-4,
+			"relative":2.323607582416516e-3,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 16 (Rev3) lowest onset chi over g in [0.1,0.9], lam in [0.05,5] (corner g = 0.1, lam = 0.05)",
+			"reference":"corpus Rev9",
+			"reference_value":0.54,
+			"mathematica":0.5372282156304876,
+			"difference":-2.7717843695123467e-3,
+			"relative":5.132934017615456e-3,
+			"tolerance":"abs 0.00505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 16 (Rev3) highest onset chi on the 9 x 7 grid (g = 0.2, lam = 5)",
+			"reference":"corpus Rev9",
+			"reference_value":1.37,
+			"mathematica":1.3651177474351899,
+			"difference":-4.882252564810188e-3,
+			"relative":3.5636880035110866e-3,
+			"tolerance":"abs 0.00505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 8 arithmetic: 1 - e^-0.8 (superseded Rev3 ceiling)",
+			"reference":"corpus Rev9",
+			"reference_value":0.55,
+			"mathematica":0.5506710358827784,
+			"difference":6.710358827784086e-4,
+			"relative":1.2200652414152884e-3,
+			"tolerance":"abs 0.00505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 22: ln 2 - 1\/2",
+			"reference":"corpus Rev9",
+			"reference_value":0.1931,
+			"mathematica":0.19314718055994531,
+			"difference":4.718055994530942e-5,
+			"relative":2.4433226279290223e-4,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-1, mu = 0.5)",
+			"reference":"corpus Rev9",
+			"reference_value":0.546,
+			"mathematica":0.5456799673153812,
+			"difference":-3.200326846188294e-4,
+			"relative":5.861404480198341e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-2, mu = 0.5)",
+			"reference":"corpus Rev9",
+			"reference_value":0.378,
+			"mathematica":0.3778110317130521,
+			"difference":-1.8896828694791467e-4,
+			"relative":4.999161030368113e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-3, mu = 0.5)",
+			"reference":"corpus Rev9",
+			"reference_value":0.292,
+			"mathematica":0.2921362065947214,
+			"difference":1.362065947213832e-4,
+			"relative":4.664609408266548e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-4, mu = 0.5)",
+			"reference":"corpus Rev9",
+			"reference_value":0.243,
+			"mathematica":0.24329385630218284,
+			"difference":2.938563021828234e-4,
+			"relative":1.2092851941679977e-3,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-6, mu = 0.5)",
+			"reference":"corpus Rev9",
+			"reference_value":0.191,
+			"mathematica":0.19111977069915725,
+			"difference":1.1977069915724523e-4,
+			"relative":6.270717233363625e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-12, mu = 0.5)",
+			"reference":"corpus Rev9",
+			"reference_value":0.136,
+			"mathematica":0.13582976813787576,
+			"difference":-1.702318621242438e-4,
+			"relative":1.2517048685606164e-3,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-1, mu = 2.)",
+			"reference":"corpus Rev9",
+			"reference_value":0.75,
+			"mathematica":0.7502378251117362,
+			"difference":2.378251117362225e-4,
+			"relative":3.1710014898163e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-2, mu = 2.)",
+			"reference":"corpus Rev9",
+			"reference_value":0.537,
+			"mathematica":0.5374504250345323,
+			"difference":4.504250345323254e-4,
+			"relative":8.387803250136413e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-3, mu = 2.)",
+			"reference":"corpus Rev9",
+			"reference_value":0.432,
+			"mathematica":0.4324053707281743,
+			"difference":4.053707281742958e-4,
+			"relative":9.383581670701291e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-4, mu = 2.)",
+			"reference":"corpus Rev9",
+			"reference_value":0.374,
+			"mathematica":0.37381568645288665,
+			"difference":-1.8431354711333608e-4,
+			"relative":4.92816970891273e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-6, mu = 2.)",
+			"reference":"corpus Rev9",
+			"reference_value":0.312,
+			"mathematica":0.3121723725342149,
+			"difference":1.7237253421492448e-4,
+			"relative":5.52476071201681e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 1e-12, mu = 2.)",
+			"reference":"corpus Rev9",
+			"reference_value":0.248,
+			"mathematica":0.2478628444353585,
+			"difference":-1.3715556464150984e-4,
+			"relative":5.530466316189912e-4,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 0.1, mu = 0.5)",
+			"reference":"python",
+			"reference_value":0.5457,
+			"mathematica":0.5456799673153812,
+			"difference":-2.0032684618829388e-5,
+			"relative":3.67100689368323e-5,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 0.1, mu = 2.)",
+			"reference":"python",
+			"reference_value":0.7502,
+			"mathematica":0.7502378251117362,
+			"difference":3.782511173622251e-5,
+			"relative":5.0420036971770875e-5,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 0.01, mu = 0.5)",
+			"reference":"python",
+			"reference_value":0.3778,
+			"mathematica":0.3778110317130521,
+			"difference":1.103171305208532e-5,
+			"relative":2.9199875733418e-5,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 0.01, mu = 2.)",
+			"reference":"python",
+			"reference_value":0.5375,
+			"mathematica":0.5374504250345323,
+			"difference":-4.957496546767461e-5,
+			"relative":9.223249389334812e-5,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 0.001, mu = 0.5)",
+			"reference":"python",
+			"reference_value":0.2921,
+			"mathematica":0.2921362065947214,
+			"difference":3.62065947213832e-5,
+			"relative":1.239527378342458e-4,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 9.7 chi_c (g = 0.001, mu = 2.)",
+			"reference":"python",
+			"reference_value":0.4324,
+			"mathematica":0.4324053707281743,
+			"difference":5.3707281742958026e-6,
+			"relative":1.2420740458593438e-5,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 23: min chi_c over mu at g = 0.01",
+			"reference":"corpus Rev9",
+			"reference_value":0.35,
+			"mathematica":0.3486106539949754,
+			"difference":-1.3893460050246043e-3,
+			"relative":3.9695600143560125e-3,
+			"tolerance":"abs 0.00505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 14 \/ 21.1: deficit ceiling on g >= 0.01, 1 - e^-min chi_c ('~30%')",
+			"reference":"corpus Rev9",
+			"reference_value":0.3,
+			"mathematica":0.29433217426048147,
+			"difference":-5.667825739518536e-3,
+			"relative":1.8892752465061786e-2,
+			"tolerance":"abs 0.0505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 10.5: lambda bound at the Fermi end g = 1",
+			"reference":"corpus Rev9",
+			"reference_value":1.0,
+			"mathematica":1.0,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 10.5: lambda bound at g = 1\/2",
+			"reference":"corpus Rev9",
+			"reference_value":1.5,
+			"mathematica":1.5,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 11.1 calibration: analytic g = 2 kappa - kappa^2 at kappa = 1\/2",
+			"reference":"corpus Rev9",
+			"reference_value":0.75,
+			"mathematica":0.75,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 11.2 row sigma^2 = 0.0063: implied lam = 2c\/[g(1 - g)] at g = 3\/4, c = -0.243",
+			"reference":"corpus Rev9",
+			"reference_value":-2.59,
+			"mathematica":-2.592,
+			"difference":-2.0e-3,
+			"relative":7.722007722007722e-4,
+			"tolerance":"abs 0.010436666666666667",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 12.2: a' turns negative at n = t*\/omega, omega = 1 (phi = 0)",
+			"reference":"corpus Rev9",
+			"reference_value":0.86,
+			"mathematica":0.8603335890193797,
+			"difference":3.3358901937976246e-4,
+			"relative":3.878942085811192e-4,
+			"tolerance":"abs 0.00505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 12.2: a' turns negative at n = t*\/omega, omega = 5 (phi = 0)",
+			"reference":"corpus Rev9",
+			"reference_value":0.17,
+			"mathematica":0.17206671780387595,
+			"difference":2.0667178038759524e-3,
+			"relative":1.2157163552211485e-2,
+			"tolerance":"abs 0.00505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 43: U (meV) at eps_r = 12.9, a = 20 nm",
+			"reference":"corpus Rev9",
+			"reference_value":4.453,
+			"mathematica":4.453199535071702,
+			"difference":1.9953507170240514e-4,
+			"relative":4.480913355095557e-5,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 13.6: k_B T (meV) at 77 K",
+			"reference":"corpus Rev9",
+			"reference_value":6.635,
+			"mathematica":6.635346611851786,
+			"difference":3.466118517866239e-4,
+			"relative":5.223991737552734e-5,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 43: x = beta_T U",
+			"reference":"corpus Rev9",
+			"reference_value":0.67113,
+			"mathematica":0.6711329182288048,
+			"difference":2.91822880484676e-6,
+			"relative":4.348231795399937e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 43: J_I = x\/2",
+			"reference":"corpus Rev9",
+			"reference_value":0.33557,
+			"mathematica":0.3355664591144024,
+			"difference":-3.5408855975766202e-6,
+			"relative":1.0551853853373722e-5,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 13.6: lam = J_I\/g0 at g0 = 3\/4 (g0 imported, not derived)",
+			"reference":"corpus Rev9",
+			"reference_value":0.44742,
+			"mathematica":0.4474219454858699,
+			"difference":1.94548586989784e-6,
+			"relative":4.348231795399937e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 13.6: exact y(1)",
+			"reference":"corpus Rev9",
+			"reference_value":0.20882,
+			"mathematica":0.2088185506069575,
+			"difference":-1.4493930425072565e-6,
+			"relative":6.940872725348417e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 13.6: quadratic Jewel y(1) = 1 - 3\/4 - x\/16",
+			"reference":"corpus Rev9",
+			"reference_value":0.20805,
+			"mathematica":0.20805419261069968,
+			"difference":4.192610699697078e-6,
+			"relative":2.015193799421811e-5,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 13.6: Haldane-Wu y(1) = 1 - g0",
+			"reference":"corpus Rev9",
+			"reference_value":0.25,
+			"mathematica":0.25,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"eq. 29 a_max at g = 1\/2, lam = 0.5",
+			"reference":"python",
+			"reference_value":0.70711,
+			"mathematica":0.7071067811865476,
+			"difference":-3.2188134524755993e-6,
+			"relative":4.5520689178142e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"eq. 29 a_max at g = 1\/2, lam = 1.",
+			"reference":"python",
+			"reference_value":0.86603,
+			"mathematica":0.8660254037844386,
+			"difference":-4.596215561353237e-6,
+			"relative":5.307224416421182e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"eq. 29 a_max at g = 1\/2, lam = 1.5",
+			"reference":"python",
+			"reference_value":1.0,
+			"mathematica":1.0,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"minimal kernel g = 1\/2, lam = 0.5: chi at onset",
+			"reference":"python",
+			"reference_value":0.7572,
+			"mathematica":0.7571914001956443,
+			"difference":-8.599804355683115e-6,
+			"relative":1.1357375007505434e-5,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"minimal kernel g = 1\/2, lam = 0.5: onset n_c",
+			"reference":"JWL-REF-000",
+			"reference_value":1.823219294608618,
+			"mathematica":1.8232192946086179,
+			"difference":-9.840606843994388e-17,
+			"relative":5.397379718991415e-17,
+			"tolerance":"abs 1.e-12",
+			"status":"PASS"
+		},
+		{
+			"quantity":"minimal kernel g = 1\/2, lam = 1.: chi at onset",
+			"reference":"python",
+			"reference_value":0.8681,
+			"mathematica":0.8680809061277692,
+			"difference":-1.9093872230742363e-5,
+			"relative":2.199501466506435e-5,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"minimal kernel g = 1\/2, lam = 1.: onset n_c",
+			"reference":"JWL-REF-000",
+			"reference_value":1.628033039867507,
+			"mathematica":1.628033039867507,
+			"difference":1.9002259626340138e-17,
+			"relative":1.16719127689734e-17,
+			"tolerance":"abs 1.e-12",
+			"status":"PASS"
+		},
+		{
+			"quantity":"minimal kernel g = 1\/2, lam = 1.5: chi at onset",
+			"reference":"python",
+			"reference_value":0.9568,
+			"mathematica":0.9568319159786842,
+			"difference":3.1915978684171385e-5,
+			"relative":3.335700113312227e-5,
+			"tolerance":"abs 0.0000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"minimal kernel g = 1\/2, lam = 1.5: onset n_c",
+			"reference":"JWL-REF-000",
+			"reference_value":1.5010608858129304,
+			"mathematica":1.5010608858129304,
+			"difference":-4.520018456076328e-17,
+			"relative":3.011215933208744e-17,
+			"tolerance":"abs 1.e-12",
+			"status":"PASS"
+		},
+		{
+			"quantity":"repository finding g_sat at g = 1\/2, lam = 0.5 (not corpus)",
+			"reference":"python",
+			"reference_value":0.60355,
+			"mathematica":0.6035533905932737,
+			"difference":3.3905932737622003e-6,
+			"relative":5.617750432875819e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"repository finding g_sat at g = 1\/2, lam = 1. (not corpus)",
+			"reference":"python",
+			"reference_value":0.68301,
+			"mathematica":0.6830127018922193,
+			"difference":2.7018922193233817e-6,
+			"relative":3.955860411009183e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"repository finding g_sat at g = 1\/2, lam = 1.5 (not corpus)",
+			"reference":"python",
+			"reference_value":0.75,
+			"mathematica":0.75,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"PASS",
+	"report":{
+		"A":"Discrepancies first (7, for the author). (1) Sec. 11.3: lambda < 0 is not inadmissible in general. The slope a reaches zero inside the domain only for |lam| >= g\/[2(1 - g)]; below that y hits zero first and the law can be stable. At g = 0.7, lam = -0.5 and -1 (inside the printed test range) dPhi\/dn < 0 on the whole domain. The stable band is lam_crit < lam < 0 with lam_crit = -0.205 (g = 0.3), -0.484 (g = 0.5), -1.14 (g = 0.7). This touches the bound 0 < lam and the in-branch sign falsifier (Secs. 13.5, 14, 21.1). (2) Sec. 11.5: Tr(S^dag S) is not phase-blind for three or more filters. With pairwise moduli fixed it depends on the Bargmann phase. (3) Sec. 12.2: small omega keeps a' > 0 on the whole domain (omega = 0.2, 0.5 at g = 1\/2, |lam| = 1), so omega = 0 is not the unique stable case. (4) Sec. 9.4: g = 0.8, lam = 0.1 is still stable at eps = 1e-6 (onset at eps = 5.15e-18). The theorem holds; the stated numerical confirmation does not. (5) The Rev3 residue (chi <~ 0.8, 55%) in Secs. 8, 9.5, 19 and 21.1. (6) The '3-8' conservatism factor of chi_safe. (7) The location of the eq. 23 minimum: mu = 0.256, not 0.28; the minimum is flat and the value 0.35 stands. Everything else reproduces. Eqs. 1-44 were checked symbolically: the flow, Lemmas 1-3, the edge asymptotics, s*, chi_safe, the self-consistent branch, the conjugate pair, centering and the covariance law.",
+		"B":"Printed numbers reproduced: all 12 chi_c of Sec. 9.7 (3 d.p.), the Sec. 7.1 peak table, min chi_c = 0.3486 (eq. 23), the Rev3 range 0.54-1.37 (eq. 16; the extremes do not depend on the unprinted grid), ln 2 - 1\/2, the lam bounds 1 and 3\/2, the conjugate-pair turnovers 0.86 and 0.17, the Sec. 11.1 calibration 3\/4 and Sec. 11.2 row 1, and the whole Sec. 13.6 benchmark: U = 4.4532 meV, k_B T = 6.6353 meV, x = 0.671133, J_I, lam, and y(1) exact\/quadratic\/HW. Python overlap: 6 chi_c, 3 a_max and 3 chi at onset agree. The onset n_c agrees with JWL-REF-000 to machine precision. Two independent implementations (JewelCore and the eps solver) agree to 1e-20. Not reproducible from the printed text: the fitted g = 0.7504 and Sec. 11.2 rows 2-3 (the fitted g is not printed; row 2 would need g of about 0.757), and the Rev3 median 0.8 (grid not printed; the median on a 9 x 7 grid is 0.902). The table's sign convention requires 'n^2 coefficient' c to mean y = 1 - g n - c n^2. Stale cross-references (Secs. 11.5\/11.6 for 11.3\/11.4, etc.) are editorial and listed in the steering file.",
+		"C":"For the minimal kernel use chi_safe (proved) or 0.35 (g >= 0.01); never 0.8. The self-consistent kernel stays unconditionally stable for lam > 0, but the claim that lam < 0 is excluded holds only for lam <= lam_crit(g). Near g ~ 0.7, a small negative amplitude, i.e. a law lying above Haldane-Wu, is thermodynamically admissible. So 'in-branch => below Haldane-Wu' is a theorem only together with lam > lam_crit excluded on other grounds. In the benchmark the chain closes lam g0 = J_I = x\/2 for every g0 (checked symbolically). lam = 0.44742 needs the imported g0 = 3\/4. The running-burden integration reproduces eq. 44 exactly.",
+		"D":"Open: (i) whether the Sec. 11.3 conclusion should be restated as lam > lam_crit(g), and what fixes lam_crit analytically; (ii) a closed form for chi_c and its g -> 0 limit (chi_c(1e-48) is still decreasing); (iii) whether the Sec. 11 ensemble average removes the Bargmann-phase term, which would rescue the numerical phase result; (iv) the omega bound omega < t*\/n_max for the occupation sector; (v) g0 from orbital physics.",
+		"E":"PASS: 58 cross-validation rows and 82 checks (7 DISCREPANCY, 5 UNRESOLVED, no FAIL). Tolerances come from the printed digits: Common.wl, plus rounded2, oneSigPct and row1Lambda declared at the top of this script."
+	}
+}

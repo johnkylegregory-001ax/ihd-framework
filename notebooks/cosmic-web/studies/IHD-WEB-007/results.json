@@ -1,0 +1,51 @@
+{
+  "scope": "Conditional frozen-background spectral audit; no new cosmological fit or lensing run.",
+  "checks_passed": 18,
+  "checks": [
+    "inverse dispersion compressibility identity",
+    "slope logarithmic derivative",
+    "minimum zero pressure and nonzero stiffness",
+    "conserved compression energy derivative",
+    "zero stiffness is not dust pressure",
+    "infrared and ultraviolet stiffness limits",
+    "5000 zero-pressure mixtures satisfy analytic bound",
+    "mixture energy finite-difference cross-check",
+    "density operator difference-frequency evolution",
+    "total number conserved",
+    "density retarded kernel from matrix commutator",
+    "unoccupied number-density channel has zero response",
+    "quadratic stiffness response at twice the frequency",
+    "lower branch positive gap",
+    "lower branch cold compression expansion",
+    "upper branch positive gap",
+    "upper branch cold compression expansion",
+    "metric density to canonical energy ratio"
+  ],
+  "inverse_minimum_q": 0.2222222222222222,
+  "inverse_zero_pressure_mixture_q_bounds": [
+    0.1111111111111111,
+    0.2222222222222222
+  ],
+  "zero_stiffness_carrier": 0.727930896060878,
+  "zero_stiffness_w": -0.18718427093627674,
+  "mixture_numerical_range": [
+    0.11363844124256658,
+    0.22222114342594693
+  ],
+  "finite_difference_compression_error": 1.9376722448782857e-11,
+  "density_kernel_max_absolute_error": 3.169686735304822e-13,
+  "pair_kernel_max_absolute_error": 1.407207683712386e-13,
+  "local_parent": {
+    "lower": {
+      "gap_squared": 1.0112887175722127,
+      "carrier_limit_for_benchmark": 0.0011858974691189169
+    },
+    "upper": {
+      "gap_squared": 2.9887112824277873,
+      "carrier_limit_for_benchmark": 0.002038689836684811
+    }
+  },
+  "metric_to_canonical_energy_ratio_at_example_minimum": 0.07446808510638298,
+  "comparison_q_threshold": 4.828651490940185e-07,
+  "inverse_bound_to_comparison_threshold": 230107.9531616325
+}

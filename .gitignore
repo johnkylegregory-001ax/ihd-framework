@@ -1,0 +1,11 @@
+._*
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+# blinded results stay local
+*blind*
+**/_blinded_until_*/

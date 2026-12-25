@@ -1,0 +1,29 @@
+{
+  "id": "JWL-LIT-EXS-006",
+  "title": "Thermodynamics for Fractional Exclusion Statistics",
+  "authors": [
+    "Serguei B. Isakov",
+    "Daniel P. Arovas",
+    "Jan Myrheim",
+    "Alexios P. Polychronakos"
+  ],
+  "date": "1996-01-23",
+  "updated": "1996-05-31T16:34:28Z",
+  "arxiv_id": "cond-mat/9601108",
+  "doi": "10.1016/0375-9601(96)00157-0",
+  "arxiv_version": "v2",
+  "pdf_source_url": "https://arxiv.org/pdf/cond-mat/9601108v2",
+  "pdf_location": "01_EXCLUSION_STATISTICS/1996_Isakov_Thermodynamics_for_Fractional_Exclusion_Statistics_arxivcondmat9601108v2.pdf",
+  "pdf_sha256": "3423d2fae4ea2d6218d341e0d5989162547d346cfb95f832c85dc9ff10e8b9e4",
+  "pdf_pages": 9,
+  "pdf_bytes": 108774,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/cond-mat/9601108",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-006"
+}

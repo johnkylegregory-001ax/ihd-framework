@@ -1,0 +1,113 @@
+{
+  "notebook_id": "IHD-LYA-001",
+  "paper_id": "DESI-LYA-001",
+  "paper_arxiv_id": "2503.14739",
+  "paper_url": "https://arxiv.org/abs/2503.14739",
+  "source": {
+    "status": "PASS",
+    "sha256": "c6d4688027e9e83bebba85bfb05d68a6cdd3603f30b222ed8e2d26ca66a237a8",
+    "expected_sha256": "c6d4688027e9e83bebba85bfb05d68a6cdd3603f30b222ed8e2d26ca66a237a8",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/03_DESI_LYMAN_ALPHA/2025_Abdul_Karim_DESI_DR2_Lyman_Alpha_BAO_arxiv250314739v3.pdf",
+    "bytes": 1977967
+  },
+  "sample_overlap": "DESI DR2 Ly-alpha forest; several papers reuse the same sightlines/mocks",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "PASS",
+    "covariance": "PASS",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "lyman_bao",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {},
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "geometry": {
+      "rows": [
+        {
+          "z": 2.33,
+          "E_IHD": 3.4420182904673773,
+          "E_LCDM": 3.4407162382993093,
+          "H_ratio_IHD_to_LCDM": 1.0003784247458638,
+          "dimensionless_DM_IHD": 1.3102018788379501,
+          "dimensionless_DH_IHD": 0.29052721851289587,
+          "dimensionless_DM_LCDM": 1.3109825979224272,
+          "F_AP_IHD": 4.509738831164947,
+          "F_AP_LCDM": 4.510719112799509,
+          "AP_ratio_IHD_to_LCDM": 0.9997826773048714
+        }
+      ],
+      "units": "E and F_AP dimensionless; DM and DH in c/H0",
+      "status": "PASS",
+      "interpretation": "Kinematic diagnostic at the existing Rev 15.4 observational IHD fit; not a new fit or perturbation prediction"
+    },
+    "archived_bao_covariance": {
+      "status": "PASS",
+      "dimension": 13,
+      "labels": [
+        "DV",
+        "DM",
+        "DH",
+        "DM",
+        "DH",
+        "DM",
+        "DH",
+        "DM",
+        "DH",
+        "DM",
+        "DH",
+        "DH",
+        "DM"
+      ],
+      "symmetry_max_abs": 0.0,
+      "min_eigenvalue": 0.00578998687,
+      "condition_number": 116.8238290439558
+    },
+    "bao_units": {
+      "status": "PASS",
+      "observables": "D_M/r_d, D_H/r_d, D_V/r_d (dimensionless)",
+      "ruler": "A=c/(H0 r_d) dimensionless; H0 and r_d not separately identified"
+    },
+    "lyman_bao_diagnostic": {
+      "covariance": {
+        "status": "PASS",
+        "dimension": 2,
+        "labels": [
+          "DH",
+          "DM"
+        ],
+        "symmetry_max_abs": 0.0,
+        "min_eigenvalue": 0.00826248235578957,
+        "condition_number": 34.4493221029106
+      },
+      "observed": [
+        8.631545674846294,
+        38.988973961958784
+      ],
+      "predicted": [
+        8.61337294452073,
+        38.844062435210695
+      ],
+      "residual": [
+        0.018172730325563435,
+        0.14491152674808916
+      ],
+      "chi2_at_rev15_4_fit": 0.18271428242128843,
+      "note": "These two DR2 BAO points overlap the 13-point DR2 BAO vector; not independent of it"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "modules": [
+    {
+      "filename": "ihd_observation_extensions.py",
+      "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-024/vendor/ihd_observation_extensions.py",
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "filename": "ihd_core_integrals.py",
+      "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-024/vendor/ihd_core_integrals.py",
+      "sha256": "b96b71a14f8db32beab5c499960bccf76405a7953a7fedf4ca527be40316a13d"
+    },
+    {
+      "filename": "ihd_metric_stress.py",
+      "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-022/vendor/ihd_metric_stress.py",
+      "sha256": "891931c63d2e71f4b3b58928ab423ec51110d8dc68719ed9d55edc0fb12d2dcd"
+    }
+  ],
+  "inputs": [
+    {
+      "filename": "IHD-WEB-017_Coarse_Grained_Closure.md",
+      "source": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/source/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+    },
+    {
+      "filename": "IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "source": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/source/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "filename": "IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "source": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/source/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60"
+    },
+    {
+      "filename": "IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md",
+      "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-024/IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md",
+      "sha256": "48539723aa390ac92adc64ae00abe858f552e966184575a75f6e4b16fc033d7b"
+    },
+    {
+      "filename": "results.json",
+      "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-024/results.json",
+      "sha256": "8e497fe569b85f38003541bcd9b68ffbac374df7f29b82fe7558e444d9e338c7"
+    }
+  ]
+}

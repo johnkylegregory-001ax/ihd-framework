@@ -1,0 +1,27 @@
+{
+  "id": "JWL-LIT-EXS-008",
+  "title": "Exclusion Statistics: Low-Temperature Properties, Fluctuations, Duality, Applications",
+  "authors": [
+    "Frank Wilczek",
+    "Chetan Nayak"
+  ],
+  "date": "1994-05-06",
+  "updated": "1994-06-21T13:00:29Z",
+  "arxiv_id": "cond-mat/9405017",
+  "doi": "",
+  "arxiv_version": "v2",
+  "pdf_source_url": "https://arxiv.org/pdf/cond-mat/9405017v2",
+  "pdf_location": "01_EXCLUSION_STATISTICS/1994_Wilczek_Exclusion_Statistics_Low_Temperature_Properties_Fluctuations_Duality_Applications_arxivcondmat9405017v2.pdf",
+  "pdf_sha256": "dc213e74ca96537064b25eb478b682f49bbc3e40146a8a49412640df5e7d2ed3",
+  "pdf_pages": 16,
+  "pdf_bytes": 121083,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/cond-mat/9405017",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-008"
+}

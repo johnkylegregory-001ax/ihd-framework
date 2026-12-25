@@ -1,0 +1,60 @@
+{
+  "notebook_id": "IHD-LYA-004",
+  "paper_id": "DESI-LYA-004",
+  "paper_arxiv_id": "2607.27410",
+  "paper_url": "https://arxiv.org/abs/2607.27410",
+  "source": {
+    "status": "PASS",
+    "sha256": "6fcc44addcd8843a46fc6016753955a5f16c7a3b2593c5c8e74250dc1c632674",
+    "expected_sha256": "6fcc44addcd8843a46fc6016753955a5f16c7a3b2593c5c8e74250dc1c632674",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/03_DESI_LYMAN_ALPHA/2026_Adame_DESI_DR2_Lyman_Alpha_AP_arxiv260727410v3.pdf",
+    "bytes": 2160430
+  },
+  "sample_overlap": "DESI DR2 Ly-alpha forest; several papers reuse the same sightlines/mocks",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "PASS",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "lyman_ap",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {},
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "geometry": {
+      "rows": [
+        {
+          "z": 2.33,
+          "E_IHD": 3.4420182904673773,
+          "E_LCDM": 3.4407162382993093,
+          "H_ratio_IHD_to_LCDM": 1.0003784247458638,
+          "dimensionless_DM_IHD": 1.3102018788379501,
+          "dimensionless_DH_IHD": 0.29052721851289587,
+          "dimensionless_DM_LCDM": 1.3109825979224272,
+          "F_AP_IHD": 4.509738831164947,
+          "F_AP_LCDM": 4.510719112799509,
+          "AP_ratio_IHD_to_LCDM": 0.9997826773048714
+        }
+      ],
+      "units": "E and F_AP dimensionless; DM and DH in c/H0",
+      "status": "PASS",
+      "interpretation": "Kinematic diagnostic at the existing Rev 15.4 observational IHD fit; not a new fit or perturbation prediction"
+    }
+  }
+}

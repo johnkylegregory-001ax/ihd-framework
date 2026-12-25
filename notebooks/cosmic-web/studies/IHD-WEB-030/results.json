@@ -1,0 +1,66 @@
+{
+  "study": "IHD-WEB-030",
+  "symbolic_checks": {
+    "source_transform_v": true,
+    "source_transform_J": true,
+    "full_congruence": true,
+    "compression_projection": true,
+    "expansion_projection": true,
+    "mixed_projection": true,
+    "clock_lapse_hessian": true,
+    "finite_k_fixed_J_probe": true,
+    "native_null_projection": true,
+    "C2_recovery_formula": true,
+    "free_quadratic_value": true,
+    "free_quadratic_first_variation": true,
+    "free_quadratic_second_variation": true
+  },
+  "projection_checks": {
+    "random_response_matrices": 50,
+    "maximum_congruence_error": 1.509903313490213e-13,
+    "native_compression_projection_error": 0.0
+  },
+  "metric_check": {
+    "independent_density_variation_error": 1.318035680597518e-10
+  },
+  "response_family": [
+    {
+      "C2_over_K": 0.0,
+      "A_over_epsilon": 0.0010664997865466146,
+      "dDelta_dv_over_epsilon": 0.002132999573093229,
+      "sound_speed_squared": 1.0,
+      "rho_background": 0.9809739087435605,
+      "p_background": -0.9788409091704673,
+      "common_B_control": 0.2
+    },
+    {
+      "C2_over_K": 0.5,
+      "A_over_epsilon": 0.002132999573093229,
+      "dDelta_dv_over_epsilon": 0.004265999146186458,
+      "sound_speed_squared": 0.5,
+      "rho_background": 0.9809739087435605,
+      "p_background": -0.9788409091704673,
+      "common_B_control": 0.2
+    },
+    {
+      "C2_over_K": 4.5,
+      "A_over_epsilon": 0.010664997865466146,
+      "dDelta_dv_over_epsilon": 0.02132999573093229,
+      "sound_speed_squared": 0.1,
+      "rho_background": 0.9809739087435605,
+      "p_background": -0.9788409091704673,
+      "common_B_control": 0.2
+    },
+    {
+      "C2_over_K": 49.5,
+      "A_over_epsilon": 0.10664997865466146,
+      "dDelta_dv_over_epsilon": 0.2132999573093229,
+      "sound_speed_squared": 0.01,
+      "rho_background": 0.9809739087435605,
+      "p_background": -0.9788409091704673,
+      "common_B_control": 0.2
+    }
+  ],
+  "conclusion": "The fixed-J projection isolates A=K+2C2, including in a general mixed response matrix. The supplied stationary expansion kernel projects to zero in that channel. This does not select C2: the canonical source has not matched the coarse background, and an arbitrary quadratic X term preserves all background and expansion data.",
+  "disposition": "Matching protocol and non-identifiability established. Physical compression response, spatial measure, metric vertices and state transport remain open. No abundance or lensing fit."
+}

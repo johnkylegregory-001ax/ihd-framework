@@ -1,0 +1,14 @@
+{
+  "modules": [
+    {
+      "filename": "ihd_observation_extensions.py",
+      "source": "Unchanged recovered module; copied from WEB022/vendor/ihd_observation_extensions.py",
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "filename": "local_parent.py",
+      "source": "Unchanged recovered module; copied from WEB022/vendor/local_parent.py",
+      "sha256": "82f5936483139ab986835ce51792779a56c8da88e941d1a0623044c17e0c37ee"
+    }
+  ]
+}

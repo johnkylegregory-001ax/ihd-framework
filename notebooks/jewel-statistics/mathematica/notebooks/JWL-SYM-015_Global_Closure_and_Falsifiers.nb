@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+
+Notebook[{
+Cell["JWL M15 - Global Closure and Falsifiers", "Title"],
+Cell["Final Mathematica companion for multi-observable closure and explicit failure criteria.", "Subtitle"],
+Cell["Status: scaffold only. This notebook must not be treated as executed evidence until it is run in Mathematica and the outputs are reviewed.", "Text"],
+
+Cell["1. Scope And Inputs", "Section"],
+Cell["Collect occupation, EOS, pressure, and Tan-contact results and test whether their inferred accessibility parameters agree within uncertainty.", "Text"],
+Cell["projectRoot = ExpandFileName[FileNameJoin[{NotebookDirectory[], \"..\", \"..\"}]];\nfitDir = FileNameJoin[{projectRoot, \"outputs\", \"fits\", \"wei_2026\"}];\nmathOutDir = FileNameJoin[{projectRoot, \"outputs\", \"mathematica\", \"JWL_M15\"}];\nIf[!DirectoryQ[mathOutDir], CreateDirectory[mathOutDir, CreateIntermediateDirectories -> True]];\n<|\"FitDirectory\" -> fitDir, \"OutputDirectory\" -> mathOutDir|>", "Input"],
+
+Cell["2. Closure Test", "Section"],
+Cell["Test g_occupation = g_EOS = g_P = g_C within uncertainty. Report tensions directly.", "Text"],
+Cell["ClearAll[gOccupation, gEOS, gP, gC, covariance, closureVector, closureStatistic];\ngOccupation = Missing[\"LoadOccupationG\"];\ngEOS = Missing[\"LoadEOSG\"];\ngP = Missing[\"LoadPressureG\"];\ngC = Missing[\"LoadContactG\"];\ncovariance = Missing[\"LoadOrEstimateCovariance\"];\nclosureVector = {gOccupation - gEOS, gOccupation - gP, gOccupation - gC};\nclosureStatistic = Missing[\"ComputeClosureStatisticWithCovariance\"];\n<|\"ClosureVector\" -> closureVector, \"ClosureStatistic\" -> closureStatistic|>", "Input"],
+
+Cell["3. Constant Haldane-Wu Versus Jewel Extension", "Section"],
+Cell["Explicitly encode the final comparison: constant Haldane-Wu sufficient versus Jewel extension statistically required.", "Text"],
+Cell["ClearAll[finalDecision];\nfinalDecision = <|\n  \"null_model\" -> \"constant Haldane-Wu sufficient\",\n  \"jewel_model\" -> \"Jewel extension statistically required\",\n  \"required_evidence\" -> {\"multi_observable_closure\", \"penalized_model_improvement\", \"residual_structure_reduction\", \"held_out_transfer\"}\n|>;\nfinalDecision", "Input"],
+
+Cell["4. Falsifiers", "Section"],
+Cell["Finish with falsifiers, not just the nicest plots.", "Text"],
+Cell["falsifiers = {\n  \"g is not identifiable after Hessian and confidence-contour checks\",\n  \"occupation-derived g fails to agree with EOS, pressure, or contact within uncertainty\",\n  \"constant-g Haldane-Wu explains residuals as well as the Jewel extension after AIC/BIC penalties\",\n  \"the Jewel structure fitted on Dataset 001 fails held-out Dataset 002 transfer\",\n  \"apparent improvement requires gratuitous extra parameters\"\n};\nfalsifiers // TableForm", "Input"],
+
+Cell["5. Gate", "Section"],
+Cell["Gate: final claims must report both closure status and falsifier status. A polished plot cannot substitute for either.", "Text"]
+},
+WindowTitle -> "JWL M15 - Global Closure and Falsifiers",
+StyleDefinitions -> "Default.nb"
+]

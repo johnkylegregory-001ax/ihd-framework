@@ -1,0 +1,8 @@
+{
+  "paper_id": "DESI-FSH-002",
+  "dataset_ids": [],
+  "dataset_groups": [],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "review_status": "REVIEWED",
+  "availability_note": "Official DESI DR1 power-spectrum likelihoods are local; paper-specific bispectrum feature likelihood is not."
+}

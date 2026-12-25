@@ -1,0 +1,472 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=2.4cm,bottom=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,xcolor,enumitem,mathtools}
+\usepackage{fancyhdr,titlesec,tabularx}
+\usepackage[colorlinks=true,linkcolor=ihdblue,urlcolor=ihdblue,citecolor=ihdblue]{hyperref}
+
+\definecolor{ihdblue}{HTML}{1B3A5C}
+\definecolor{ihdred}{HTML}{B4553A}
+\definecolor{ihdgreen}{HTML}{4A7C59}
+\definecolor{ihdgrey}{HTML}{5A5A5A}
+\definecolor{boxbg}{HTML}{F4F1EA}
+\definecolor{warnbg}{HTML}{FBEEE9}
+\definecolor{newbg}{HTML}{EDF3EE}
+
+\titleformat{\section}{\normalfont\large\bfseries\color{ihdblue}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\color{ihdgrey} INFORMATION HORIZON DYNAMICS --- REVISION 15.6}
+\fancyhead[R]{\footnotesize\color{ihdgrey} 2 September 2026}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\newsavebox{\ihdbuf}
+\newlength{\ihdbw}
+
+\newenvironment{keybox}
+  {\par\vspace{5pt}\setlength{\ihdbw}{\dimexpr\linewidth-2\fboxsep\relax}\begin{lrbox}{\ihdbuf}\begin{minipage}{\ihdbw}\vspace{3pt}}
+  {\vspace{3pt}\end{minipage}\end{lrbox}%
+   \noindent\colorbox{boxbg}{\usebox{\ihdbuf}}\par\vspace{5pt}}
+
+\newenvironment{warnbox}
+  {\par\vspace{5pt}\setlength{\ihdbw}{\dimexpr\linewidth-2\fboxsep\relax}\begin{lrbox}{\ihdbuf}\begin{minipage}{\ihdbw}\vspace{3pt}}
+  {\vspace{3pt}\end{minipage}\end{lrbox}%
+   \noindent\colorbox{warnbg}{\usebox{\ihdbuf}}\par\vspace{5pt}}
+
+\newenvironment{notebox}
+  {\par\vspace{5pt}\setlength{\ihdbw}{\dimexpr\linewidth-2\fboxsep\relax}\begin{lrbox}{\ihdbuf}\begin{minipage}{\ihdbw}\vspace{3pt}}
+  {\vspace{3pt}\end{minipage}\end{lrbox}%
+   \noindent\colorbox{newbg}{\usebox{\ihdbuf}}\par\vspace{5pt}}
+
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=1.4em,itemsep=1pt,topsep=3pt}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries\color{ihdblue} Information Horizon Dynamics --- Revision 15.6}\\[4pt]
+{\large Literature closure, the FES-A diagonal route, and five sourcing corrections}\\[8pt]
+\end{center}
+
+\vspace{-4pt}
+\noindent\begin{tabularx}{\linewidth}{@{}p{0.16\linewidth}X@{}}
+\toprule
+\textbf{Document class} & Corrective continuation of Revision 15.5. A literature and provenance revision. It closes Revision 14.3's outstanding acquisition item, converts gate FES-A to a cheaper closure route on new evidence, corrects five sourcing defects found by external verification, and carries the compliance matrix forward without loss. \\[3pt]
+\textbf{Accepts} & All of Revision 15.5: the rate-ratio reduction $r=H_\varepsilon/H_0$, the $H_0$-valued closure reading, the precision budget in $H_\varepsilon$, the $H_0$-provenance dependency chain, D15.5-1 through D15.5-8, and the matrix restoration. Revision 15.4 as accepted there. \\[3pt]
+\textbf{Corrects} & Five citations carried since the Revision~3 corpus map: the source for BKM positivity, the source for curved-spacetime Bisognano--Wichmann, a title, an author order, and a mis-described reference. Details in \S3. \\[3pt]
+\textbf{Adds} & The acquisition record (58 of 75); the FES-A diagonal-limit route; a source for the type~III$_1$ assertion; the two literature-priority negative results; the D7 prerequisite discharge. \\[3pt]
+\textbf{Does not claim} & Any new physics, any new derivation, any change to a numerical result, any movement on the PSD gate, or any narrowing of $\sigma(H_\varepsilon)$. No number in Revision 15.5 is amended. The scientific position is exactly where Revision 15.5 left it. \\[3pt]
+\textbf{Calibration} & \texttt{IHD\_THEORY\_R10P2}. No number crosses into \texttt{IHD\_REDSHIFT\_SOP\_FROZEN}. No number is computed in this revision. \\[3pt]
+\textbf{Prepared for} & John Kyle Gregory $\cdot$ 2 September 2026 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{10pt}
+
+\section{Revision position}
+
+Revision 15.5 closed with the position that step~5 of its execution order --- freeze the channel,
+derive $\hat S_I(\omega,q)$, evaluate $\mathrm{Tr}(\hat E_A\hat N_I)$ to $0.33\%$ --- ``remains the
+only science on the board. Everything else is a day's work.''
+
+Revision 15.6 is some of that day's work. It is a literature revision and nothing more. A systematic
+acquisition pass has raised the foundational collection from 71 documents to 129, and independent
+verification of every citation in the acquisition register found five defects in what the corpus has
+been citing. One of those defects is consequential; three are bookkeeping; one widens a known gap
+rather than closing it.
+
+\begin{keybox}
+\textbf{Principal finding.} Gate FES-A, opened in Revision 14.3, required constructing a dictionary
+between the IHD channel/mode decomposition and the FES species/subspecies partition before Anghel's
+consistency conditions could be applied to the Jewel kernel. Revision 14.3 named two admissible
+routes: the full dictionary $a(n)\leftrightarrow\tilde\alpha_{ij}$, \emph{or a proven diagonal limit}.
+
+A published Comment by Anghel on Wu (1994), not previously in the corpus, states the diagonal limit
+explicitly as a concession: Wu's equations are valid, and Anghel's corrected equations reduce to
+them identically, whenever $\tilde\alpha_{ij}=0$ for $i\neq j$. \textbf{FES-A therefore closes on a
+single structural statement about IHD --- whether distinct channels mutually exclude --- rather than
+on a full dictionary.} This is a substantial reduction in the cost of that gate. It is not a closure:
+IHD must still state which case it is in.
+\end{keybox}
+
+\section{The acquisition record}
+
+\subsection{Position}
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrl@{}}
+\toprule
+& \textbf{Count} & \textbf{Note} \\
+\midrule
+Foundational collection before this pass & 71 & the Revision~3 corpus map \\
+Register entries identified & 75 & 14 from the corpus map, 33 newly proposed, the rest from Rev.\,13/14.3 queues \\
+Acquired & 58 & 49 from arXiv, 8 open-access, 1 from a published Comment lookup \\
+Outstanding & 17 & all pre-arXiv; institutional access required \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Every citation was verified against publisher records, INSPIRE or arXiv before acquisition. The
+register, the outstanding list grouped by publisher, and the acquisition scripts are held at
+\texttt{Foundational Docs/\_pending/}.
+
+\subsection{Revision 14.3 execution item 4 closes}
+
+Revision 14.3 \S10 item 4 reads ``Acquire Petz--Hasegawa and Ashtekar--Krishnan/Hayward,'' exit
+condition ``structural citations integrated.'' Its \S7 names these ``the two highest-leverage
+literature acquisitions.'' Both are acquired, together with two additions the item did not
+anticipate:
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}llp{0.44\linewidth}@{}}
+\toprule
+\textbf{Item} & \textbf{Reference} & \textbf{Role} \\
+\midrule
+Petz--Hasegawa & \emph{Lett.\ Math.\ Phys.} \textbf{38}, 221 (1996) & Monotone metrics --- the \S7 purpose. Correct for that purpose; see \S3.1 for what it does \emph{not} supply \\
+Petz--Toth & \emph{Lett.\ Math.\ Phys.} \textbf{27}, 205 (1993) & BKM as the second derivative of relative entropy \\
+Ashtekar--Krishnan & \emph{Living Rev.\ Rel.} \textbf{7}, 10 (2004) & Isolated and dynamical horizons; the review \\
+Ashtekar--Krishnan & \emph{Phys.\ Rev.\ D} \textbf{68}, 104030 (2003) & \textbf{The area-balance flux law.} Not in the review; not previously flagged \\
+Hayward & \emph{Phys.\ Rev.\ D} \textbf{49}, 6467 (1994) & Trapping horizons \\
+Andersson--Mars--Simon & \emph{PRL} \textbf{95}, 111102 (2005); \emph{ATMP} \textbf{12}, 853 (2008) & \textbf{MOTS existence and stability.} Not previously flagged; the corpus assumes the leaf exists and is stable without a source \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Disposition: Rev.\,14.3 execution item 4 CLOSED.} The D7 shear-rigidity prerequisite --- which
+forces a dynamical leaf and thereby makes Ashtekar--Krishnan and Hayward mandatory --- is discharged.
+Track~B item T-B6 (rebuild $B_\sigma$ on a dynamical MOTS leaf with the $O(\varepsilon)$ ordering
+explicit) is no longer blocked on literature.
+
+\section{Sourcing corrections}
+
+Five citations carried since the Revision~3 corpus map are wrong. Each was verified against the
+publisher record.
+
+\subsection{X-1 --- BKM positivity is sourced to a paper that does not contain it}
+
+The corpus map \S4 and the Revision~13 \S3(c) repair of C-8 rest on the identity
+\emph{BKM $=\partial^2$(relative entropy)}, which licenses $G_I$ as a positive information metric in
+$\det H_G=|M\omega|^4A_{SE}^2\det G_I\ge0$. That identity is attributed to Petz--Hasegawa,
+\emph{LMP} \textbf{38}, 221.
+
+That paper is real and correctly cited, but it is titled \emph{On the Riemannian metric of
+$\alpha$-entropies of density matrices} and treats $\alpha$-entropy and Wigner--Yanase--Dyson
+monotone metrics. It does not contain the BKM identity.
+
+\begin{keybox}
+\textbf{Both papers are needed, for different claims.} Revision 14.3 \S7 asked for Petz--Hasegawa
+``for monotone metrics'' --- and for \emph{that} purpose it is the right paper, since \S7's
+requirement is monotonicity of the information metric under the CPTP bridge
+$\mathcal{C}_{\ell,X}$, which is exactly its subject. The corpus map asked for the same paper for
+BKM positivity, which it does not serve. The correct source there is \textbf{Petz \& Toth,
+\emph{Lett.\ Math.\ Phys.} \textbf{27}, 205--216 (1993)}, \emph{The Bogoliubov inner product in
+quantum statistics}; secondarily Petz, \emph{Linear Algebra Appl.} \textbf{244}, 81 (1996).
+
+\textbf{The C-8 repair itself is unaffected.} Only its citation was wrong.
+\end{keybox}
+
+\subsection{X-2 --- the curved-spacetime Bisognano--Wichmann gap is wider than recorded}
+
+The corpus map L2 records a gap: Bisognano--Wichmann is flat-space and global-wedge, while a MOTS
+leaf is not a Killing horizon, so the modular-flow transfer needs ``Hollands--Sanders / Sewell, or an
+explicit approximate-boost error bound.''
+
+Hollands \& Sanders (arXiv:1702.04924) is \emph{Entanglement Measures and Their Properties in
+Quantum Field Theory}, SpringerBriefs in Mathematical Physics 34 (2018) --- a monograph reviewing
+entanglement measures. It contains no Bisognano--Wichmann theorem and cannot carry this load.
+
+The load falls to \textbf{Sewell, \emph{Ann.\ Phys.} \textbf{141}, 201 (1982)} and \textbf{Kay \&
+Wald, \emph{Phys.\ Rep.} \textbf{207}, 49--136 (1991)}.
+
+\begin{warnbox}
+\textbf{This widens the gap rather than closing it.} Kay--Wald's hypothesis is a \emph{bifurcate
+Killing horizon}. A MOTS leaf is not one. Acquiring the correct references therefore establishes
+that no theorem in the literature licenses the modular-flow transfer IHD performs --- a sharper and
+worse position than ``the supporting paper has not been obtained.''
+
+This should be recorded as a stated limitation of the horizon sector, not as a citation.
+\end{warnbox}
+
+\subsection{X-3 --- a title error}
+
+The corpus map cites Sewell, \emph{Phys.\ Lett.\ A} \textbf{79}, 23 (1980) under the title
+\emph{Quantum fields on manifolds: PCT and gravitationally induced thermal states}. That title
+belongs to the 1982 \emph{Ann.\ Phys.} paper. \emph{PLA} \textbf{79}, 23 is a separate two-page
+letter, \emph{Relativity of temperature and the Hawking effect}. Both are real; they are not short
+and long versions of one work.
+
+\subsection{X-4 --- author order, and a wrong-subject reference}
+
+Both null-boundary papers behind the Hopfm\"uller thesis are \textbf{Hopfm\"uller \& Freidel}, not
+Freidel \& Hopfm\"uller: \emph{Phys.\ Rev.\ D} \textbf{95}, 104006 (2017) and \emph{Phys.\ Rev.\ D}
+\textbf{97}, 124029 (2018). Freidel--Hopfm\"uller--Riello, \emph{JHEP} \textbf{10} (2019) 126, is
+asymptotic renormalization of \emph{electromagnetism} at null infinity in $D\ge6$ --- not
+gravitational null-boundary symplectic structure --- and should be dropped from the L4 slot.
+
+\subsection{X-5 --- a mis-described reference under the L8 hard constraint}
+
+Chung, Yoo \& Zhou, \emph{PRD} \textbf{87}, 123502 (2013) is correctly numbered but its subject is
+\emph{Quadratic isocurvature cross-correlation, Ward identity, and dark matter}. The Ward identity
+there is a check on a loop computation, not a theorem about super-Hubble $\zeta$ as a gauge mode.
+The quoted sentence is real but is background in that paper rather than its result, so the L8 hard
+constraint currently rests on a work that assumes it.
+
+The constraint should be sourced to \textbf{Hinterbichler, Hui \& Khoury}, \emph{JCAP} \textbf{08}
+(2012) 017, and \textbf{Creminelli \& Zaldarriaga}, \emph{JCAP} \textbf{10} (2004) 006, which prove
+it. Chung--Yoo--Zhou is retained as a secondary applied citation. The separate standing objection
+(Sasaki \S3, the Guth--Pi classicalization criterion) is unaffected.
+
+\subsection{Two housekeeping items}
+
+\begin{itemize}
+\item \textbf{Damour 1979} is a th\`ese d'\'Etat (Universit\'e Paris VI), not a journal article, and is a different work from \emph{PRD} \textbf{18}, 3598 (1978), \emph{Black-hole eddy currents}. Cite the thesis with the 1982 Marcel Grossmann proceedings article (North-Holland, p.~587); co-cite Znajek, \emph{MNRAS} \textbf{185}, 833 (1978).
+\item \textbf{The type III$_1$ assertion now has a source.} The corpus states that the horizon algebra is type III$_1$ and has no trace --- the premise for rewriting $\mathrm{Tr}(\rho E_{\rm acc})$ as $\langle\Psi|E_{\rm acc}\Psi\rangle$ --- and held none. \textbf{Fredenhagen}, \emph{CMP} \textbf{97}, 79 (1985) and \textbf{Buchholz, D'Antoni \& Fredenhagen}, \emph{CMP} \textbf{111}, 123 (1987) are acquired.
+\end{itemize}
+
+\section{Gate FES-A: the diagonal route}
+
+\subsection{What Revision 14.3 required}
+
+Revision 14.3 \S5 opened the gate:
+
+\begin{quote}\footnotesize
+``\textbf{New gate FES-A.} Demonstrate that the IHD channel and mode decomposition induces the
+partition structure assumed by the Anghel consistency conditions. Before FES-A closes, Anghel is a
+high-value benchmark, not yet a theorem directly applicable to the Jewel kernel.''
+\end{quote}
+
+with the dictionary requirement stated as
+\[
+\text{IHD channel/mode partition}\ \longleftrightarrow\ \text{FES species/subspecies partition},
+\qquad a(n)\ \longleftrightarrow\ \tilde\alpha_{ij}\ \ \text{\emph{or a proven diagonal limit.}}
+\]
+
+D14.3-5 makes this binding: ``Anghel becomes a direct Jewel-kernel test only after the FES-A
+channel/species dictionary is constructed.''
+
+\subsection{New evidence: the Wu dossier}
+
+The APS record for Wu, \emph{PRL} \textbf{73}, 922 (1994) --- the corpus's $\lambda\to0$ benchmark ---
+carries three linked items the corpus cites none of:
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}llp{0.40\linewidth}@{}}
+\toprule
+\textbf{Item} & \textbf{Reference} & \textbf{Status} \\
+\midrule
+Erratum & Wu, \emph{PRL} \textbf{74}, 3906 (1995) & \textbf{Outstanding.} See \S4.4 \\
+Comment & Anghel, \emph{PRL} \textbf{104}, 198901 (2010); arXiv:0909.0022 & \textbf{Acquired} \\
+Reply & Wu, ``Wu Replies,'' \emph{PRL} \textbf{104}, 198902 (2010) & Outstanding; conditional --- see \S4.3 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The Comment argues that Haldane's FES, and Wu's thermodynamics built on it, are inconsistent when
+mutual exclusion acts between subspecies, because the populations $n_i$ then depend on an arbitrary
+coarse-graining decomposition. Anghel repairs this by making the mutual parameters proportional to
+the dimension of the space on which they act,
+\[
+\tilde\alpha_{ii}=c_{ii},\qquad \tilde\alpha_{ij}=G_i c_{ij}\ \ (i\neq j),
+\]
+subject to the subdivision relations $\tilde\alpha_{ij}=\tilde\alpha_{ij_0}=\tilde\alpha_{ij_1}=\dots$
+and $\tilde\alpha_{ji}=\tilde\alpha_{j_0i}+\tilde\alpha_{j_1i}+\dots$
+
+\subsection{The concession that reduces the gate}
+
+The Comment's closing statement is the operative one:
+
+\begin{quote}\footnotesize
+``Equations (1) (or 10 and 11 in Ref.~[2]) are valid only if $\tilde\alpha_{ij}=0$ for any $i\neq j$.
+In such a case the result is identical to the result of (3).''
+\end{quote}
+
+Anghel therefore concedes Wu's distribution \emph{exactly} in the diagonal case, and his corrected
+equations reduce to Wu's there. The dispute is confined to off-diagonal mutual exclusion.
+
+\begin{notebox}
+\textbf{Consequence for FES-A.} Revision 14.3 offered two closure routes and expected the first. The
+second is now cheap and fully specified:
+
+\begin{itemize}
+\item \textbf{If IHD is diagonal in channel space} --- channel $c$ excluding only within itself, $\tilde\alpha_{ij}=0$ for $i\neq j$ --- then Wu is uncontested on IHD's own terrain by Anghel's own statement. The $\lambda\to0$ benchmark stands, the structural-equivalence claim is untouched, no dictionary is needed, and \textbf{FES-A closes on the diagonal limit}.
+\item \textbf{If distinct channels mutually exclude}, Wu's Eqs.\,(1) are the wrong starting point, Anghel's Eqs.\,(3)--(4) replace them, and both the equivalence claim and the amplitude closure $B=\lambda g_0(1-g_0)$ must be re-derived against the corrected parameters. The full dictionary is then required as originally scoped, and \emph{PRL} \textbf{104}, 198902 becomes load-bearing.
+\end{itemize}
+
+D12 makes everything downstream of $E_{\rm acc}$ channel-indexed --- $E_*^{(c)}$, $f^{(c)}$,
+$D_I^{(c)}$, $g_I^{(c)}$ --- but nowhere states whether distinct channels mutually exclude. \textbf{The
+framework must say which. It is one structural statement, and it decides whether a live PRL dispute
+reaches the statistics sector at all.}
+\end{notebox}
+
+\subsection{Why the Erratum is now the priority acquisition}
+
+Anghel's Comment attacks ``Eqs.\,4 and 6 of [2]'' --- Wu's $W$ and $Z$. Revision 13's Fork A/B section
+independently flags an ``inconsistency in Wu's eqs.\,(4)/(6).'' These are the same equations, found
+without knowledge of the Comment.
+
+Two consequences. First, this is a point in the corpus's favour and should be recorded as one: the
+defect was identified internally before the external record was consulted. Second, what is held is
+the \emph{preprint} (cond-mat/9402008), which predates the 1995 Erratum, so the $\lambda\to0$
+benchmark currently rests on an uncorrected version of Wu. \emph{PRL} \textbf{74}, 3906 is one page
+and is the highest-value outstanding acquisition in the register.
+
+\section{Literature-priority negative results}
+
+Cosmology Revision 5 open item 9 requires ``a dedicated literature-comparison pass \emph{before}
+making any formal novelty or priority statement.'' That pass is now partly executed. Two results are
+negative and bear on the statistics sector's priority language.
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}p{0.34\linewidth}p{0.60\linewidth}@{}}
+\toprule
+\textbf{Claim} & \textbf{Basis and qualification} \\
+\midrule
+Fractional exclusion statistics has not been applied to superfluid He\,II & Eight independent search framings (FES\,+\,He\,II; Haldane--Wu\,+\,superfluid helium; exclusion statistics\,+\,roton/phonon spectrum; $g$-ons\,+\,$^4$He specific heat; exclusion statistics\,+\,Landau two-fluid quasiparticles; site-restricted arXiv searches; Anghel's complete publication list) returned no prior art. Nearest licensing precedents: Anghel, \emph{Phys.\ Lett.\ A} \textbf{372}, 5745 (2008), any quasiparticle-additive system is an ideal FES gas; and Iguchi \& Sutherland, \emph{PRL} \textbf{85}, 2781 (2000), 3D interacting quantum liquids acquire FES. Neither instantiates helium \\[3pt]
+No closed-form Lambert-$W$ solution of the Haldane--Wu occupancy equation exists & The $W$ literature covers Maxwell--Boltzmann, Bose--Einstein and Fermi--Dirac extremum and inversion problems (Valluri \emph{et al.}\ 2009, 2010) and does not treat the FES transcendental \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{warnbox}
+\textbf{Both are claims about absence, established by systematic search and not by proof.} Each must
+carry that qualification wherever it is used to support priority. A negative search result is weaker
+evidence than a theorem and should never be printed as one. The narrower reading is recommended:
+these establish that no prior art was \emph{found}, which licenses proceeding, not a claim of
+priority.
+\end{warnbox}
+
+\subsection{A narrowing that follows}
+
+Revision 14.2 already reduced the statistics sector's IHD-specific content to
+$B=\lambda g_0(1-g_0)$, the Jewel occupancy law being Haldane--Wu with a state-dependent exclusion
+parameter. The acquired Anghel papers confirm that reduction from outside and narrow it once more.
+
+Anghel 2007 proves that a \emph{constant} exclusion parameter is thermodynamically inconsistent under
+subdivision; 2009 generalizes it. State-dependence of $g$ is therefore not an IHD assumption --- it is
+required by the FES literature independently. This cuts both ways:
+
+\begin{itemize}
+\item \textbf{Support.} The move to a state-dependent $g$ is licensed externally, not postulated.
+\item \textbf{Narrowing.} The \emph{fact} of state-dependence is anticipated. What remains unanticipated on present evidence is the specific law $g_I=1-e^{-D_I}$ and the amplitude closure $B=\lambda g_0(1-g_0)$. Priority language should claim those, and not state-dependence as such.
+\end{itemize}
+
+\section{Compliance matrix}
+
+Per D15.1-7, D15.3-7 and D15.4-13, and following the Revision 15.5 restoration. Append-only: no
+standing row is removed.
+
+\begin{center}\footnotesize
+\begin{longtable}{@{}p{0.15\linewidth}p{0.34\linewidth}p{0.15\linewidth}p{0.30\linewidth}@{}}
+\toprule
+\textbf{Rule} & \textbf{Requirement} & \textbf{15.6 status} & \textbf{Disposition / location} \\
+\midrule\endhead
+D14.3-3 & Full variance for closure significance & n/a / preserved & No $Z_\Omega$ quoted \\
+D14.4-1 & $L_{\rm log}$ externally derived, used once & COMPLIED & Carried unchanged \\
+D14.4-5 & T-B / P-B namespace wall & COMPLIED & Carried unchanged \\
+D14.6-2/4 & Report $r_C,r_J,r_R,\nu$; rank robustness & CLOSED (DESI) / OPEN (surrogate) & Unchanged from 15.5 \S3 \\
+D14.6-7 & AIC/BIC gated until validated & COMPLIED & No AIC/BIC used \\
+D14.8-4 & Pole stability is not passivity; G3a stays open & n/a (horizon sector) & Carried; restored in 15.5 \\
+D14.8-7 & ``Falsifier'' reserved for H3 & CLOSED & Carried \\
+Rev.\,14.2 R9 & P-B0 below Stage-IV discrimination & CLOSED & Carried \\
+Rev.\,14.8 \S11 & Computational manifest incl.\ dependencies & PARTIAL & Version lock still missing \\
+D15.1-1 & Circularity measured & COMPLIED & Carried \\
+D15.1-2/3 & Full theory error before $Z_\Omega$ & blocked & Blocker is $H_0$ provenance (D15.5-7) \\
+D15.1-4 & Publish theory as $C_\Omega(H_0)$ & COMPLIED & Carried \\
+D15.1-5 & Anchor provenance, matched likelihood & PARTIAL & Historical contract unrecovered \\
+D15.1-6 & Roman card merge / reclassification & CLOSED & Carried \\
+D15.1-8 & Adiabatic / nonequilibrium differ or merge & CLOSED & With 15.5 \S4 qualification \\
+G6 & Resolve $S_L$ & CLOSED by entailment & $S_L=H^2$ \\
+D15.3-1 & $S_L=H^2$ is a theorem, not a gate & complied & Carried \\
+D15.3-2 & One upstream object: $\varepsilon_I$ & complied & Carried \\
+D15.3-3 & Any $S_L\neq H^2$ replaces the background law & n/a & Carried \\
+D15.3-4 & A candidate BEV must report $(a,b)$ & n/a & Carried \\
+D15.3-5 & Label $E_*$ in $\varepsilon_I$ & CLOSED / superseded & NETP is source-level \\
+D15.3-6 & Circularity amplification ratio as standing diagnostic & not applied & Still not computed for the NETP route \\
+D15.3-7 / D15.4-13 & Matrix is append-only & COMPLIED & All 15.5 rows carried; 8 added below \\
+PSD gate & Independent physical amplitude / floor & \textbf{OPEN} & Unchanged. Sole matter-fraction physics gate \\
+\midrule
+D15.5-1 & Canonical variable is $r=H_\varepsilon/H_0$ & COMPLIED & Row added \\
+D15.5-2 & $\sigma(H_\varepsilon)<0.0946$\,km\,s$^{-1}$Mpc$^{-1}$ & OPEN & Row added. Unchanged by this revision \\
+D15.5-3 & $C_\Omega$ may not be quoted as a point & COMPLIED & Row added. No $C_\Omega$ quoted \\
+D15.5-4 & $\Delta H_0$ reported alongside $C_\Omega(H_0)$ & n/a & Row added. Nothing reported here \\
+D15.5-5 & D14.6-2/4 reopened for the surrogate fit & OPEN & Row added \\
+D15.5-6 & DP-F10 must declare which $v$ it uses & OPEN & Row added \\
+D15.5-7 & Blocker on D15.1-2/3 is $H_0$ provenance & OPEN & Row added. Recommended route: re-declare $H_0$ as external anchor \\
+D15.5-8 & Amplification ratio computed for the NETP route & OPEN & Row added \\
+\midrule
+Rev.\,14.3 \S10-4 & Acquire Petz--Hasegawa, Ashtekar--Krishnan/Hayward & \textbf{CLOSED} & \S2.2. Row added \\
+D14.3-5 & Anghel is a direct test only after FES-A & \textbf{ADVANCED} & \S4. Diagonal route now available; not closed \\
+C-22a & Takesaki bibliographic repair & CLOSED & Carried from 14.3 \\
+C-22b & FES comparison, gated FES-A & Live & Gate route reduced, gate not closed \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\section{Formal Revision 15.6 decisions}
+
+\begin{description}[leftmargin=2.6em,style=nextline,itemsep=3pt]
+\item[\textbf{D15.6-1.}] BKM positivity is sourced to Petz \& Toth, \emph{LMP} \textbf{27}, 205 (1993). Petz--Hasegawa, \emph{LMP} \textbf{38}, 221 (1996), is retained for monotone metrics per Revision 14.3 \S7. The two claims take different sources. The C-8 repair is unaffected.
+\item[\textbf{D15.6-2.}] Hollands \& Sanders is struck from the curved-spacetime Bisognano--Wichmann slot. Sewell, \emph{Ann.\ Phys.} \textbf{141}, 201 (1982) and Kay \& Wald, \emph{Phys.\ Rep.} \textbf{207}, 49 (1991) replace it. Because Kay--Wald assumes a bifurcate Killing horizon and a MOTS leaf is not one, \textbf{the horizon sector carries a stated limitation}: no theorem in the literature licenses the modular-flow transfer. This is recorded as a limitation, not discharged by a citation.
+\item[\textbf{D15.6-3.}] The type III$_1$ / no-trace assertion is sourced to Fredenhagen (1985) and Buchholz--D'Antoni--Fredenhagen (1987).
+\item[\textbf{D15.6-4.}] Revision 14.3 execution item 4 is CLOSED. The D7 prerequisite is discharged; T-B6 is unblocked on literature.
+\item[\textbf{D15.6-5.}] Gate FES-A admits closure by \emph{proven diagonal limit}. Anghel's Comment (\emph{PRL} \textbf{104}, 198901) concedes Wu exactly for $\tilde\alpha_{ij}=0$, $i\neq j$. The framework must state whether distinct IHD channels mutually exclude. FES-A remains OPEN pending that statement.
+\item[\textbf{D15.6-6.}] The $\lambda\to0$ Wu benchmark currently rests on the preprint cond-mat/9402008, which predates the 1995 Erratum. \emph{PRL} \textbf{74}, 3906 must be read before the structural-equivalence claim is restated. Until then the benchmark is provisional.
+\item[\textbf{D15.6-7.}] Statistics-sector priority language claims the specific law $g_I=1-e^{-D_I}$ and the closure $B=\lambda g_0(1-g_0)$. It does not claim state-dependence of $g$, which Anghel (2007, 2009) establishes independently as a consistency requirement.
+\item[\textbf{D15.6-8.}] The two literature-priority negative results are recorded as \emph{no prior art found by systematic search}, never as proof of absence, wherever they support a novelty statement.
+\item[\textbf{D15.6-9.}] Citation corrections X-3, X-4 and X-5 are adopted: the Sewell 1980 title; Hopfm\"uller \& Freidel author order with Freidel--Hopfmüller--Riello dropped from L4; and the L8 hard constraint re-sourced to Hinterbichler--Hui--Khoury and Creminelli--Zaldarriaga, with Chung--Yoo--Zhou retained as secondary.
+\item[\textbf{D15.6-10.}] This revision changes no number, closes no physics gate, and does not alter the position of Revision 15.5. Its scope is literature and provenance.
+\end{description}
+
+\section{Execution order after Revision 15.6}
+
+Revision 15.5's order is unchanged and unsuperseded. The items below are additions to its
+governance track, not a replacement for it. Step~5 of the Revision 15.5 order --- freeze the channel,
+derive $\hat S_I(\omega,q)$, evaluate $\mathrm{Tr}(\hat E_A\hat N_I)$ --- remains the only science on
+the board.
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}rp{0.46\linewidth}p{0.40\linewidth}@{}}
+\toprule
+\textbf{\#} & \textbf{Action} & \textbf{Exit condition} \\
+\midrule
+1 & State whether distinct IHD channels mutually exclude & FES-A closes on the diagonal limit, or the full dictionary is scoped \\
+2 & Acquire and read Wu, \emph{PRL} \textbf{74}, 3906 (1995) & The $\lambda\to0$ benchmark ceases to be provisional \\
+3 & Integrate the five sourcing corrections into the dedicated bibliography & Provenance claim defensible against external audit \\
+4 & Record the Bisognano--Wichmann limitation in the horizon sector & The gap is stated rather than papered with a citation \\
+5 & Acquire the 17 outstanding entries & Register complete \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{keybox}
+\textbf{Position.} Revision 15.6 improves what the framework can defend about its sources and changes
+nothing about what it can predict. That distinction is worth stating plainly, because the volume of
+this pass invites the opposite reading.
+
+Provenance improved substantially: C-22a is closed, the type III$_1$ premise is sourced, D7's
+prerequisites are discharged, and five citations that would not have survived external review are
+corrected. Gate FES-A acquired a closure route an order of magnitude cheaper than the one Revision
+14.3 scoped. And the corpus independently identified the defect in Wu's Eqs.\,(4)/(6) that a
+published PRL Comment attacks --- which is a real point in its favour.
+
+Empirical standing did not move. C-3b still blocks the perturbation sector. The PSD gate is still
+the sole matter-fraction physics gate, still requiring $\sigma(H_\varepsilon)<0.095$\,km\,s$^{-1}$Mpc$^{-1}$
+from a microscopic spectrum that does not yet exist. $\sigma(H_0)$ still exceeds the entire $r$
+budget by 2.2--8.9$\times$. None of the 58 acquired papers touches any of that, and none could.
+
+Revision 14.5 measured the corpus converging --- major defects $6\to2\to1\to1\to0\to0$ --- while the
+blocked set has not moved since Revision 12. This revision adds to the first sequence and not the
+second.
+\end{keybox}
+
+\vspace{6pt}
+\noindent\rule{\linewidth}{0.3pt}\\[2pt]
+{\footnotesize Information Horizon Dynamics $\cdot$ Revision 15.6 $\cdot$ 2 September 2026. Accepts
+Revision 15.5 in full; amends no section of it. No numerical result is computed, recomputed or
+changed in this revision. Every citation asserted here was verified against publisher records,
+INSPIRE or arXiv on 2 September 2026. Acquisition register and outstanding list at
+\texttt{Foundational Docs/\_pending/}. Calibration namespace \texttt{IHD\_THEORY\_R10P2}; no number
+crosses into \texttt{IHD\_REDSHIFT\_SOP\_FROZEN}.}
+
+\end{document}

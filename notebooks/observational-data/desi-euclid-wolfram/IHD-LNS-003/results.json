@@ -1,0 +1,208 @@
+{
+	"metadata":{
+		"Paper ID":"LNS-001",
+		"Python notebook":"IHD-LNS-001 (paired)",
+		"Mathematica notebook":"IHD-LNS-003",
+		"IHD revision":"15.4 bridge-corrected law; Om = 0.30138452; H0 = 67.777941 (historical, illustrative scale only)",
+		"Dataset version":"TDCOSMO-2026 Table III lens and source redshifts (arXiv:2610.14781v1)",
+		"Covariance product":"none (per-lens D_dt posteriors not released in the archive)",
+		"Analysis status":"EXECUTED"
+	},
+	"lenses":[
+		{
+			"lens":"DES J0408-5354",
+			"z_l":0.597,
+			"z_s":2.375,
+			"Ddt_IHD_Mpc":3.69948979944812e3,
+			"Ddt_LCDM_Mpc":3.700946181446282e3,
+			"frac_IHD_minus_LCDM":-3.935161244611997e-4,
+			"dlnDdt_dOm":-8.08079916725336e-2,
+			"frac_shift_L161":-5.083651197494141e-6
+		},
+		{
+			"lens":"HE 0435-1223",
+			"z_l":0.455,
+			"z_s":1.693,
+			"Ddt_IHD_Mpc":2.8499288052493835e3,
+			"Ddt_LCDM_Mpc":2.8506848293552544e3,
+			"frac_IHD_minus_LCDM":-2.652078890257103e-4,
+			"dlnDdt_dOm":-3.897182181462658e-2,
+			"frac_shift_L161":-3.428848943357984e-6
+		},
+		{
+			"lens":"HE 1104-1805",
+			"z_l":0.729,
+			"z_s":2.319,
+			"Ddt_IHD_Mpc":4.964126093807822e3,
+			"Ddt_LCDM_Mpc":4.966405804446811e3,
+			"frac_IHD_minus_LCDM":-4.590262513280696e-4,
+			"dlnDdt_dOm":-0.1010123563495464,
+			"frac_shift_L161":-5.92834108448608e-6
+		},
+		{
+			"lens":"PG 1115+080",
+			"z_l":0.31,
+			"z_s":1.727,
+			"Ddt_IHD_Mpc":1.7146435231281584e3,
+			"Ddt_LCDM_Mpc":1.7149593388389692e3,
+			"frac_IHD_minus_LCDM":-1.8415346863246153e-4,
+			"dlnDdt_dOm":-2.2876244886369294e-2,
+			"frac_shift_L161":-2.3822564168675645e-6
+		},
+		{
+			"lens":"RX J1131-1231",
+			"z_l":0.295,
+			"z_s":0.657,
+			"Ddt_IHD_Mpc":2.4015137495007007e3,
+			"Ddt_LCDM_Mpc":2.40170198191623e3,
+			"frac_IHD_minus_LCDM":-7.837459307885391e-5,
+			"dlnDdt_dOm":8.972369419592739e-4,
+			"frac_shift_L161":-1.016983172750202e-6
+		},
+		{
+			"lens":"SDSS J1206+4332",
+			"z_l":0.745,
+			"z_s":1.789,
+			"Ddt_IHD_Mpc":5.940131657426996e3,
+			"Ddt_LCDM_Mpc":5.9426324648976515e3,
+			"frac_IHD_minus_LCDM":-4.208248592568201e-4,
+			"dlnDdt_dOm":-8.144412168685548e-2,
+			"frac_shift_L161":-5.43594183856626e-6
+		},
+		{
+			"lens":"SDSS J1433+6007",
+			"z_l":0.407,
+			"z_s":2.737,
+			"Ddt_IHD_Mpc":2.194717055617398e3,
+			"Ddt_LCDM_Mpc":2.1953604990273066e3,
+			"frac_IHD_minus_LCDM":-2.930923692003406e-4,
+			"dlnDdt_dOm":-5.640227117471533e-2,
+			"frac_shift_L161":-3.787993697989258e-6
+		},
+		{
+			"lens":"J1537-3010",
+			"z_l":0.59,
+			"z_s":1.721,
+			"Ddt_IHD_Mpc":4.144046830305631e3,
+			"Ddt_LCDM_Mpc":4.145454256701589e3,
+			"frac_IHD_minus_LCDM":-3.395107770594249e-4,
+			"dlnDdt_dOm":-5.736097525239472e-2,
+			"frac_shift_L161":-4.387459007861103e-6
+		},
+		{
+			"lens":"B1608+656",
+			"z_l":0.63,
+			"z_s":1.394,
+			"Ddt_IHD_Mpc":5.296531864206643e3,
+			"Ddt_LCDM_Mpc":5.298224964783361e3,
+			"frac_IHD_minus_LCDM":-3.195599635673966e-4,
+			"dlnDdt_dOm":-4.8185888002727995e-2,
+			"frac_shift_L161":-4.130448058565849e-6
+		},
+		{
+			"lens":"WFI 2033-4723",
+			"z_l":0.657,
+			"z_s":1.662,
+			"Ddt_IHD_Mpc":5.028755706538542e3,
+			"Ddt_LCDM_Mpc":5.030597175289914e3,
+			"frac_IHD_minus_LCDM":-3.66053708378369e-4,
+			"dlnDdt_dOm":-6.375207295397925e-2,
+			"frac_shift_L161":-4.729814528800668e-6
+		},
+		{
+			"lens":"WGD 2038-4008",
+			"z_l":0.228,
+			"z_s":0.777,
+			"Ddt_IHD_Mpc":1.4452983325564037e3,
+			"Ddt_LCDM_Mpc":1.4454002350538708e3,
+			"frac_IHD_minus_LCDM":-7.050123211252786e-5,
+			"dlnDdt_dOm":4.220183761572908e-4,
+			"frac_shift_L161":-9.146836955830664e-7
+		}
+	],
+	"mean_frac_IHD_minus_LCDM":-2.8998374873647034e-4,
+	"h0_transfer_kms_Mpc":-2.0472852660794807e-2,
+	"figures":[
+		"figures\/ddt_ihd_lcdm.png"
+	],
+	"verification":[
+		{
+			"check":"Symbolic: D_dt = D_M(l) D_M(s)\/(D_M(s) - D_M(l)) in a flat background",
+			"status":"PASS",
+			"detail":"InputForm[(xl*xs)\/(-xl + xs)]"
+		},
+		{
+			"check":"Symbolic: dln D_dt\/dln H0 = -1",
+			"status":"PASS",
+			"detail":"exact"
+		},
+		{
+			"check":"Symbolic: external convergence: D_dt,model = D_dt,true\/(1 - kappa_ext) shifts inferred H0 by (1 - kappa_ext)",
+			"status":"PASS",
+			"detail":"D_dt,obs = D_dt,true\/(1 - kappa_ext) with D_dt = c xr\/H0 gives H0_inferred = (1 - kappa_ext) H0_true"
+		},
+		{
+			"check":"Mass-sheet degeneracy: H0 scales with lambda_int (transformation, not derived here)",
+			"status":"PASS",
+			"detail":"time delays fixed under kappa -> lambda kappa + (1 - lambda); H0 inferred proportional to lambda (paper s III)"
+		},
+		{
+			"check":"Two evaluation routes agree (chi form vs angular-diameter form)",
+			"status":"PASS",
+			"detail":"RX J1131: 2401.5137495 Mpc"
+		},
+		{
+			"check":"Domain: every lens has z_s > z_l > 0",
+			"status":"PASS",
+			"detail":"11 lenses"
+		},
+		{
+			"check":"IHD vs matched LCDM D_dt at equal Om and H0",
+			"status":"PASS",
+			"detail":"fractional differences {-0.000459, -0.0000705}; mean -0.00029"
+		},
+		{
+			"check":"Sensitivity to Om (dln D_dt\/dOm) vs to H0 (-1\/H0 per unit H0)",
+			"status":"PASS",
+			"detail":"dln D_dt\/dOm in {-0.101, 0.0008972}; L_log D14.4-1 -> D16.1-1 shifts D_dt by {-5.93*^-6, -9.15*^-7}"
+		},
+		{
+			"check":"Transfer of the lensing-only H0 from LCDM to IHD background (size only)",
+			"status":"PASS",
+			"detail":"IHD\/LCDM D_dt ratio shifts H0 by about -0.02047 km\/s\/Mpc against a +3.9\/-3.1 error"
+		},
+		{
+			"check":"IHD time-delay H0 likelihood",
+			"status":"UNRESOLVED",
+			"detail":"per-lens D_dt posteriors (or the hierarchical likelihood) are not archived"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"D_dt(z_l=0.295, z_s=2.33) Mpc from Python chi values",
+			"python":1.5354098326230596e3,
+			"mathematica":1.5354098326230603e3,
+			"difference":6.821210263296962e-13,
+			"relative":4.4425990496907e-16,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"matched LCDM chi(0.295)",
+			"python":0.27450139522636996,
+			"mathematica":0.27450139522636996,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"PASS",
+	"report":{
+		"A":"In a flat background D_dt = (c\/H0) chi_l chi_s\/(chi_s - chi_l), verified symbolically, so dln D_dt\/dln H0 = -1 exactly; external convergence and the mass-sheet transform rescale the inferred H0 by (1 - kappa_ext) and lambda_int. Two evaluation routes agree to 1e-20.",
+		"B":"For the 11 TDCOSMO-2026 lenses the IHD D_dt differs from matched LCDM (same Om, H0) by -4.59e-4 to -0.705e-4. Transferring the paper's lensing-only H0 = 70.6 to the IHD background moves it by about -0.0205 km\/s\/Mpc, negligible against its +3.9\/-3.1 error.",
+		"C":"Time-delay lensing constrains H0 in IHD essentially as in LCDM; Om and L_log enter at the 1e-1 and 1e-6 level in ln D_dt per unit change. The lensing H0 is an external calibration, unconnected to the IHD ruler problem except through the paper's combined r_d = 140.7 +- 4.3 Mpc (LCDM-conditioned, not imported).",
+		"D":"An IHD lensing likelihood needs the per-lens D_dt (and D_d) posteriors or the hierarchical TDCOSMO likelihood with its kappa_ext and lambda_int priors.",
+		"E":"PASS: symbolic, numerical and cross-validation checks pass; the IHD lensing H0 likelihood is UNRESOLVED."
+	}
+}

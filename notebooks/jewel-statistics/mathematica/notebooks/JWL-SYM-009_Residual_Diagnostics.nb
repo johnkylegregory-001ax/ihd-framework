@@ -1,0 +1,11 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+Notebook[{
+Cell["JWL M09 - Residual Diagnostics", "Title"],
+Cell["Mathematica bridge for residual diagnostics across E, T, rho, gamma, and g.", "Subtitle"],
+Cell["Status: stage-gated scaffold.", "Text"],
+Cell["Gate", "Section"],
+Cell["Search residual structure before adding dynamic Jewel terms.", "Text"]
+}, WindowTitle -> "JWL M09 - Residual Diagnostics", StyleDefinitions -> "Default.nb"]

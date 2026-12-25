@@ -1,0 +1,22 @@
+[
+  {
+    "path": "inputs/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-027/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+    "sha256": "2b933baeabeac9bc0aea29313183779c10e48c74247d2b5cf5009ef35f701384"
+  },
+  {
+    "path": "inputs/IHD-WEB-028_Joint_Metric_Response_Matching.md",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-028/IHD-WEB-028_Joint_Metric_Response_Matching.md",
+    "sha256": "cd53635cc18fbf88dea2fff094ad68822ecf8ff9566b9227cc8757fbf6fef391"
+  },
+  {
+    "path": "inputs/WEB027_results.json",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-027/results.json",
+    "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+  },
+  {
+    "path": "inputs/WEB028_results.json",
+    "source": "/workspace/scratch/adf9fb99e10b/IHD-WEB-028/results.json",
+    "sha256": "3e1b575a187ee6b166c37485758e7b87b0f74085bba8ede591ae0209b091a027"
+  }
+]

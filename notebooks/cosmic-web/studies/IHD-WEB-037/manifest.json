@@ -1,0 +1,80 @@
+{
+  "study": "IHD-WEB-037",
+  "date_pacific": "2026-12-17",
+  "excludes": [
+    "manifest.json",
+    "__pycache__/"
+  ],
+  "files": [
+    {
+      "path": "01_state_protocol_and_lapse_response.png",
+      "bytes": 151708,
+      "sha256": "17066856ce41e39176ee4ef6f42bdbe08cf75f1b086cf0009a72461bbc87bfb4"
+    },
+    {
+      "path": "02_full_covariance_response.png",
+      "bytes": 225094,
+      "sha256": "dc6ca4a3eae88314c9261081802e4ca1b89c606b85b11eb901c9058c9f862a89"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 3266,
+      "sha256": "1af8a76b59fe319e5a722689aa5520d5a4a763c38400be0b1d5a467857dc9997"
+    },
+    {
+      "path": "IHD-WEB-037_State_Dependence_and_Metric_Response.ipynb",
+      "bytes": 535539,
+      "sha256": "07a004ceb193ebd3ae3dc5d3509a0ee4b9b51eb34187d43a47e9ac78c6777166"
+    },
+    {
+      "path": "IHD-WEB-037_State_Dependence_and_Metric_Response.md",
+      "bytes": 18594,
+      "sha256": "10f469da533a0e56706a591764e18617c5d6ac222e9a51fdf440487935332d30"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3123,
+      "sha256": "e4947fc6e79f81f18c4ef4316a0a742e85d2074383a4b58de4fa5786900e0f87"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 5396,
+      "sha256": "10d121d714f2efa6f1472cd394bd1177824c5f3f9fd34ab3536b83fbf603372b"
+    },
+    {
+      "path": "covariance_transport.csv",
+      "bytes": 49462,
+      "sha256": "ecfe91a56c0e4e4068ff0dc7bdfa46d7fd356832b0383a06b7546ddfcbe770c6"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 146,
+      "sha256": "b6dfe4e22f8b199bacc4cb8b63b9b3e5393f2af7105286a2e9863905792e5acf"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 3632,
+      "sha256": "2c09c20850edf5fd9b6f803aec662c21304e505d5ab5115647719f12c16ab914"
+    },
+    {
+      "path": "results.json",
+      "bytes": 98748,
+      "sha256": "f5475df871d54026da14d9ac663811ae0b7e0019c01eb1cf22b856846215a6c8"
+    },
+    {
+      "path": "state_metric_response.py",
+      "bytes": 17241,
+      "sha256": "ffca26d21958398f1adddf5ed82ad11a529eaa2915e4531b3eabf43df9d9c848"
+    },
+    {
+      "path": "temperature_sweep.csv",
+      "bytes": 53014,
+      "sha256": "868c3aff3c870e4aeba92d111f0bcb8ba1b05eeaa032fe3118f75dcc9b217be7"
+    },
+    {
+      "path": "thermal_metric_controls.csv",
+      "bytes": 32959,
+      "sha256": "68cbf5bce3bf9ed26a1c079d8ed2702eb77be36c306b0ada8e01187f91367a95"
+    }
+  ]
+}

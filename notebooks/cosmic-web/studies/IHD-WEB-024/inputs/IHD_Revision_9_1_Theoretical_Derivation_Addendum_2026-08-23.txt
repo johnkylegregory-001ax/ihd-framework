@@ -1,0 +1,1755 @@
+=== PDF PAGE 1 ===
+        IHD Revision 9.1
+                    Theoretical Derivation Addendum
+
+    Unified Accessibility, Spectral Dynamics, Energy Floor, and Cosmological Closure
+
+
+               Companion to IHD Revision 9 - developments through 23 August 2026
+
+
+
+
+
+Purpose of this addendum. Revision 9.1 is a theory-only companion to Revision 9. It contains no inherited
+cosmography plot sequence and no observational figure carryover. Its purpose is to reconstruct, in derivational
+order, the theoretical questions addressed after Rev. 8.3 and the equations obtained from those questions:
+zero-mean stochastic power, the Gamma Energy Floor, the Unified Accessibility spectral-energy vector
+and norm, the accessibility threshold, internal log-spectral geometry, physical-to-internal spectral mapping,
+branch selection, the Confinement Potential, the Spectral Mismatch equation, the Spectral-Inertia Integral, the
+Expansion Oscillation Frequency, projector transport, Forward Time, the GR-IHD cosmological term, and the
+corrected implicit Hubble derivative.
+
+
+
+Literature position of IHD. External theories and cited traditions are antecedents, benchmarks, limits, and
+comparison points. They are not the IHD field theory itself. The structures consolidated here are the internally
+developed IHD constructions used in the present derivation chain; where a step remains a minimal closure
+rather than a theorem of the complete nonlinear action, that status is stated explicitly.
+
+
+
+Canonical derivation spine.
+
+                          ηI →SI →ˆNI →ˆEA →ϵI →FI(∆) →ρI →ΛI →H(N),
+
+                                        ˆA →EA →u →Pacc →f →DI →ΓI,
+
+                                   (u, s) →Φ →V (Φ) →κmap →ZΦ →ωmap.
+
+
+
+
+
+                                  Theory addendum date: 23 August 2026
+
+=== PDF PAGE 2 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+Questions actually addressed in the Rev. 9.1 derivation sequence
+
+
+  Q       Theoretical question                                         Result
+
+  1            If the IHD fluctuation has zero mean, why does  it carry nonzero  PSD Integral:  variance sur-
+          power or energy?                                                    vives because the second mo-
+                                                                 ment is nonzero.
+  2      What spectral object converts stochastic power into an energy den-  Density-normalized  occupa-
+             sity?                                                                      tion operator and Unified Ac-
+                                                                                              cessibility mode-energy norm.
+  3     Why is the mode energy E∗ pAq rather than E∗Aq?                             It is the positive normal-mode
+                                                                     energy  obtained  from  the
+                                                                               quadratic stiffness action.
+  4      What is the dimensionally complete Unified Accessibility spectrum  Aq = (ℏcq/aE∗)2 + (aH/cq)2.
+             in FLRW?
+  5         Is the mode energy a scalar or a vector?                       The two-sector object is EA =
+                                                                          (Eu, Eg)T ; the scalar energy
+                                                                                                    is its Euclidean norm.
+  6      What fixes the accessibility threshold?                           Matching the established log-
+                                                                                                          flat  accessible  width  gives
+                                                                 Ac = ∆−1.
+  7     Why does artanh ∆appear?                                                                It  is  exactly  the  log-width
+                                                                          ln(q+/q−) of the accessible
+                                                                                  spectral band.
+  8     Why did raw photon wavenumbers disagree strongly with internal q?  The  physical  and  internal
+                                                                           spectra share a log width but
+                                                                         are not the same absolute
+                                                                                  spectral coordinate.
+  9      What is the physical-to-internal map?                         u = ±s; for minimal coupling
+                                                                         through Eu, u = s and q =
+                                                                              q∗E/Ec.
+  10     What selects the branch?                                        Energy-sector  coupling  se-
+                                                                                         lects u = s; inverse/geometric-
+                                                                              sector coupling selects u =
+                                                                       −s.
+  11     Where does the nonlinear mismatch potential come from?           Reciprocal-symmetric normal-
+                                                                               ized ratio matching gives V ∝
+                                                                            cosh Φ −1.
+  12     What fixes κmap?                                          Under coherent floor weight-
+                                                                                         ing, κmap = ϵI.
+  13     What fixes the kinetic coefficient ZΦ?                              Collective-mode   reduction
+                                                                            gives  the   Spectral-Inertia
+                                                                                       Integral ZΦ = R dϵI/ω2A.
+  14     What is the resulting dynamical frequency?                      Expansion  Oscillation  Fre-
+                                                                   quency ω2map = ϵI/ZΦ.
+  15     What are the solution branches of the mismatch equation?          Exact  matched,  under/crit-
+                                                                        ical/overdamped  de   Sitter,
+                                                                                 matter-era, radiation-era, and
+                                                                             nonlinear overdamped solu-
+                                                                                           tions.
+  16     Does cosmic expansion make photons move below c?              No. Local null speed remains
+                                                                                                      c; expansion redshifts momen-
+                                                               tum and damps the IHD mis-
+                                                                  match mode.
+  17     Can the internal accessibility excitation have a nontrivial group  Yes  conditionally,  from the
+         speed?                                                 norm dispersion; this is not the
+                                                                       photon velocity.
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                            Page 2
+
+=== PDF PAGE 3 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+  18     Can Forward Time be realized microscopically rather than imposed  A sufficient one-way Lindblad
+           only as a sign?                                               leakage  construction  gives
+                                                     KP ⪯0 and ΓI ≥0.
+  19    How does the Gamma Energy Floor enter cosmology without double   ϵI is total/unprojected; cosmo-
+           counting accessibility?                                                     logical accessibility remains in
+                                                                        FI(∆).
+  20     What is the current exact Hubble-flow derivative on the frozen   Implicit  differentiation  gives
+          branch?                                                      ϵH0  =  0.4637052415 and
+                                                                                           zacc = 0.6501430678.
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                            Page 3
+
+=== PDF PAGE 4 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+Contents
+
+
+Questions actually addressed                                                                2
+
+
+1  Starting point: zero-mean fluctuations do not imply zero energy                                5
+
+   1.1 Two positivity statements that must not be conflated   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   5
+
+
+2  Dimensionally complete Unified Accessibility Operator                                        6
+
+   2.1  The Unified Accessibility spectrum is a spectral-energy triangle  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   6
+
+              √
+3 Why the energy is E∗  A: quadratic action derivation                                          7
+
+
+4  From PSD to the Gamma Energy Floor                                                      7
+
+   4.1  Unprojected floor versus accessible portion  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   8
+
+   4.2  Stationarity condition .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   8
+
+
+5  Log-spectral geometry of the Unified Accessibility spectrum                                   8
+
+6  Deriving the accessibility threshold Ac = ∆−1                                                9
+
+
+7  Global spectral support and the resolution of the old absolute-scale mismatch                   10
+
+
+8  Quadratic branch selection: why only u = ±s survive exact log-isometry                        11
+
+
+9  Physical branch selection from the two legs of the spectral-energy vector                       11
+
+
+10 Nonlinear completion and the Confinement Potential                                         12
+
+
+11 Deriving κmap from the Gamma Energy Floor                                                12
+
+
+12 Spectral Mismatch action and second-order ODE                                            13
+
+
+13 Deriving ZΦ: the Spectral-Inertia Integral                                                   13
+
+
+14 Expansion Oscillation Frequency                                                         15
+
+   14.1 Balance-mode approximation  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  15
+
+
+15 Particular solution branches of the Spectral Mismatch equation                               15
+
+   15.1 Exact matched solution   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  15
+
+   15.2 Constant-H linearized solutions .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  16
+
+   15.3 Nonlinear overdamped solution  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  16
+
+   15.4 Matter era  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  16
+
+   15.5 Radiation era  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  16
+
+   15.6 No-expansion nonlinear energy integral   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  17
+
+
+16 Expansion, redshift, and the meaning of cosmic drag                                        17
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                            Page 4
+
+=== PDF PAGE 5 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+   16.1 Conditional internal accessibility-mode group velocity    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  17
+
+
+17 Moving accessibility projectors and boundary transport                                      18
+
+
+18 Principle of Forward Time from open-system accessibility dynamics                           18
+
+   18.1 Explicit one-way leakage realization   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  19
+
+
+19 Cosmological dressing of the Gamma Energy Floor                                          19
+
+
+20 GR-IHD Cosmological Constant Equation                                                  19
+
+
+21 Exact implicit Hubble derivative on the frozen Rev. 9 branch                                  20
+
+
+22 Scale Factor Ratio and spectral transformation                                              21
+
+
+23 Accessibility geodesics and transmission                                                  22
+
+
+24 Finite support and saturation                                                             22
+
+
+25 Current numerical registry for the theory addendum                                         22
+
+
+26 Canonical nomenclature introduced or fixed in this derivation sequence                        23
+
+
+27 Derivation-status ledger                                                                 24
+
+
+28 Compact equation spine for future synthesis and audit                                       24
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                            Page 5
+
+=== PDF PAGE 6 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+1  Starting point: zero-mean fluctuations do not imply zero energy
+
+Let the stochastic IHD fluctuation be ηI(t) with stationary mean
+
+                                              ⟨ηI(t)⟩= 0.
+
+The first moment therefore vanishes. The energy question, however, is controlled by the second moment. For the
+autocovariance
+                                       CI(τ) = ⟨ηI(t)ηI(t + τ)⟩,
+
+we have at zero lag
+                                         CI(0) = ⟨η2I⟩≡σ2I ≥0.
+
+Define the two-sided angular-frequency power spectral density by the Wiener-Khinchin transform
+
+                                         Z ∞
+                                      SI(ω) =     CI(τ)e−iωτ dτ.
+                                 −∞
+
+The inverse relation at τ = 0 gives
+                                    PI ≡1 Z ∞ SI(ω) dω = σ2I.
+                                        2π −∞
+
+This is the Power Spectral Density Integral.
+
+
+  Answer to Q1. Zero mean cancels signed amplitude; it does not cancel variance. A stationary fluctuation can
+   satisfy ⟨ηI⟩= 0 while having ⟨η2I⟩> 0 and therefore nonzero integrated spectral power.
+
+For an operator-valued fluctuation, use
+
+                                              ˆCI(τ) = ⟨|ηI(t)⟩⟨ηI(t + τ)|⟩,
+
+so
+                                         SI(ω)ˆ  ⪰0
+
+after density normalization. Introduce
+
+                                                            1
+                                 |ηρ⟩= V −1/2|η⟩,    SIˆ =    ˆSI.
+                                                   V
+
+Then
+                                            Z
+                                                     ˆ   dω                                                     ˆNI ≡1   SI(ω)
+                                           2π
+
+acts as the density-normalized modal variance/occupation operator used below.
+
+1.1  Two positivity statements that must not be conflated
+
+Spectral positivity is
+                                         SI(ω)ˆ   ⪰0.
+
+Forward-time accessibility production will later be
+
+                                                ΓI ≥0.
+
+The first is positivity of stochastic power. The second is monotonicity of accessibility depth. They are logically
+distinct.
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                            Page 6
+
+=== PDF PAGE 7 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+2  Dimensionally complete Unified Accessibility Operator
+
+Let the comoving spectral basis satisfy
+                                        −¯∆u|q⟩= q2|q⟩.
+
+Physical FLRW scaling gives
+
+                         ∆u,phys = a−2 ¯∆u,     Lu,phys = (−∆u,phys)−1/2 = a(−¯∆u)−1/2.
+
+The dimensionless Unified Accessibility Operator is
+
+                                                   ˆE2u   1                                               ˆA =   +    ˆLu,phys ΞR ˆLu,phys.
+                                                   E2∗    c2
+
+Here
+                                     Θ2   (3)R   σµνσµν
+                              ΞR =   +   +
+                                            9     6       6
+
+is the Geometric Expansion Scalar. For spatially flat FLRW, ΞR = H2.
+
+For a q eigenmode,
+                                            ℏcq                  a
+                                  ˆEu|q⟩=      |q⟩,     Lu,phys|q⟩=   |q⟩,
+                                        a                      q
+so
+                                                ℏcq   2   aH  2
+                                   Aq =      +              .
+                                         aE∗        cq
+
+The distinction is
+                                             ˆA|q⟩= Aq|q⟩:
+
+ˆA is the operator, |q⟩is the eigenmode, and Aq is the scalar eigenvalue.
+
+2.1  The Unified Accessibility spectrum is a spectral-energy triangle
+
+Define
+                                     Eu(q)             ℏcq         aH
+                        |EA(q)⟩=                ,    Eu =       ,    Eg = E∗      .
+                                      Eg(q)            a                cq
+
+Then
+                              ⟨EA|EA⟩= E2u + E2g = E2∗Aq.
+
+Therefore the scalar mode energy is the vector norm
+
+                         q                                 EA(q) = ∥EA(q)∥=                                                                E2u + E2g = E∗ pAq.
+
+
+The two components are the orthogonal legs of the spectral triangle; the norm is the hypotenuse. At the balance
+point Eu = Eg, the energy vector is proportional to (1, 1)T .
+
+  Answer to Q5. The Unified Accessibility mode-energy object has two levels: the vector EA carries the
+   two-sector composition, while the observable scalar mode energy is its norm EA. Calling Aq itself a vector is
+   incorrect.
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                            Page 7
+
+=== PDF PAGE 8 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+              √
+3 Why the energy is E∗  A: quadratic action derivation
+
+Define the stiffness operator
+                                               ˆKA ≡E2∗ˆA.
+
+The minimal quadratic action for an accessibility fluctuation |χ⟩is
+
+                                        1 Z    h                  i                                        S(2)A =     dt  ℏ2⟨˙χ|˙χ⟩−⟨χ|ˆKA|χ⟩  .                                        2
+
+Varying ⟨χ| gives
+                                             ℏ2|¨χ⟩+ ˆKA|χ⟩= 0.
+
+For a spectral mode |q⟩with ˆA|q⟩= Aq|q⟩, write |χ⟩= χq(t)|q⟩. Then
+
+                                            ℏ2 ¨χq + E2∗Aqχq = 0.
+
+Hence
+                                           E2∗Aq
+                                         ω2A(q) =  ℏ2   .
+
+The positive normal-mode quantum energy is
+
+                                       EA(q) = ℏωA(q) = E∗ p Aq.
+
+Operatorially,
+                                                           ˆEA = E∗ˆA1/2.
+
+
+  Status. The square-root energy is derived from the quadratic fluctuation action once E2∗A is identified as the
+   second-variation stiffness kernel. The deeper action-level task is to derive this quadratic kernel itself from the
+  complete nonlinear IHD action.
+
+
+4  From PSD to the Gamma Energy Floor
+
+With the modal occupation/variance density ˆNI and the positive mode-energy operator ˆEA, define the stationary
+unprojected spectral energy density by
+                                                         ϵI = Tr(ˆEA ˆNI).
+
+Substituting the PSD representation,
+
+                                    E∗ Z
+                                        dω Tr                                                       h ˆA1/2 SI(ω)ˆ   i .                                                ϵI =
+                                      2π
+
+A symmetric positive placement is
+
+                                  E∗ Z       h                                             ϵI =     dω Tr A1/4SI(ω)A1/4i .
+                                     2π
+
+Trace cyclicity makes this equal to
+                                    E∗ Z       h          i                                                ϵI =     dω Tr A1/2SI(ω)  .
+                                      2π
+
+This is the Energy Floor Integral.
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                            Page 8
+
+=== PDF PAGE 9 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+4.1  Unprojected floor versus accessible portion
+
+Because the accessibility projector is a spectral function of A,
+
+                                        Pacc = χBacc(A),      [Pacc, A] = 0.
+
+The accessible part of the floor is
+
+                                 E∗ Z       h                                          ϵaccI =     dω Tr A1/4PaccSIPaccA1/4i .
+                                   2π
+
+The total floor is ϵI, not ϵaccI   .
+
+  Answer to Q19. Accessibility is not counted twice. The Gamma Energy Floor is the total stationary unprojected
+   spectral energy density; cosmological accessibility dressing enters later through FI(∆) in ρI = ϵIFI(∆).
+
+
+4.2  Stationarity condition
+
+With
+                                                         ϵI = Tr(EANI),
+
+stationarity requires
+                                                            ϵ′I = Tr(E′ANI + EANI)′ = 0.
+
+In the internal log coordinate u, a sufficient local conservation form is
+
+                                 ∂N[EA(u, N)nI(u, N)] + ∂uJE(u, N) = 0.
+
+If there is no net energy flux through the fixed global u-support boundaries, integration yields ϵ′I = 0 even though the
+accessible projected energy may evolve as the internal accessibility boundary moves.
+
+5  Log-spectral geometry of the Unified Accessibility spectrum
+
+Write
+                                   x ≡ℏcq ,     r ≡ℏH .
+                                        aE∗        E∗
+
+Then
+                                                             r2
+                                       Aq = x2 +     .
+                                                       x2
+
+The minimum is found from
+                          dA          r2
+                        = 2x −2  = 0  =⇒   x4∗= r2.                              dx         x3
+Thus x2∗= r and
+                         r HE∗
+                                  q∗= a            .
+                                                         ℏc2
+
+Define the internal logarithmic coordinate
+                                                           q
+                                        u ≡ln     .
+                                                             q∗
+Since x = x∗eu = √r eu,
+                                     Aq = re2u + re−2u.
+
+Therefore
+                                      Aq = 2r cosh(2u).
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                            Page 9
+
+=== PDF PAGE 10 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+The exact duality is
+                                u 7→−u  ⇐⇒     q 7→q2                                                                            ∗ .
+                                                                     q
+
+Under this reflection,
+                                      Eu ↔Eg.
+
+So the UV/IR reflection of the scalar spectrum is literally the exchange of the two energy-vector legs.
+
+6  Deriving the accessibility threshold Ac = ∆−1
+
+The established accessibility fraction is log-flat:
+
+                                                  artanh ∆
+                                             f =                .
+                                             LSBlog
+
+We now derive the threshold that produces that width.
+
+Let the accessible band satisfy
+                                         Aq ≤Ac.
+
+In y = x2,
+                                         r2
+                                 y +  = Ac  =⇒   y2 −Acy + r2 = 0.
+                                     y
+
+Hence
+                                         Ac ± pA2c −4r2
+                                    y± =                            .
+                                                    2
+
+The Spacetime Transform is
+                      ∆= (1 + 4r2)−1/2,
+
+which implies
+                                                  1 −∆2
+                                                4r2 =             .
+                                          ∆2
+
+Choose
+                                         Ac = ∆−1.
+
+Then
+                                                1 −1 −∆2 = 1,                                A2c −4r2 =                                       ∆2    ∆2
+so
+                                                  1 ± ∆
+                                        y± = 2∆.
+Because q ∝x = √y,
+                                    q+   1   1 + ∆
+                                            ln  =   ln         artanh ∆.                                    q−   2   1 −∆=
+
+Therefore
+                                         Ac = ∆−1
+
+reproduces exactly the required accessible logarithmic width.
+
+Equivalently,
+                                                         |u| ≤1 artanh ∆,
+                                                2
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 10
+
+=== PDF PAGE 11 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+with
+                                   q± = q∗exp ±1 artanh ∆   .
+                                                   2
+
+Thus
+                                              q+
+                                      ∆uacc = ln  = artanh ∆.
+                                             q−
+
+
+  Answers to Q6-Q7. The threshold Ac = ∆−1 is not inserted independently. It is the unique simple threshold
+  on the current branch that turns the quadratic spectral roots into the established accessible log width artanh ∆.
+
+
+7  Global spectral support and the resolution of the old absolute-scale
+   mismatch
+
+Treat the full internal support as fixed in the logarithmic coordinate,
+
+                                      LSBlog        LSBlog
+                          −   ≤u ≤+       .
+                                            2           2
+
+Then the absolute internal endpoints move with the balance scale:
+
+                                      qSB,±(N) = q∗(N)e±LSBlog/2.
+
+This is the key correction to the earlier assumption of fixed absolute internal-q endpoints.
+
+The physical thermal/Planck construction supplies the width
+
+                          √  TP
+                               LSBlog = ln   2π     ≃73.94740646.
+                                                Tγ
+
+Define physical endpoint energies
+
+                                  √
+                                     Emin = kBTγ,    Emax =  2π kBTP ,
+
+and their geometric center
+                                 Ec = p EminEmax ≃2.681 × 1012 eV = 2.681 TeV.
+
+Use the physical log coordinate
+                                                 E
+                                                 s ≡ln     .
+                                                           Ec
+
+The physical and internal spectra need only be log-isometric:
+
+                                                                                 | du| = | ds|.
+
+They do not require q = E/(ℏc).
+
+
+  Answer to Q8. The earlier many-order absolute mismatch arose from identifying the internal accessibility
+   coordinate q with ordinary photon wavenumber. Rev. 9.1 instead uses a log-isometric map: the thermal/Planck
+   construction fixes a dimensionless width, while cosmology fixes the internal absolute scale through q∗(N).
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 11
+
+=== PDF PAGE 12 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+8  Quadratic branch selection: why only u = ±s survive exact log-isometry
+
+After normalizing the two log coordinates to the same metric, write the most general symmetric quadratic matching
+kernel
+                                          1        κ  −λ   u
+                                      Vquad =   u  s                             .
+                                          2      −λ  κ    s
+
+Stability requires
+                                         κ ≥|λ|.
+
+An exact log-isometry should possess a zero-cost matched direction rather than forcing u = s = 0. Therefore
+
+                                            det K = κ2 −λ2 = 0,
+
+so
+                                                              |λ| = κ.
+
+There are exactly two stable branches:
+                                           κ
+                         λ = +κ :     Vquad =  (u −s)2  =⇒  u = s,
+                                                 2
+                                          κ
+                        λ = −κ :     Vquad =  (u + s)2  =⇒  u = −s.
+                                                2
+Thus the two signs are not arbitrary additions; they are the two zero-cost exact-isometry directions of the minimal
+stable quadratic matching kernel.
+
+9  Physical branch selection from the two legs of the spectral-energy
+   vector
+
+At the balance scale,
+                                  Eu,∗= Eg,∗= pℏHE∗.
+
+Because
+                                Eu          Eg                            = eu,      = e−u,
+                                         Eu,∗           Eg,∗
+minimal coupling of physical spectral energy to the ordinary internal energy sector defines
+
+                             R+ ≡Eu/Eu,∗ = eu−s.
+                                               E/Ec
+
+Therefore the matching condition R+ = 1 gives
+                                          u = s.
+
+Exponentiating,
+                                                   E
+                                                  q = q∗(N)    .
+                                                            Ec
+
+This is the orientation-preserving physical-to-internal spectral map.
+
+Coupling instead to the inverse/geometric leg gives
+
+                               R−≡Eg/Eg,∗ = e−u−s,
+                                               E/Ec
+
+whose matching condition gives
+                                  u = −s,     q = q∗(N)Ec .
+                                                        E
+
+
+  Answer to Q10. The background scalar Aq = 2r cosh 2u is even and cannot choose the sign. The interaction
+   sector chooses it. Minimal coupling through the positive Eu ∝q leg selects u = s; the reflected branch requires
+   explicit coupling to the inverse-q geometric leg.
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 12
+
+=== PDF PAGE 13 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+10  Nonlinear completion and the Confinement Potential
+
+Define the orientation-preserving mismatch field
+
+                             Φ ≡ln R+ = u −s.
+
+We require a nonlinear mismatch energy that is:
+
+   • dimensionless inside its argument;
+
+   • nonnegative;
+
+   • minimized at spectral matching;
+
+   • symmetric under exchange of the two normalized spectra, R ↔R−1;
+
+   • analytic near R = 1.
+
+The minimal reciprocal-symmetric positive expression is
+
+                       R + R−1 −2 = 2(cosh Φ −1) ≥0.
+
+Therefore write
+                                    Vmap(Φ) = κmap[cosh Φ −1].
+
+Near Φ = 0,
+                                        κmap     κmap
+                                 Vmap =     Φ2 +     Φ4 + O(Φ6).
+                                           2        24
+
+Thus the earlier quadratic mismatch is recovered automatically as the small-mismatch limit.
+
+The derivative is
+                                    ∂V
+                             = κmap sinh Φ,
+                                ∂Φ
+
+and
+                                    V ′′(0) = κmap > 0,
+
+so Φ = 0 is a stable confined configuration.
+
+
+  Status of the Confinement Potential.  cosh Φ −1 is the minimal analytic reciprocal-symmetric positive
+   completion. More complicated even reciprocal-symmetric potentials are possible in a complete nonlinear
+   theory; the present form is the minimal closure compatible with the derived map symmetry.
+
+
+11  Deriving κmap from the Gamma Energy Floor
+
+Let dϵI be the local spectral contribution to the unprojected Gamma Energy Floor. Weight the same normalized
+mismatch factor by that spectral-energy measure:
+
+                                          Z
+                                      Vmap[Φ] =    dϵI [cosh Φ −1].
+
+
+For a coherent/global mismatch Φ(t) across the support, Φ is independent of the integration variable and factors out:
+
+                                                  Z
+                                     Vmap = [cosh Φ −1]    dϵI.
+
+But
+                                        Z
+                                                      dϵI = ϵI.
+
+Hence
+                                       Vmap = ϵI[cosh Φ −1].
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 13
+
+=== PDF PAGE 14 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+Comparing with the defining form gives
+                                            κmap = ϵI  .
+
+For a mode-dependent mismatch, the correct object is instead the local stiffness measure
+
+                                                                      dϵI
+                                  dκmap = dϵI,    κmap(u) =        .
+                                                       du
+
+
+On the current frozen branch,
+
+                              ϵI = 5.473833394 × 10−10 J m−3 = 3.416498080 × 109 eV m−3.
+
+Therefore the coherent spectral-mismatch stiffness has the same value.
+
+  Answer to Q12. κmap = ϵI follows once coherent spectral mismatch is normalized by the same unprojected
+  energy measure that defines the Gamma Energy Floor. It is therefore not an additional independent energy-
+   density parameter in this reduction.
+
+
+12  Spectral Mismatch action and second-order ODE
+
+Promote Φ to a collective dynamical degree of freedom with positive kinetic coefficient ZΦ:
+
+                                Z         ZΦ
+                          SΦ =    dt d3x a3      ˙Φ2 −ϵI(cosh Φ −1)  .
+                                                 2
+
+The Euler-Lagrange equation is
+                                  d
+                                    dt(a3ZΦ ˙Φ) + a3ϵI sinh Φ = 0.
+If ZΦ is stationary on the background timescale,
+
+                                      ZΦ(¨Φ + 3H ˙Φ) + ϵI sinh Φ = 0.
+
+This is the nonlinear Spectral Mismatch second-order ODE.
+
+The terms have a direct mechanical interpretation:
+
+                                ZΦ ¨Φ  spectral inertia,
+
+                              3HZΦ ˙Φ  cosmic drag,
+
+                                    dV
+                                       ϵI sinh Φ =      Confinement restoring force.
+                                dΦ
+
+Near Φ = 0,
+                                             ¨Φ + 3H ˙Φ + ω2mapΦ = 0,    ω2map ≡ϵI  .
+                                                    ZΦ
+
+13  Deriving ZΦ: the Spectral-Inertia Integral
+
+The local Unified Accessibility mode frequency is
+
+                                           E2∗Aq
+                                         ω2A(q) =  ℏ2   .
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 14
+
+=== PDF PAGE 15 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+For a coherent small mismatch, the local piece of the confinement potential is
+
+                                      dV ≃1 dϵI Φ2.
+                                                 2
+
+Assign to the same local contribution a collective kinetic term
+
+                                                 1
+                                      dT =  dZΦ ˙Φ2.
+                                                 2
+
+If the coherent displacement is reduced from the same underlying accessibility modes, its local small-oscillation
+frequency must satisfy
+                                                            dϵI
+                                         ω2A(q) =         .
+                                           dZΦ
+
+Thus
+                                                           dϵI
+                                     dZΦ =                                                ω2A(q).
+
+Integrating over the spectrum gives the Spectral-Inertia Integral
+
+
+                                            Z   dϵI
+                                   ZΦ =                .
+                                                ω2A(q)
+
+
+Using
+                                                   E2∗Aq
+                                       dϵI = E∗ pAq dnI,    ω2A =  ℏ2   ,
+
+we obtain
+                                                     ℏ2  dnI
+                                    dZΦ =               .
+                                           E∗ p Aq
+
+Therefore
+                                                   ℏ2 Z  dnI
+                                  ZΦ =                    .
+                                         E∗  p Aq
+
+In density-normalized PSD form,
+                                            ℏ2  Z       h           i                           ZΦ =       dω Tr A−1/2SI(ω)   .
+                                   2πE∗
+
+Since A > 0 and SI ⪰0 on the supported sector,
+
+                                     ZΦ > 0.
+
+In log-spectral form, if dnI = nI(u) du/LSBlog,
+
+                                                ℏ2  Z     nI(u)
+                              ZΦ =         du             .
+                                      E∗LSBlog   p A(u)
+
+
+
+   Status. This is the collective-mode reduction of the quadratic spectrum onto one coherent mismatch coordinate.
+  A complete nonlinear action should eventually derive the same kinetic metric directly, rather than obtaining it by
+  frequency matching.
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 15
+
+=== PDF PAGE 16 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+14  Expansion Oscillation Frequency
+
+Combining the Gamma Energy Floor and Spectral-Inertia integrals gives
+
+                                                                     ϵI
+                                          ω2map =        .
+                                          ZΦ
+
+Substituting the PSD expressions,
+
+                                     E2∗ R dω Tr[A1/2SI]
+                                   ω2map = ℏ2 R dω Tr[A−1/2SI]  .
+
+This is the Expansion Oscillation Frequency.   It is a PSD-weighted characteristic frequency of the Unified
+Accessibility spectrum.
+
+14.1  Balance-mode approximation
+
+At q = q∗,
+                                           2ℏH
+                                        Amin = 2r =         .
+                                               E∗
+
+If the floor is dominated by modes near this balance point,
+
+                                            2HE∗
+                                                                                                              .                                                          ∗ Amin =                                     ω2map ≃E2ℏ2                                                      ℏ
+
+Therefore
+                                                       ϵIℏ
+                                   ZΦ ≃           .
+                                       2HE∗
+
+On the current frozen branch,
+                                ZΦ0 ≃3.37603164 × 1025 J s2 m−3,
+
+                                       ωmap,0 ≃4.02663750 × 10−18 s−1.
+
+The present Hubble damping half-rate is
+
+                                3H0                                       ≃3.29480021 × 10−18 s−1,
+                                      2
+
+so the balance-mode approximation is underdamped. The damping ratio is
+
+                                       3H0
+                                       ζΦ =        ≃0.818251.
+                                               2ωmap,0
+
+The damped frequency is
+                 r
+                         ΩΦ0 =  ω2map,0 −9H20 ≃2.31475724 × 10−18 s−1.                                              4
+
+15  Particular solution branches of the Spectral Mismatch equation
+
+The full equation is
+                                                    ¨Φ + 3H ˙Φ + ω2map sinh Φ = 0.
+
+15.1  Exact matched solution
+
+Because sinh 0 = 0,
+                                                  Φ(t) = 0
+
+is an exact solution. This is the matched physical/internal spectrum u = s.
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 16
+
+=== PDF PAGE 17 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+15.2  Constant-H linearized solutions
+
+For |Φ| ≪1,
+                                                       ¨Φ + 3H ˙Φ + ω2mapΦ = 0.
+
+With Φ ∝eλt,
+                               λ± = −3H ± r 9H2 −ω2map.
+                                             2       4
+
+If ωmap > 3H/2,
+                Φ = e−3Ht/2 [C1 cos(ΩΦt) + C2 sin(ΩΦt)] ,  Ω2Φ = ω2map −9H2 .
+                                                                           4
+
+If ωmap = 3H/2,
+                            Φ = (C1 + C2t)e−3Ht/2.
+
+If ωmap < 3H/2,
+                            Φ = C1eλ+t + C2eλ−t.
+
+15.3  Nonlinear overdamped solution
+
+When |¨Φ| ≪3H|˙Φ| and H is approximately constant,
+
+                              3H ˙Φ + ω2map sinh Φ ≃0.
+
+Using
+                                    Z  dΦ        Φ
+                               = ln tanh      ,
+                                               sinh Φ          2
+
+we find
+                                              "           #                                       Φ(t)                                          Φ0
+                               tanh                          = tanh                                                 exp −ω2                                                         map (t −t0)   .
+                                     2          2      3H
+
+Thus
+                                             Φ0       map(t−t0)/(3H)                                Φ(t) = 2 artanh tanh       e−ω2                      .
+                                                   2
+
+15.4  Matter era
+
+For a ∝t2/3 and H = 2/(3t),
+                                             2
+                                                        ¨Φ +   ˙Φ + ω2mapΦ = 0,
+                                                              t
+
+with exact linear solution
+                                    C1 sin(ωmapt) + C2 cos(ωmapt)
+                                    Φ(t) =                                                 .
+                                                                         t
+
+Hence the oscillatory envelope scales as t−1 ∝a−3/2.
+
+15.5  Radiation era
+
+For a ∝t1/2 and H = 1/(2t),
+                                             3
+                                                        ¨Φ +    ˙Φ + ω2mapΦ = 0.
+                                                    2t
+
+The linear solution is
+                     Φ = t−1/4 C1J1/4(ωmapt) + C2Y1/4(ωmapt)  .
+
+At large argument the envelope behaves as t−3/4 ∝a−3/2.
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 17
+
+=== PDF PAGE 18 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+15.6  No-expansion nonlinear energy integral
+
+For H = 0,
+                                                         ¨Φ + ω2map sinh Φ = 0.
+Multiplying by ˙Φ and integrating gives
+
+                          ZΦ
+                                               ˙Φ2 + ϵI(cosh Φ −1) = EΦ = constant.
+                                 2
+
+This makes the confinement picture explicit: without cosmic drag the mismatch oscillates in a symmetric confining
+potential; expansion drains collective mismatch energy through the 3H ˙Φ term.
+
+16  Expansion, redshift, and the meaning of cosmic drag
+
+The spectral-mismatch equation contains a true Hubble damping term 3H ˙Φ, but this must not be confused with
+slowing the local speed of light.
+
+For the FLRW metric
+                                         ds2 = −c2 dt2 + a2(t) dχ2,
+
+a radial null ray obeys
+                                        dχ    c
+                                =                                                   dt    a.
+
+The local inertial speed of the photon remains
+                                                    vγ = c.
+
+What expansion changes is the physical photon momentum,
+
+                                                  pγ ∝a−1,
+
+so
+                             Eγ ∝a−1,    ν ∝a−1,     λphys ∝a.
+
+Therefore
+                                                      aobs    λobs   νem
+                                      1 + z =   =   =        .
+                                            aem   λem    νobs
+
+
+  Answer to Q16. Cosmic expansion redshifts null radiation and damps the IHD mismatch degree of freedom,
+   but it does not make local photon speed fall below c. The “drag” terminology belongs to Φ-dynamics, not to the
+   local null cone.
+
+
+16.1  Conditional internal accessibility-mode group velocity
+
+Using physical momentum p = ℏq/a,
+                      s      ℏHE∗  2
+                                      EA(p) =   c2p2 +                  .
+                                                            cp
+
+If this norm is treated as a dispersion relation for the internal accessibility excitation, then
+
+                                  ∂EA     c2p −(ℏHE∗/c)2p−3
+                               vA =   =                                       .
+                                    ∂p  p c2p2 + (ℏHE∗/c)2p−2
+
+At high momentum, vA →c. At the balance momentum
+                                      ℏHE∗
+                                                  p2∗=           ,                                                              c2
+
+the derivative vanishes, vA(p∗) = 0. This is a property of the internal two-leg norm dispersion, not a statement about
+photon propagation.
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 18
+
+=== PDF PAGE 19 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+17  Moving accessibility projectors and boundary transport
+
+Because the projector is spectral in A,
+
+                                        Pacc = χBacc(A),      [Pacc, A] = 0.
+
+However, differentiation gives
+                                                                             [˙P, A] = −[P, ˙A],
+
+so a moving spectral boundary need not commute with the changing operator.
+
+From P 2 = P,
+                                              ˙PP + P ˙P = ˙P.
+
+Multiplying by P on both sides yields
+                                    P ˙PP = 0.
+
+With Q = I −P,
+                                                                 ˙P = Q˙PP + P ˙PQ.
+Thus ˙P is purely cross-boundary transport between accessible and inaccessible sectors.
+
+Define
+                                HP = −iℏ[˙P, P].
+
+Then HP is Hermitian and
+                                                                      i
+                                                                    ˙P = ℏ[HP , P].
+
+This isolates projector motion as a generated transport process.
+
+18  Principle of Forward Time from open-system accessibility dynamics
+
+Let
+                                      f = Tr(ρP),    DI = −ln f.
+
+Take a general coarse-grained master equation
+
+                                                                               ˙ρ = −i     ρ] + D[ρ].                                             ℏ[H,
+
+Then
+                                                                   ˙f = Tr( ˙ρP) + Tr(ρ˙P).
+
+Using the adjoint dissipator,
+                                                                         ˙f = Tr(ρKP ),
+
+where
+                                                                     i
+                            KP = ˙P + ℏ[H, P] + D†(P).
+
+A sufficient state-independent condition for forward accessibility loss is
+
+                                  KP ⪯0.
+
+Since
+                                                                                       ˙f
+                                                          ˙DI = −   ,
+                                                      f
+
+this gives
+                                                           ˙DI ≥0.
+
+Covariantly,
+                                  uµ∇µDI = ΓI ≥0,
+
+which is the Principle of Forward Time.
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 19
+
+=== PDF PAGE 20 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+18.1  Explicit one-way leakage realization
+
+Use the projector-motion generator and require
+
+                                       [H + HP , P] = 0.
+
+Choose Lindblad operators satisfying
+                                     Lα = QLαP.
+
+Then one finds
+                                   D†(P) = − X L†αLα ⪯0.
+                                                α
+
+Therefore
+                                                                ˙f = − X Tr(ρL†αLα) ≤0,
+                                            α
+
+and
+                     Pα Tr(ρL†αLα)                                        ΓI =            ≥0.
+                                                   f
+
+
+  Answer to Q18. Forward Time admits a concrete sufficient coarse-grained mechanism: one-way leakage from
+  P to Q makes accessible weight monotone nonincreasing and accessibility depth monotone nondecreasing.
+
+
+19  Cosmological dressing of the Gamma Energy Floor
+
+The Cosmological Function is
+                                   FI(∆) = 1 −artanh ∆+ ∆ .
+                                                LSBlog
+
+The cosmological IHD energy density is
+                                                   ρI = ϵIFI(∆).
+
+Because ϵI is the stationary unprojected floor, FI carries the background accessibility dressing.
+
+The Cosmic Background Pressure Equation is
+
+                                                 pI = −ρI −1 dρI .
+                                                     3 dN
+
+Hence
+                                      wI = −1 −1 d ln ρI .
+                                                   3  dN
+
+20  GR-IHD Cosmological Constant Equation
+
+For energy density ρI, the GR-equivalent cosmological term is
+
+                                       8πG
+                                    ΛI(∆) =     ϵIFI(∆).
+                                                            c4
+
+Using the IHD horizon-density expression
+
+                                                     c3             1
+                        G =          ,    ρHI =        ,
+                                       4ℏρHI             4ℓ2P
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 20
+
+=== PDF PAGE 21 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+we obtain
+                                                     2πϵI
+                                     ΛI(∆) =      FI(∆).
+                                              ℏcρHI
+
+Using Energy-Information Equivalency
+                          E = Mc2,     I = M ln 2,
+
+so ρ(E)I  = (c2/ ln 2)ρinfo, gives
+                                                2πc
+                                        ΛI =            ρinfo.
+                                              ℏln 2 ρHI
+
+The current frozen-branch value is
+                                    ΛI0 = 1.11509443 × 10−52 m−2.
+
+Since ΛI ∝ρI and the continuity relation gives ρ′I = −3(1 + wI)ρI,
+
+                                             Λ′I = −3(1 + wI)ΛI.
+
+Thus the IHD cosmological term is generally dynamical and tends to a constant as wI →−1.
+
+21  Exact implicit Hubble derivative on the frozen Rev. 9 branch
+
+Define
+                      E(N) ≡H ,  M = Ωm0e−3N,   R = Ωr0e−4N.
+                             H0
+
+The background equation is
+                                                                                     ϵI
+                           E2 = M + R + αIFI(∆),    αI =       .
+                                                                            ρc0
+
+The Spacetime Transform is
+                                                            1 −∆20                  ∆= [1 + x0E2]−1/2,    x0 =             .
+                                                  ∆20
+
+Differentiate FI:
+                             dFI  −1      1  + 1 = −   2 −∆2                 d∆=  LSBlog  1 −∆2         LSBlog(1 −∆2).
+
+Next,
+                                d∆                               = −x0 ∆3.
+                                          d(E2)     2
+
+Since x0E2 = (1 −∆2)/∆2,
+                              d∆                              = −∆(1 −∆2) .
+                                       d(E2)       2E2
+
+Differentiate the implicit Hubble equation with respect to N:
+
+                                        (E2)′ = −3M −4R + αIFI,∆∆′.
+
+But
+                                     ∆′ = −∆(1 −∆2) (E2)′.
+                                           2E2
+Therefore
+                                              αI∆(2 −∆2)                                    (E2)′ = −3M −4R +              (E2)′.
+                                                 2LSBlogE2
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 21
+
+=== PDF PAGE 22 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+Collecting terms,
+
+                                 dE2      3M + 4R
+                           = −                              .
+                            dN                                               1 −αI∆(2 −∆2)
+                                                2LSBlogE2
+
+Define
+                                   ϵH ≡−d ln H = −1  dE2 .
+                                  dN     2E2 dN
+
+Then
+                                 3M + 4R
+                                  ϵH =                                          .
+                                       "       −∆2) #                                     2E2  1 −αI∆(2
+                                                2LSBlogE2
+
+The transform derivative follows immediately:
+
+                                       ∆′ = ϵH∆(1 −∆2).
+
+Finally,
+                                                           ρ′I   FI,∆                              =     ∆′,
+                                                   ρI    FI
+so
+                                           ϵH∆(2 −∆2)
+                                    wI = −1 +                        .
+                                              3LSBlogFI(∆)
+
+
+On the current frozen branch,
+
+                        ϵH0 = 0.4637052415,     q0 = −1 + ϵH0 = −0.5362947585,
+
+and the acceleration transition is
+                                                    zacc = 0.6501430678.
+
+The older ϵH0 = 0.4486510206 and zacc ≃0.67648 belong to a stale calibration branch and are not current.
+
+22  Scale Factor Ratio and spectral transformation
+
+For two epochs A →B, define the Scale Factor Ratio
+
+                                          aB   1 + zA
+                             Ra(A →B) =   =     = e∆N.
+                                          aA   1 + zB
+
+For fixed comoving spectral mode q,
+
+                                        q      kphys,B              λphys,B
+                                           = Ra.                                                             a  ,                                  kphys = a,     kphys,A = R−1                                                                     λphys,A
+
+Thus
+
+
+                     Spectral Scale Transformation is a result of cosmic expansion.
+
+
+This relation is fully compatible with local vγ = c: expansion rescales physical spectral momentum and wavelength
+while preserving the null cone.
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 22
+
+=== PDF PAGE 23 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+23  Accessibility geodesics and transmission
+
+Let the information surface be
+                        I  : DI = DI(xµ, ρ, Pacc).
+
+Lift a spacetime trajectory to
+                                        ΓI(λ) = (xµ, ρ, Pacc, DI).
+
+Along the lift,
+                                      dDI                               = −1 df                                       dλ      f dλ.
+
+Future physical evolution satisfies
+                                   dDI         df
+                                     ≥0,       ≤0.
+                                    dλ         dλ
+
+Define the accessibility transmission from A to B by
+
+                                                     fB
+                                         TI(A, B) = e−∆DI =      .
+                                                     fA
+
+The spacetime geodesic answers where information may propagate; the accessibility lift answers how much of the
+relevant sector remains operationally accessible. This construction does not introduce a second causal light cone.
+
+24  Finite support and saturation
+
+With fixed internal support
+                                      LSBlog        LSBlog
+                          −   ≤u ≤+       ,
+                                            2           2
+the accessible band is the intersection of this global support with
+
+                                                         |u| ≤1 artanh ∆.
+                                                2
+
+A compact finite-support representation is
+
+               u< ≡max −Llog , −1 artanh ∆   ,    u> ≡min +Llog , +1 artanh ∆   .
+                               2    2                            2    2
+
+Then
+                                                 [u> −u<]+
+                                           fFS =                    .
+                                              LSBlog
+
+Full support accessibility gives f →1, DI →0, and g = 1 −e−DI →0. The detailed nonlinear cosmological
+density in the fully saturated finite-support limit remains an action-level question; it should not be inferred merely by
+extrapolating a background truncation beyond its derivation domain.
+
+25  Current numerical registry for the theory addendum
+
+
+   Quantity                               Value                       Role
+  H0                                        67.777941 km s−1 Mpc−1          frozen IHD background
+  Ωm0                                      0.307511457                     matter fraction
+   ΩI0                                       0.692398543                 IHD fraction
+   Ωr0                                        0.00009                            radiation fraction
+  LSBlog                                        73.9474                             internal log-support width
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 23
+
+=== PDF PAGE 24 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+
+  ∆0                                        0.6432529861                   present Spacetime Trans-
+                                                                          form
+   αI                                        0.7058279389                      ϵI/ρc0
+   ϵI                                         5.473833394 × 10−10 J m−3     Gamma Energy Floor / co-
+                                                                              herent κmap
+  E∗0                                        2.429310413 × 10−33 eV          bare spectral scale
+  E∗eff(0)                                    3.776601844 × 10−33 eV          present dressed scale
+   wI0                                     −0.9978258610                  present intrinsic EOS
+   ϵH0                                       0.4637052415                    corrected Hubble flow
+   q0                                      −0.5362947585                  present deceleration
+   zacc                                       0.6501430678                     acceleration transition
+   ΛI0                                       1.11509443 × 10−52 m−2         GR-equivalent  cosmologi-
+                                                                                      cal term
+   Ec                                           2.681 TeV                        conditional  physical  log-
+                                                                               center
+    q∗,0                                        9.49745 × 10−27 m−1             present  internal  balance
+                                                                               scale
+   q−,0                                        6.48292 × 10−27 m−1             accessible lower boundary
+   q+,0                                        1.39137 × 10−26 m−1             accessible upper boundary
+  ZΦ0                                       3.37603164 × 1025 J s2 m−3       balance-mode estimate
+   ωmap,0                                     4.02663750 × 10−18 s−1         balance-mode  Expansion
+                                                                                        Oscillation Frequency
+   ζΦ0                                        0.818251                     balance-mode damping ra-
+                                                                                                         tio
+  ΩΦ0                                       2.31475724 × 10−18 s−1        damped   oscillation   fre-
+                                                                     quency
+
+
+26  Canonical nomenclature introduced or fixed in this derivation se-
+    quence
+
+
+  Name                               Canonical object
+   Power Spectral Density Integral          PI = (2π)−1 R SI dω = σ2I
+  Gamma Energy Floor                      stationary unprojected zero-mean spectral energy density ϵI
+   Energy Floor Integral                          ϵI = (E∗/2π) R Tr[A1/2SI] dω
+    Unified Accessibility Operator                ˆA = ˆE2u/E2∗+ c−2Lu,physΞRLu,phys
+    Unified Accessibility spectral-energy vec-  EA = (Eu, Eg)T
+    tor
+    Unified Accessibility mode-energy norm   EA = ∥EA∥= E∗ pAq
+   Confinement Potential                V (Φ) = ϵI(cosh Φ −1)
+    Spectral Mismatch coordinate        Φ = u −s on the orientation-preserving branch
+    Spectral Mismatch ODE                  ZΦ(¨Φ + 3H ˙Φ) + ϵI sinh Φ = 0
+    Spectral-Inertia Integral              ZΦ = (ℏ2/2πE∗) R Tr[A−1/2SI] dω
+   Expansion Oscillation Frequency         ω2map = ϵI/ZΦ
+   Cosmological Function                 FI(∆) = 1 −[artanh ∆+ ∆]/LSBlog
+   Cosmic Background Pressure Equation    pI = −ρI −(1/3) dρI/ dN
+   GR-IHD Cosmological Constant Equation  ΛI = (8πG/c4)ϵIFI(∆)
+   Scale Factor Ratio                   Ra = aB/aA = (1 + zA)/(1 + zB) = e∆N
+    Principle of Forward Time             uµ∇µDI = ΓI ≥0
+
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 24
+
+=== PDF PAGE 25 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+27  Derivation-status ledger
+
+
+  Derived within the present stated assumptions.
+      • zero-mean / nonzero-power distinction and the PSD Integral;
+
+      • dimensional FLRW form of Aq;
+
+      • spectral-energy vector norm and the quadratic normal-mode square root;
+
+      • internal balance scale, Aq = 2r cosh 2u, and exact u →−u leg-exchange symmetry;
+      • threshold Ac = ∆−1 and accessible log width artanh ∆;
+
+      • total/unprojected versus accessible/projected Energy Floor separation;
+
+      • moving-projector identities and sufficient one-way Forward-Time construction;
+
+      • exact implicit Hubble derivative, corrected ϵH0, q0, and zacc;
+
+      • GR-IHD cosmological constant bridge and its continuity evolution.
+
+
+  Minimal or collective closures requiring later derivation from the full nonlinear action.
+      • identification of E2∗A as the second-variation stiffness kernel of the fundamental action;
+
+      • selection of the u = s branch from minimal coupling through the Eu leg;
+
+      • cosh Φ −1 as the minimal reciprocal-symmetric nonlinear completion;
+
+      • κmap = ϵI under coherent floor weighting;
+
+      • the Spectral-Inertia Integral from collective frequency matching;
+
+      • balance-mode numerical estimates of ZΦ0 and ωmap,0;
+
+      • the conditional internal accessibility-mode group-velocity interpretation.
+
+
+  Next action-level questions.
+    1. Derive one complete nonlinear IHD action whose second variation gives the Unified Accessibility stiffness
+       kernel and whose interaction sector gives the physical/internal spectral map.
+
+    2. Derive the collective kinetic metric ZΦ directly from that action and compare with the Spectral-Inertia
+        Integral.
+
+    3. Derive or measure the microscopic PSD SI(ω, q) so the balance-mode estimate is replaced by the exact
+      weighted spectrum.
+
+    4. Determine whether higher reciprocal-symmetric nonlinearities modify the Confinement Potential away
+      from Φ = 0 while preserving the same quadratic limit.
+
+    5. Compute perturbative and observational signatures of ωmap, moving accessibility boundaries, and the
+      dynamical ΛI(N).
+
+
+28  Compact equation spine for future synthesis and audit
+
+For later consolidation into a single audited IHD synthesis, the minimum equation chain carried by Rev. 9.1 is:
+
+                                            1 Z
+                                     PI =      SI(ω) dω = σ2I,
+                                         2π
+
+                                                ℏcq   2   aH  2
+                                  Aq =      +              ,
+                                        aE∗        cq
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 25
+
+=== PDF PAGE 26 ===
+IHD Revision 9.1 - Theoretical Derivation Addendum                                                           23 August 2026
+
+
+                        |EA⟩= (Eu, Eg)T ,    EA = ∥EA∥= E∗ p Aq,
+
+                                     E∗ Z
+                                                  ϵI =     dω Tr[A1/2SI],
+                                        2π
+
+                   r HE∗                         q∗= a            ,    Aq = 2ℏH cosh 2u,
+                                              ℏc2           E∗
+
+                                   Pacc = Θ(∆−1I −A),      |u| ≤1 artanh ∆,
+                                                           2
+
+                                                      E
+                                    u = s,     q = q∗    ,
+                                                                Ec
+
+                             V (Φ) = ϵI(cosh Φ −1),   Φ = u −s,
+
+                                              ℏ2  Z
+                             ZΦ =       dω Tr[A−1/2SI],
+                                     2πE∗
+
+                                      ZΦ(¨Φ + 3H ˙Φ) + ϵI sinh Φ = 0,
+
+                                                                     ϵI
+                                          ω2map =       ,
+                                          ZΦ
+
+                           FI(∆) = 1 −artanh ∆+ ∆ ,     ρI = ϵIFI(∆),
+                                         LSBlog
+
+                                    pI = −ρI −1 dρI ,    wI = −1 −1 d ln ρI ,
+                                         3 dN                3  dN
+
+                                     8πG
+                                        ΛI =     ϵIFI(∆),
+                                                          c4
+
+                                 dE2      3M + 4R
+                           = −                            ,
+                            dN                                               1 −αI∆(2 −∆2)
+                                                2LSBlogE2
+
+                                 3M + 4R
+                                  ϵH =                                       "                #,
+                                     2E2  1 −αI∆(2 −∆2)
+                                                2LSBlogE2
+
+                                  uµ∇µDI = ΓI ≥0.
+
+
+  Rev. 9.1 endpoint. The addendum closes the theoretical derivation sequence developed after Rev. 8.3 at
+  the reduced-action level. The outstanding work is not another round of notation repair or plot production.
+    It is fundamental-action reconstruction, microscopic PSD determination, perturbative stability, and external
+   confrontation of the resulting dynamics with data.
+
+
+
+                   End of IHD Revision 9.1
+
+                                     Theoretical Derivation Addendum - 23 August 2026
+
+
+
+
+Information Horizon Dynamics - companion to Revision 9                                                                           Page 26

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "Information Horizon Dynamics (IHD): framework revisions and computational notebooks"
+authors:
+  - family-names: Gregory
+    given-names: John Kyle
+version: "17.3"
+date-released: 2026-12-25
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/johnkylegregory-001ax/ihd-framework"
+keywords:
+  - information horizon dynamics
+  - cosmology
+  - black holes
+  - quasinormal modes
+  - exclusion statistics

@@ -1,0 +1,65 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+Notebook[{
+Cell["JWL M04A - Dressed Accessibility Action", "Title"],
+Cell["Status: implemented. Evaluate all cells; the final section calls the emitter and writes outputs/mathematica/JWL_M04A/, exactly as a headless wolframscript run would.", "Text"],
+Cell["Blind status: OPEN (exposure E4). Fig3b1 and Fig3b2 are not read here; Fig3b2 remains sealed.", "Text"],
+Cell["Symbolic companion to the Python 4A: proves the structural claims the numerics cannot, then cross-checks the Python record against them.", "Subtitle"],
+
+Cell["1. Frozen Scope", "Section"],
+Cell["840 nK is a reference marker, not a fitted constraint. A1=260 nK and A2=525 nK remain anomaly tests. No matrix elements and no helium phonon-roton branch enter M04A: this is a 6Li2 Lieb-Liniger gas and its finite-T excitations are a dressed particle-hole continuum.", "Text"],
+Cell["ClearAll[TnK, Dperp, etaPerp, gperp, Ksecant];
+gate4Anchors = <|\"A1\" -> <|\"TnK\" -> 260, \"Ksecant\" -> 1.1261|>, \"A2\" -> <|\"TnK\" -> 525, \"Ksecant\" -> 1.1720|>, \"C1\" -> <|\"TnK\" -> 840, \"D\" -> 2.5184, \"g\" -> 0.91941, \"Ksecant\" -> 0.9966|>|>;", "Input"],
+
+Cell["2. Dressed Particle-Hole Coordinate", "Section"],
+Cell["The dressed layer is solved numerically in src/dressed_accessibility.py. The definitions below fix the symbols so the symbolic work and the Python stage refer to the same objects (condition S4).", "Text"],
+Cell["ClearAll[kh, kp, beta, DeltaEhp, DeltaPhp, qhp, etaHp, theta, rhohp, epsilonDr, pDr, R];
+(* R[k] = 2 Pi rho_t[k] solves  R = 1 + (1/2Pi) INT K[k-k'] theta[k'] R[k'] dk' *)
+kernelLL[k_] := 2/(1 + k^2);
+DeltaEhp[kp_, kh_] := epsilonDr[kp] - epsilonDr[kh];
+DeltaPhp[kp_, kh_] := pDr[kp] - pDr[kh];
+etaHp[kp_, kh_, T_] := Log10[kB*T/DeltaEhp[kp, kh]];
+dGammaHp[kp_, kh_] := theta[kh]*(1 - theta[kp])*rhohp[kp, kh];", "Input"],
+
+Cell["3. Accessibility Field, Action, And WAPSI", "Section"],
+Cell["The Jewel accessibility field in its own form, g = 1 - e^{-D}, with D = kB T / DeltaE. Bounded in (0,1) by construction, and the smooth counterpart of the hard step used in the Python notebook.", "Text"],
+Cell["ClearAll[Ag, DJ, SS, u, dd];
+Ag[dd_] := 1 - Exp[-dd];
+agBounded = Simplify[0 < Ag[dd] < 1, Assumptions -> dd > 0]
+agMonotone = Simplify[D[Ag[dd], dd] > 0, Assumptions -> dd > 0]", "Input"],
+Cell["(* S_J = beta DeltaE - Log[A_g], and with u = beta DeltaE the field is A_g[1/u], \
+so the whole two-dimensional landscape collapses to one function of u. *)
+DJ[u_] := -Log[Ag[1/u]];
+SS[u_] := u + DJ[u];
+sExpanded = FullSimplify[SS[u], Assumptions -> u > 0]
+sDerivative = FullSimplify[D[SS[u], u], Assumptions -> u > 0]
+expectedDerivative = 1 - (1/u^2)/(Exp[1/u] - 1);
+derivativeProof = FullSimplify[sDerivative == expectedDerivative, Assumptions -> u > 0]", "Input"],
+
+Cell["4. Stationary Points And Hessian", "Section"],
+Cell["dS/du = 0 requires u^2 (e^{1/u} - 1) = 1. Minimising the left side over u > 0 decides whether any interior stationary point exists at all.", "Text"],
+Cell["gfun[u_] := u^2 (Exp[1/u] - 1);
+minimisation = NMinimize[{gfun[u], 1/20 < u < 50}, u, WorkingPrecision -> 30]
+gMinimum = First[minimisation];
+gMinimiser = u /. Last[minimisation];
+interiorStationaryPointExists = Not[gMinimum > 1]", "Input"],
+Cell["ClearAll[stationaryEquations, hessian, saddleFreeAction, lambdaMin];
+stationaryEquations[vars_, T_, g_] := Thread[D[SJ[vars, T, g], vars] == 0];
+hessian[vars_, T_, g_] := D[SJ[vars, T, g], {vars, 2}];
+saddleFreeAction[Ss_, Hs_] := Ss + (1/2) Log[Det[Hs]];
+lambdaMin[Hs_] := Min[Eigenvalues[Hs]];
+(* Because S depends on (kh,kp) only through u, the Hessian is
+   H = S''[u] (grad u)(grad u)^T + S'[u] Hess[u]; the first term is rank one,
+   which is the parameter degeneracy this branch inherits. *)
+rankOneTerm = MatrixRank[Outer[Times, {1, 2}, {1, 2}]] == 1", "Input"],
+
+Cell["5. M04A Gate And Emitter", "Section"],
+Cell["The emitter repeats the work above headlessly, cross-checks outputs/logs/JWL_04A_validation_ledger.json and outputs/tables/JWL_04A_accessibility_summary.csv against it, and writes the record. Run the Python JWL_04A notebook first or the emitter stops with a STATUS file naming the missing input.", "Text"],
+Cell["Get[FileNameJoin[{NotebookDirectory[], \"..\", \"scripts\", \"JWL_M04A_emit_record.wl\"}]];", "Input"]
+},
+WindowTitle -> "JWL M04A - Dressed Accessibility Action",
+StyleDefinitions -> "Default.nb"
+]

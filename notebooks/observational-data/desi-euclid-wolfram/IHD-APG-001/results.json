@@ -1,0 +1,397 @@
+{
+	"metadata":{
+		"Paper ID":"DESI-BAO-001; DESI-LYA-004; DESI-FSH-001; DESI-BAO-002",
+		"Python notebook":"IHD-BAO-001; IHD-LYA-004; IHD-FSH-001; IHD-BAO-002 (paired); reference analysis\/desi\/fit_bao.py",
+		"Mathematica notebook":"IHD-APG-001",
+		"IHD revision":"15.4 bridge-corrected law; L_log 73.94740646 (D14.4-1) and 73.028468 (D16.1-1)",
+		"Dataset version":"DESI DR2 Gaussian BAO (sha256 9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585); Ly-alpha FS eq. (25); DR1 LRG2 (Song et al. Table, multi-template); DR1 angular BAO Table 3 (POST)",
+		"Covariance product":"DR2 2x2 (DM, DH) blocks from desi_gaussian_bao_ALL_GCcomb_cov.txt; published 1D errors for the others (no correlations released)",
+		"Analysis status":"EXECUTED"
+	},
+	"fap_observed":{
+		"dr2_pairs":[
+			{
+				"z":0.51,
+				"F":0.6214891536355315,
+				"sigma":1.710914602323674e-2,
+				"rho":-0.45156451597511
+			},
+			{
+				"z":0.706,
+				"F":0.8918211017171782,
+				"sigma":2.077615025928174e-2,
+				"rho":-0.39525761496067274
+			},
+			{
+				"z":0.934,
+				"F":1.2230051931699593,
+				"sigma":1.916017122218525e-2,
+				"rho":-0.3472334325670801
+			},
+			{
+				"z":1.321,
+				"F":1.9470100283531242,
+				"sigma":4.514281683326695e-2,
+				"rho":-0.3983405163509442
+			},
+			{
+				"z":1.484,
+				"F":2.3805805950697523,
+				"sigma":0.1358822075026633,
+				"rho":-0.49355207107146415
+			},
+			{
+				"z":2.33,
+				"F":4.51703268808261,
+				"sigma":9.693909563353664e-2,
+				"rho":-0.4306382085569688
+			}
+		],
+		"lya_full_shape":{
+			"z":2.33,
+			"F":4.572,
+			"sigma":4.6e-2,
+			"source":"DESI-LYA-004 eq. (25)"
+		}
+	},
+	"jacobians_at_Om_0.30138452":[
+		{
+			"z":0.51,
+			"dF_dOm":0.20731650791491477,
+			"dF_dLlog":-2.6155634885861338e-6
+		},
+		{
+			"z":0.706,
+			"dF_dOm":0.3856597186706465,
+			"dF_dLlog":-3.7048195122394254e-6
+		},
+		{
+			"z":0.934,
+			"dF_dOm":0.641605467549124,
+			"dF_dLlog":-4.128456331428216e-6
+		},
+		{
+			"z":1.321,
+			"dF_dOm":1.1575379232739684,
+			"dF_dLlog":-2.319350271847834e-6
+		},
+		{
+			"z":1.484,
+			"dF_dOm":1.3961290988438386,
+			"dF_dLlog":-6.738922880655397e-7
+		},
+		{
+			"z":2.33,
+			"dF_dOm":2.758538746953561,
+			"dF_dLlog":1.3578346205118785e-5
+		}
+	],
+	"jacobian_fd_check":{
+		"dF_dOm_fd":2.7585387469622944,
+		"dF_dL_fd":1.3578346205144843e-5
+	},
+	"fisher_set_A":{
+		"matrix":[
+			[
+				5.971991122504576e3,
+				3.9552576309213995e-3
+			],
+			[
+				3.9552576309213995e-3,
+				1.913931429604353e-7
+			]
+		],
+		"eigenvalues":[
+			5.9719911225071955e3,
+			1.8877357059226748e-7
+		],
+		"eigenvectors":[
+			[
+				0.9999999999997807,
+				6.623013246186429e-7
+			],
+			[
+				-6.623013246186429e-7,
+				0.9999999999997807
+			]
+		],
+		"sigma_Om":1.2940183151988669e-2,
+		"sigma_L_fixed_Om":2.285792549841768e3
+	},
+	"fap_only_fit":{
+		"set_A_Lhist":{
+			"omega_m":0.31300084822282803,
+			"interval":[
+				0.29988756485224377,
+				0.32660106493528374
+			],
+			"chi2":6.914012755531538,
+			"n":6
+		},
+		"set_B_Lhist":{
+			"omega_m":0.29802602936603506,
+			"interval":[
+				0.2807718180811177,
+				0.31605849692351334
+			],
+			"chi2":5.833175559385978,
+			"n":6
+		},
+		"set_A_L161":{
+			"omega_m":0.31300181844257974,
+			"interval":[
+				0.2998882933052524,
+				0.3266022829807654
+			],
+			"chi2":6.914338299089919,
+			"n":6
+		},
+		"lcdm_set_A_omega_m":0.31292605304571997
+	},
+	"lrg2_alpha_AP":{
+		"fiducial_Om":0.31419084749014053,
+		"ihd_rev154":1.0052679495501107,
+		"ihd_historical":1.002582622504245,
+		"measured_multi":[
+			1.03,
+			5.8e-2,
+			6.4e-2
+		],
+		"measured_single":[
+			1.028,
+			5.7e-2,
+			6.6e-2
+		],
+		"pull":0.4264146629291281,
+		"ihd_if_h_0.70":0.9950482842589103
+	},
+	"angular_bao":{
+		"bins":[
+			[
+				0.51,
+				0.9761,
+				2.76e-2
+			],
+			[
+				0.71,
+				0.9822,
+				2.57e-2
+			],
+			[
+				0.93,
+				0.9866,
+				2.49e-2
+			],
+			[
+				1.32,
+				0.9808,
+				4.07e-2
+			],
+			[
+				1.49,
+				1.058,
+				2.82e-2
+			]
+		],
+		"fiducial_Om_P18":0.31519186799329724,
+		"chi2_fiducial":5.971880646725261,
+		"ihd_5":{
+			"chi2":5.392913419114184,
+			"B":0.9902363515408042
+		},
+		"ihd_4_noQSO":{
+			"chi2":5.39580154467036e-2,
+			"B":0.975753044628245
+		}
+	},
+	"figures":[
+		"figures\/fap_ratio_ihd_lcdm.png",
+		"figures\/fap_data_over_ihd.png"
+	],
+	"verification":[
+		{
+			"check":"Observable ordering: DR2 F_AP built from matching (z, DM) and (z, DH) rows",
+			"status":"PASS",
+			"detail":"z_eff with both DM and DH: {0.51, 0.706, 0.934, 1.321, 1.484, 2.33}"
+		},
+		{
+			"check":"Delta-method F_AP at z = 2.33 (DR2 Ly-alpha BAO) vs full-shape eq. (25) recorded as alternatives",
+			"status":"PASS",
+			"detail":"BAO-only 4.51703 +- 0.09694; full shape 4.572 +- 0.046"
+		},
+		{
+			"check":"Monte Carlo (seed 20261024) confirms delta-method sigma(F_AP) at z = 0.934",
+			"status":"PASS",
+			"detail":"MC\/linear = 1.0001071452820747"
+		},
+		{
+			"check":"Symbolic: dG\/de = -(1 - Delta^3(2-Delta^2)\/(2L(1-Delta^2)))",
+			"status":"PASS",
+			"detail":"0"
+		},
+		{
+			"check":"Jacobian dF_AP\/dOm: implicit-function vs central difference (z = 2.33)",
+			"status":"PASS",
+			"detail":"analytic 2.75853874695356103606, FD 2.75853874696229459129"
+		},
+		{
+			"check":"Jacobian dF_AP\/dL_log: implicit-function vs central difference (z = 2.33)",
+			"status":"PASS",
+			"detail":"analytic 0.0000135783462051187845754, FD 0.0000135783462051448438132"
+		},
+		{
+			"check":"Second-order Taylor in L_log reproduces the exact D14.4-1 -> D16.1-1 shift (z = 2.33)",
+			"status":"PASS",
+			"detail":"linear -0.00001247766 (-1.273% off), second order -0.0000126365, exact -0.00001263855"
+		},
+		{
+			"check":"Fisher matrix (Om, L_log) from F_AP set A is symmetric positive semidefinite",
+			"status":"PASS",
+			"detail":"eigenvalues {5972., 1.8877*^-7}, rank 2"
+		},
+		{
+			"check":"Sensitivity: F_AP data constrain Om, L_log effectively unconstrained",
+			"status":"PASS",
+			"detail":"1-parameter sigma(Om) = 0.01294; sigma(L_log) at fixed Om = 2286. (the D14.4-1 -> D16.1-1 change is -0.91894)"
+		},
+		{
+			"check":"F_AP-only Om (set A) converged inside (0.15, 0.5)",
+			"status":"PASS",
+			"detail":"Om = 0.313000848222828032242"
+		},
+		{
+			"check":"Fisher sigma(Om) agrees with the profile interval half-width to 20%",
+			"status":"PASS",
+			"detail":"profile half-width 0.013357, Fisher 0.01294"
+		},
+		{
+			"check":"L_log choice (D14.4-1 vs D16.1-1) moves the F_AP-only Om by less than 1e-3 sigma",
+			"status":"PASS",
+			"detail":"shift 9.702197517164935*^-7"
+		},
+		{
+			"check":"LRG2 alpha_AP prediction at the Rev 15.4 point (fiducial Om from template)",
+			"status":"PASS",
+			"detail":"fiducial Om = 0.3141908; IHD alpha_AP = 1.005268 vs measured 1.030 (+0.064\/-0.058): pull 0.4264; with h = 0.70 the prediction moves to 0.9950483"
+		},
+		{
+			"check":"Angular BAO: Planck 2018 fiducial reproduces the paper's chi2 = 5.97 for 5 bins",
+			"status":"PASS",
+			"detail":"chi2(alpha = 1) = 5.9719 (bins treated as independent, as in the paper's comparison)"
+		},
+		{
+			"check":"Angular BAO shape test under IHD, scale B profiled (not combined with DR2: DR1 tracers overlap)",
+			"status":"PASS",
+			"detail":"5 bins: chi2 = 5.3929 (4 dof), B = 0.990236; without QSO: chi2 = 0.053958"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"F_AP(z=0.51), Om=0.30138452",
+			"python":0.5910488124795008,
+			"mathematica":0.591048812479501,
+			"difference":2.220446049250313e-16,
+			"relative":3.756789629498366e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(z=0.706), Om=0.30138452",
+			"python":0.8726247206886769,
+			"mathematica":0.8726247206886732,
+			"difference":-3.6637359812630166e-15,
+			"relative":4.198524170128472e-15,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(z=0.934), Om=0.30138452",
+			"python":1.2435028001672146,
+			"mathematica":1.2435028001672142,
+			"difference":-4.440892098500626e-16,
+			"relative":3.5712763155044416e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(z=1.321), Om=0.30138452",
+			"python":1.9811219029461429,
+			"mathematica":1.9811219029461427,
+			"difference":-2.220446049250313e-16,
+			"relative":1.1208023322281527e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(z=1.484), Om=0.30138452",
+			"python":2.331816412522162,
+			"mathematica":2.331816412522161,
+			"difference":-8.881784197001252e-16,
+			"relative":3.808955177305082e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(z=2.33), Om=0.30138452",
+			"python":4.509738824833321,
+			"mathematica":4.50973882483332,
+			"difference":-8.881784197001252e-16,
+			"relative":1.969467532818715e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(z=0.51), Om=0.30138452, L=73.028468",
+			"python":0.5910512470160015,
+			"mathematica":0.5910512470160015,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"F_AP(z=2.33), Om=0.30138452, L=73.028468",
+			"python":4.509726186281656,
+			"mathematica":4.509726186281656,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"matched LCDM F_AP(z=0.51)",
+			"python":0.5908600053075093,
+			"mathematica":0.5908600053075094,
+			"difference":1.1102230246251565e-16,
+			"relative":1.8789950490003941e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"matched LCDM F_AP(z=2.33)",
+			"python":4.510719106462072,
+			"mathematica":4.510719106462071,
+			"difference":-8.881784197001252e-16,
+			"relative":1.9690395228284504e-16,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"IHD-FSH-001 F_AP_IHD(z=0.7)",
+			"python":0.863500524998858,
+			"mathematica":0.8635005249988547,
+			"difference":-3.3306690738754696e-15,
+			"relative":3.857170873034356e-15,
+			"tolerance":"\"rel\" 1.*^-9",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"PASS",
+	"report":{
+		"A":"F_AP = chi(z) E(z) depends only on the shape of the IHD expansion history. Its Jacobians with respect to Om and L_log were derived by the implicit-function theorem applied to the normalisation and the bridge-corrected law (Rev 15.4 eqs 20-23), with the symbolic denominator reducing to the Rev 15.4 form, and agree with 34-digit central differences. dF_AP\/dOm at z = 2.33 is 2.75854 while dF_AP\/dL_log is 0.00001358.",
+		"B":"Fitting Om to AP information alone (five DR2 galaxy\/QSO pairs plus the Ly-alpha full-shape AP), with H0 and r_d cancelling exactly, gives Om = 0.3130008 (0.29989-0.3266), chi2 = 6.914 for 5 dof; matched flat LCDM prefers 0.3129261. With the DR2 Ly-alpha BAO pair instead of the full-shape AP: Om = 0.298026. The DR1 LRG2 alpha_AP (1.030 +0.064\/-0.058) is matched by IHD's 1.00527 (pull 0.426). The DR1 angular BAO redshift shape gives chi2 = 5.393 for 4 dof with the QSO bin, 0.05396 without it.",
+		"C":"AP geometry constrains Om within the IHD branch independently of the ruler and of H0; it leaves L_log effectively free (sigma(L_log) ~ 2.29*^3 at fixed Om), so the D14.4-1 to D16.1-1 change in L_log is invisible to AP data. AP data cannot separate IHD from LCDM: the two F_AP curves differ by less than 0.05% at equal Om.",
+		"D":"No covariance between the LRG2 alpha_AP and alpha_iso (or fsigma8) is released, and the angular BAO bins are compared as independent; full posterior products would allow a joint AP + growth treatment. The template h for the LRG2 fit is not printed (h = 0.6736 assumed; h = 0.70 changes alpha_AP by -0.0102).",
+		"E":"PASS: symbolic, Jacobian, Fisher, Monte Carlo and cross-validation checks pass; paper-convention comparisons are conditional on the stated fiducial assumptions."
+	}
+}

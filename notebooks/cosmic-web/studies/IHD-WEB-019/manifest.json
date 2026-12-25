@@ -1,0 +1,30 @@
+{
+  "01_tensor_state_scalar.png": {
+    "size": 212672,
+    "sha256": "041f6264033f9521e170da5fa094f2346d98869de7e4d38f86d0a596b4e7b8a9"
+  },
+  "IHD-WEB-019.ipynb": {
+    "size": 312532,
+    "sha256": "167345f8967870806f302eecac86d5e9a5da8798aaaf40046b3df334418b7707"
+  },
+  "IHD-WEB-019_Tensor_State_Scalar.md": {
+    "size": 17254,
+    "sha256": "77241b8cb2916656031da753d628ca20f932b61eb18b7189c7c20925ee286082"
+  },
+  "build_notebook.py": {
+    "size": 3521,
+    "sha256": "1279f2baf388e96ff4f59e75fdd5defeb930b1eaca73c4995e63d28f8072822d"
+  },
+  "results.json": {
+    "size": 5991,
+    "sha256": "54398108221d0182e3556a30d939a6e458f398ea5c2039f055659ffbb59f7868"
+  },
+  "source_provenance.json": {
+    "size": 1089,
+    "sha256": "47671a89cde0e0b7609aeeb9f5481788ad1c9ea4daff7456f86b6b60d0d54f0d"
+  },
+  "tensor_state_scalar.py": {
+    "size": 7671,
+    "sha256": "0b239a9a0dfcc828c26ef4900b2a0a0ff6c146ff94430cd42c4049eceaac860c"
+  }
+}

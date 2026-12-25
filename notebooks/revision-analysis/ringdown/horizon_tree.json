@@ -1,0 +1,89 @@
+{
+ "remnant": {
+  "mass": 62.7,
+  "spin": 0.68,
+  "redshift": 0.09
+ },
+ "tree": {
+  "rows": [
+   {
+    "n": 1.0,
+    "height_m": 218856.69818150994,
+    "log2_cells": 2.962652949801655
+   },
+   {
+    "n": 2.0,
+    "height_m": 109428.34909075497,
+    "log2_cells": 4.9626529498016545
+   },
+   {
+    "n": 10.0,
+    "height_m": 427.4544886357616,
+    "log2_cells": 20.962652949801655
+   },
+   {
+    "n": 50.0,
+    "height_m": 3.8876759266328154e-10,
+    "log2_cells": 100.96265294980165
+   },
+   {
+    "n": 107.0,
+    "height_m": 2.697617078767933e-27,
+    "log2_cells": 214.96265294980165
+   },
+   {
+    "n": 120.0,
+    "height_m": 3.2929895981053868e-31,
+    "log2_cells": 240.96265294980165
+   },
+   {
+    "n": 133.3144555011829,
+    "height_m": 3.2325099999999884e-35,
+    "log2_cells": 267.59156395216746
+   }
+  ],
+  "n_planck": 133.3144555011829,
+  "steps_below_outermost": 26.31445550118289,
+  "round_trip": 873.745155222624,
+  "t_scr": 876.8997769322049
+ },
+ "diffusion": {
+  "cell_time": 9.455447255899811,
+  "rows": [
+   {
+    "n": 1,
+    "log10_sphere_time_s": -2.804141592867996
+   },
+   {
+    "n": 5,
+    "log10_sphere_time_s": -0.39590162755614644
+   },
+   {
+    "n": 20,
+    "log10_sphere_time_s": 8.63499824236329
+   },
+   {
+    "n": 107,
+    "log10_sphere_time_s": 61.01421748789602
+   }
+  ],
+  "deepest_film_mixing_within_t_scr": 4.71525870406458
+ },
+ "landauer": {
+  "hawking_temperature_K": 8.326142862074189e-10,
+  "energy_per_bit_J": 7.968060117054644e-33,
+  "energy_per_bit_eV": 4.973271952644545e-14,
+  "area_per_bit_planck_areas": 2.772588722239781,
+  "entropy_per_220_quantum_nats": 3.910532387347191,
+  "entropy_per_220_quantum_bits": 5.641705682461472,
+  "threshold_frequency_hz_detector": 11.03240191451863,
+  "heat_to_scramble_J": 2.1321856683875425e-30,
+  "power_one_bit_per_step_W": 7.87332156847604e-30
+ },
+ "emission": {
+  "blackbody_estimate_W": 2.2913998683526617e-32,
+  "one_channel_power_W": 3.2805506535316824e-31,
+  "one_channel_entropy_rate_over_kappa": 0.08333333333333333,
+  "erasure_power_over_one_channel": 24.000000000000007
+ }
+}

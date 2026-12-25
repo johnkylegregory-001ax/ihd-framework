@@ -1,0 +1,27 @@
+{
+  "id": "JWL-LIT-INT-003",
+  "title": "A Note on Statistical Interactions and the Thermodynamic Bethe Ansatz",
+  "authors": [
+    "Denis Bernard",
+    "Yong-Shi Wu"
+  ],
+  "date": "1994-04-12",
+  "updated": "1994-04-29T22:18:59Z",
+  "arxiv_id": "cond-mat/9404025",
+  "doi": "",
+  "arxiv_version": "v2",
+  "pdf_source_url": "https://arxiv.org/pdf/cond-mat/9404025v2",
+  "pdf_location": "05_INTEGRABLE_ANYONS/1994_Bernard_A_Note_on_Statistical_Interactions_and_the_Thermodynamic_arxivcondmat9404025v2.pdf",
+  "pdf_sha256": "3d791df29d7154c6b3b1bea200545cf1562ddcbf3a3dbd083967246705f395e7",
+  "pdf_pages": 12,
+  "pdf_bytes": 128464,
+  "research_category": "05_INTEGRABLE_ANYONS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Integrable models and anyons (Calogero-Sutherland, Lieb-Liniger, Yang-Yang): exact realisations of exclusion statistics.",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/cond-mat/9404025",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-INT-003"
+}

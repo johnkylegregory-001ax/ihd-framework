@@ -1,0 +1,74 @@
+[
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The two-component Pauli-form microscopic operator is Hermitian for real coefficients d0,d1,d2,d3, so its eigenvalues are real in the modeled layer.",
+    "name": "G1 operator.hermitian",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The spectrum follows from the characteristic polynomial as lambda_pm = d0 +/- sqrt(d1^2+d2^2+d3^2); the closed-form spectrum was not inserted as an assumption.",
+    "name": "G2 spectrum.characteristic_equation",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The trace invariant is exactly 2*d0, isolating d0 as the common spectral-scale coefficient.",
+    "name": "G3 trace.identity",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The operator determinant is exactly d0^2-d1^2-d2^2-d3^2, giving a Minkowski-signature coefficient-space invariant without claiming physical Lorentz invariance.",
+    "name": "G4 determinant.minkowski_identity",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The singular values are nonnegative by construction, so the singular geometry uses s_i, not complex eigenvalue phases.",
+    "name": "G5 singular_values.nonnegative",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The Gram operator O^dagger O has eigenvalues lambda_i^2, hence s_i=|lambda_i| for this Hermitian two-level operator.",
+    "name": "G6 singular_values_vs_abs_eigenvalues",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The branch variables satisfy E0^2-E1^2=2*E_plus*E_minus exactly; matching frozen IHD requires the separate condition E_plus*E_minus=E_GSP^2.",
+    "name": "G7 energy_metric.branch_identity",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The explicit quadratic fluctuation operator naturally gives eigenvalues with dimension E^2, supporting H2 over H1 at the dimensional-analysis gate.",
+    "name": "G9 H2_dimension_check",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The stability condition is d0>=r_d, with the determinant boundary d0^2-r_d^2=0 marking the zero-mode edge.",
+    "name": "G10 PSD_condition",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The accessibility/coarse-graining operator commutes with O_I iff the Pauli coefficient vectors are parallel or one vector vanishes.",
+    "name": "G11 commutator.cross_product_identity",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "For Hermitian operator/accessibility bases, the basis-overlap matrix is unitary; |U_ij|^2 is therefore a valid overlap diagnostic.",
+    "name": "G12 basis_overlap.unitarity",
+    "status": "PASS"
+  },
+  {
+    "boundary": "This is a symbolic/structural MS01 conclusion. It is not promoted to canonical IHD theory and does not close gates marked OPEN.",
+    "conclusion": "The logarithmic microscopic coordinates recover the frozen balanced sector map Eu=Eg=E_GSP at chi=eta=0.",
+    "name": "G13 balanced_state_consistency",
+    "status": "PASS"
+  }
+]

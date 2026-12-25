@@ -1,0 +1,12 @@
+{
+  "paper_id": "JWL-LIT-EXS-006",
+  "program": "EXS",
+  "notebook_identifier": "JWL-EXS-006",
+  "status": "EXECUTED",
+  "results": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-006/JWL-EXS-006_results.json",
+  "ownership": {
+    "Mathematica": "Claude",
+    "Python": "Codex",
+    "R": "Kiro"
+  }
+}

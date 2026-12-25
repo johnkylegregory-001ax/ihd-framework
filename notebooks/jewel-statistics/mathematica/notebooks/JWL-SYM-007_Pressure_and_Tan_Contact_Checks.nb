@@ -1,0 +1,11 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+Notebook[{
+Cell["JWL M07 - Pressure and Tan Contact Checks", "Title"],
+Cell["Mathematica bridge for independent pressure and Tan-contact consistency tests.", "Subtitle"],
+Cell["Status: stage-gated scaffold.", "Text"],
+Cell["Gate", "Section"],
+Cell["Compare g_occupation, g_EOS, g_P, and g_C without collapsing disagreements.", "Text"]
+}, WindowTitle -> "JWL M07 - Pressure and Tan Contact Checks", StyleDefinitions -> "Default.nb"]

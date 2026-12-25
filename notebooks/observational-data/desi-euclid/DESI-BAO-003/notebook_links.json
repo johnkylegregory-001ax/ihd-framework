@@ -1,0 +1,8 @@
+{
+  "paper_id": "DESI-BAO-003",
+  "program": "BAO",
+  "notebook_identifier": "IHD-BAO-003",
+  "status": "EXECUTED; see results JSON for PASS/FAIL/UNRESOLVED gates",
+  "notebook_path": "IHD-BAO-003.ipynb",
+  "results_path": "IHD-BAO-003_results.json"
+}

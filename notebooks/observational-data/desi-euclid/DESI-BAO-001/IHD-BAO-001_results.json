@@ -1,0 +1,135 @@
+{
+  "notebook_id": "IHD-BAO-001",
+  "paper_id": "DESI-BAO-001",
+  "paper_arxiv_id": "2503.14738",
+  "paper_url": "https://arxiv.org/abs/2503.14738",
+  "source": {
+    "status": "PASS",
+    "sha256": "1e82f26e4cc3901b16168cd147f252bfa804f9c3caad3f4f7e3532640d237841",
+    "expected_sha256": "1e82f26e4cc3901b16168cd147f252bfa804f9c3caad3f4f7e3532640d237841",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/01_DESI_BAO/2025_Abdul_Karim_DESI_DR2_BAO_Cosmological_Constraints_arxiv250314738v3.pdf",
+    "bytes": 12175089
+  },
+  "sample_overlap": "DESI DR2 galaxy/quasar and Ly-alpha BAO; DR1 angular BAO overlaps tracers with DR1 3D BAO",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "PASS",
+    "covariance": "PASS",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "PASS",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "bao_full",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {},
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "geometry": {
+      "rows": [
+        {
+          "z": 0.295,
+          "E_IHD": 1.1639451817701951,
+          "E_LCDM": 1.1633183743161986,
+          "H_ratio_IHD_to_LCDM": 1.0005388098974755,
+          "dimensionless_DM_IHD": 0.2744231554259316,
+          "dimensionless_DH_IHD": 0.8591469904786599,
+          "dimensionless_DM_LCDM": 0.27450139509139865,
+          "F_AP_IHD": 0.31941350952418646,
+          "F_AP_LCDM": 0.3193325166852544,
+          "AP_ratio_IHD_to_LCDM": 1.000253631668246
+        },
+        {
+          "z": 0.706,
+          "E_IHD": 1.4830148859331505,
+          "E_LCDM": 1.4817973597231506,
+          "H_ratio_IHD_to_LCDM": 1.0008216550002675,
+          "dimensionless_DM_IHD": 0.5884126517211575,
+          "dimensionless_DH_IHD": 0.6743020649929449,
+          "dimensionless_DM_LCDM": 0.5887155266981643,
+          "F_AP_IHD": 0.872624721573875,
+          "F_AP_LCDM": 0.8723571130893638,
+          "AP_ratio_IHD_to_LCDM": 1.0003067648334563
+        },
+        {
+          "z": 1.321,
+          "E_IHD": 2.115590652035902,
+          "E_LCDM": 2.114106211444433,
+          "H_ratio_IHD_to_LCDM": 1.0007021598931183,
+          "dimensionless_DM_IHD": 0.9364391470044175,
+          "dimensionless_DH_IHD": 0.47268123397958267,
+          "dimensionless_DM_LCDM": 0.9370172951140732,
+          "F_AP_IHD": 1.9811219056030194,
+          "F_AP_LCDM": 1.9809540838315236,
+          "AP_ratio_IHD_to_LCDM": 1.0000847176483623
+        },
+        {
+          "z": 2.33,
+          "E_IHD": 3.4420182904673773,
+          "E_LCDM": 3.4407162382993093,
+          "H_ratio_IHD_to_LCDM": 1.0003784247458638,
+          "dimensionless_DM_IHD": 1.3102018788379501,
+          "dimensionless_DH_IHD": 0.29052721851289587,
+          "dimensionless_DM_LCDM": 1.3109825979224272,
+          "F_AP_IHD": 4.509738831164947,
+          "F_AP_LCDM": 4.510719112799509,
+          "AP_ratio_IHD_to_LCDM": 0.9997826773048714
+        }
+      ],
+      "units": "E and F_AP dimensionless; DM and DH in c/H0",
+      "status": "PASS",
+      "interpretation": "Kinematic diagnostic at the existing Rev 15.4 observational IHD fit; not a new fit or perturbation prediction"
+    },
+    "archived_bao_covariance": {
+      "status": "PASS",
+      "dimension": 13,
+      "labels": [
+        "DV",
+        "DM",
+        "DH",
+        "DM",
+        "DH",
+        "DM",
+        "DH",
+        "DM",
+        "DH",
+        "DM",
+        "DH",
+        "DH",
+        "DM"
+      ],
+      "symmetry_max_abs": 0.0,
+      "min_eigenvalue": 0.00578998687,
+      "condition_number": 116.8238290439558
+    },
+    "bao_units": {
+      "status": "PASS",
+      "observables": "D_M/r_d, D_H/r_d, D_V/r_d (dimensionless)",
+      "ruler": "A=c/(H0 r_d) dimensionless; H0 and r_d not separately identified"
+    },
+    "bao_diagnostic": {
+      "chi2_all_13": 10.44818774818937,
+      "A_all_13": 29.636130797779504,
+      "note": "Existing DR2 BAO vector; do not append to the Rev 15.4 combined block"
+    },
+    "bao_full_fit": {
+      "status": "PASS",
+      "omega_m_obs_given_IHD": 0.29707007053146056,
+      "chi2": 10.20200934900172,
+      "A": 29.53756131608535,
+      "omega_regression_abs": 3.766986722553156e-12,
+      "chi2_regression_abs": 3.907985046680551e-14,
+      "note": "Reproduces archived BAO-only IHD fit; remains observationally conditioned"
+    }
+  }
+}

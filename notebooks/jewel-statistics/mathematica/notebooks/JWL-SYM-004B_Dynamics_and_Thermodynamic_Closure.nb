@@ -1,0 +1,620 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     21766,        610]
+NotebookOptionsPosition[     17359,        531]
+NotebookOutlinePosition[     17816,        548]
+CellTagsIndexPosition[     17773,        545]
+WindowTitle->JWL M04B - Dynamics And Thermodynamic Closure
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["JWL M04B - Dynamics And Thermodynamic Closure", "Title",ExpressionUUID->"729a6caf-4dc9-4cd7-8099-2c757442165c"],
+
+Cell["\<\
+Status: implemented symbolic companion. Evaluate all cells; the final section \
+calls the emitter and writes \
+outputs/mathematica/JWL_M04B/JWL_M04B_symbolic_closure.json.\
+\>", "Text",ExpressionUUID->"aebb2522-289d-4cdc-8c01-c4bc334cb596"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+Built against JWL_04B_SPECIFICATION_rev8.md and its frozen SHA-256. Python \
+owns the numerical DP, saddle sweeps, H-theorem Monte Carlo, and alpha_T SVD. \
+Mathematica proves symbolic claims and emits diffable cross-check values.\
+\>", "Subtitle",ExpressionUUID->"c8e647fa-7e40-4b1f-b167-9ffa60eeb6a9"],
+
+Cell[CellGroupData[{
+
+Cell["1. Frozen Scope", "Section",ExpressionUUID->"c31f5c94-8e7d-4e4d-85a7-f795f41f5f39"],
+
+Cell["\<\
+M04B must not tune to the 840 nK marker and must not introduce a helium \
+phonon-roton model. The 840 nK pair g=0.91941, D=2.5184 is checked for the \
+relation g=1-Exp[-D], but it is not promoted to a fixed-point prediction \
+unless E_acc and rho_eq(g) are supplied.\
+\>", "Text",ExpressionUUID->"f957a3d2-051c-4fe1-9217-9631dcef4667"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+ClearAll[transitionAnchorD, transitionAnchorG];
+transitionAnchorD = 2.5184;
+transitionAnchorG = 0.91941;
+N[1 - Exp[-transitionAnchorD], 16] - transitionAnchorG\
+\>", "Input",
+ CellLabel->"In[1]:=",ExpressionUUID->"1d3b68e0-cd6a-4d41-b67a-041b47ca3680"],
+
+Cell[BoxData["1.55483642261256`*^-6"], "Output",
+ CellChangeTimes->{3.998273105885895*^9},
+ CellLabel->"Out[4]=",ExpressionUUID->"669fd0dd-dde3-4cc4-aee9-db3c1854f44d"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["2. Prove What Python Sampled", "Section",ExpressionUUID->"4d88689c-b858-4712-8e24-e3bffd051f42"],
+
+Cell["\<\
+Closed-form admissibility integral, flat-DOS log-slope monotonicity, Hagedorn \
+threshold bookkeeping, and availability/entropy identities are symbolic \
+obligations here.\
+\>", "Text",ExpressionUUID->"8f3e221d-3dbe-4159-8a6a-4681ebaba929"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+ClearAll[x, u, c, n, g, w];
+admissibilityIntegral = Integrate[1/((Exp[x] + 1) (Exp[-(x + u)] + 1)), {x, \
+-Infinity, Infinity}, Assumptions -> u > 0];
+FullSimplify[admissibilityIntegral == u/(1 - Exp[-u]), Assumptions -> u > 0]\
+\>", "Input",
+ CellLabel->"In[5]:=",ExpressionUUID->"219211d0-aa04-459a-a2ec-90d841deae42"],
+
+Cell[BoxData["True"], "Output",
+ CellChangeTimes->{3.998273106354126*^9},
+ CellLabel->"Out[7]=",ExpressionUUID->"18fede79-8c87-455f-bfda-5a699e4488f2"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+flatBound[u_] := 1/u - 1/(Exp[u] - 1);
+Series[flatBound[u], {u, 0, 5}]
+Reduce[D[flatBound[u], u] < 0 && u > 0, u, Reals]
+Limit[flatBound[u], u -> 0, Direction -> \"FromAbove\"]\
+\>", "Input",
+ CellLabel->"In[8]:=",ExpressionUUID->"6e2bce5f-742a-431b-95d3-bd2ae2ec9bb4"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   FractionBox["1", "2"], "-", 
+   FractionBox["u", "12"], "+", 
+   FractionBox[
+    SuperscriptBox["u", "3"], "720"], "-", 
+   FractionBox[
+    SuperscriptBox["u", "5"], "30240"], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "u", "]"}], "6"],
+    SeriesData[$CellContext`u, 0, {}, 0, 6, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`u, 0, {
+    Rational[1, 2], 
+    Rational[-1, 12], 0, 
+    Rational[1, 720], 0, 
+    Rational[-1, 30240]}, 0, 6, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{3.9982731064303007`*^9},
+ CellLabel->"Out[9]=",ExpressionUUID->"fa4f7448-04bf-4577-916e-c6385b93217a"],
+
+Cell[BoxData[
+ RowBox[{"u", ">", "0"}]], "Output",
+ CellChangeTimes->{3.998273106460446*^9},
+ CellLabel->"Out[10]=",ExpressionUUID->"27e0572b-70fe-4ed6-9374-0a5e285470e5"],
+
+Cell[BoxData[
+ FractionBox["1", "2"]], "Output",
+ CellChangeTimes->{3.998273106477126*^9},
+ CellLabel->"Out[11]=",ExpressionUUID->"1d5401a4-3564-4c4c-8d81-6aa407791df8"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+ag[n_, g_] := (1 - g n)^g (1 + (1 - g) n)^(1 - g);
+sg[n_, g_] := (1 + (1 - g) n) Log[1 + (1 - g) n] - n Log[n] - (1 - g n) Log[1 \
+- g n];
+FullSimplify[D[sg[n, g], n] - Log[ag[n, g]/n], Assumptions -> 0 < g < 1 && 0 \
+< n < 1/g]
+FullSimplify[(1/(w + g))/ag[1/(w + g), g] == 1/(w^g (1 + w)^(1 - g)), \
+Assumptions -> w > 0 && 0 < g < 1]\
+\>", "Input",
+ CellLabel->"In[12]:=",ExpressionUUID->"328f17df-89c3-4041-82ca-fb5003ced772"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.998273106555194*^9},
+ CellLabel->"Out[14]=",ExpressionUUID->"b02bb2eb-042d-48bb-8359-6f3807c09586"],
+
+Cell[BoxData["True"], "Output",
+ CellChangeTimes->{3.998273106579179*^9},
+ CellLabel->"Out[15]=",ExpressionUUID->"64271555-8e88-46df-b389-bd7a48d9d3c7"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["3. Settle Or Name The Open Questions", "Section",ExpressionUUID->"d72e7a4e-ff70-4d71-9e3e-b041124ac095"],
+
+Cell["\<\
+The generating-function closed form is tested as a formal series; the \
+heat-kernel functional equation remains null until frozen Pacc and H matrices \
+exist; the ordinary zeta Mellin strip is recorded as empty for alpha0=0.0054 \
+and alphaInfinity=1.6449.\
+\>", "Text",ExpressionUUID->"a967f85b-3448-40bc-b1a1-bf23e45f85a2"],
+
+Cell["\<\
+ClearAll[t, B, xx];
+(* See emitter for the formal-series coefficient proof against B == 1 + x \
+B^t. *)\
+\>", "Input",
+ CellLabel->"In[16]:=",ExpressionUUID->"d7fc5c01-20f5-403d-a380-9528d73eb4e3"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+ClearAll[ni, nj, gi, gj, gpi, gpj, wij, wji];
+Phi[n_, g_] := D[Log[ag[n, g]], g];
+curlij = Phi[ni, gi] gpi wij - Phi[nj, gj] gpj wji\
+\>", "Input",
+ CellLabel->"In[18]:=",ExpressionUUID->"62af67fb-9d39-4287-adb3-baab04368a98"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"gpi", " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "-", "gi"}], ")"}], " ", "ni"}]}], ")"}], 
+    RowBox[{
+     RowBox[{"-", "1"}], "+", "gi"}]], " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "-", 
+      RowBox[{"gi", " ", "ni"}]}], ")"}], 
+    RowBox[{"-", "gi"}]], " ", "wij", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "-", "gi"}], ")"}], " ", "ni"}]}], ")"}], 
+       RowBox[{"1", "-", "gi"}]], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "-", 
+         RowBox[{"gi", " ", "ni"}]}], ")"}], "gi"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", 
+         FractionBox[
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "-", "gi"}], ")"}], " ", "ni"}], 
+          RowBox[{"1", "+", 
+           RowBox[{
+            RowBox[{"(", 
+             RowBox[{"1", "-", "gi"}], ")"}], " ", "ni"}]}]]}], "-", 
+        RowBox[{"Log", "[", 
+         RowBox[{"1", "+", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "-", "gi"}], ")"}], " ", "ni"}]}], "]"}]}], ")"}]}], 
+     "+", 
+     RowBox[{
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "-", "gi"}], ")"}], " ", "ni"}]}], ")"}], 
+       RowBox[{"1", "-", "gi"}]], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "-", 
+         RowBox[{"gi", " ", "ni"}]}], ")"}], "gi"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", 
+         FractionBox[
+          RowBox[{"gi", " ", "ni"}], 
+          RowBox[{"1", "-", 
+           RowBox[{"gi", " ", "ni"}]}]]}], "+", 
+        RowBox[{"Log", "[", 
+         RowBox[{"1", "-", 
+          RowBox[{"gi", " ", "ni"}]}], "]"}]}], ")"}]}]}], ")"}]}], "-", 
+  RowBox[{"gpj", " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "-", "gj"}], ")"}], " ", "nj"}]}], ")"}], 
+    RowBox[{
+     RowBox[{"-", "1"}], "+", "gj"}]], " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "-", 
+      RowBox[{"gj", " ", "nj"}]}], ")"}], 
+    RowBox[{"-", "gj"}]], " ", "wji", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "-", "gj"}], ")"}], " ", "nj"}]}], ")"}], 
+       RowBox[{"1", "-", "gj"}]], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "-", 
+         RowBox[{"gj", " ", "nj"}]}], ")"}], "gj"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", 
+         FractionBox[
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "-", "gj"}], ")"}], " ", "nj"}], 
+          RowBox[{"1", "+", 
+           RowBox[{
+            RowBox[{"(", 
+             RowBox[{"1", "-", "gj"}], ")"}], " ", "nj"}]}]]}], "-", 
+        RowBox[{"Log", "[", 
+         RowBox[{"1", "+", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "-", "gj"}], ")"}], " ", "nj"}]}], "]"}]}], ")"}]}], 
+     "+", 
+     RowBox[{
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "-", "gj"}], ")"}], " ", "nj"}]}], ")"}], 
+       RowBox[{"1", "-", "gj"}]], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "-", 
+         RowBox[{"gj", " ", "nj"}]}], ")"}], "gj"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", 
+         FractionBox[
+          RowBox[{"gj", " ", "nj"}], 
+          RowBox[{"1", "-", 
+           RowBox[{"gj", " ", "nj"}]}]]}], "+", 
+        RowBox[{"Log", "[", 
+         RowBox[{"1", "-", 
+          RowBox[{"gj", " ", "nj"}]}], "]"}]}], ")"}]}]}], 
+    ")"}]}]}]], "Output",
+ CellChangeTimes->{3.998273106594265*^9},
+ CellLabel->"Out[20]=",ExpressionUUID->"45fb8a8b-8023-4d99-8820-8e57c59fb13c"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["4. Record Contract", "Section",ExpressionUUID->"b425ae35-3691-4a07-8e18-e821831bdb6d"],
+
+Cell["\<\
+The emitter writes symbolic results, Python reference values, and tolerances \
+under cross_check so tests can assert agreement rather than merely asserting \
+that cells evaluated.\
+\>", "Text",ExpressionUUID->"4331bb1e-c709-4218-8888-aa7f1866e559"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+Get[FileNameJoin[{NotebookDirectory[], \"..\", \"scripts\", \
+\"JWL_M04B_emit_record.wl\"}]];\
+\>", "Input",
+ CellLabel->"In[21]:=",ExpressionUUID->"0a16e58e-08de-414b-999b-38c8ad0a97cb"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"JWL_M04B\"\>", "\[InvisibleSpace]", "\<\" emitter\"\>"}],
+  SequenceForm["JWL_M04B", " emitter"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.998273106599847*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"0a0ed2d4-a2b1-47b6-921f-f93b87716849"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "0", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"root: /path/to/ihd-workspace/Documents/IHD \
+Programs and Builds/Jewel_Statistics\"\>"}],
+  SequenceForm[
+  "  ", 0, ". ", 
+   "root: /path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.998273106602407*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"d21c43e9-7c71-42f1-81c6-6b6bd44e84d7"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "1", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"kernel packages loaded\"\>"}],
+  SequenceForm["  ", 1, ". ", "kernel packages loaded"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9982731066042023`*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"be54a15f-4e49-4d92-898b-c57926a567db"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "2", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"rev8 spec hash verified\"\>"}],
+  SequenceForm["  ", 2, ". ", "rev8 spec hash verified"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.99827310871315*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"1924ff9d-1c3b-47e3-9867-eced677f37d8"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "3", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"admissibility integral verified = True\"\>"}],
+  SequenceForm["  ", 3, ". ", "admissibility integral verified = True"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.998273109057457*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"cb5f984c-ffc1-4cc2-8c84-8d6f6cdf4d49"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "4", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"bound monotonicity proved = True, limit = \
+1\\n-\\n2\"\>"}],
+  SequenceForm[
+  "  ", 4, ". ", "bound monotonicity proved = True, limit = 1\n-\n2"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.998273109086211*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"c91720c6-df4a-40d9-b3f8-617e94ea0736"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "5", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"Hagedorn threshold c = 1., matrix threshold c' = \
+2.\"\>"}],
+  SequenceForm[
+  "  ", 5, ". ", "Hagedorn threshold c = 1., matrix threshold c' = 2."],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9982731095121393`*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"1eef0b39-7cc6-45a6-b70b-b534f34597b6"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "6", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"availability endpoints = True, s prime identity \
+= True, Wu equivalence = True\"\>"}],
+  SequenceForm[
+  "  ", 6, ". ", 
+   "availability endpoints = True, s prime identity = True, Wu equivalence = \
+True"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.998273109538701*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"64cfef22-a9f8-4c99-8a78-8313d787471a"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "7", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"generating closed form formal order 8 verified = \
+True; full Sum proved = False\"\>"}],
+  SequenceForm[
+  "  ", 7, ". ", 
+   "generating closed form formal order 8 verified = True; full Sum proved = \
+False"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.998273129817387*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"2a0b430f-3f34-4107-8c0e-9cb0bf7e8075"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "8", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"zeta Mellin strip empty = True\"\>"}],
+  SequenceForm["  ", 8, ". ", "zeta Mellin strip empty = True"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.998273129817981*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"1aa6eb96-0462-41d8-b710-f22d50cba634"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "9", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"integrability condition recorded; route-c curl \
+zero = True\"\>"}],
+  SequenceForm[
+  "  ", 9, ". ", "integrability condition recorded; route-c curl zero = True"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9982731298183126`*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"994d5b7a-7cfa-4199-87f5-0a555e07a602"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "10", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"wrote /path/to/ihd-workspace/Documents/IHD \
+Programs and \
+Builds/Jewel_Statistics/outputs/mathematica/JWL_M04B/JWL_M04B_symbolic_\
+closure.json\"\>"}],
+  SequenceForm[
+  "  ", 10, ". ", 
+   "wrote /path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics/outputs/mathematica/JWL_M04B/JWL_M04B_symbolic_\
+closure.json"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.99827312983458*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"7146f46f-1424-4a6e-9580-575958e517e6"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"JWL_M04B\"\>", 
+   "\[InvisibleSpace]", "\<\" finished. validation_passed = \"\>", "\[InvisibleSpace]",
+    "True"}],
+  SequenceForm["JWL_M04B", " finished. validation_passed = ", True],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9982731298350687`*^9},
+ CellLabel->
+  "During evaluation of \
+In[21]:=",ExpressionUUID->"c15dc5d1-5d53-445f-9df0-0073ef0a2988"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{1322, 762},
+WindowMargins->{{Automatic, -113}, {23, Automatic}},
+WindowTitle->"JWL M04B - Dynamics And Thermodynamic Closure",
+FrontEndVersion->"15.0 for Mac OS X ARM (64-bit) (July 2, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"3df3cf50-9669-4764-9d8e-6a930bc6d718"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[635, 23, 117, 0, 96, "Title",ExpressionUUID->"729a6caf-4dc9-4cd7-8099-2c757442165c"],
+Cell[755, 25, 250, 4, 33, "Text",ExpressionUUID->"aebb2522-289d-4cdc-8c01-c4bc334cb596"],
+Cell[CellGroupData[{
+Cell[1030, 33, 313, 4, 83, "Subtitle",ExpressionUUID->"c8e647fa-7e40-4b1f-b167-9ffa60eeb6a9"],
+Cell[CellGroupData[{
+Cell[1368, 41, 89, 0, 66, "Section",ExpressionUUID->"c31f5c94-8e7d-4e4d-85a7-f795f41f5f39"],
+Cell[1460, 43, 345, 5, 55, "Text",ExpressionUUID->"f957a3d2-051c-4fe1-9217-9631dcef4667"],
+Cell[CellGroupData[{
+Cell[1830, 52, 262, 6, 81, "Input",ExpressionUUID->"1d3b68e0-cd6a-4d41-b67a-041b47ca3680"],
+Cell[2095, 60, 168, 2, 33, "Output",ExpressionUUID->"669fd0dd-dde3-4cc4-aee9-db3c1854f44d"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2312, 68, 102, 0, 66, "Section",ExpressionUUID->"4d88689c-b858-4712-8e24-e3bffd051f42"],
+Cell[2417, 70, 250, 4, 33, "Text",ExpressionUUID->"8f3e221d-3dbe-4159-8a6a-4681ebaba929"],
+Cell[CellGroupData[{
+Cell[2692, 78, 330, 6, 64, "Input",ExpressionUUID->"219211d0-aa04-459a-a2ec-90d841deae42"],
+Cell[3025, 86, 151, 2, 33, "Output",ExpressionUUID->"18fede79-8c87-455f-bfda-5a699e4488f2"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3213, 93, 279, 6, 81, "Input",ExpressionUUID->"6e2bce5f-742a-431b-95d3-bd2ae2ec9bb4"],
+Cell[3495, 101, 682, 21, 48, "Output",ExpressionUUID->"fa4f7448-04bf-4577-916e-c6385b93217a"],
+Cell[4180, 124, 171, 3, 33, "Output",ExpressionUUID->"27e0572b-70fe-4ed6-9374-0a5e285470e5"],
+Cell[4354, 129, 169, 3, 45, "Output",ExpressionUUID->"1d5401a4-3564-4c4c-8d81-6aa407791df8"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4560, 137, 439, 9, 81, "Input",ExpressionUUID->"328f17df-89c3-4041-82ca-fb5003ced772"],
+Cell[5002, 148, 149, 2, 33, "Output",ExpressionUUID->"b02bb2eb-042d-48bb-8359-6f3807c09586"],
+Cell[5154, 152, 152, 2, 33, "Output",ExpressionUUID->"64271555-8e88-46df-b389-bd7a48d9d3c7"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5355, 160, 110, 0, 66, "Section",ExpressionUUID->"d72e7a4e-ff70-4d71-9e3e-b041124ac095"],
+Cell[5468, 162, 335, 5, 55, "Text",ExpressionUUID->"a967f85b-3448-40bc-b1a1-bf23e45f85a2"],
+Cell[5806, 169, 207, 5, 46, "Input",ExpressionUUID->"d7fc5c01-20f5-403d-a380-9528d73eb4e3"],
+Cell[CellGroupData[{
+Cell[6038, 178, 236, 5, 64, "Input",ExpressionUUID->"62af67fb-9d39-4287-adb3-baab04368a98"],
+Cell[6277, 185, 4132, 138, 113, "Output",ExpressionUUID->"45fb8a8b-8023-4d99-8820-8e57c59fb13c"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[10458, 329, 92, 0, 66, "Section",ExpressionUUID->"b425ae35-3691-4a07-8e18-e821831bdb6d"],
+Cell[10553, 331, 258, 4, 33, "Text",ExpressionUUID->"4331bb1e-c709-4218-8888-aa7f1866e559"],
+Cell[CellGroupData[{
+Cell[10836, 339, 197, 4, 29, "Input",ExpressionUUID->"0a16e58e-08de-414b-999b-38c8ad0a97cb"],
+Cell[CellGroupData[{
+Cell[11058, 347, 323, 8, 23, "Print",ExpressionUUID->"0a0ed2d4-a2b1-47b6-921f-f93b87716849"],
+Cell[11384, 357, 542, 14, 23, "Print",ExpressionUUID->"d21c43e9-7c71-42f1-81c6-6b6bd44e84d7"],
+Cell[11929, 373, 419, 10, 23, "Print",ExpressionUUID->"be54a15f-4e49-4d92-898b-c57926a567db"],
+Cell[12351, 385, 418, 10, 23, "Print",ExpressionUUID->"1924ff9d-1c3b-47e3-9867-eced677f37d8"],
+Cell[12772, 397, 449, 10, 23, "Print",ExpressionUUID->"cb5f984c-ffc1-4cc2-8c84-8d6f6cdf4d49"],
+Cell[13224, 409, 478, 12, 60, "Print",ExpressionUUID->"c91720c6-df4a-40d9-b3f8-617e94ea0736"],
+Cell[13705, 423, 482, 12, 23, "Print",ExpressionUUID->"1eef0b39-7cc6-45a6-b70b-b534f34597b6"],
+Cell[14190, 437, 538, 14, 23, "Print",ExpressionUUID->"64cfef22-a9f8-4c99-8a78-8313d787471a"],
+Cell[14731, 453, 540, 14, 23, "Print",ExpressionUUID->"2a0b430f-3f34-4107-8c0e-9cb0bf7e8075"],
+Cell[15274, 469, 433, 10, 23, "Print",ExpressionUUID->"1aa6eb96-0462-41d8-b710-f22d50cba634"],
+Cell[15710, 481, 496, 12, 23, "Print",ExpressionUUID->"994d5b7a-7cfa-4199-87f5-0a555e07a602"],
+Cell[16209, 495, 669, 17, 23, "Print",ExpressionUUID->"7146f46f-1424-4a6e-9580-575958e517e6"],
+Cell[16881, 514, 414, 10, 23, "Print",ExpressionUUID->"c15dc5d1-5d53-445f-9df0-0073ef0a2988"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

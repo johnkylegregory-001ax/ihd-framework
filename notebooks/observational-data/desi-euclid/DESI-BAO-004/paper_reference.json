@@ -1,0 +1,29 @@
+{
+  "id": "DESI-BAO-004",
+  "title": "Diffusive dark fluids with Planck-2018 and DESI BAO DR2 Measurements",
+  "authors": [
+    "Shambel Sahlu",
+    "Amare Abebe"
+  ],
+  "date": "2026-03-03",
+  "updated": "2026-10-29T07:51:50Z",
+  "arxiv_id": "2603.02828",
+  "doi": "10.62869/001c.172551",
+  "arxiv_version": "v3",
+  "pdf_source_url": "https://arxiv.org/pdf/2603.02828v3",
+  "pdf_location": "01_DESI_BAO/2026_Sahlu_Diffusive_dark_fluids_with_Planck_2018_and_DESI_arxiv260302828v3.pdf",
+  "pdf_sha256": "b3e8ea9df8422758bbed3f5b22c588ecd517a737851b46fd0e4a947eb50edc05",
+  "pdf_pages": 11,
+  "pdf_bytes": 1130943,
+  "research_category": "01_DESI_BAO",
+  "secondary_categories": [],
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "ihd_relevance": "D_M/r_d, D_H/r_d, D_V/r_d constrain IHD H(z), distances and the fitted observational matter branch.",
+  "verification_status": "VERIFIED",
+  "paper_specific_likelihood_status": "UNAVAILABLE",
+  "product_availability_note": "New weekly paper: public product links require separate verification before fitting.",
+  "canonical_source_url": "https://arxiv.org/abs/2603.02828",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/DESI-BAO-004"
+}

@@ -1,0 +1,117 @@
+{
+ "floor": {
+  "floor_bit": 134.3144555011829,
+  "films": 28,
+  "span_bits": 27.7552270497426,
+  "floor_temperature_K": 2.2548817689350783e+31,
+  "floor_cells_over_info": 4.0,
+  "round_trip_floor": 875.816683372594,
+  "t_scr": 876.8997769322049,
+  "round_trip_outermost": 698.8582350008678,
+  "log2_temperature_ratio": 31.73248169135053
+ },
+ "schwarzschild": {
+  "gravitons": {
+   "power": 3.836736401279864e-06,
+   "bits_per_step": 0.0003857108125446836,
+   "entropy_ratio": 1.3481683170916523
+  },
+  "photons": {
+   "power": 3.36385379642754e-05,
+   "bits_per_step": 0.0033817146798742065,
+   "entropy_ratio": 1.5002499806789096
+  },
+  "total": {
+   "power": 3.747527436555526e-05,
+   "bits_per_step": 0.00376742549241889,
+   "steps_per_bit": 265.43325196802925,
+   "open_channel_equivalent": 0.09041821181805336,
+   "entropy_ratio": 1.4846797876775013
+  }
+ },
+ "evaporation": {
+  "well_bits": 134.07330979989757,
+  "entropy_bits": 5.948947767175957e+80,
+  "lifetime_gyr": 2.8562937539815123e+63,
+  "depth_steps": 1.579048551629461e+83
+ },
+ "kerr": {
+  "energy_bits_per_step": 0.0411310669569863,
+  "heat_bits_per_step": 0.006665998561823982,
+  "heat_fraction": 0.16206724150372986
+ },
+ "absorption": {
+  "absorbed_W": 12845517.869712148,
+  "photons_per_second": 1.1595008369526709e+29,
+  "entropy_gain_factor": 2676024525.292546,
+  "open_channels": 3.0757229826419226e+18,
+  "bits_per_step_per_channel": 5.3045238962719955e+17,
+  "bits_written_per_step": 1.6315246059737054e+36,
+  "halvings_until_no_films": 27.6308989147404,
+  "halvings_until_balance": 31.608153556348327,
+  "gyr_until_no_films": 334.55333808224725,
+  "gyr_until_balance": 382.87631812265914
+ },
+ "films_emission": {
+  "kirchhoff_ratio_range": [
+   0.9999999999999982,
+   1.000000000000002
+  ],
+  "rows": {
+   "0.1": {
+    "power_ratio": 0.9994691202989618,
+    "averaged_ratio": 0.9994690586633035,
+    "film_share": 0.17868869695054648,
+    "fringe_contrast": 1.1075697142512875,
+    "abs_rho_at_0.38": 0.036624023732309545
+   },
+   "0.5": {
+    "power_ratio": 0.9891775951624404,
+    "averaged_ratio": 0.989177387949595,
+    "film_share": 0.604832723756892,
+    "fringe_contrast": 1.5802392067821085,
+    "abs_rho_at_0.38": 0.16371148695863344
+   },
+   "0.7": {
+    "power_ratio": 0.9807387749836417,
+    "averaged_ratio": 0.9807385276175653,
+    "film_share": 0.7179274277848706,
+    "fringe_contrast": 1.8356134315592005,
+    "abs_rho_at_0.38": 0.2171226413450007
+   },
+   "1.0": {
+    "power_ratio": 0.9657495294804972,
+    "averaged_ratio": 0.9657492411951747,
+    "film_share": 0.8247343646065297,
+    "fringe_contrast": 2.239036299102079,
+    "abs_rho_at_0.38": 0.2868963931399111
+   },
+   "2.0": {
+    "power_ratio": 0.9086045798134358,
+    "averaged_ratio": 0.9086042264872237,
+    "film_share": 0.956108121339284,
+    "fringe_contrast": 3.670736994743985,
+    "abs_rho_at_0.38": 0.45515660804635527
+   }
+  },
+  "kerr": {
+   "0.1": {
+    "energy_ratio": 0.9990049044347412,
+    "heat_ratio": 0.9983718857332858
+   },
+   "0.7": {
+    "energy_ratio": 0.973184794948759,
+    "heat_ratio": 0.9554545437350948
+   },
+   "1.0": {
+    "energy_ratio": 0.9565405871502666,
+    "heat_ratio": 0.9275908230095389
+   }
+  }
+ },
+ "temperature": {
+  "1/4 nat (one nat on each cell of the film above the floor)": 1.0,
+  "one bit": 0.36067376022224085,
+  "one nat": 0.25
+ }
+}

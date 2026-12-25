@@ -1,0 +1,66 @@
+{
+  "study": "IHD-WEB-033",
+  "date_pacific": "2026-12-13",
+  "files": [
+    {
+      "path": "01_energy_dictionary.png",
+      "bytes": 94732,
+      "sha256": "6c8c4e4c4c94ce9e49bf03b3e4b8f6a32fcc60b0908dda27ed713f9b61f198b8"
+    },
+    {
+      "path": "02_entropy_dictionary.png",
+      "bytes": 87739,
+      "sha256": "5f1972f1148164800b9e589ca1a455c8ca66a14ebad98f0d9e4d5bbbd16f8ece"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 2382,
+      "sha256": "a9b54bf06e969e4ad9277b92b38a3760b3d3bc6f3de3ad806eeec35e4aa12b59"
+    },
+    {
+      "path": "IHD-WEB-033_Coarse_State_and_Metric_Energy.md",
+      "bytes": 22652,
+      "sha256": "6a843b27daf19d0bdf4a13466e1353de565a6cc67e229362e888dcd83c5e993b"
+    },
+    {
+      "path": "IHD-WEB-033_Executed.ipynb",
+      "bytes": 251433,
+      "sha256": "bbfd524da097ec55efba043910dc3c3617786d78a5056c2ed5119818658f6079"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2073,
+      "sha256": "8896e2ed568fb4c90fc1aea74b100e1d29e0266df43f526644c2afe2eef91d66"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 4597,
+      "sha256": "5b4e3153c7a3d0e9436f3b098354d35f8b7665a7210deb8282fdff38b9c9540f"
+    },
+    {
+      "path": "coarse_bath_dictionary.py",
+      "bytes": 16049,
+      "sha256": "6be09d4a882b339c63cc77871824565e7f940af23a7e967324fafc00a3bc8e9d"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 146,
+      "sha256": "b6dfe4e22f8b199bacc4cb8b63b9b3e5393f2af7105286a2e9863905792e5acf"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 3410,
+      "sha256": "b85943761e44fcc5d0bf2bed26be87f97a4251a553a693bf54330dbe5626dc09"
+    },
+    {
+      "path": "results.json",
+      "bytes": 39209,
+      "sha256": "76cdd8e87f9de0163b357829b6df248974585ee57cc68d98ec9bee934993de91"
+    },
+    {
+      "path": "thermodynamic_controls.csv",
+      "bytes": 5035,
+      "sha256": "7d09e68db252604b7792bd396e630bb986e192520eb46f31d1d94aa87cb8089f"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "paper_id": "DESI-LYA-006",
+  "program": "LYA",
+  "notebook_identifier": "IHD-LYA-006",
+  "status": "EXECUTED; see results JSON for PASS/FAIL/UNRESOLVED gates",
+  "notebook_path": "IHD-LYA-006.ipynb",
+  "results_path": "IHD-LYA-006_results.json"
+}

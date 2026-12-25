@@ -1,0 +1,51 @@
+{
+  "id": "EXT-003",
+  "arxiv_id": "2607.28918",
+  "research_category": "08_EXTERNAL_COSMOLOGY",
+  "secondary_categories": [],
+  "ihd_relevance": "Model-agnostic expansion inference is a comparison or potential likelihood input, subject to covariance review.",
+  "verification_status": "VERIFIED",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/EXT-003",
+  "associated_datasets": [
+    "DESI_DR1_DR2_evalue_inputs"
+  ],
+  "associated_code": [
+    "desi-evalue-paper"
+  ],
+  "canonical_source_url": "https://arxiv.org/abs/2607.28918",
+  "title": "An E-value Reanalysis of DESI's Dynamical Dark Energy Signal",
+  "authors": [
+    "Jinyoung Kim",
+    "David F. Mota",
+    "Andrius Tamosiunas"
+  ],
+  "date": "2026-07-31",
+  "updated": "2026-10-22T04:43:10Z",
+  "arxiv_version": "v3",
+  "doi": "",
+  "pdf_source_url": "https://arxiv.org/pdf/2607.28918v3",
+  "pdf_location": "08_EXTERNAL_COSMOLOGY/2026_Kim_DESI_Dark_Energy_E_Value_Reanalysis_arxiv260728918v3.pdf",
+  "pdf_sha256": "cd45e35317222cc9ba884cdc9ffa1b513307f14e33d46c4541f473cb514e94df",
+  "pdf_pages": 28,
+  "pdf_bytes": 848990,
+  "associated_dataset_ids": [
+    "DS-0174",
+    "DS-0175",
+    "DS-0176",
+    "DS-0177",
+    "DS-0178",
+    "DS-0179",
+    "DS-0180",
+    "DS-0181",
+    "DS-0182",
+    "DS-0183",
+    "DS-0184",
+    "DS-0185",
+    "DS-0186",
+    "DS-0187",
+    "DS-0188",
+    "DS-0189"
+  ],
+  "paper_specific_likelihood_status": "AVAILABLE",
+  "product_availability_note": "Authors' pinned code and public DESI DR1/DR2 BAO products are local; test is a statistical reanalysis of overlapping releases."
+}

@@ -1,0 +1,90 @@
+{
+  "study": "IHD-WEB-039",
+  "date_pacific": "2026-12-17",
+  "excludes": [
+    "manifest.json",
+    "__pycache__/"
+  ],
+  "files": [
+    {
+      "path": "01_native_lapse_selection.png",
+      "bytes": 76975,
+      "sha256": "23d93efc867a2ab87f7eec54dbfd4bebce877f6b563949941e254f0f92f1a7f5"
+    },
+    {
+      "path": "02_mirror_population_weight.png",
+      "bytes": 123009,
+      "sha256": "35dfa5ded8634e5d9562e1c9bb9700929986cf25f9d2def1a309c60760b4c4af"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 3380,
+      "sha256": "2b62dc5f628e550021228f81a6575e691e6c295ac4f109ec823f626bfa054ec0"
+    },
+    {
+      "path": "IHD-WEB-039_Coupling_Selection_Rules.ipynb",
+      "bytes": 298032,
+      "sha256": "99faf9c790aa4c4fc76f33e914fd8ed966a8ed0bd83203e1f69643f01fdf7dad"
+    },
+    {
+      "path": "IHD-WEB-039_Coupling_Selection_Rules.md",
+      "bytes": 19515,
+      "sha256": "4a47efd10935bd8267c6ac92cdf28b80ee15b1a0568078b56d988f70702c2d9f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2835,
+      "sha256": "66da3d08c2f88699e96381951949c9be37396809254acc960d9e2b818ee39fa1"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 5038,
+      "sha256": "ced88f0899c6250f0c287e577c6a88f8bddd2e79ce063e9c116804cc3c21a46f"
+    },
+    {
+      "path": "coupling_selection.py",
+      "bytes": 16419,
+      "sha256": "3e12b398fd744ed6391f4ab632c9fa2f1d034dfa37137bc8379f6a47f3b03b39"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 146,
+      "sha256": "b6dfe4e22f8b199bacc4cb8b63b9b3e5393f2af7105286a2e9863905792e5acf"
+    },
+    {
+      "path": "exchange_graph_controls.csv",
+      "bytes": 308,
+      "sha256": "d636a01a0d653d57308d5d7a293bddf817039a480961640d2081a541ead4390b"
+    },
+    {
+      "path": "mirror_thermal_sweep.csv",
+      "bytes": 54059,
+      "sha256": "72cb5e3e3827adc452d158a6984961d1216c6a6e749b7725b37e33de235a246f"
+    },
+    {
+      "path": "native_vertex_controls.csv",
+      "bytes": 11738,
+      "sha256": "ef96fb1c10e028fb7f07f65761bb009b7332f53606d8e1f06d0efb67b1e81aec"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 4081,
+      "sha256": "6f1a30cdbbd83f1d1b78b5d578a5e6c62508a43b5329f010dde2769c79effb52"
+    },
+    {
+      "path": "quartic_selection_controls.csv",
+      "bytes": 602,
+      "sha256": "3b17f2533a9fd1856661d2650176360db58cf8538c73dfbeb8a6f2b04c341f1d"
+    },
+    {
+      "path": "quartic_state_controls.csv",
+      "bytes": 1215,
+      "sha256": "5ab041a87d8fb9b0e5c31a77793fcf09cd4c5dd004f055987cf0eb1db71a6c94"
+    },
+    {
+      "path": "results.json",
+      "bytes": 36388,
+      "sha256": "5a780d670b502eae14eb6909811f4ad233815769391b1491066c76f93aad8c07"
+    }
+  ]
+}

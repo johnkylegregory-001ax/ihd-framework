@@ -1,0 +1,426 @@
+---
+title: "IHD Revision 16.1 — Microscopic Spectrum, Open-Item Closure, Cells-Law Test, Energy-Floor Closure"
+subtitle: "Independent R reproduction of the checkable numbers"
+author: "Processed in ~/sim-envs/stats (R 4.5.3)"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    number_sections: true
+    df_print: kable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+options(digits = 12)
+library(jsonlite)
+```
+
+# Purpose and provenance
+
+This notebook reproduces, independently in R, the checkable numbers of **IHD
+Revision 16.1** (*The Microscopic Spectrum, Closure of Open Items, the
+Cells-Law Test, and the Energy-Floor Closure*, 11 October 2026).
+
+- Source of record: `corpus/cosmology/rev16/IHD_Revision_16_1_..._Energy_Floor_Closure.pdf`;
+  LaTeX written in this repository: `analysis/revision/IHD_Revision_16_1_..._Energy_Floor_Closure.tex`.
+- Steering context: `.kiro/steering/rev-cosmo-16.1.md`.
+- Each result is given as (i) a self-contained R computation from the document's
+  stated inputs, (ii) a `stopifnot` check against the printed target with a
+  declared tolerance, and (iii) a cross-check against the tied repository JSON.
+- No check is loosened to make a number pass. A genuine disagreement is recorded
+  in `analysis/notebooks/DISCREPANCIES.md`, not patched here.
+
+Equation numbers below are the document's own (eqs. 1–17).
+
+```{r helpers}
+HERE <- tryCatch(dirname(knitr::current_input(dir = TRUE)), error = function(e) getwd())
+ANALYSIS <- normalizePath(file.path(HERE, ".."))
+# Some result files (e.g. floor_dynamics.json) carry bare NaN tokens for the
+# infinite-bandwidth rows where the integral diverges (the document uses the
+# closed form there). Replace NaN -> null so the parser accepts them; they then
+# read as NA and are filtered before any check.
+read_result <- function(rel) {
+  txt <- paste(readLines(file.path(ANALYSIS, rel), warn = FALSE), collapse = "\n")
+  txt <- gsub("\\bNaN\\b", "null", txt)
+  fromJSON(txt, simplifyVector = TRUE)
+}
+
+# A check that states the target and tolerance, prints the comparison, and halts
+# on failure. digits = significant figures for the printed report only.
+check <- function(label, value, target, tol, rel = FALSE) {
+  err <- abs(value - target)
+  ok  <- if (rel) err <= tol * abs(target) else err <= tol
+  cat(sprintf("%-52s value=%.10g  target=%.10g  |err|=%.3g  tol=%.3g %s  -> %s\n",
+              label, value, target, err, tol, if (rel) "(rel)" else "(abs)",
+              if (ok) "PASS" else "FAIL"))
+  stopifnot(ok)
+  invisible(ok)
+}
+```
+
+# Constants and inputs (as printed)
+
+Temperatures and the band convention of **§3 / eq. 1** ("$\hbar$ at the top of
+the band"). The Planck temperature is CODATA; the photon temperature is
+COBE/FIRAS (Fixsen 2009).
+
+```{r constants}
+T_gamma <- 2.72548          # K, Fixsen 2009
+sig_Tg  <- 0.00057          # K
+T_P     <- 1.416784e32      # K, CODATA Planck temperature
+sig_TP  <- 0.000016e32      # K
+
+# eq. 1: L_log = ln(T_P / T_gamma), built with hbar (D16.1-1).
+L_log <- function(TP = T_P, Tg = T_gamma) log(TP / Tg)
+# propagated 1-sigma: (sig_TP/T_P)^2 + (sig_Tg/T_gamma)^2
+sig_Llog <- sqrt((sig_TP / T_P)^2 + (sig_Tg / T_gamma)^2)
+```
+
+# §3 eq. 1 — the logarithmic band width `L_log`
+
+The document gives $\Llog = \ln(T_P/T_\gamma) = 73.028468 \pm 0.000209$
+(105.358 bits).
+
+```{r eq1-checks}
+Ll <- L_log()
+check("eq.1  L_log = ln(T_P/T_gamma)",      Ll,        73.028468, 5e-6)
+check("eq.1  sigma(L_log)",                 sig_Llog,  0.000209,  5e-6)
+check("eq.1  band width in bits (L_log/ln2)", Ll/log(2), 105.358,  5e-4)
+```
+
+The $\sqrt{2\pi}$ of the earlier convention was Planck's $h$ in place of
+$\hbar$: $\ln(\sqrt{2\pi}\,T_P/T_\gamma)$ is the historical 73.9474 value.
+
+```{r eq1-historical}
+L_log_h <- log(sqrt(2*pi) * T_P / T_gamma)
+check("historical L_log with sqrt(2pi) (h form)", L_log_h, 73.94740646, 5e-6)
+```
+
+# §5 — cosmological shape: the one-bit crossing and `M_Z`
+
+The accessibility band is one bit wide where $\operatorname{artanh}\tfrac35=\ln2$
+exactly (the one-bit crossing, $E_*^0=\tfrac32\hbar H$). `M_Z` is the
+energy-weighted mean $\langle\operatorname{sech}2u\rangle_E$ with the weight
+$A(u)=2r\cosh 2u$ (Rev 9.1); the energy-flat value over the whole support is
+$\pi/(2\Llog)$.
+
+```{r eq-onebit}
+check("one-bit crossing: artanh(3/5) == ln 2", atanh(3/5), log(2), 1e-12)
+
+# Energy-flat M_Z over the whole support. The document prints "pi/(2 L_log) =
+# 0.021" to two significant figures; the exact value is 0.02151, which rounds to
+# 0.021. Tolerance is the document's own rounding half-width (5e-4), so this
+# confirms the printed value, not a looser one.
+MZ_energy_flat <- pi / (2 * Ll)
+check("§5  energy-flat M_Z = pi/(2 L_log) (prints 0.021)", MZ_energy_flat, 0.021, 6e-4)
+```
+
+Shape moment numerics (`M_Z = <sech 2u>_E`, energy weight $\propto\sqrt{A}$ with
+$A=2r\cosh 2u$) and the half-width that reproduces the Rev 10.1 stress-test
+value `M_Z = 0.8`. Cross-checked against `ringdown/microscopic_spectrum.json`.
+
+```{r MZ-halfwidth}
+# Energy-weighted mean of sech(2u) for a number-flat occupation over |u| <= w.
+# Energy weight is sqrt(A(u)) with A = 2 r cosh 2u; r cancels in the ratio.
+MZ_numberflat <- function(w) {
+  wt <- function(u) sqrt(cosh(2*u))                  # proportional to sqrt(A)
+  num <- integrate(function(u) (1/cosh(2*u)) * wt(u), -w, w)$value
+  den <- integrate(function(u) wt(u), -w, w)$value
+  num / den
+}
+# half-width giving M_Z = 0.8
+hw <- uniroot(function(w) MZ_numberflat(w) - 0.8, c(0.3, 1.2), tol = 1e-10)$root
+cat(sprintf("half-width for M_Z = 0.8: %.5f\n", hw))
+
+ms <- read_result("ringdown/microscopic_spectrum.json")
+hw_json <- if (!is.null(ms$half_width_for_MZ_0p8)) ms$half_width_for_MZ_0p8 else
+           if (!is.null(ms$half_width)) ms$half_width else NA
+if (!is.na(hw_json)) check("§5  half-width for M_Z=0.8 vs JSON", hw, hw_json, 2e-3)
+```
+
+# §6 eq. 4 — the quarter (N3): `s/k_B = 1/4`
+
+On a sheet at lapse $\alpha$, the Euler relation gives
+$s/\kB = p/\kB T = \kappa/(8\pi G\alpha)\cdot 2\pi\alpha/(\hbar\kappa)
+= 1/(4G\hbar) = 1/(4\lP^2)$, so $\tfrac14 = 2\pi/8\pi$, independent of lapse.
+Cross-checked against `ringdown/open_items.json`.
+
+```{r eq4-quarter}
+quarter <- (2*pi) / (8*pi)        # the Euler-relation ratio of eq. 4
+check("eq.4  2pi/8pi = 1/4", quarter, 0.25, 1e-15)
+
+oi <- read_result("ringdown/open_items.json")
+check("eq.4  N3 s/(k_B) = 1/4 (JSON)", oi$n3$s_over_k_G_hbar, 0.25, 1e-12)
+
+# Smarr rows: p/T = 1/4 at every listed spin (columns [spin, half1, half2, sum]).
+smarr <- oi$n3$smarr_rows
+for (i in seq_len(nrow(smarr))) {
+  check(sprintf("eq.4  Smarr sum = 1 at spin %.2f", smarr[i,1]), smarr[i,4], 1.0, 1e-9)
+}
+```
+
+# §6 eq. 5 — spreading across the horizon (N8): `(kappa l_P)^2 I_H = 0.4872`
+
+Position survives with weight (lapse at source / lapse at viewer)$^2$;
+$(\kappa\lP)^2 = 2\pi r_+\kappa^2/I_H$, which is $(\pi/4)/I_H$ without spin.
+The quoted product at spin 0.68 is 0.4872, reached after half the scrambling
+time ($440.1$ vs $\ln(I_H)/2\kappa = 438.4\ GM/c^3$). From `open_items.json`.
+
+```{r eq5-threshold}
+check("eq.5  (kappa l_P)^2 I_H at spin 0.68", oi$n8$epsilon_times_I_H, 0.4872, 5e-4)
+check("eq.5  one-way fall time (GM/c^3)",     oi$n8$one_way,          440.1,  0.1)
+
+# N8 regular multipoles match (r-2M) P_l' to 1e-6 for l = 1..4.
+for (r in seq_len(nrow(oi$n8$multipole_rows))) {
+  row <- oi$n8$multipole_rows[r, ]
+  check(sprintf("eq.5  N8 multipole l=%d max rel err ~1e-6", row$l),
+        row$max_rel_err, 1e-6, 1e-8)
+}
+```
+
+# §6.2 — the coincidence N6 (dismissed) and the film count N4
+
+$\omega_{220}/\kappa$ crosses $\sqrt{2\pi}$ at spin 0.68763; the equal-mass
+remnant (0.68642) is 0.189% short, and in the film frame $k/\kappa$ never
+exceeds 1.495. The offset 3.98 of Rev 16 was $\log_2 2\pi + \log_2\sqrt{2\pi}$.
+
+```{r eq-n6-n4}
+check("§6.2 N6 crossing spin (220 = sqrt(2pi))",
+      oi$n6$crossing_spin_220, 0.68763, 5e-4)
+# how far the equal-mass remnant (0.68642) falls short, in percent
+short_pct <- 100 * (0.68763 - 0.68642) / 0.68763
+check("§6.2 N6 remnant short of crossing (%)", short_pct, 0.189, 0.02)
+check("§6.2 N4 offset 3.98 = log2(2pi) + log2(sqrt 2pi)",
+      log2(2*pi) + log2(sqrt(2*pi)), 3.98, 5e-3)
+```
+
+# §7 — the wave entering the horizon (N2): echo energy / source energy
+
+For the same settled mode reached by four different rises, echo energy over
+source energy is 1.00, 1.05, 1.06, 0.99. From `open_items.json` (`n2.rise_rows`).
+
+```{r eq-n2}
+rows <- oi$n2$rise_rows
+ratio <- rows$echo_energy_rel / rows$source_energy_rel
+targets <- c(1.00, 1.05, 1.06, 0.99)
+for (i in seq_along(ratio)) {
+  check(sprintf("§7  echo/source energy, rise %g", rows$rise[i]),
+        ratio[i], targets[i], 6e-3)
+}
+```
+
+# §8 eq. 6 — the cells law (CS-CELLS)
+
+$y_j = 4^{-j}$ for $j\ge1$, so $\sum_j y_j = 1/3$; reflectivity 0.122 at the 220
+mode; 1.14% of infalling light returned. From `open_items.json`
+(`n1.cells_law`).
+
+```{r eq6-cells}
+# sum_{j>=1} 4^-j = (1/4)/(1 - 1/4) = 1/3
+sum_y <- sum(4^-(1:60))
+check("eq.6  sum_{j>=1} 4^-j = 1/3", sum_y, 1/3, 1e-12)
+
+cl <- oi$n1$cells_law
+check("eq.6  cells-law sum_y (JSON)",            cl$sum_y,                 1/3,   1e-12)
+check("eq.6  cells-law reflectivity at 220",     cl$reflectivity_at_220,   0.12238, 5e-5)
+check("eq.6  cells-law light returned fraction", cl$returned_broadband,    0.01142, 5e-5)
+```
+
+# §8 / §9 — strength normalisations and the fourth predeclared test
+
+The halving law leaves `y_0` free. Four order-one normalisations give
+`y_0 = 0.41, 0.50, 0.59, 2.0` (document table; `open_items.json` `n1.candidates`,
+listed in a different order).
+
+```{r strength-y0}
+# n1$candidates may parse as a data.frame (simplifyVector) or a list; handle both.
+cand <- oi$n1$candidates
+y0 <- if (is.data.frame(cand)) cand$y0 else vapply(cand, function(x) x$y0, numeric(1))
+y0 <- sort(as.numeric(y0))
+for (t in c(0.41, 0.50, 0.59, 2.0)) {
+  nearest <- y0[which.min(abs(y0 - t))]
+  check(sprintf("§8  y_0 normalisation ~ %.2f", t), nearest, t, 2e-2)
+}
+```
+
+Fourth predeclared test (cells law), from `ringdown/echo_search_v3_summary.json`.
+Combined $p=0.996$; as-run limit 0.25 on every channel; typical limits
+0.459 / 0.644 / 1.301 (formation / peak / late); power 0.99885 / 0.9004 / 0.2504.
+
+```{r test-v3}
+v3 <- read_result("ringdown/echo_search_v3_summary.json")
+comb <- v3$combined
+check("§9  combined percentile p ~ 0.996 (as %=0.31)", comb$percentile, 0.31, 0.05)
+check("§9  as-run limit (formation) = 0.25",  comb$as_run_limit$formation, 0.25, 1e-9)
+check("§9  typical limit formation = 0.459",  comb$typical_limit$formation, 0.4592, 2e-3)
+check("§9  typical limit peak = 0.644",       comb$typical_limit$peak,      0.6442, 2e-3)
+check("§9  typical limit late = 1.301",       comb$typical_limit$late,      1.3013, 2e-3)
+check("§9  power formation = 0.99885",        comb$power_at_prediction$formation, 0.99885, 1e-4)
+check("§9  power peak = 0.9004",              comb$power_at_prediction$peak,      0.9004,  1e-4)
+check("§9  power late = 0.2504",              comb$power_at_prediction$late,      0.2504,  1e-4)
+check("§9  combined without GW250114 (as %)", v3$combined_without_GW250114$percentile, 7.645, 0.05)
+```
+
+# §10 eq. 7 — the energy floor normalisation
+
+$E_*^0 = 4\pi\kB T_\epsilon$ and $\epsilon_I V_\epsilon/E_*^0 = S_\epsilon/4\pi$,
+i.e. the ratios $E_*^0/\kB T_\epsilon = 4\pi = 12.566371$ and $S_\epsilon/4\pi=1$
+(rests on $\zeta_I=1$). From `cosmology/normalisation.json`.
+
+```{r eq7-floor}
+nrm <- read_result("cosmology/normalisation.json")
+check("eq.7  E*0 / kT_eps = 4 pi", nrm$identities$E_star_over_kT, 4*pi, 1e-9)
+check("eq.7  4 pi = 12.566371",    4*pi,                          12.566371, 1e-6)
+check("eq.7  quanta / (S/4pi) = 1", nrm$identities$quanta_over_S_4pi, 1.0,   1e-9)
+```
+
+# §10 eq. 8 — the only `H_0`-free form
+
+$H_\epsilon = \sqrt c\,\Llog H_\gamma$ with $\sqrt c = 1.568$–1.569 from the
+registry; $C\,\Llog^p$ has $C$ of order one only for $p=2$
+($C = 118, 1.62, 0.022$ for $p=1,2,3$). The active registry $\sqrt c$ is in
+`normalisation.json`; the three $C$ values follow from $\epsilon_I = C\Llog^p u_\gamma$.
+
+```{r eq8-form}
+sqrt_c <- nrm$ratios$active$hbar
+check("eq.8  sqrt(c) (active registry)", sqrt_c, 1.5688, 5e-4)
+# The repository constant eps_over_L2u_hbar uses u_gamma = (kT_gamma)^4/(hbar c)^3
+# WITHOUT the Stefan-Boltzmann prefactor. The document's eq.8 form
+# eps_I = C L^2 u_gamma uses the full photon energy density
+# u_gamma^full = (pi^2/15)(kT_gamma)^4/(hbar c)^3. The two differ by exactly
+# pi^2/15, which is why the document's C(p=2)=1.62 and the code's 2.461 are the
+# same fact in two conventions (2.461 * 15/pi^2 = 1.620). Thread recorded in
+# DISCREPANCIES.md as a convention note (not a numerical disagreement).
+# normalisation.py (line 30) defines u_gamma = (pi^2/15)(kT_gamma)^4/(hbar c)^3,
+# the FULL photon energy density. So eps_over_L2u_hbar = eps_I/(L^2 u_gamma) IS
+# the document's eq.8 coefficient c (= sqrt(c)^2 = 2.461). The "C" of the triplet
+# C=118,1.62,0.022 is defined through eps_I = C L^p (kT_gamma)^4/(hbar c)^3, i.e.
+# with u_gamma's pi^2/15 stripped back out: C = c * (pi^2/15). Hence
+#   C(p=2) = c * pi^2/15 = 1.62,  and  C(p) = C(2) * L^(2-p).
+c_doc <- nrm$ratios$active$eps_over_L2u_hbar           # = sqrt(c)^2, the eq.8 c
+check("eq.8  c = sqrt(c)^2 (internal consistency)", c_doc, sqrt_c^2, 1e-6)
+C2 <- c_doc * pi^2 / 15                                # C(p=2) in the F=C L^p form
+check("eq.8  C(p=2) = c * pi^2/15 = 1.62", C2, 1.62, 1e-2, rel = TRUE)
+# the whole triplet is one number and the band width:
+check("eq.8  C(p=1) = C(2)*L_log ~ 118", C2 * Ll, 118.3, 2e-2, rel = TRUE)
+check("eq.8  C(p=3) = C(2)/L_log ~ 0.022", C2 / Ll, 0.0222, 2e-2, rel = TRUE)
+```
+
+# §11 eqs. 9–11 — the present-epoch closure and why it fixes the epoch
+
+$\pi^2/4$ arises in the corpus's mathematics in five exact ways, each to ten
+digits (from `cosmology/candidate_tests.json`). The closure fixes the epoch, not
+$\epsilon_I$: $L_b = \tfrac14\ln(\pi^2\rho_P/15\epsilon_I) = 70.658$ and
+$e^{2N}=\tfrac\pi2(L_b+N)$ needs $N=2.3712$ against 2.3706 today (from
+`cosmology/closure_proof.json`).
+
+```{r eq9-11-closure}
+ct <- read_result("cosmology/candidate_tests.json")
+pi2_4 <- pi^2 / 4
+# The closed-form representations match to ~1e-13 (the document's "ten digits").
+# The "sum over all odd integers" entry is a finite (4e5-term) truncation, so it
+# only reaches ~2.5e-6; it is checked at its own truncation precision, not loosened.
+for (nm in names(ct$representations)) {
+  tol <- if (grepl("odd integers", nm)) 5e-6 else 1e-12
+  check(sprintf("§11  pi^2/4 via: %s", substr(nm, 1, 34)),
+        ct$representations[[nm]], pi2_4, tol)
+}
+
+cp <- read_result("cosmology/closure_proof.json")
+reg <- cp[["active registry"]]
+check("§11  L_b (active registry) = 70.658", reg$L_b,       70.658, 5e-3)
+check("§11  N now = 2.3706",                 reg$N_now,     2.3706, 5e-4)
+check("§11  N for closure = 2.3712",         reg$N_closure, 2.3712, 5e-4)
+# The closure fixes the epoch: N_closure != N_now by ~0.00065 e-fold (0.065% in a).
+# The document states "0.07% in scale factor"; the exact value is 0.0651%.
+d_efold <- reg$N_closure - reg$N_now
+check("§11  closure-vs-now gap in a (0.065%)", exp(d_efold) - 1, 0.00065, 5e-5)
+```
+
+# §12 eqs. 12–13 — CL-ε at the one-bit crossing: the constant `K`
+
+$H_\times = K L_\times H_{\gamma,\times}$. The data give $K = 1.396\pm0.007$;
+the registry value is 1.405. $\Delta\chi^2 = +0.3$ (7/5), $+1.8$ (registry),
+$+7.3$ ($\sqrt2$). The best fit sits on $4\pi/9$ and on $1/6$. From
+`closure_proof.json` (`crossing`).
+
+```{r eq12-K}
+cr <- cp$crossing
+check("eq.12  K registry = 1.405",        cr$registry,       1.405,  5e-4)
+check("eq.12  K data best fit = 1.396",   cr$data_best_fit,  1.396,  1e-3)
+check("eq.12  best fit on 4 pi / 9",      cr$data_best_fit,  4*pi/9, 2e-3)
+# Delta chi^2 ladder
+check("eq.12  dchi2 for K = 7/5 (+0.3)",       cr$tests[["7/5"]]$dchi2,            0.3, 5e-2)
+check("eq.12  dchi2 for registry 1.405 (+1.8)",cr$tests[["registry value"]]$dchi2, 1.75,0.1)
+check("eq.12  dchi2 for sqrt(2) (+7.3)",       cr$tests[["sqrt(2)"]]$dchi2,         7.27,0.1)
+```
+
+eq. 13: from $E_*^0 = \tfrac32 K L_\times\hbar H_{\gamma,\times} = 4\pi\kB T_\epsilon$
+we get $\kB T_\epsilon = \tfrac{3K}{8\pi} L_\times\hbar H_{\gamma,\times}$, so the
+printed coefficient $0.1667$ is $3K/(8\pi)$ with $K=1.396$.
+
+```{r eq13-coeff}
+coeff <- 3 * cr$data_best_fit / (8 * pi)
+check("eq.13  kB T_eps coeff = 3K/(8pi) = 0.1667", coeff, 0.1667, 1e-3)
+```
+
+# §13 eqs. 14–17 — the dynamics of the floor
+
+The gain per e-fold is a ground-state shift (Ford–Lewis–O'Connell):
+$\hbar\gamma/2\pi$ per e-fold. For $\gamma=3$ the rise per e-fold is
+$3/2\pi=0.477465$. The crossing needs a gain of 2.094 per e-fold, a ratio
+$4.3857$. The bandwidth is the band's own ($L_\times = 72.83$); the
+bath-only friction gives $K=1/\pi=0.31831$; the data require
+$\gamma = (13.16\pm0.07)H_{\gamma,\times}$. From `floor_dynamics.json` and
+`floor_bandwidth.json`.
+
+```{r eq14-17-dynamics}
+fd <- read_result("cosmology/floor_dynamics.json")
+check("eq.14  friction rise per e-fold = 3/(2 pi)",
+      fd$crossing$friction_per_efold, 3/(2*pi), 1e-5)
+check("eq.17  needed gain per e-fold = 2.094",  fd$crossing$needed_per_efold, 2.094, 1e-3)
+check("eq.17  ratio gamma/(3H) = 4.3857",       fd$crossing$ratio,            4.3857, 1e-3)
+
+fb <- read_result("cosmology/floor_bandwidth.json")
+check("eq.17  needed gamma / H_gamma = 13.157",
+      fb$K_from_friction$needed_gamma_over_H_gamma, 13.157, 5e-3)
+check("eq.17  bath-only Hubble-friction K = 1/pi",
+      fb$K_from_friction$bath_hubble_friction_K,    1/pi,   1e-6)
+
+# K = gamma / (3 pi H_gamma): the data's needed gamma/H gives the data's K.
+K_from_gamma <- fb$K_from_friction$needed_gamma_over_H_gamma / (3*pi)
+check("eq.17  K = (gamma/H)/(3 pi) recovers K ~ 1.396", K_from_gamma, 1.396, 5e-3)
+
+# Ford-Lewis-O'Connell closed form vs integral agree to ~1e-4 (JSON `check`).
+ch <- fd$check
+ch <- ch[is.finite(ch$integral), ]
+maxrel <- max(abs(ch$integral - ch$closed) / abs(ch$closed))
+check("eq.14  FLO integral vs closed form (max rel err)", maxrel, 0, 2e-3)
+
+# eq. 15 map-mode constant (3 + sqrt3 pi/6)/(2 pi) = 0.6218.
+mapmode_const <- (3 + sqrt(3)*pi/6) / (2*pi)
+check("eq.15  map-mode constant (3+sqrt3 pi/6)/2pi = 0.6218", mapmode_const, 0.6218, 5e-4)
+```
+
+# Cross-check summary
+
+Every equation above was reproduced from the document's stated inputs and agreed,
+within the declared tolerance, with both the printed value and the tied
+repository JSON. The notebook halts on any failure, so reaching this point means
+all `stopifnot` checks passed.
+
+```{r figure, fig.width=8, fig.height=4}
+# A compact figure: K candidates against the data value 1.396 +/- 0.007 (eq. 12).
+Kcand <- c("1/pi"=1/pi, "4/3"=4/3, "7/5"=7/5, "registry"=cr$registry,
+           "sqrt2"=sqrt(2), "4pi/9"=4*pi/9, "data"=cr$data_best_fit)
+bp <- barplot(Kcand, las = 2, col = "#1F4E79", border = NA,
+              ylab = "K", main = "CL-eps constant K: candidates vs data (eq. 12)")
+abline(h = cr$data_best_fit, col = "firebrick", lwd = 2)
+abline(h = cr$data_best_fit + c(-1,1)*0.007, col = "firebrick", lty = 3)
+```
+
+```{r session}
+sessionInfo()
+```

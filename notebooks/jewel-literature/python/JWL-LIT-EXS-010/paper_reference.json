@@ -1,0 +1,26 @@
+{
+  "id": "JWL-LIT-EXS-010",
+  "title": "Statistical Distribution of Particles obeying Fractional Statistics",
+  "authors": [
+    "Yong-Shi Wu"
+  ],
+  "date": "1994-02-02",
+  "updated": "1994-02-28T22:42:33Z",
+  "arxiv_id": "cond-mat/9402008",
+  "doi": "",
+  "arxiv_version": "v2",
+  "pdf_source_url": "https://arxiv.org/pdf/cond-mat/9402008v2",
+  "pdf_location": "01_EXCLUSION_STATISTICS/1994_Wu_Statistical_Distribution_of_Particles_obeying_Fractional_Statistics_arxivcondmat9402008v2.pdf",
+  "pdf_sha256": "56f2f7f239781412b51c121d06c1be7399334ddcdcab8202225f4fc5abb523cf",
+  "pdf_pages": 4,
+  "pdf_bytes": 120103,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/cond-mat/9402008",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-010"
+}

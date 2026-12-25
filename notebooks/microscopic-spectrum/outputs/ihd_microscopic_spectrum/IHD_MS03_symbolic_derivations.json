@@ -1,0 +1,73 @@
+{
+  "G14_alignment_closure": {
+    "alignment_solution_residuals": [
+      "0",
+      "0"
+    ],
+    "bloch_alignment": "a = p dot n",
+    "branch_entropy_given_alignment": "(a - 1)*log(1/2 - a/2)/2 - (a + 1)*log(a/2 + 1/2)/2",
+    "branch_gap": "Delta_E = E_plus - E_minus",
+    "closure_equation": "E_star^2 = (1 - a^2)*Delta_E^2/4",
+    "feasibility_condition": "Delta_E**2 >= 4*E_star**2",
+    "interpretation": "The variance gate is algebraically reduced to an alignment constraint. A physical rho still requires an independent state principle; maximum entropy is only a conditional candidate.",
+    "max_entropy_expectation": "tanh(eta)",
+    "max_entropy_lagrange_multiplier": "atanh(a)",
+    "max_entropy_partition": "2*cosh(eta)",
+    "max_entropy_state_given_alignment": [
+      [
+        "a*n3/2 + 1/2",
+        "a*(n1 - I*n2)/2"
+      ],
+      [
+        "a*(n1 + I*n2)/2",
+        "-a*n3/2 + 1/2"
+      ]
+    ],
+    "required_alignment_solutions": [
+      "-sqrt(Delta_E**2 - 4*E_star**2)/Delta_E",
+      "sqrt(Delta_E**2 - 4*E_star**2)/Delta_E"
+    ],
+    "variance": "Delta_E**2*(1 - a**2)/4",
+    "w_minus": "1/2 - a/2",
+    "w_plus": "a/2 + 1/2"
+  },
+  "G15_density_of_states": {
+    "C_of_k": "C_m + C_x*k**2",
+    "Delta_A_of_k": "2*B_mx*k**2 + Delta_m + Delta_x*k**4",
+    "admissibility_conditions": [
+      "Delta_t != 0; positive kinetic metric requires Delta_t > 0 with K_t0 > |K_t_vec|.",
+      "D(k) = C(k)^2 - Delta_t*Delta_A(k) >= 0.",
+      "x_s(k) >= 0 for retained branches.",
+      "k lies in a derived domain D_k.",
+      "dx_s/dk != 0 away from explicit van Hove singularities."
+    ],
+    "density_of_states_3d": "rho_3(E) = g*E/pi^2 * sum_{s,j} k_j^2 / |dx_s/dk(k_j)|",
+    "density_of_states_3d_substituted": "rho_3(E) = g*E/(2*pi^2) * sum_{s,j} k_j*|Delta_t*E^2-C(k_j)| / |C_x*E^2-B_mx-k_j^2*Delta_x|",
+    "density_of_states_d_dimensions": "rho_d(E) = g*Omega_(d-1)/(2*pi)^d * sum_{s in {-,+}} sum_{k_j: x_s(k_j)=E^2} k_j^(d-1) * 2*E / |dx_s/dk(k_j)|",
+    "discriminant_D_of_k": "-2*B_mx*Delta_t*k**2 + C_m**2 + 2*C_m*C_x*k**2 + C_x**2*k**4 - Delta_m*Delta_t - Delta_t*Delta_x*k**4",
+    "dispersion_polynomial": "2*B_mx*k**2 - 2*C_m*x - 2*C_x*k**2*x + Delta_m + Delta_t*x**2 + Delta_x*k**4",
+    "dx_dk_at_E": "2*k*(B_mx - C_x*E**2 + Delta_x*k**2)/(C_m + C_x*k**2 - Delta_t*E**2)",
+    "implicit_derivative_residual": "0",
+    "implicit_dx_dk": "2*k*(B_mx - C_x*x + Delta_x*k**2)/(C_m + C_x*k**2 - Delta_t*x)",
+    "interpretation": "The formal DOS is derived. A numerical or physical DOS remains unavailable until coefficient functions and a k-domain are supplied.",
+    "invariant_definitions": {
+      "B_mx": "<M2,K_x>",
+      "C_m": "<M2,K_t>",
+      "C_x": "<K_x,K_t>",
+      "Delta_m": "<M2,M2>",
+      "Delta_t": "<K_t,K_t>",
+      "Delta_x": "<K_x,K_x>",
+      "metric": "<u,v> = u0*v0 - u1*v1 - u2*v2 - u3*v3"
+    },
+    "omega_squared_roots": [
+      "(C_m + C_x*k**2 - sqrt(-2*B_mx*Delta_t*k**2 + C_m**2 + 2*C_m*C_x*k**2 + C_x**2*k**4 - Delta_m*Delta_t - Delta_t*Delta_x*k**4))/Delta_t",
+      "(C_m + C_x*k**2 + sqrt(-2*B_mx*Delta_t*k**2 + C_m**2 + 2*C_m*C_x*k**2 + C_x**2*k**4 - Delta_m*Delta_t - Delta_t*Delta_x*k**4))/Delta_t"
+    ]
+  },
+  "artifact": "IHD_MS03_symbolic_derivations",
+  "provenance": {
+    "python": "/path/to/ihd-workspace/miniforge3/envs/physics-core/bin/python",
+    "source_context": "Continuation from MS01/MS02 open gates; exploratory and not canonical IHD promotion."
+  },
+  "status": "formal_derivations_complete_physical_sources_open"
+}

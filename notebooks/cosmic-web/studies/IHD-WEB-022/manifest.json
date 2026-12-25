@@ -1,0 +1,132 @@
+{
+  "study": "IHD-WEB-022",
+  "date": "2026-12-11",
+  "original_modules_unchanged": {
+    "ihd_observation_extensions.py": true,
+    "ihd_metric_stress.py": true,
+    "local_parent.py": true
+  },
+  "execution": "Python script and IPython notebook cells executed; no Mathematica execution claimed.",
+  "files": [
+    {
+      "path": "01_required_exchange.png",
+      "sha256": "8b07c79390459667ea5d1e92d6d40796af0c53d78f21636ca3c5298b2087b28c",
+      "bytes": 70514
+    },
+    {
+      "path": "02_pressure_mismatch.png",
+      "sha256": "d3bc9f94714aa1c942707ebd0696fc78e1fc7a50b224c9fbdb90b7a3c14e0c5a",
+      "bytes": 54430
+    },
+    {
+      "path": "Continuation_Record.md",
+      "sha256": "9072547225fa49243ef2d508244624f0075d7c372f781873d4fec70a4a8b0402",
+      "bytes": 1460
+    },
+    {
+      "path": "IHD-WEB-022_Executed.ipynb",
+      "sha256": "12f13bb71a6f06fc98ee1fe07eed27bbc97b5d964d93f73bc3973bdb52809807",
+      "bytes": 175594
+    },
+    {
+      "path": "IHD-WEB-022_State_Source_Balance.md",
+      "sha256": "ec671ab20c20b64d962807fc259f3e1ef96ca84581785dbe6bef5ce9a5ee6e59",
+      "bytes": 16837
+    },
+    {
+      "path": "README.md",
+      "sha256": "683e66df7814d2027161bd587b0007a50009e1c175306a30edd826a2af939673",
+      "bytes": 1097
+    },
+    {
+      "path": "background_constraints.csv",
+      "sha256": "18fed51575e5372595dcee91e52dca867dca18486987bb279b5a0412f52008f3",
+      "bytes": 106755
+    },
+    {
+      "path": "build_package.py",
+      "sha256": "d51cd814bbe9441c431177a9a6a3b2dce0ea08eeb1707a109d4e7e20169082e7",
+      "bytes": 9099
+    },
+    {
+      "path": "dephasing_control.csv",
+      "sha256": "30a925c282b6618cdfd5f3767ceaacdf3fc8f4913d5e4577b2002ecc6432164d",
+      "bytes": 5160
+    },
+    {
+      "path": "environment.json",
+      "sha256": "851a5fee715cbd193966a5a272002ef8180cf1c47b3f07cd1d07d03e957e7c55",
+      "bytes": 166
+    },
+    {
+      "path": "inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60",
+      "bytes": 31577
+    },
+    {
+      "path": "inputs/IHD-SPR-003_Derivation.md",
+      "sha256": "ac9c8ae95768e3dcbe4859c4a52b64c5c9ee0b3c29096bc90da6cf276bc2e119",
+      "bytes": 15990
+    },
+    {
+      "path": "inputs/IHD-WEB-012_Derivation.md",
+      "sha256": "db0fd3201d304466a1831e28cfc3070e621b2ce81b300c26053ae28b99fd0bfa",
+      "bytes": 14816
+    },
+    {
+      "path": "inputs/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e",
+      "bytes": 22113
+    },
+    {
+      "path": "inputs/IHD_Closure_Ledger_Supplement_2026-12-09.md",
+      "sha256": "17f615f9dbf6ad7842e73645866e04133f34344ff874659d16aba141d386934b",
+      "bytes": 6666
+    },
+    {
+      "path": "inputs/IHD_Revision_14_11_Running_Estar_and_Gate4_Recomputation.pdf",
+      "sha256": "0b83f1f89c7a295af82fdd5d60474a92b874593c14667f9d6cf965cb2880d53e",
+      "bytes": 74238
+    },
+    {
+      "path": "inputs/WEB021_Recovery_Correction_2026-12-11.md",
+      "sha256": "d0ab96696333e704fa807d3ce15416c8f85ce2fb4c6f1ae152422ee69929f35c",
+      "bytes": 1026
+    },
+    {
+      "path": "projected_exchange_control.csv",
+      "sha256": "9e19fde96cb8bc7ac103f021ed7962a42088462f47beffbc4e172b5245778cef",
+      "bytes": 26252
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a",
+      "bytes": 37
+    },
+    {
+      "path": "results.json",
+      "sha256": "8fa26797d6497806f68d67c4a92c28042af289a2acf5b67a418c442681153746",
+      "bytes": 6682
+    },
+    {
+      "path": "state_source_balance.py",
+      "sha256": "5e1f1885818be1933a97886fb7ba8d1474724213710f509a28eb668101b1d057",
+      "bytes": 16532
+    },
+    {
+      "path": "vendor/ihd_metric_stress.py",
+      "sha256": "891931c63d2e71f4b3b58928ab423ec51110d8dc68719ed9d55edc0fb12d2dcd",
+      "bytes": 12967
+    },
+    {
+      "path": "vendor/ihd_observation_extensions.py",
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582",
+      "bytes": 13073
+    },
+    {
+      "path": "vendor/local_parent.py",
+      "sha256": "82f5936483139ab986835ce51792779a56c8da88e941d1a0623044c17e0c37ee",
+      "bytes": 3620
+    }
+  ]
+}

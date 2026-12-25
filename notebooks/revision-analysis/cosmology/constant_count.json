@@ -1,0 +1,57 @@
+{
+ "family_size": 1399,
+ "within 0.5% of the registry": {
+  "count": 5,
+  "expected": 4.698227549999965,
+  "examples": [
+   "fourth root of (36)",
+   "cbrt(15)",
+   "fourth root of (37)",
+   "31/4 x 1/pi",
+   "1/4 x pi^2"
+  ]
+ },
+ "between the two registry values": {
+  "count": 0,
+  "expected": 0.4679500000000121,
+  "examples": []
+ },
+ "within 1 sigma of the data": {
+  "count": 12,
+  "expected": 11.459999999999926,
+  "examples": [
+   "18/5 x ln 2",
+   "fourth root of (39)",
+   "5/2",
+   "29/8 x ln 2",
+   "4/5 x pi",
+   "fourth root of (40)",
+   "11/4 x Catalan",
+   "cbrt(16)",
+   "10/7 x sqrt(pi)",
+   "11/3 x ln 2",
+   "11/7 x golden ratio",
+   "8 x 1/pi"
+  ]
+ },
+ "within 2 sigma of the data": {
+  "count": 26,
+  "expected": 22.92000000000002,
+  "examples": [
+   "cbrt(15)",
+   "fourth root of (37)",
+   "31/4 x 1/pi",
+   "1/4 x pi^2",
+   "25/7 x ln 2",
+   "7/5 x sqrt(pi)",
+   "fourth root of (38)",
+   "19/7 x Catalan",
+   "18/5 x ln 2",
+   "fourth root of (39)",
+   "5/2",
+   "29/8 x ln 2",
+   "4/5 x pi",
+   "fourth root of (40)"
+  ]
+ }
+}

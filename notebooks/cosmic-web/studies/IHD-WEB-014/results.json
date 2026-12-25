@@ -1,0 +1,52 @@
+{
+  "checks_passed": 22,
+  "checks": [
+    "photon energy-wavelength conversion",
+    "branch +1 measure variation",
+    "branch +1 inverse map",
+    "branch -1 measure variation",
+    "branch -1 inverse map",
+    "branch +1 integral invariant under relabeling",
+    "branch -1 integral invariant under relabeling",
+    "branch +1 density versus occupation dictionary",
+    "branch -1 density versus occupation dictionary",
+    "Yukawa equation away from point source",
+    "point-source flux normalization",
+    "integrated static response equals inverse stiffness",
+    "minimal matched mismatch sector has no linear energy density",
+    "minimal mismatch quadratic energy has expected coefficients",
+    "real-space versus Fourier response to smooth source",
+    "homogeneous integration succeeds for speed 1.0",
+    "homogeneous integration succeeds for speed 0.1",
+    "homogeneous integration succeeds for speed 0.01",
+    "different gradients have identical homogeneous response",
+    "static half-response at inverse range for speed 1.0",
+    "static half-response at inverse range for speed 0.1",
+    "static half-response at inverse range for speed 0.01"
+  ],
+  "reference_photon_map": {
+    "Ec_eV": 2681000000000.0,
+    "kc_per_m": 1.3586586050015293e+19,
+    "lambda_c_m": 4.6245504824021e-19,
+    "reduced_length_m": 7.360200688523033e-20
+  },
+  "relabeling_relative_errors": {
+    "1": 0.0,
+    "-1": 0.0
+  },
+  "static_kernel_relative_error": 2.220446049250313e-16,
+  "collective_control": {
+    "speeds_over_c": [
+      1.0,
+      0.1,
+      0.01
+    ],
+    "ranges_in_c_over_omega_units": [
+      1.0,
+      0.1,
+      0.01
+    ],
+    "homogeneous_trajectory_difference": 0.0
+  },
+  "scope": "Recovered Rev9.1 photon-coordinate map; conditional Fourier measure; proposed collective-gradient extension with free Y. No native IHD spatial completion, normalization, or lensing prediction."
+}

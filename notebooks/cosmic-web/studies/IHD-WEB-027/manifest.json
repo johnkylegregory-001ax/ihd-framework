@@ -1,0 +1,96 @@
+{
+  "study": "IHD-WEB-027",
+  "ancestor_preservation": {
+    "ancestor/ihd_observation_extensions.py": true,
+    "inputs/IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md": true,
+    "inputs/IHD-WEB-015_Metric_Mixing.md": true
+  },
+  "notebook_code_cells_executed": 5,
+  "files": [
+    {
+      "path": "01_coarse_background_action.png",
+      "bytes": 155783,
+      "sha256": "4502e5b4c5542dfb1dcc29048b6aa9407e770135e021837c9c07f2c5a2a5cc08"
+    },
+    {
+      "path": "02_background_response_freedom.png",
+      "bytes": 81624,
+      "sha256": "73ebd63c78c8d24b2fc41dd67e1d09503445a8985e3e33041b2171b382f60917"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 2724,
+      "sha256": "a4f67b018119f5c62b0e85b800a17512e97a756bf14fb456211b13a64bae4d42"
+    },
+    {
+      "path": "IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "bytes": 16755,
+      "sha256": "2b933baeabeac9bc0aea29313183779c10e48c74247d2b5cf5009ef35f701384"
+    },
+    {
+      "path": "IHD-WEB-027_Executed.ipynb",
+      "bytes": 325353,
+      "sha256": "3a36df01f17608d2d6b68ea7d4ba15e5d7668e4fdb76a8f77b5179e58a2c578b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1278,
+      "sha256": "0f3e314daf5372e58a6869d179ba7c3a9a9713c6fb88bcf6bff394a67d43b387"
+    },
+    {
+      "path": "ancestor/ihd_observation_extensions.py",
+      "bytes": 13073,
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "path": "background_action.csv",
+      "bytes": 73055,
+      "sha256": "f55cb905a85a0ef08e9b592d2f4de892edd4090d24ee1e6ba0f62aecb54c138a"
+    },
+    {
+      "path": "build_package.py",
+      "bytes": 5913,
+      "sha256": "c1b766e99a720ba29572d3b34f6cfc9245b256a029ed3f72ef6ab9801e4015b1"
+    },
+    {
+      "path": "coarse_action.py",
+      "bytes": 11371,
+      "sha256": "af76b32a3be1437a514429271b5aa2f710f0626e31d069508c03c4b24a891e12"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "inputs/IHD-WEB-015_Metric_Mixing.md",
+      "bytes": 15642,
+      "sha256": "d9fec299bc33a7f2214b0f27c18c933a60660762eb423dd61a2b40f87dadc342"
+    },
+    {
+      "path": "inputs/IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md",
+      "bytes": 29627,
+      "sha256": "3528bcb3eabbf9b816f3c60311a4c625e5c28b17b31c3fd86c824b82c878aaf3"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 764,
+      "sha256": "dd1ce7c2b212e49eff806beb730108817a3a7aa9ff7e8e9385160e51723809da"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "response_family.csv",
+      "bytes": 448,
+      "sha256": "96a0c1d8cf0ca8789c72e2ed881f3c12e431025b8f049525fd74e5af4a9d90fb"
+    },
+    {
+      "path": "results.json",
+      "bytes": 3953,
+      "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+    }
+  ]
+}
