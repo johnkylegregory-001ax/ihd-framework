@@ -1,5 +1,13 @@
 # Calibration figures
 
+## In focus: does the floor hold at every epoch?
+
+<a href="IHD-CAL-036_fig2.png"><img src="IHD-CAL-036_fig2.png" width="780" alt="The information density over the Gamma Energy Floor at each epoch"></a>
+
+The information density divided by the Gamma Energy Floor. IHD keeps it between 0.978 and 1 for all time. Numbers: [`IHD-CAL-036_floor_by_epoch.csv`](../../notebooks/calibration/IHD-CAL-036_floor_by_epoch.csv). Method: [IHD-CAL-036](../../framework/calibration/IHD-CAL-036_Information_Fraction.pdf).
+
+## All plots
+
 <p>
 <a href="IHD-CAL-016_fig1.png"><img src="IHD-CAL-016_fig1.png" width="380" alt="IHD compared with LCDM"></a>
 <a href="IHD-CAL-017_fig1.png"><img src="IHD-CAL-017_fig1.png" width="380" alt="SDSS and DESI compared with the frozen background"></a>
@@ -27,8 +35,8 @@
 <a href="IHD-CAL-035_fig2.png"><img src="IHD-CAL-035_fig2.png" width="380" alt="The supernova gap for each match in shape, light, and host"></a>
 <a href="IHD-CAL-035_fig3.png"><img src="IHD-CAL-035_fig3.png" width="380" alt="The supernova gap in each filter against dust"></a>
 <a href="IHD-CAL-035_fig4.png"><img src="IHD-CAL-035_fig4.png" width="380" alt="Shape, colour and host properties of the two supernova groups"></a>
-<a href="IHD-CAL-036_fig1.png"><img src="IHD-CAL-036_fig1.png" width="380" alt="The information fraction and its complement against the size of the universe, with DESI, SDSS and clock galaxies"></a>
 <a href="IHD-CAL-036_fig2.png"><img src="IHD-CAL-036_fig2.png" width="380" alt="The information density over the Gamma Energy Floor at each epoch"></a>
+<a href="IHD-CAL-036_fig1.png"><img src="IHD-CAL-036_fig1.png" width="380" alt="The information fraction and its complement against the size of the universe, with DESI, SDSS and clock galaxies"></a>
 </p>
 
 Print versions are in [Posters](../posters/README.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).

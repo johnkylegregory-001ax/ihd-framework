@@ -6,7 +6,7 @@ Revision 9.2, section 8:  the Gamma Energy Floor eps_I is stationary.  The IHD d
 (2) Measured density over the floor: rho_I/eps_I, with eps_I = (pi^2/4) L_hbar^2 u_gamma.  IHD requires rho_I/eps_I = F_I at every epoch.
 (3) Joint fit: the level of the floor is freed in four redshift ranges, with DESI DR2, early-universe values and one supernova set.
 Data: DESI DR2 (arXiv:2503.14738) and its early-universe prior (Appendix A), SDSS (arXiv:2007.08991), clock galaxies (IHD-CAL-029), Pantheon+, DES-Dovekie, Union3.  Survey curves: de_results.json from run_de_fit.py.
-Run beside the IHD-CAL-021, 022 and 029 scripts and results, IHD-CAL-021_expansion_history.json and de_results.json.  Needs CC_COV and the supernova files.  Writes IHD-CAL-036_results.json, IHD-CAL-036_fig1.png and IHD-CAL-036_fig2.png.
+Run beside the IHD-CAL-021, 022 and 029 scripts and results, IHD-CAL-021_expansion_history.json and de_results.json.  Needs CC_COV and the supernova files.  Writes IHD-CAL-036_results.json, IHD-CAL-036_floor_by_epoch.csv (the numbers behind figure 2), IHD-CAL-036_fig1.png and IHD-CAL-036_fig2.png.
 """
 import importlib.util,sys,os,json,numpy as np
 from scipy.optimize import brentq,least_squares
@@ -52,6 +52,15 @@ def joint(sn,free=True,same=False):
         if S is not None: d=CS@(S.mag-5*np.log10((1+S.zhel)*np.interp(S.zcmb,z,D))); r.append(d-u*(u@d))
         return np.concatenate(r)
     o=least_squares(res,np.r_[0,0,np.ones((1 if same else 4) if free else 0)],x_scale=1.,diff_step=1e-4); C=np.linalg.inv(o.jac.T@o.jac); k=slice(2,None); return dict(chi2=float(2*o.cost),level=o.x[k].tolist(),error=np.sqrt(np.diag(C))[k].tolist(),corr=(C[k,k]/np.sqrt(np.outer(np.diag(C)[k],np.diag(C)[k]))).tolist())
+def table(J,name="IHD-CAL-036_floor_by_epoch.csv"):
+    """Everything drawn in figure 2, as one table: rho_I/eps_I with one standard error, and the IHD value F_I(Delta) at the same redshift."""
+    R=["kind,data,z_low,z_high,density_over_floor,error,ihd_F_I,corr_z<0.4,corr_0.4-0.8,corr_0.8-1.5,corr_z>1.5"]
+    for p in J["points"]: R.append("measured point,%s,%.4f,%.4f,%.4f,%.4f,%.4f,,,,"%(p["source"],p["z"],p["z"],p["density"],p["density_error"],p["predicted_density"]))
+    E=list(EDGE)+[2.6]
+    for n,j in J["joint"].items():
+        f=j["one_level"]; q=j["four_levels"]; R.append("one level (times F_I),DESI DR2 + %s,0,2.6,%.4f,%.4f,1,,,,"%(n,f["level"][0],f["error"][0]))
+        for i in range(4): R.append("four levels (times F_I),DESI DR2 + %s,%.1f,%.1f,%.4f,%.4f,1,%s"%(n,E[i],E[i+1],q["level"][i],q["error"][i],",".join("%.3f"%v for v in q["corr"][i])))
+    open(name,"w").write("\n".join(R)+"\n")
 def compute():
     a,W,D,Lm=landmarks(); P=points(); J=dict(eps_I=EPS*M.RHO100,H_eps=HEPS,range_of_F_I=[Lm["fixed_point"]["F_I"],1.0],**Lm,points=P,summary=[])
     for s in ("DESI DR2","SDSS","Clock galaxies"): q=[p for p in P if p["source"]==s]; x=np.array([(p["fraction"]-p["predicted_fraction"])/p["fraction_error"] for p in q]); w=np.array([p["density_error"]**-2 for p in q]); v=np.array([p["density"]/p["predicted_density"] for p in q]); J["summary"].append(dict(source=s,values=len(q),chi2=float(x@x),p=float(chi2.sf(x@x,len(q))),mean_density_over_prediction=float((w*v).sum()/w.sum()),error=float(w.sum()**-.5)))
@@ -60,7 +69,7 @@ def compute():
         f=[joint(k,False),joint(k,True,True),joint(k)]; d,e=f[0]["chi2"]-f[2]["chi2"],f[1]["chi2"]-f[2]["chi2"]; sig=lambda x,m:float(max(0,norm.isf(chi2.sf(x,m)/2))); J["joint"][n]=dict(floor=f[0],one_level=f[1],four_levels=f[2],sigma_four_levels_over_floor=sig(d,4),sigma_four_levels_over_one=sig(e,3))
     z=np.linspace(0,2.6,131); s=1/(1+z); J["survey_fits"]=dict(z=z.tolist())
     for n,_,_ in SETS: q=R["DESI + CMB + "+n]; w=q["w0wa"]; J["survey_fits"][n]=dict(density=((1-w["omega_m"]-9e-5)*(w["H0"]/HEPS)**2*s**(-3*(1+w["w0"]+w["wa"]))*np.exp(-3*w["wa"]*(1-s))).tolist(),w0=w["w0"],wa=w["wa"],sigma_over_ihd=q["sigma_w0wa_over_IHD"],sigma_over_lcdm=q["sigma_w0wa_over_LCDM"])
-    J=json.loads(json.dumps(J,default=float)); json.dump(J,open("IHD-CAL-036_results.json","w"),indent=1); return dict(a=a,W=W,D=D),J
+    J=json.loads(json.dumps(J,default=float)); json.dump(J,open("IHD-CAL-036_results.json","w"),indent=1); table(J); return dict(a=a,W=W,D=D),J
 OR,MU,BG,FG,GN,BL,RO,VI="#FFB547","#B4BEDA","#0B1124","#F4F0E6","#7FE0B0","#8FC2FF","#FF8FA3","#C3A6FF"; STY={"DESI DR2":(BL,"o"),"SDSS":(RO,"s"),"Clock galaxies":(GN,"D")}
 def head(plt,t,s,f): plt.rcParams["mathtext.fontset"]="dejavusans"; fig=plt.figure(figsize=(12,9.4)); T=lambda y,t,z,c=FG,**k:fig.text(.022,y,t,fontsize=z,color=c,va="center",**k); T(.957,t,27,fontweight="bold"); T(.906,s,14.5,"#D5DBEC"); T(.033,f+"\nJohn Kyle Gregory, Information Horizon Dynamics. IHD-CAL-036.",11.5,MU,linespacing=1.5); return fig
 def draw_fraction(R,J,name="IHD-CAL-036_fig1.png"):
