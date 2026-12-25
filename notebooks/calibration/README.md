@@ -1,6 +1,6 @@
 # IHD-CAL: calibration series
 
-Names follow `IHD-SSS-NNN`: IHD, a three-letter series, and a permanent number. The same number is used for a document, its scripts, figures and results. Only Revisions are named "Revision". Numbers are never reused. IHD-CAL-001 to 015 belong to the author's earlier calibration notebooks, which are not in this folder.
+Names follow `IHD-SSS-NNN`: IHD, a three-letter series, and a permanent number. The same number is used for a document, its scripts, figures and results. Only Revisions are named "Revision". Numbers are never reused. IHD-CAL-032 is held back for a notebook that still has to be renumbered. IHD-CAL-001 to 015 belong to the author's earlier calibration notebooks, which are not in this folder.
 
 | ID | Document | Script | Status |
 |---|---|---|---|
@@ -20,10 +20,11 @@ Names follow `IHD-SSS-NNN`: IHD, a three-letter series, and a permanent number. 
 | IHD-CAL-029 | [Clock galaxies](../../framework/calibration/IHD-CAL-029_Clock_Galaxies.pdf) | `IHD-CAL-029_Clock_Galaxies.py` | Comparison: ages of old galaxies give H₀ = 68.1 ± 2.3, 0.1σ from IHD and 2.2σ below the nearby value. χ² = 8.4 for 32 values, the same as ΛCDM |
 | IHD-CAL-030 | [Temperature history](../../framework/calibration/IHD-CAL-030_Temperature_History.pdf) | `IHD-CAL-030_Temperature_History.py` | Comparison: 46 temperatures out to z = 6.34 follow T₀(1+z), with β = 0.006 ± 0.011. ΛCDM uses the same law |
 | IHD-CAL-031 | [The rate set by the floor](../../framework/calibration/IHD-CAL-031_Floor_Rate.pdf) | `IHD-CAL-031_Floor_Rate.py` | Comparison: the floor and the shape of the expansion give H₀ = 67.4 ± 0.4 (DESI DR2), with no distance ladder, sound horizon or CMB fit. The nearby value would need Ω_m = 0.41, 6.6σ from DESI. With the floor free, DESI and clock galaxies give c = 2.55 ± 0.18 |
+| IHD-CAL-033 | [Where the gap can live](../../framework/calibration/IHD-CAL-033_Where_the_Gap_Can_Live.pdf) | `IHD-CAL-033_Where_the_Gap_Can_Live.py` | **Candidate**: the effects already in IHD are too small to explain the nearby H₀. One form stays open, a depth of 0.159 ± 0.022 in the nearby light alone (Revision 13). Methods that use no brightness average 69.9 ± 1.4, which does not decide it |
 
 ## Posters
 
-Print files, 24 × 36 in: [the oldest light](../../figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf), [galaxies](../../figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf), [polarized light](../../figures/posters/IHD-CAL-021_Poster_3_Polarized_Light.pdf), [supernovae](../../figures/posters/IHD-CAL-022_Poster_Supernovae.pdf), [the first three minutes](../../figures/posters/IHD-CAL-024_Poster_First_Three_Minutes.pdf), [lensing and growth](../../figures/posters/IHD-CAL-025_Poster_Matter_Bends_Light.pdf), [a second telescope](../../figures/posters/IHD-CAL-023_Poster_Second_Telescope.pdf), [every scale](../../figures/posters/IHD-CAL-026_Poster_Every_Scale.pdf), [why the probes differ](../../figures/posters/IHD-CAL-027_Poster_Why_Probes_Differ.pdf), [supernova light](../../figures/posters/IHD-CAL-028_Poster_Light_Lost.pdf), [clock galaxies](../../figures/posters/IHD-CAL-029_Poster_Clock_Galaxies.pdf), [the temperature history](../../figures/posters/IHD-CAL-030_Poster_Hotter_Universe.pdf), [the floor sets the rate](../../figures/posters/IHD-CAL-031_Poster_Floor_Rate.pdf).
+Print files, 24 × 36 in: [the oldest light](../../figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf), [galaxies](../../figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf), [polarized light](../../figures/posters/IHD-CAL-021_Poster_3_Polarized_Light.pdf), [supernovae](../../figures/posters/IHD-CAL-022_Poster_Supernovae.pdf), [the first three minutes](../../figures/posters/IHD-CAL-024_Poster_First_Three_Minutes.pdf), [lensing and growth](../../figures/posters/IHD-CAL-025_Poster_Matter_Bends_Light.pdf), [a second telescope](../../figures/posters/IHD-CAL-023_Poster_Second_Telescope.pdf), [every scale](../../figures/posters/IHD-CAL-026_Poster_Every_Scale.pdf), [why the probes differ](../../figures/posters/IHD-CAL-027_Poster_Why_Probes_Differ.pdf), [supernova light](../../figures/posters/IHD-CAL-028_Poster_Light_Lost.pdf), [clock galaxies](../../figures/posters/IHD-CAL-029_Poster_Clock_Galaxies.pdf), [the temperature history](../../figures/posters/IHD-CAL-030_Poster_Hotter_Universe.pdf), [the floor sets the rate](../../figures/posters/IHD-CAL-031_Poster_Floor_Rate.pdf), [does the gap follow the light](../../figures/posters/IHD-CAL-033_Poster_Follow_the_Light.pdf).
 
 ## Frozen background
 
@@ -66,7 +67,7 @@ python IHD-CAL-021_Fit.py train && python IHD-CAL-021_Fit.py fit 30000 && python
 python IHD-CAL-021_Expansion_History.py
 ```
 
-IHD-CAL-022, 024, 025, 028, 029 and 031 read `IHD-CAL-021_results.json` and run in the same folder. IHD-CAL-024 needs only `camb`. IHD-CAL-025 also needs the Planck lensing data.
+IHD-CAL-022, 024, 025, 028, 029, 031 and 033 read `IHD-CAL-021_results.json` and run in the same folder. IHD-CAL-024 needs only `camb`. IHD-CAL-025 also needs the Planck lensing data.
 
 IHD-CAL-023 reads ACT DR6 from [candl_data](https://github.com/Lbalkenhol/candl_data) and IHD-CAL-026 reads [mpk_compilation](https://github.com/marius311/mpk_compilation):
 
@@ -82,5 +83,5 @@ IHD-CAL-029 reads one covariance file from [SimpleMC](https://github.com/ja-vazq
 git clone https://github.com/ja-vazquez/SimpleMC && export CC_COV=$PWD/SimpleMC/simplemc/data/cov_cc_MM_BC03.txt
 python IHD-CAL-029_Clock_Galaxies.py && python IHD-CAL-027_Hubble_Constant.py
 python IHD-CAL-028_Accessibility_Depth.py && python IHD-CAL-030_Temperature_History.py
-python IHD-CAL-031_Floor_Rate.py
+python IHD-CAL-031_Floor_Rate.py && python IHD-CAL-033_Where_the_Gap_Can_Live.py
 ```
