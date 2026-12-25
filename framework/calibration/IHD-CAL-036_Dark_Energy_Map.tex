@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-036: The dark-energy map},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-036}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-036\par}\vspace{3pt}{\large Is Dark Energy Changing?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+DESI DR2, the CMB and supernovae together prefer a dark energy that changes with time. IHD fixes its dark energy to a nearly constant value. How far apart are they?
+
+\section{Result}
+\begin{itemize}
+\item \textbf{IHD sits next to $\Lambda$CDM on this map,} at $w_0=-0.997$, $w_a=+0.002$. Its density changes by 1.2\% between today and $z=2$.
+\item \textbf{The changing model fits better,} by $2.3\sigma$ with Pantheon+, $2.8\sigma$ with DES-Dovekie and $3.3\sigma$ with Union3. $\Lambda$CDM is disfavoured by the same amounts.
+\item \textbf{This is the test most able to rule IHD out.} If a firm preference for $w_0>-1$, $w_a<0$ remains in better data, the present IHD floor is wrong.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-036_fig1.png}
+\caption{Left: 68\% and 95\% regions for each supernova set with DESI DR2 and a CMB prior. Right: the dark-energy density of the best fits and of IHD.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Best fits of $w(a)=w_0+w_a(1-a)$, and the improvement over IHD and $\Lambda$CDM.}
+\begin{tabular}{@{}lccrrcc@{}}
+\toprule
+With & $w_0$ & $w_a$ & $\Delta\chi^2$ (IHD) & $\Delta\chi^2$ ($\Lambda$CDM) & Over IHD & Over $\Lambda$CDM\\
+\midrule
+No supernovae & $-0.44$ & $-1.65$ & $-8.2$ & $-8.1$ & $2.4\sigma$ & $2.4\sigma$\\
+Pantheon+ & $-0.85$ & $-0.52$ & $-7.5$ & $-7.6$ & $2.3\sigma$ & $2.3\sigma$\\
+DES-Dovekie & $-0.82$ & $-0.64$ & $-10.6$ & $-10.8$ & $2.8\sigma$ & $2.8\sigma$\\
+Union3 & $-0.69$ & $-1.00$ & $-13.7$ & $-13.8$ & $3.3\sigma$ & $3.3\sigma$\\
+DES-SN5YR (superseded) & $-0.77$ & $-0.78$ & $-17.6$ & $-18.0$ & $3.8\sigma$ & $3.8\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Method}
+\[ E^2=\Omega_{m0}(1+z)^3+\Omega_{r0}(1+z)^4+\alpha_IF_I,\qquad F_I=1-\frac{\operatorname{artanh}\Delta+\Delta}{L_\hbar},\qquad \Delta^2=\frac{\alpha_I}{\alpha_I+E^2} \]
+Here $\alpha_I$ follows from flatness and $L_\hbar=73.03$ is fixed, so IHD has the same number of free parameters as $\Lambda$CDM. The changing model has two more, and the significance accounts for them. Each map point is a new fit of the other parameters. The regions come from a smooth surface through those points.
+
+\section{Limits}
+\begin{itemize}
+\item The CMB enters as a compressed Planck prior. The DESI collaboration, with full spectra, finds $2.8\sigma$, $3.8\sigma$ and $4.2\sigma$ over $\Lambda$CDM with Pantheon+, Union3 and DES-SN5YR (arXiv:2503.14738).
+\item The supernova sets share many supernovae. Their results cannot be combined.
+\item The changing model is a description without a physical cause. It crosses $w=-1$.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-036\_Dark\_Energy\_Map.py}, with results in \texttt{IHD-CAL-036\_results.json}. Fits: \texttt{run\_de\_fit.py}. \textbf{Data.} arXiv:2503.14738 (DESI DR2), 2202.04077 (Pantheon+), 2311.12098 (Union3).\par}
+\end{document}

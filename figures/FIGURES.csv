@@ -497,6 +497,13 @@ calibration,IHD-CAL-030,python,figures/calibration/IHD-CAL-030_fig1.png,349594,5
 calibration,IHD-CAL-031,python,figures/calibration/IHD-CAL-031_fig1.png,448752,582ca691de207b401aa3096c539e3cb77af10bd7b98008852fd4b1c699a74c7b
 calibration,IHD-CAL-033,python,figures/calibration/IHD-CAL-033_fig1.png,446321,0f5093bc81ef23adf11aab95c5535889c2ff375f863a297bcbad5008126940d1
 calibration,IHD-CAL-034,python,figures/calibration/IHD-CAL-034_fig1.png,367442,ce85b68aad36d32fe13ae9506f1d2627ba38a27799bebb93080769e00d69c85b
+calibration,IHD-CAL-035,python,figures/calibration/IHD-CAL-035_fig1.png,406252,7b3cfbb49086e6c6be288d4bd36692f27b88571085a01f923a96643e67e8cb39
+calibration,IHD-CAL-035,python,figures/calibration/IHD-CAL-035_fig2.png,405313,316cd38fa2d4587f1770329d051fbcdb0bdc3d02c40bd96c4919372ce2f636a9
+calibration,IHD-CAL-035,python,figures/calibration/IHD-CAL-035_fig3.png,332315,716bf4dcbfda812f6ea1b5a386eab07b894fede1b1a7fb31c3e7f42ab00e6d57
+calibration,IHD-CAL-035,python,figures/calibration/IHD-CAL-035_fig4.png,345923,1eeac7b365a67be6e1f9f1c9ec49ed5c9d253dc0c5c1473e5588ce9eb80ff1b5
+calibration,IHD-CAL-036,python,figures/calibration/IHD-CAL-036_fig1.png,512102,4490696d9d422f942e839e1130a418f63adf3cbc04ce428c10ff9fada6572678
+calibration,IHD-CAL-037,python,figures/calibration/IHD-CAL-037_fig1.png,369793,28f0e434bc56fab6520a20ca1f44dbbd9183c6fd55111cb8afe4097001a3a1d8
+calibration,IHD-CAL-038,python,figures/calibration/IHD-CAL-038_fig1.png,374383,685a6da9bcc4e2cdb323ce3f7ca9f4eb04f9ffd68de13e4f0dc58adea742871e
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf,229814,84cdaacd3140a5b44c0ec3a4460aea7433a71e356596008d6bd1da242089053e
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.png,871254,35a67d6b71d32e0f585c49dca6399de3ea206cb7b5884821ad3bd70238122421
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf,80176,08c330fcf82c6e35a325b982e4df86f0a50bea4b7ec2c04d6f1d670e14769128
@@ -527,3 +534,11 @@ posters,IHD-CAL-033,python,figures/posters/IHD-CAL-033_Poster_Follow_the_Light.p
 posters,IHD-CAL-033,python,figures/posters/IHD-CAL-033_Poster_Follow_the_Light.png,796585,0f151ac2f1948017db31cb2cae0f5ada59e0d2c142856d4035c9e4e5a070c382
 posters,IHD-CAL-034,python,figures/posters/IHD-CAL-034_Poster_Nearby_Light.pdf,91698,466e91c4fde07c055897e0bb4bdceb3e90e14fde4b4480b60c3daf80783abccb
 posters,IHD-CAL-034,python,figures/posters/IHD-CAL-034_Poster_Nearby_Light.png,742190,795765129a6032b5c434943b05ef0b7e18b9e3ed3c461e87217fca8db680e77e
+posters,IHD-CAL-035,python,figures/posters/IHD-CAL-035_Poster_Fade_Alike.pdf,88792,24064b5561ae04ae1abe60cbb6a666af5425ef700c678dcd70fb19e544a9fae6
+posters,IHD-CAL-035,python,figures/posters/IHD-CAL-035_Poster_Fade_Alike.png,801804,9e56188d9a912b7a6dd4fd1d771ac0bcdcaf53756fb2f39aaa77c068c6a5d303
+posters,IHD-CAL-036,python,figures/posters/IHD-CAL-036_Poster_Dark_Energy.pdf,116272,ceb848760c0f356764f155164ab9f5f79c315cc9bbec57c9610ce3f59d68b618
+posters,IHD-CAL-036,python,figures/posters/IHD-CAL-036_Poster_Dark_Energy.png,793582,a9247d7523de21e7112aa6ea759e08c61262564f9b99725ea251401e693bc0e2
+posters,IHD-CAL-037,python,figures/posters/IHD-CAL-037_Poster_Oldest_Stars.pdf,83775,d6fd3b415576df73048d3d5c9dc9cfe8b9ea9cef6f4acb68e9e3a0eccaf3d275
+posters,IHD-CAL-037,python,figures/posters/IHD-CAL-037_Poster_Oldest_Stars.png,711428,d799aef150edb2099fc56823bbaa09ae3b781607a69312b0c35fb8e974c60433
+posters,IHD-CAL-038,python,figures/posters/IHD-CAL-038_Poster_Clumpiness.pdf,83611,1b06465e2dab725ce165dc832143be822d9a3348bb25b0cdef9e1a4c3732ea6e
+posters,IHD-CAL-038,python,figures/posters/IHD-CAL-038_Poster_Clumpiness.png,704311,d81d0daa303f0df52abf378b61d7faa5b99a2688ee3d8f12fb685dd741e88d89
