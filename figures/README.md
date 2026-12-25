@@ -1,0 +1,14 @@
+# Plots and figures
+
+Open a collection to see its gallery. [`FIGURES.csv`](FIGURES.csv) lists every file with its notebook and SHA-256.
+
+| Collection | Images | What it shows |
+|---|---|---|
+| [Black-hole clocks](black-hole-clocks/README.md) | 218 | Every plot from BHC-002 to 023, Python and Wolfram |
+| [Ringdown](ringdown/README.md) | 72 | The ringdown plot atlas, then the plots from RDN-001 to 016 |
+| [Jewel statistics](jewel-statistics/README.md) | 61 | Notebook figures and calculations tied to published papers |
+| [Cosmic web](cosmic-web/README.md) | 61 | WEB studies 007 to 039 |
+| [Revision analysis](revision-analysis/README.md) | 33 | Figures behind Revisions 14 to 17.3 |
+| [Observational data](observational-data/README.md) | 12 | DESI, Euclid and lensing calculations |
+
+Plots from BHC-013 to 017 and 019 carry known errors, marked in the gallery.

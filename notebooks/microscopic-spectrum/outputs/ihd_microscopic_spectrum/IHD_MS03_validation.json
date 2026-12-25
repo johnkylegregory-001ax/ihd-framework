@@ -1,0 +1,82 @@
+[
+  {
+    "expected_expression": "(1 - a^2)*Delta_E^2/4",
+    "measured_or_derived_expression": "Delta_E**2*(1 - a**2)/4",
+    "name": "MS03-G14A branch_variance_reduction",
+    "note": "Two-branch variance reduces exactly after writing weights by Bloch alignment.",
+    "residual": "0",
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "a^2 = 1 - 4*E_star^2/Delta_E^2",
+    "measured_or_derived_expression": "-sqrt(Delta_E**2 - 4*E_star**2)/Delta_E; sqrt(Delta_E**2 - 4*E_star**2)/Delta_E",
+    "name": "MS03-G14B required_alignment",
+    "note": "The variance target fixes a necessary and sufficient alignment condition.",
+    "residual": "0; 0",
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "Maximum entropy state for a supplied alignment constraint.",
+    "measured_or_derived_expression": "rho = (I + a*n.sigma)/2, eta=atanh(a)",
+    "name": "MS03-G14C max_entropy_state_conditional",
+    "note": "This is a candidate state rule only if maximum entropy is accepted as an added principle.",
+    "residual": "conditional mathematical result",
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "A source-backed state, ensemble, or coarse-graining principle.",
+    "measured_or_derived_expression": "No independent microscopic rho is supplied by MS01-MS03.",
+    "name": "MS03-G14D physical_state_source",
+    "note": "The algebraic closure is derived; physical closure remains open.",
+    "residual": null,
+    "status": "OPEN"
+  },
+  {
+    "expected_expression": "Delta_t*x^2 - 2*C(k)*x + Delta_A(k)",
+    "measured_or_derived_expression": "2*B_mx*k**2 - 2*C_m*x - 2*C_x*k**2*x + Delta_m + Delta_t*x**2 + Delta_x*k**4",
+    "name": "MS03-G15A invariant_k_reduction",
+    "note": "A(k)=M2+k^2*K_x reduces the determinant to a quadratic in x=omega^2.",
+    "residual": "0 by invariant expansion",
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "x_s(k) = (C(k) +/- sqrt(D(k)))/Delta_t",
+    "measured_or_derived_expression": "(C_m + C_x*k**2 - sqrt(-2*B_mx*Delta_t*k**2 + C_m**2 + 2*C_m*C_x*k**2 + C_x**2*k**4 - Delta_m*Delta_t - Delta_t*Delta_x*k**4))/Delta_t; (C_m + C_x*k**2 + sqrt(-2*B_mx*Delta_t*k**2 + C_m**2 + 2*C_m*C_x*k**2 + C_x**2*k**4 - Delta_m*Delta_t - Delta_t*Delta_x*k**4))/Delta_t",
+    "name": "MS03-G15B roots_and_discriminant",
+    "note": "Real branches require the derived discriminant condition.",
+    "residual": "0 by quadratic formula",
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "-F_k/F_x",
+    "measured_or_derived_expression": "2*k*(B_mx - C_x*x + Delta_x*k**2)/(C_m + C_x*k**2 - Delta_t*x)",
+    "name": "MS03-G15C implicit_group_velocity",
+    "note": "The derivative needed for DOS follows without choosing coefficients.",
+    "residual": "0",
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "Delta-function pushforward over derived dispersion branches.",
+    "measured_or_derived_expression": "rho_d(E) = g*Omega_(d-1)/(2*pi)^d * sum_{s in {-,+}} sum_{k_j: x_s(k_j)=E^2} k_j^(d-1) * 2*E / |dx_s/dk(k_j)|",
+    "name": "MS03-G15D formal_density_of_states",
+    "note": "The DOS formula is available conditionally on admissible branches and domain.",
+    "residual": "formal identity",
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "Microscopic coefficient functions and momentum domain.",
+    "measured_or_derived_expression": "K_t, K_x, M2, and D_k remain symbolic.",
+    "name": "MS03-G15E coefficient_and_domain_source",
+    "note": "No physical dispersion is claimed until these are source-derived.",
+    "residual": null,
+    "status": "OPEN"
+  },
+  {
+    "expected_expression": "Stable nonnegative roots over a derived k-domain.",
+    "measured_or_derived_expression": "Numerical rho(E) intentionally disabled.",
+    "name": "MS03-G15F numerical_DOS_available",
+    "note": "MS03 derives the formula, not the physical coefficient instance.",
+    "residual": null,
+    "status": "OPEN"
+  }
+]

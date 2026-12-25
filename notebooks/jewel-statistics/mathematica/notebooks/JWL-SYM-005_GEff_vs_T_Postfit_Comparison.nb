@@ -1,0 +1,11 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+Notebook[{
+Cell["JWL M05 - g_eff vs T Postfit Comparison", "Title"],
+Cell["Mathematica bridge for comparing blind recovered g_eff(T) against authors' alpha(T) only after fitting.", "Subtitle"],
+Cell["Status: stage-gated scaffold.", "Text"],
+Cell["Gate", "Section"],
+Cell["Authors' Fig3b alpha(T) values are validation targets, not construction priors.", "Text"]
+}, WindowTitle -> "JWL M05 - g_eff vs T Postfit Comparison", StyleDefinitions -> "Default.nb"]

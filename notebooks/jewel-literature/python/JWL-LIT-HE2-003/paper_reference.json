@@ -1,0 +1,29 @@
+{
+  "id": "JWL-LIT-HE2-003",
+  "title": "Fluctuation-Induced Supersolidity at the Superfluid-Solid Interface",
+  "authors": [
+    "Baptiste Coquinot",
+    "Ragheed Alhyder",
+    "Alberto Cappellaro",
+    "Mikhail Lemeshko"
+  ],
+  "date": "2025-12-09",
+  "updated": "2026-10-15T09:19:51Z",
+  "arxiv_id": "2512.08739",
+  "doi": "",
+  "arxiv_version": "v2",
+  "pdf_source_url": "https://arxiv.org/pdf/2512.08739v2",
+  "pdf_location": "02_SUPERFLUID_HEII/2025_Coquinot_Fluctuation_Induced_Supersolidity_at_the_Superfluid_Solid_Interface_arxiv251208739v2.pdf",
+  "pdf_sha256": "4774497e947f497f968dd931c1d6f21d3c73b616e6dbf3e43ee006c26ffabeaa",
+  "pdf_pages": 27,
+  "pdf_bytes": 2124275,
+  "research_category": "02_SUPERFLUID_HEII",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Superfluid He II: application layer of Jewel Rev10 and the He II accessibility working note.",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2512.08739",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-HE2-003"
+}

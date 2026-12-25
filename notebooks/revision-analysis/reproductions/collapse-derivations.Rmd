@@ -1,0 +1,175 @@
+---
+title: "Collapse / information-mass derivations — checked"
+subtitle: "Dimensional closure, near-horizon pressure, log-space ladder"
+author: "Third-analyst audit, ~/sim-envs/stats (R 4.5.3)"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    number_sections: true
+    df_print: kable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+options(digits = 12)
+```
+
+# Purpose
+
+Checks the derivations in `analysis/COLLAPSE_DERIVATIONS.md`, which carries out
+what the collapse review (IHD collapse review, 18 October 2026) needs: the
+information-mass dimensional closure (§8), the near-horizon sheet pressure and
+the quarter (§10), and the log-space binary ladder and level count (§6). It also
+confirms the two corrections the review makes to the earlier working notes
+(first-film vs no-return boundary; nats vs bits). Halts on any mismatch.
+
+```{r constants}
+G    <- 6.67430e-11
+c    <- 299792458
+hbar <- 1.054571817e-34
+kB   <- 1.380649e-23
+Msun <- 1.98892e30
+T_gamma <- 2.72548
+l_P  <- sqrt(hbar * G / c^3)
+M_P  <- sqrt(hbar * c / G)
+T_P  <- sqrt(hbar * c^5 / (G * kB^2))
+
+check <- function(label, value, target, tol, rel = FALSE) {
+  err <- abs(value - target); ok <- if (rel) err <= tol*abs(target) else err <= tol
+  cat(sprintf("%-52s value=%.8g  target=%.8g  |err|=%.3g  %s -> %s\n",
+              label, value, target, err, if (rel) "(rel)" else "(abs)",
+              if (ok) "PASS" else "FAIL")); stopifnot(ok); invisible(ok)
+}
+report <- function(label, value) cat(sprintf("%-52s %.8g\n", label, value))
+```
+
+# Correction 1 — nats vs bits in the area density
+
+`1/(4 l_P^2)` is nats/m^2; the bit density carries a `1/ln2`.
+
+```{r nats-bits}
+nats_per_m2 <- 1/(4*l_P^2)
+bits_per_m2 <- nats_per_m2/log(2)
+report("1/(4 l_P^2)  [nats/m^2]", nats_per_m2)
+check("N_BH/A = 1/(4 l_P^2 ln2) [bits/m^2]", bits_per_m2, 1.3807e69, 1e-3, rel = TRUE)
+check("one cell = 1/4 nat = 1/(4 ln2) bit", 1/(4*log(2)), 0.360674, 1e-5)
+check("one bit = 4 ln2 cells", 4*log(2), 2.7726, 1e-4)
+```
+
+# Derivation 1 — information-mass dimensional closure (review §8)
+
+Reading (a): `I_m = M ln2 [kg]` with `E = (c^2/ln2) I_m` reproduces `E = Mc^2`.
+Reading (b): a literal count needs a reference mass `m*`. The only intrinsic
+count is `N_BH`, nonlinear in M, so no universal bit-mass exists.
+
+```{r info-mass}
+# (a) identity: (c^2/ln2)(M ln2) = M c^2 for any M
+M0 <- 10*Msun
+check("§8a  (c^2/ln2) I_m = M c^2 (identity)",
+      (c^2/log(2)) * (M0*log(2)), M0*c^2, 1e-9, rel = TRUE)
+
+# (3)-(4): N_BH = 4 pi G M^2 /(hbar c ln2); N_BH/M proportional M.
+N_BH <- function(M) 4*pi*G*M^2 / (hbar*c*log(2))
+check("§8  N_BH(M)/M ratio for 10x mass = 10",
+      (N_BH(100*Msun)/(100*Msun)) / (N_BH(10*Msun)/(10*Msun)), 10, 1e-9)
+# cross-check N_BH against the area form A/(4 l_P^2 ln2) for Schwarzschild
+A_sch <- function(M) 16*pi*G^2*M^2/c^4
+check("§8  N_BH = A/(4 l_P^2 ln2) (Schwarzschild)",
+      N_BH(M0), A_sch(M0)/(4*l_P^2*log(2)), 1e-9, rel = TRUE)
+
+# (6): first-law exchange rate dE/dN_BH = kB T_H ln2 (J=0), runs with M via T_H.
+T_H <- function(M) hbar*c^3/(8*pi*G*M*kB)
+report("§8  dE/dN_BH at 10 Msun  [J/bit]", kB*T_H(10*Msun)*log(2))
+# lighter/hotter hole pays MORE energy per bit:
+check("§8  per-bit energy scales as 1/M (T_H)",
+      (kB*T_H(1*Msun)*log(2)) / (kB*T_H(10*Msun)*log(2)), 10, 1e-9)
+```
+
+# Derivation 2 — near-horizon sheet pressure and the quarter (review §10)
+
+`p_s,loc/T_loc = k_B/(4 l_P^2)`, height-independent, equal to the area-law
+entropy per area. The `ell` cancels; the ratio is the floor quarter in
+sheet-stress form.
+
+```{r sheet-pressure}
+T_loc <- function(ell) hbar*c/(2*pi*kB*ell)
+p_s   <- function(ell) c^4/(8*pi*G*ell)
+# ratio cancels ell -> k_B/(4 l_P^2)
+ratio_at <- function(ell) p_s(ell)/T_loc(ell)
+check("§10  p_s/T_loc = k_B/(4 l_P^2) at ell=l_P", ratio_at(l_P), kB/(4*l_P^2), 1e-9, rel = TRUE)
+check("§10  p_s/T_loc height-independent (l_P vs 1e6 l_P)",
+      ratio_at(l_P), ratio_at(1e6*l_P), 1e-9, rel = TRUE)
+# the quarter: s/k_B = 1/(4 l_P^2) nats/area; and 2pi/8pi = 1/4
+check("§10  quarter = 2pi/8pi = 1/4", (2*pi)/(8*pi), 0.25, 1e-15)
+# floor numbers (ell = l_P): T_loc = T_P/2pi, p_s ~ 2.98e77 N/m
+check("§10  T_loc(l_P) = T_P/2pi", T_loc(l_P), T_P/(2*pi), 1e-6, rel = TRUE)
+report("§10  p_s,loc(l_P)  [N/m]", p_s(l_P))
+check("§10  p_s,loc(l_P) ~ 2.98e77 N/m", p_s(l_P), 2.98e77, 2e-2, rel = TRUE)
+```
+
+# Derivation 3 — log-space binary ladder and level count (review §6)
+
+`|Delta ln E| = ln2` gives `h_{j+1}/h_j = 2`, `h_j = 2^j l_P`; the level count is
+`ceil(log2[k_B T_sky/(hbar kappa_t)])`, and `M_band = hbar c^3/(4 G k_B T_sky)`.
+
+```{r ladder}
+# (12): one bit of log-energy -> height doubling
+dlnE <- log(2)
+check("§6  h_{j+1}/h_j = exp(|Dln E|) = 2", exp(dlnE), 2, 1e-12)
+# band width L_log (hbar band), review eq. 14
+L_log <- log(T_P/T_gamma)
+check("§6  L_log = ln(T_P/T_gamma) = 73.028468", L_log, 73.028468, 1e-5)
+
+# (15): M_band = hbar c^3 / (4 G k_B T_sky), nonspinning, today
+M_band <- hbar*c^3/(4*G*kB*T_gamma)
+report("§6  M_band [kg]", M_band)
+check("§6  M_band ~ 2.83e23 kg",        M_band,        2.83e23, 2e-2, rel = TRUE)
+check("§6  M_band ~ 1.42e-7 M_sun",     M_band/Msun,   1.42e-7, 2e-2, rel = TRUE)
+
+# GW250114 remnant: floor depth, level count (hbar band), geometry
+a_spin <- 0.68; M_rem <- 62.7*Msun
+# surface gravity (Kerr): kappa_t = c^3 (r+ - r-)/(2(r+^2 + a^2 (GM/c^2)^2)) ... use
+# kappa via T_H: kappa_t = 2 pi kB T_H / hbar. T_H from repo = 8.33e-10 K.
+T_H_rem <- 8.33e-10
+kappa_t <- 2*pi*kB*T_H_rem/hbar
+# floor depth in bits = log2(1/(kappa_g l_P)); kappa_g = kappa_t/c
+kappa_g <- kappa_t/c
+floor_depth_bits <- log2(1/(kappa_g*l_P))
+report("§11 floor depth (binary steps)", floor_depth_bits)
+check("§11 floor depth ~ 134.31 steps", floor_depth_bits, 134.31, 5e-3, rel = TRUE)
+
+# level count (hbar band): ceil(log2(kB T_sky / (hbar kappa_t))) with T_sky at source
+T_sky_src <- T_gamma*(1+0.09)
+N_levels <- ceiling(log2(kB*T_sky_src/(hbar*kappa_t)))
+report("§6  N_levels (hbar band)", N_levels)
+check("§6  N_levels = 30 (j=0..29)", N_levels, 30, 0)
+
+# outermost proper height 2^29 l_P, neighbouring round trip 2 ln2 / kappa_t
+h_outer <- 2^29 * l_P
+report("§11 outermost proper height 2^29 l_P [m]", h_outer)
+check("§11 outermost height ~ 8.68e-27 m", h_outer, 8.68e-27, 2e-2, rel = TRUE)
+rt_source <- 2*log(2)/kappa_t * 1e3   # ms
+report("§11 neighbouring round trip [ms, source]", rt_source)
+check("§11 round trip ~ 2.02 ms source", rt_source, 2.02, 5e-2, rel = TRUE)
+```
+
+# Cross-check summary
+
+The information-mass relation is dimensionally closed (reading (a) is an
+identity; reading (b) needs m*; no universal bit-mass because N_BH ∝ M^2); the
+near-horizon sheet pressure gives the height-independent quarter equal to the
+area-law density; and the log-space binary ladder and the 30-level count follow
+from one bit per log-energy step. The two review corrections (nats-vs-bits,
+first-film-vs-horizon) are confirmed. The notebook halts on any failure, so
+reaching here means all checks passed.
+
+The stellar bulk information-pressure `p_bulk,I` is **not** derived here — the
+review marks it open, and nothing above supplies an outward force that halts a
+core. That derivation (a covariant IHD stress from a metric-variation action) is
+the next element, listed in COLLAPSE_DERIVATIONS.md §5.
+
+```{r session}
+sessionInfo()
+```

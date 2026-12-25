@@ -1,0 +1,32 @@
+{
+  "id": "JWL-LIT-HE2-004",
+  "title": "The dispersion relation of Landau elementary excitations and the thermodynamic properties of superfluid $^4$He",
+  "authors": [
+    "H. Godfrin",
+    "K. Beauvois",
+    "A. Sultan",
+    "E. Krotscheck",
+    "J. Dawidowski",
+    "B. Fak",
+    "J. Ollivier"
+  ],
+  "date": "2020-12-16",
+  "updated": "2020-12-16T16:44:05Z",
+  "arxiv_id": "2012.09067",
+  "doi": "10.1103/PhysRevB.103.104516",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/2012.09067v1",
+  "pdf_location": "02_SUPERFLUID_HEII/2020_Godfrin_The_dispersion_relation_of_Landau_elementary_excitations_and_arxiv201209067v1.pdf",
+  "pdf_sha256": "8edc7c459c1843a173527297d4479ede6d0d5c5618da88eaea5ff2e858b506cf",
+  "pdf_pages": 35,
+  "pdf_bytes": 4815939,
+  "research_category": "02_SUPERFLUID_HEII",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Superfluid He II: application layer of Jewel Rev10 and the He II accessibility working note.",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2012.09067",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-HE2-004"
+}

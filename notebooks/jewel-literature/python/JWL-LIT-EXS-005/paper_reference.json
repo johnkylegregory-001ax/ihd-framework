@@ -1,0 +1,29 @@
+{
+  "id": "JWL-LIT-EXS-005",
+  "title": "Haldane-Inspired Generalized Statistics",
+  "authors": [
+    "M. H. Naghizadeh Ardabili",
+    "Omid Yahyayi Monem",
+    "Morteza Nattagh Najafi",
+    "Hosein Mohammadzadeh"
+  ],
+  "date": "2025-11-04",
+  "updated": "2025-11-04T12:56:08Z",
+  "arxiv_id": "2511.02546",
+  "doi": "",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/2511.02546v1",
+  "pdf_location": "01_EXCLUSION_STATISTICS/2025_Ardabili_Haldane_Inspired_Generalized_Statistics_arxiv251102546v1.pdf",
+  "pdf_sha256": "17f92037390b8b75563145c3c10595ff496070a219ac032a10b8a57175a9aafe",
+  "pdf_pages": 12,
+  "pdf_bytes": 14254578,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2511.02546",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-005"
+}

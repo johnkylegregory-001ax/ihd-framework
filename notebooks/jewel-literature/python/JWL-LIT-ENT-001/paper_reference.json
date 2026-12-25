@@ -1,0 +1,28 @@
+{
+  "id": "JWL-LIT-ENT-001",
+  "title": "Universality classes, Thermodynamics of Group Entropies, and Black Holes",
+  "authors": [
+    "Henrik Jeldtoft Jensen",
+    "Petr Jizba",
+    "Piergiulio Tempesta"
+  ],
+  "date": "2026-03-02",
+  "updated": "2026-10-16T17:00:52Z",
+  "arxiv_id": "2603.02385",
+  "doi": "10.1088/1361-6633/ae98f2",
+  "arxiv_version": "v2",
+  "pdf_source_url": "https://arxiv.org/pdf/2603.02385v2",
+  "pdf_location": "03_ENTROPY_MARGINAL_PARTITION/2026_Jensen_Universality_classes_Thermodynamics_of_Group_Entropies_and_Black_arxiv260302385v2.pdf",
+  "pdf_sha256": "1d9813f6d267a3b069f18fda0f88ff57f929537f561ecb510d25330c34c34a39",
+  "pdf_pages": 27,
+  "pdf_bytes": 509638,
+  "research_category": "03_ENTROPY_MARGINAL_PARTITION",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Entropy and marginal partition: Jewel as a general marginal-cost occupation law (Rev9 origins and applications).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2603.02385",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-ENT-001"
+}

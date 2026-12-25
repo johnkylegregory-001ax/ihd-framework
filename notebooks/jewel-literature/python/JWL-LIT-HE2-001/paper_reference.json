@@ -1,0 +1,26 @@
+{
+  "id": "JWL-LIT-HE2-001",
+  "title": "Nonlinear Schrodinger Equations for Dense Bose Fluid and He4 Film at Low Temperatures",
+  "authors": [
+    "Vladimir I. Kruglov"
+  ],
+  "date": "2026-05-29",
+  "updated": "2026-10-05T21:47:24Z",
+  "arxiv_id": "2605.30704",
+  "doi": "",
+  "arxiv_version": "v2",
+  "pdf_source_url": "https://arxiv.org/pdf/2605.30704v2",
+  "pdf_location": "02_SUPERFLUID_HEII/2026_Kruglov_Nonlinear_Schrodinger_Equations_for_Dense_Bose_Fluid_and_arxiv260530704v2.pdf",
+  "pdf_sha256": "ff0afe3d3024ff34097b4c23cc02b209d22f9d25409f664206185faae7f2e4b5",
+  "pdf_pages": 15,
+  "pdf_bytes": 230189,
+  "research_category": "02_SUPERFLUID_HEII",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Superfluid He II: application layer of Jewel Rev10 and the He II accessibility working note.",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2605.30704",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-HE2-001"
+}

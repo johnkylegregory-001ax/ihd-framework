@@ -1,0 +1,109 @@
+{
+  "study": "IHD-WEB-021",
+  "status": "Expansion-first restoration; scalar extension paused; no shear evolution computed",
+  "branch": "IHD_THEORY_R10P2 bridge-normalized background; NOT IHD_REDSHIFT_SOP_FROZEN",
+  "parameters": {
+    "H0": 67.8134755,
+    "Omega_m0": 0.307546469,
+    "Omega_r0": 9e-05,
+    "L_log": 73.9474,
+    "alpha_I": 0.7057919950887683
+  },
+  "frozen_sop_unchanged": {
+    "H0": 67.777941,
+    "Omega_m0": 0.307511457,
+    "Omega_I0": 0.692398543,
+    "Omega_r0": 9e-05
+  },
+  "rows": [
+    {
+      "z": 0,
+      "H_km_s_Mpc": 67.81347550000007,
+      "epsilon_H": 0.4637578847352478,
+      "Delta": 0.64324338423673,
+      "f_prime": 0.004034072749597256
+    },
+    {
+      "z": 0.5,
+      "H_km_s_Mpc": 89.28087161053566,
+      "epsilon_H": 0.9010455071117035,
+      "Delta": 0.5379232674016239,
+      "f_prime": 0.006554569102674072
+    },
+    {
+      "z": 1,
+      "H_km_s_Mpc": 120.5319767162429,
+      "epsilon_H": 1.1704908466722954,
+      "Delta": 0.42733250825187935,
+      "f_prime": 0.006764115971546504
+    },
+    {
+      "z": 2,
+      "H_km_s_Mpc": 203.57179503696128,
+      "epsilon_H": 1.384172157948223,
+      "Delta": 0.269502563294435,
+      "f_prime": 0.005044639089512757
+    }
+  ],
+  "archived_benchmark_only": {
+    "gamma_I": 0.1825016286575924,
+    "C_after_one_efold": 0.8331832869569393,
+    "decohered_fraction_of_accessible_after_one_efold": 0.1668167130430607
+  },
+  "numeric_checks": [
+    {
+      "name": "present normalization",
+      "error": 2.220446049250313e-15,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "published active alpha reproduced",
+      "error": 1.1231682250922859e-11,
+      "tolerance": 2e-11
+    },
+    {
+      "name": "implicit H derivative z=0",
+      "error": 4.061750935591135e-13,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "Friedmann residual z=0",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "implicit H derivative z=0.5",
+      "error": 4.064526493152698e-13,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "Friedmann residual z=0.5",
+      "error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "implicit H derivative z=1",
+      "error": 3.1663560662309465e-13,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "Friedmann residual z=1",
+      "error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "implicit H derivative z=2",
+      "error": 4.958256027975949e-13,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "Friedmann residual z=2",
+      "error": 9.658940314238862e-15,
+      "tolerance": 1e-11
+    }
+  ],
+  "symbolic_checks": [
+    "N-clock inertia cancellation",
+    "decoherence fraction product rule"
+  ]
+}

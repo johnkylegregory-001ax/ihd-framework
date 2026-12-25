@@ -1,0 +1,185 @@
+{
+ "generated_by": "tools/build_reports.py",
+ "shared": {
+  "JewelCore.wl": "f16053979f69ae607d2980eb0fc7756274acee1bffeba185dd7fc84240f9a4ed",
+  "Common.wl": "993f0a91a3f061c889ce7215af00104134be9542901c1c200b2202162e903708",
+  "run_all.sh": "fc55b0f5628de48fbe2572eeac0fc7bde37d61212a2087ce843b40d4d6c86621"
+ },
+ "supplements": [
+  {
+   "id": "JWL-REF-000",
+   "title": "WL-REF-000 - Jewel reference reproduction: the Python solver's checks recomputed independently at 30 digits",
+   "metadata": {
+    "Supplement": "JWL-REF-000",
+    "Owner": "Claude (Mathematica); Python reference by the earlier analysis (read only)",
+    "Jewel revision": "Foundations Rev9 sections 6.2, 10.2",
+    "Python reference": "analysis/jewel/results.json (sha256 bffa5d4c7374ac9f6d8dbd1a6a34e2f8498405419eb38543aaf426773fb7d3b6)",
+    "Working precision": "30 digits",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 12
+   },
+   "cross_counts": {
+    "PASS": 65
+   },
+   "files": [
+    "JWL-REF-000.nb",
+    "JWL-REF-000.wl",
+    "figures/occupation_laws.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "JWL-REF-000.nb": "53785e610381605a9ddc8c4437fd79a9f3d8d39ddc26ae436491a163394dc4cc",
+    "JWL-REF-000.wl": "5cc644252c1977f58403f57a25602486cb3f94ecae6805a5d1a136ac5e05f451",
+    "results.json": "f51c1930db266f18b1f869907d71e684abecf5218db32400512811d508805f86"
+   }
+  },
+  {
+   "id": "JWL-REV-closure-4",
+   "title": "WL-REV-closure-4 - Closing the Jewel Amplitude, Rev4 (12 Aug 2026): running-depth closure, rank-1 calibration, Frechet-log response, centering theorem, gate covariance law, localized-orbital benchmark and multi-sector response geometry",
+   "metadata": {
+    "Supplement": "JWL-REV-closure-4",
+    "Owner": "Claude (Mathematica)",
+    "Jewel revision": "Closing the Jewel Amplitude, Revision 4 (12 Aug 2026): current-to-interaction and accessibility-sector closure",
+    "Corpus PDF": "corpus/jewel-statistics/notes/IHD_Jewel_Current_to_Interaction_Closure_Rev4.pdf",
+    "Corpus PDF sha256": "465e03befb78e40708119c45384f4cb7ffa14e5b89077df058b063d32a4b822b",
+    "Related supplements": "JWL-REV-foundations-9 (Rev9 Sec. 13 restatement), JWL-REF-000 (core)",
+    "Test-state seed": "SeedRandom[20261026] (test inputs, not corpus values)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 75,
+    "UNRESOLVED": 6,
+    "OTHER": 1
+   },
+   "cross_counts": {
+    "PASS": 31
+   },
+   "files": [
+    "JWL-REV-closure-4.nb",
+    "JWL-REV-closure-4.wl",
+    "figures/benchmark_available_fraction.png",
+    "figures/benchmark_current.png",
+    "figures/estimator_convergence.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "JWL-REV-closure-4.nb": "754f0dace691d5183be6a8b64d21af8754e1c06c4defce745aae5d33da8acb7c",
+    "JWL-REV-closure-4.wl": "505730b6b01d63ec7aaf3cf60f70398efdb65a0bda6f671b013a487a1b8a0c60",
+    "results.json": "d8f861d61ee9d91234436f0c67b92b47f0d89e0873fba4105897a16795fe7cce"
+   }
+  },
+  {
+   "id": "JWL-REV-foundations-9",
+   "title": "WL-REV-foundations-9 - Jewel Foundations Rev9 reproduced at 30 digits: kernels, admissibility, onset table, self-consistent branch, amplitude closure",
+   "metadata": {
+    "Supplement": "JWL-REV-foundations-9",
+    "Owner": "Claude (Mathematica); Python reference and JWL-REF-000 read only",
+    "Jewel revision": "Foundations Rev9 (14 Aug 2026), corpus/jewel-statistics/Jewel_Accessibility_Statistics_Foundations_Rev9.pdf",
+    "Corpus PDF sha256": "57faac04a507fad06680a9d17275d8046b6cd38cbbc0cfff756c328df3d7ab5f",
+    "Python reference": "analysis/jewel/results.json (sha256 bffa5d4c7374ac9f6d8dbd1a6a34e2f8498405419eb38543aaf426773fb7d3b6)",
+    "Working precision": "30-60 digits (onset solver 40 digits, eps-parametrised)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 70,
+    "OTHER": 7,
+    "UNRESOLVED": 5
+   },
+   "cross_counts": {
+    "PASS": 58
+   },
+   "files": [
+    "JWL-REV-foundations-9.nb",
+    "JWL-REV-foundations-9.wl",
+    "figures/negative_lambda_stability.png",
+    "figures/onset_chi_c_vs_g.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "JWL-REV-foundations-9.nb": "919bb9ee38dae0d6e639d7f823a988508c9afd7ad123ee3c7f5de36eb0dd2c61",
+    "JWL-REV-foundations-9.wl": "6edce0a5fdd4eb959d39531987da19b58f66bfce6e0d53c272bec102e2f09948",
+    "results.json": "f9b7e5b393e03df7c5bee43a8eeeef3b9efdefa8613c898c5af65386710672f2"
+   }
+  },
+  {
+   "id": "JWL-REV-heii-10",
+   "title": "WL-REV-heii-10 - Jewel Rev10 (He II) application layer: depth split, Jacobian, SCI identities and the internal consistency of the printed numbers",
+   "metadata": {
+    "Supplement": "JWL-REV-heii-10",
+    "Owner": "Claude (Mathematica)",
+    "Jewel revision": "Jewel Rev10 (He II), 14 Aug 2026, corpus/jewel-statistics/Jewel_Accessibility_Statistics_Rev10_HeII_Update.pdf",
+    "Corpus PDF sha256": "2f24fc3427a1c915e6c60c3637a5f41bed106087c51163c7ca9011e018188a2e",
+    "Core revision": "Foundations Rev9 (see JWL-REV-foundations-9)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 22,
+    "UNRESOLVED": 8
+   },
+   "cross_counts": {
+    "PASS": 7
+   },
+   "files": [
+    "JWL-REV-heii-10.nb",
+    "JWL-REV-heii-10.wl",
+    "figures/roton_entropy_fraction.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "JWL-REV-heii-10.nb": "f1e677dfdd269e98f2fff79ff0e54d3cd8250a45e022f32c4ba002284d7f7c48",
+    "JWL-REV-heii-10.wl": "1af86ad2ecd0dfcae4784980559e5cec6e6c4788c22f23b3c16d9f188c7d20be",
+    "results.json": "6f7a7788197c8f19614e0a93dcef76c11c9bc687b3d15c2149abd25ccb36ce80"
+   }
+  },
+  {
+   "id": "JWL-REV-heii-note",
+   "title": "WL-REV-heii-note - He II accessibility-response working note (14 Aug 2026): critical endpoint, GPS response, Taylor inversion, running exponent and the internal consistency of the printed numbers",
+   "metadata": {
+    "Supplement": "JWL-REV-heii-note",
+    "Owner": "Claude (Mathematica)",
+    "Jewel revision": "He II accessibility-response working note, 14 Aug 2026 (provenance for Jewel Rev10)",
+    "Corpus PDF": "corpus/jewel-statistics/Jewel_HeII_Accessibility_Response_Working_Note_Aug2026.pdf",
+    "Corpus PDF sha256": "8fcc209e679c61e5d5a4f9f12e5cf960261729753853931a81fc06ee84a36d53",
+    "Related supplements": "JWL-REV-heii-10 (Rev10 depths), JWL-REV-foundations-9 (core)",
+    "Analysis status": "EXECUTED"
+   },
+   "validation_status": "PASS",
+   "check_counts": {
+    "PASS": 41,
+    "UNRESOLVED": 6,
+    "OTHER": 1
+   },
+   "cross_counts": {
+    "PASS": 30
+   },
+   "files": [
+    "JWL-REV-heii-note.nb",
+    "JWL-REV-heii-note.wl",
+    "figures/a_eff_critical_inversion.png",
+    "figures/running_exponent.png",
+    "figures/tau_star_hypersensitivity.png",
+    "results.json",
+    "verification_report.md"
+   ],
+   "sha256": {
+    "JWL-REV-heii-note.nb": "68bfc4e4327feb8f8bdb62722b9ff832b31a0420422e83a179008f58673a4654",
+    "JWL-REV-heii-note.wl": "4b78787511e52274144278ea197ae1986b3e38e0c228e5dba4bb5eb9a1fe7a7d",
+    "results.json": "297f111c1d62a830e71b03039590f4187a6a763c4ca15fdc0b2bbac03288654d"
+   }
+  }
+ ],
+ "missing_results": [
+  "JWL-REV-note-deformation-v2",
+  "JWL-REV-note-haldanewu-v1"
+ ]
+}

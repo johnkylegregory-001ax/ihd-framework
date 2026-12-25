@@ -1,0 +1,29 @@
+{
+  "id": "JWL-LIT-HE2-002",
+  "title": "Pressure and Size Dependence of Roton Emission and Vortex Creation by Moving Objects in He~II in $T \\to 0$ Limit: Generalized Nonlocal Gross-Pitaevskii Model",
+  "authors": [
+    "Nicolás Pablo Müller",
+    "Ladislav Skrbek",
+    "Yuri A. Sergeev",
+    "Giorgio Krstulovic"
+  ],
+  "date": "2026-05-22",
+  "updated": "2026-10-09T09:16:22Z",
+  "arxiv_id": "2605.24075",
+  "doi": "",
+  "arxiv_version": "v2",
+  "pdf_source_url": "https://arxiv.org/pdf/2605.24075v2",
+  "pdf_location": "02_SUPERFLUID_HEII/2026_Muller_Pressure_and_Size_Dependence_of_Roton_Emission_and_arxiv260524075v2.pdf",
+  "pdf_sha256": "1d3187a6b9f6e64d4b22cf75e472a66a1506f52012042583efe8ee2fa034a6c3",
+  "pdf_pages": 14,
+  "pdf_bytes": 1936484,
+  "research_category": "02_SUPERFLUID_HEII",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Superfluid He II: application layer of Jewel Rev10 and the He II accessibility working note.",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2605.24075",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-HE2-002"
+}

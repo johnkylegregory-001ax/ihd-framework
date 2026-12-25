@@ -1,0 +1,323 @@
+=== PDF PAGE 1 ===
+Information Horizon Dynamics — Revision 15.3
+
+
+Fork resolution: the state–background bridge is a theorem, and the matter-fraction programme has one leg
+
+
+
+   Document class                    Decision revision. Resolves the SL = H² fork opened by the conflict between D15.2-3 and D15-8, retires the
+                                          affected Revision 15.2 decisions, and restates the de-ancestry programme with a single upstream leg and a
+                                           quantitative target.
+
+   Accepts                             Revision 15.2's forbidden-shortcut wall (§5.1), the mismatch-PSD / Energy-Floor-PSD separation (§5), the
+                                              stationarity constraint (§4.2), the blind-input conditions (§3.1), and the acceptance criterion that
+                                      independent values are obtained before comparison.
+
+    Retires                             D15.2-1, D15.2-2 and D15.2-4 as de-ancestry routes; D15.2-3 entirely; Revision 15.2 Figure 1; the E*₀ half
+                                             of D15.2-6.
+
+   Preserves                          Revision 14.11 running-E*, Gate 4 and the transfer system; Revision 13.1's background law; Revision 15.1
+                                                in full.
+
+   Prepared for                       John Kyle Gregory · 31 August 2026
+
+
+Decision. SL = H² is not a specialization requiring demonstration. It is already a theorem of the framework, entailed three
+separate ways by equations adopted as binding. Revision 15.2 §3 correctly identified that the identification needs
+justification and then proposed to gate it — but the gate cannot be imposed retroactively on a relation the background
+law is built from. The consequence is severe and clarifying: the Background Expectation Value leg carries no
+independent content, and the matter-fraction programme has one upstream object, not two.
+
+
+1 · The bridge is entailed three times over
+
+
+1.1 · From the running-E* law (Revision 14.11)
+
+Revision 14.11 eq. (1), adopted as binding by D15-8, states E*²(z) = 4ħ²H₀²[αI + E²(z)]. Revision 15.2 §2.1 states the dressed
+relation E*eff² = E*₀² + 4ħ²SL. Subtracting, with the bare relation E*₀² = 4ħ²H₀²αI:
+
+
+  4 hbar^2 S_L(z) = 4 hbar^2 H0^2 E^2(z)      =>      S_L(z) = H^2(z)   identically
+
+
+ z                             E²(z)                                       [E*²(z) − E*₀²] / 4ħ²H²(z)
+
+ 0.00000                 1.00000                          1.000000000000000
+
+ 0.32617                 1.41158                          1.000000000000000
+
+ 1.00000                 3.15914                          1.000000000000000
+
+ 3.00000                 9.63820                          1.000000000000000
+
+Not at z = 0 only, and not approximately. Revision 14.11 eq. (2) is likewise not independent: with SL = H², dSL/dN = −2εHH², and
+χ* = ½ d ln(H₀²αI + SL)/dN reduces to −εHE²/(αI+E²), giving −0.27187 at z = 0 — the published form.
+
+1.2 · From the background expansion law (Revision 13.1)
+
+Under the bridge, Δ² = E*₀²/(E*₀² + 4ħ²H²) = αI/(αI + E²), hence x₀ = (1−Δ²)/Δ² = 1/αI. Numerically Δ₀ = 0.6432433842 against the
+registry's 0.6432433842.
+
+
+  This is the load-bearing one
+  Revision 13.1's background law Δ = [1 + x₀E²]^(−1/2) with constant x₀ = 1/αI is the bridge, written in the background
+  sector. It is not 14.11 alone that assumes SL = H² — it is the expansion law from which every number since Revision 12 has
+  been computed: E(z), the growth solve, the lensing distances, the DESI inference, CΩ, and Roman P-B0.
+
+  Revision 14 R11 recorded x₀ = ζI/αI as a striking unprinted identity. It is now explained: it is a consequence of the bridge, not a
+  coincidence.
+
+
+1.3 · From the bare-scale relation
+
+Substituting αI = 8πGεI/(3H₀²c²) into E*₀ = 2ħH₀√αI:
+
+=== PDF PAGE 2 ===
+E*_0 = 2 hbar sqrt( 8 pi G eps_I / (3 c^2) )        <-- H0 cancels identically
+
+
+numerically 2.4305221576e-33 eV   vs registry 2.430522159e-33 eV   ratio 0.9999999994
+
+=== PDF PAGE 3 ===
+2 · Consequence: the two legs are one
+
+
+
+
+
+Figure 1. Revision 15.2 Figure 1 as drawn, and as it actually stands. E*₀ is a function of εI alone; the Background Expectation Value supplies nothing the
+Energy Floor does not already fix.
+
+The BEV extraction equation is correct algebra — it was verified independently — but under the bridge it returns the prohibited
+identity, and its output is determined by the other leg. The theory branch therefore reduces to a single one-parameter closure:
+
+
+  Om_m0 = 1 - Om_r0 - alpha_I * F_I( sqrt( alpha_I/(1+alpha_I) ) )     = 0.3075464678
+
+
+  alpha_I = 8 pi G eps_I / (3 H0^2 c^2)
+
+
+  dOm_m0/dln(eps_I) = -0.687494        dOm_m0/dln(H0) = +1.374988
+
+
+
+  The de-ancestry target, stated before the work begins
+
+  The entire burden now sits on the microscopic PSD, and it must deliver εI to better than 0.33% for the theory-side
+  uncertainty to fall below CΩ/3.
+
+  Two further conditions follow. Since E*₀ is itself εI-derived, Revision 15.2 §4.1's εI = E* nI M1/2 must be solved self-
+  consistently, not read as a product of independent factors — the E* in that expression must be labelled. And the two
+  quantities that genuinely need supplying are the fluctuation normalization nI and the shape moment M1/2, to better than
+  0.33% in combination.
+
+
+3 · Why the alternative was not taken
+
+On a homogeneous background the only dimension-T−2 scalars are H² and Ḣ = −εHH², so any BEV reducing to FLRW has the form
+SL = H²(a − b·εH), with positivity across all epochs (εH ∈ [0,2]) requiring a > max(0, 2b). The bridge is the single point (a, b) = (1,
+0). Both sub-cases were costed.
+
+
+3.1 · b ≠ 0 breaks the expansion law
+
+=== PDF PAGE 4 ===
+Figure 2. Under SL = H²(a − b εH) the map parameter becomes x₀(z) = (a − b εH(z))/αI. The background law presumes a constant; only b = 0 delivers one.
+
+Any Ḣ content in SL makes x₀ redshift-dependent, and Δ = [1 + x₀E²]^(−1/2) presumes a constant x₀. So b ≠ 0 does not merely
+invalidate Gate 4 and the transfer system —  it invalidates the functional form of the IHD expansion law, and
+everything computed from it rebuilds from scratch.
+
+
+3.2 · b = 0 survives, and is nearly contentless
+
+ a                   Δ₀                                    FI                            Ωm0theory                                shift vs bridge
+
+ 0.80               0.6846299                 0.9794123                 0.30864864                    +0.001102
+
+ 1.00             0.6432434               0.9809739               0.30754647                 0
+
+ 1.25               0.6007268                 0.9824874                 0.30647825                    −0.001068
+
+ 2.00               0.5107298                 0.9854701                 0.30437307                    −0.003173
+
+dΩm0/d ln a = −0.0049, and a = 1.25 moves χ(z=1) by only 0.065% — comparable to the entire P-B0 signal. So the amplitude of SL
+barely matters.
+
+
+  There is no cheap middle
+
+  The b = 0 sub-case is nearly free and nearly contentless: it cannot de-ancestry anything because it barely moves the answer.
+  The b ≠ 0 sub-case has real content and costs the expansion law. Rejecting the bridge therefore means discarding Revision
+  13.1's spine on speculation, with no candidate ŜR in hand to justify the rebuild. Branch A is adopted not because it is
+  attractive but because Branch B is unaffordable on present evidence.
+
+=== PDF PAGE 5 ===
+4 · Retirement list
+
+
+ Object                            Disposition under Revision 15.3
+
+ D15.2-1, -2, -4               RETIRED as de-ancestry routes. The BEV extraction equation is correct algebra and may be retained as a
+                                 consistency relation, but E*₀ = 2ħ√(8πGεI/3c²) is a restatement of εI, not an independent extraction.
+
+ D15.2-3                    RETIRED. SL = H² is automatic — entailed by 14.11 eq. (1), by 13.1's background law, and by the bare-scale relation.
+
+ Rev. 15.2 Figure 1           SUPERSEDED by Figure 1 above. One leg, not two.
+
+ D15.2-6, first identity          PARTIALLY VOID. E*₀ = 2ħH₀√αI is the theory relation under the bridge, not a forbidden shortcut. The second
+                                       identity, εI = αIρc0, remains prohibited upstream — it is the actual circular step Revision 15.1 measured.
+
+ D15.2-5                   RETAINED and now sole. The Energy Floor Integral is the only remaining de-ancestry route.
+
+ D15.2-7, -8                RETAINED with Ωm0blind(H₀) computed from PSD-derived εI alone.
+
+ Rev. 14.11 eqs. (1)–(2), Gate 4,  PRESERVED, unchanged. Now understood as expressions of the bridge rather than independent laws.
+ transfer system
+
+ Rev. 13.1 background law      PRESERVED. Recorded as the bridge in the background sector.
+
+ Rev. 15.1                 PRESERVED in full. The circularity finding is strengthened, not weakened: the anchor is now reproduced by a one-
+                               parameter identity.
+
+
+
+  One genuine gain
+
+  Because E*₀ = 2ħ√(8πGε_I/3c²) is H₀-free, the bare accessibility scale is the only theory-side quantity in the matter-
+  fraction programme immune to the Hubble tension. Everything else inherits H₀² through ρc0; Revision 15.1 measured
+  that moving from 67.81 to 73.04 shifts Ωm0theory by 0.106, fifteen times CΩ.
+
+  So if E*₀ ≈ 2.43×10−33 eV can be given independent meaning — as an energy scale in its own right, with no cosmological
+  normalization attached — it constrains εI without the H₀ problem. That is the one H₀-free handle in the entire programme and
+   is worth a dedicated look.
+
+
+5 · Formal decisions
+
+
+ ID                   Decision
+
+ D15.3-1             SL = H² is a theorem of the present framework, entailed by 14.11 eq. (1), by the Rev. 13.1 background law, and by the bare-scale
+                         relation. It is not a modelling choice and not a gate.
+
+ D15.3-2           The Background Expectation Value leg carries no independent de-ancestry content. The matter-fraction programme has one
+                   upstream object: εI.
+
+ D15.3-3           Any future SL ≠ H² proposal must be presented as a replacement of the background expansion law, with E(z), growth,
+                       distances, the DESI inference and Roman P-B0 recomputed. It may not be introduced as a local correction to the accessibility
+                        sector.
+
+ D15.3-4          A candidate BEV must report the pair (a, b) in SL = H²(a − b εH), with positivity a > max(0, 2b). (1, 0) means the proposal
+                     reproduces the bridge and adds nothing.
+
+ D15.3-5           The microscopic PSD must deliver εI to better than 0.33%. εI = E*nIM1/2 is solved self-consistently; the E* in it must be labelled
+                      bare, dressed or running.
+
+ D15.3-6           The circularity amplification ratio — the ratio of dΩm0/d ln x computed through a proposed route versus through the blind
+                      route — is adopted as a standing diagnostic. For SL it is 141×. A ratio ≫ 1 indicates the route is returning its own anchor.
+
+ D15.3-7           The compliance matrix is append-only: rows may be added and dispositions may change, but no row may be dropped between
+                        revisions.
+
+
+6 · Compliance matrix (append-only, per D15.3-7)
+
+Revision 15.2 §7 replaced the matrix rather than regenerating it, dropping all nine rows from Revision 15.1 including the four that
+were failing. Restored and extended:
+
+ Rule                        15.1                   15.2                   15.3                 Note
+
+ D14.3-3 full variance         violated             dropped                n/a                     repaired in 15.1 §3; no ZΩ quoted since
+
+ D14.4-1 Llog external        complied            dropped             complied       —
+
+ D14.4-5 T-B/P-B            complied            dropped             complied       —
+ namespaces
+
+ D14.6-2/4 report rC, rJ, ν      not applied          dropped                    still open             Rev. 15 §9.4 quotes Δχ²=1 intervals with no
+                                                                                                rank report
+
+ D14.6-7 AIC/BIC gated       complied            dropped             complied       —
+
+=== PDF PAGE 6 ===
+ D14.8-7 "candidate         not applied          dropped                    still open          Roman §7 cards not renamed
+ signature"
+
+ Rev. 14.2 R9 P-B0 labelling   not propagated      dropped                    still open       —
+
+ Rev. 14.8 §11 manifest        partial               dropped                partial               DESI profile has no code hash or environment
+                                                                                                           lock
+
+ D14.8-4 stability ≠ passivity   n/a                  dropped                n/a           —
+
+ D15.1-1 circularity      —                  complied            strengthened       now a one-parameter identity
+ measured
+
+ D15.1-2/3 theory errors    —                      abstention              abstention               label n/a, not complied
+ required
+
+ D15.1-4 publish CΩ(H₀)    —                  complied            complied       —
+
+ D15.1-5 matched       —                  as a rule                  still open             anchor provenance not yet stated
+ provenance
+
+ D15.1-6 Roman card merge  —                     not addressed             still open       —
+
+ D15.1-8 closure degeneracy —                     not addressed             still open              adiabatic and nonequilibrium λmin identical to
+                                                                                     8 digits
+
+ G6 state–background bridge —                    gate opened        RESOLVED            the bridge is a theorem; gate closes as
+                                                                                                           satisfied-by-entailment
+
+ PSD gate           —                  open                open, 0.33%        now the sole de-ancestry route
+
+
+Five rows remain open, four of them carried from Revision 15.1 unaddressed. That is the pattern the gate exists to
+surface.
+
+
+7 · Execution order
+
+
+ #          Action                                                                         Exit condition
+
+ 1          Adopt D15.3-1 through D15.3-7; issue the retirement list to the master    fork closed; no BEV de-ancestry language remains
+
+ 2          Label the E* in εI = E*nIM1/2 and restate it self-consistently              D15.3-5 well-posed
+
+ 3         Derive nI and M1/2 from the microscopic PSD to 0.33%             the programme's only remaining scientific content
+          combined
+
+ 4           Investigate whether E*₀ ≈ 2.43×10−33 eV has independent meaning as   an H₀-free constraint on εI, if one exists
+           an energy scale
+
+ 5           Clear the four carried-open compliance rows (D14.6-2/4, D14.8-7, R9,     matrix has no unexplained open row older than one revision
+            §11 manifest)
+
+ 6          Resolve D15.1-8: print the adiabatic and nonequilibrium coefficient       closures shown to differ, or merged
+             vectors
+
+ 7           State the provenance of the anchored Ωm0 and align the branches      CΩ interpretable
+             (D15.1-5)
+
+
+
+  Position
+
+  This revision removes a route rather than adding one, and that is the honest outcome: the Background Expectation Value was
+  proposed as a second independent leg, and it is not one. What remains is smaller and much clearer — a single equation with a
+  single input and a stated precision target. Item 3 is now the entire scientific content of the matter-fraction
+  programme. Items 1, 2 and 5 through 7 are governance and cost days; item 4 is the one speculative line worth pulling,
+  because it is the only H₀-free handle available.
+
+
+
+
+Information Horizon Dynamics · Revision 15.3 · 31 August 2026. Resolves the SL fork in favour of SL = H² as an entailed theorem; retires Revision 15.2
+D15.2-1/-2/-3/-4, Figure 1, and the E*₀ half of D15.2-6; preserves Revisions 13.1, 14.11 and 15.1 unchanged. All numerical results recomputed from the
+active registry: the bridge verified to 15 digits at four redshifts, the collapse identities to 9–10 digits. Calibration namespace IHD_THEORY_R10P2; no
+number crosses into IHD_REDSHIFT_SOP_FROZEN.

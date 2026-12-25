@@ -1,0 +1,191 @@
+{
+  "study": "IHD-WEB-020",
+  "order": [
+    2,
+    1,
+    3
+  ],
+  "state_width": 0.03,
+  "checks": [
+    {
+      "name": "energy normalization",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "contact minus pair equals adiabatic shear",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "coordinate-pullback state cancels static shear",
+      "passed": true,
+      "error": 5.551115123125783e-17
+    },
+    {
+      "name": "state weights noninverted",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "positive homogeneous shear plateau",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite spatial transport weights positive",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "tensor angular kernel 0.0",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "tensor angular kernel 0.01",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "tensor angular kernel 1.0",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "tensor angular kernel 5.0",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "tensor angular kernel 20.0",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "tensor angular second moment one seventh",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "contact plus retarded pair response vs covariance ODE",
+      "passed": true,
+      "error": 3.764891176594176e-12
+    },
+    {
+      "name": "exact minimum shell retains 2/15",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "initial homogeneous response equals contact",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "zero-wavenumber kinetic limit matches homogeneous plateau",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite-wavenumber late response small",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "streaming quadrature convergence",
+      "passed": true,
+      "error": 2.1200829789110552e-08
+    },
+    {
+      "name": "geometric covariance coefficient finite",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar local initial contact",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar local static derivative identity",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "lapse contact plus state response vs independent covariance ODE",
+      "passed": true,
+      "error": 6.300837629424905e-11
+    },
+    {
+      "name": "scalar slow part zero initially",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar slow density responds to weight derivative",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "shared tensor-scalar covariance moment",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar pressure transport moment starts zero",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar anisotropic moment starts zero",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar momentum transport moment starts zero",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar anisotropic moment evolves",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar angular quadrupole 0.2",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar angular quadrupole 2.0",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar angular quadrupole 7.0",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "passed": 32,
+  "total": 32,
+  "tensor": {
+    "contact": 0.1510293927103039,
+    "homogeneous_plateau": 0.1468298691582145,
+    "pair_transient_weight": 0.004199523552089407,
+    "coordinate_identity_error": 5.551115123125783e-17,
+    "parallel_velocity_rms": 0.20571385779662701,
+    "mixing_scale_k_times_t": 4.861121222998116,
+    "finite_k_at_kt100_normalized": 0.00018785286170680944,
+    "quadrature_convergence": 2.1200829789110552e-08
+  },
+  "scalar": {
+    "rho_over_epsilon": 0.5442401484424264,
+    "H2_C_over_epsilon": 0.22787992577878685,
+    "initial_contact": 0.4557598515575737,
+    "homogeneous_dephased_lapse_response": 0.2342517866796648,
+    "static_finite_k_lapse_response": -10.34182788890364
+  },
+  "status": "Retarded finite-dimensional/leading-gradient diagnostic; not a completed causal spatial IHD theory or a growth/lensing fit."
+}

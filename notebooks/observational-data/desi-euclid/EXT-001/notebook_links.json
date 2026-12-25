@@ -1,0 +1,8 @@
+{
+  "paper_id": "EXT-001",
+  "program": "CMB",
+  "notebook_identifier": "IHD-CMB-001",
+  "status": "EXECUTED; see results JSON for PASS/FAIL/UNRESOLVED gates",
+  "notebook_path": "IHD-CMB-001.ipynb",
+  "results_path": "IHD-CMB-001_results.json"
+}

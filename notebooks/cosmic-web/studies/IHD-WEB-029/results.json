@@ -1,0 +1,155 @@
+{
+  "study": "IHD-WEB-029",
+  "symbolic_checks": {
+    "density_vertex": true,
+    "momentum_vertex": true,
+    "expansion_poisson_cancellation": true,
+    "expansion_momentum_identity": true,
+    "expansion_energy_identity": true,
+    "total_clock_poisson_source": true,
+    "full_momentum_identity": true,
+    "clock_equation_from_energy": true,
+    "momentum_constraint_reduction": true,
+    "local_response_after_constraint": true,
+    "shift_elimination": true,
+    "lapse_elimination": true,
+    "full_reduced_action": true,
+    "minimal_kinetic_limit": true,
+    "minimal_cross_limit": true,
+    "minimal_quartic_limit": true,
+    "minkowski_dispersion": true,
+    "jeans_threshold": true,
+    "peak_growth_rate": true
+  },
+  "independent_schur_check": {
+    "random_geometries": 25,
+    "maximum_schur_complement_error": 1.4210854715202004e-14
+  },
+  "inherited_background": {
+    "namespace": "active_theory",
+    "omega_m": 0.307546469,
+    "omega_r": 9e-05,
+    "alpha": 0.7057919938836978,
+    "Llog": 73.947406464
+  },
+  "today": {
+    "K_over_M2H02": 0.0022581810324698195,
+    "H": 1.000000000000001,
+    "Hdot_over_H02": -0.4637578845324698,
+    "enthalpy_identity_error": 0.0,
+    "inherited_K_error": 2.168404344971009e-19
+  },
+  "coupled_constraint_controls": [
+    {
+      "B_over_M2": 0.0,
+      "k_over_H0": 0.3,
+      "C2_over_K": 4.5,
+      "algebraic_normalized_residuals": {
+        "Hamiltonian": 2.742861884004143e-15,
+        "momentum": 2.088142274896096e-16,
+        "spatial_trace": 6.859233895792652e-15,
+        "clock_energy": 2.0391533915381305e-14,
+        "expansion_poisson": 0.0
+      },
+      "independent_finite_derivative_clock": 1.708868515696027e-12,
+      "independent_finite_derivative_spatial_trace": 9.995755664491224e-10,
+      "maximum_metric_or_fluid_contrast": 2.091467270155507e-06
+    },
+    {
+      "B_over_M2": 0.0,
+      "k_over_H0": 3.0,
+      "C2_over_K": 4.5,
+      "algebraic_normalized_residuals": {
+        "Hamiltonian": 1.8455789969034416e-16,
+        "momentum": 7.196942780301644e-18,
+        "spatial_trace": 1.0289029960706773e-16,
+        "clock_energy": 2.9470564145079414e-15,
+        "expansion_poisson": 0.0
+      },
+      "independent_finite_derivative_clock": 7.195127970197698e-13,
+      "independent_finite_derivative_spatial_trace": 3.582549249497875e-11,
+      "maximum_metric_or_fluid_contrast": 1.1121647071370858e-05
+    },
+    {
+      "B_over_M2": 0.1,
+      "k_over_H0": 0.3,
+      "C2_over_K": 4.5,
+      "algebraic_normalized_residuals": {
+        "Hamiltonian": 1.1492313358022192e-15,
+        "momentum": 9.228457401674032e-17,
+        "spatial_trace": 6.25140874470846e-15,
+        "clock_energy": 2.031751745833818e-14,
+        "expansion_poisson": 1.0489533574640534e-19
+      },
+      "independent_finite_derivative_clock": 2.2344897370355065e-12,
+      "independent_finite_derivative_spatial_trace": 1.7025974618479196e-09,
+      "maximum_metric_or_fluid_contrast": 2.091072773128676e-06
+    },
+    {
+      "B_over_M2": 0.1,
+      "k_over_H0": 3.0,
+      "C2_over_K": 4.5,
+      "algebraic_normalized_residuals": {
+        "Hamiltonian": 2.0015780284481168e-16,
+        "momentum": 7.183621649017486e-18,
+        "spatial_trace": 9.817214319255081e-17,
+        "clock_energy": 2.503171671383722e-15,
+        "expansion_poisson": 1.254534872063789e-19
+      },
+      "independent_finite_derivative_clock": 9.836456616659652e-11,
+      "independent_finite_derivative_spatial_trace": 5.526132471048284e-10,
+      "maximum_metric_or_fluid_contrast": 1.1121421812206667e-05
+    },
+    {
+      "B_over_M2": 1.0,
+      "k_over_H0": 0.3,
+      "C2_over_K": 4.5,
+      "algebraic_normalized_residuals": {
+        "Hamiltonian": 1.3986810097725293e-15,
+        "momentum": 1.2709354375685743e-16,
+        "spatial_trace": 3.1537172940576354e-15,
+        "clock_energy": 1.9764102102600343e-14,
+        "expansion_poisson": 4.796646480965846e-19
+      },
+      "independent_finite_derivative_clock": 2.3517766428320695e-10,
+      "independent_finite_derivative_spatial_trace": 4.1139477576067477e-08,
+      "maximum_metric_or_fluid_contrast": 2.090127195614595e-06
+    },
+    {
+      "B_over_M2": 1.0,
+      "k_over_H0": 3.0,
+      "C2_over_K": 4.5,
+      "algebraic_normalized_residuals": {
+        "Hamiltonian": 1.9253139800315973e-16,
+        "momentum": 6.937462774067238e-18,
+        "spatial_trace": 1.192060961780321e-16,
+        "clock_energy": 3.940087930007026e-15,
+        "expansion_poisson": 1.6804510067941465e-19
+      },
+      "independent_finite_derivative_clock": 1.762490467913592e-08,
+      "independent_finite_derivative_spatial_trace": 3.489030492697491e-07,
+      "maximum_metric_or_fluid_contrast": 1.1121819527644793e-05
+    }
+  ],
+  "memory_control": {
+    "B0_over_M2": 0.1,
+    "shape_scale": 0.011387267980708562,
+    "instantaneous_contact": 0.17360518024145824,
+    "static_after_constraint": 0.0983606557377049,
+    "original_pair_frequencies": [
+      5.411155817522337,
+      4.57136952417392,
+      5.294126644577684
+    ],
+    "constrained_pair_frequencies": [
+      4.564425262273334,
+      5.293044748305373,
+      5.388086018474313
+    ],
+    "independent_resolvent_error": 1.1102230246251565e-16,
+    "maximum_tail_response": 0.10241481926954542,
+    "status": "Stationary shape and chosen normalization control only; not the two-time evolving cosmological response."
+  },
+  "outcome": "For the conditional expansion-trace operator, delta rho_exp-3H q_exp=0. The clock and gravity constraints are reduced with other fluids retained. Local kinetic and Jeans controls are distinct; C2, physical B and the spatial/two-time kernel remain unselected.",
+  "scope": "No abundance fit, no matter replacement, no observational growth or lensing forecast. Shear not added."
+}

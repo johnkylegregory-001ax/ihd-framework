@@ -1,0 +1,27 @@
+{
+  "id": "JWL-LIT-EXS-011",
+  "title": "Haldane exclusion statistics and second virial coefficient",
+  "authors": [
+    "M. V. N. Murthy",
+    "R. Shankar"
+  ],
+  "date": "1994-01-30",
+  "updated": "1994-01-30T14:35:39Z",
+  "arxiv_id": "cond-mat/9401071",
+  "doi": "10.1103/PhysRevLett.72.3629",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/cond-mat/9401071v1",
+  "pdf_location": "01_EXCLUSION_STATISTICS/1994_Murthy_Haldane_exclusion_statistics_and_second_virial_coefficient_arxivcondmat9401071v1.pdf",
+  "pdf_sha256": "2964abc912209553642eecae4b744b54560fdf06e208c73004f5d7d3a9a60f10",
+  "pdf_pages": 11,
+  "pdf_bytes": 113680,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/cond-mat/9401071",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-011"
+}

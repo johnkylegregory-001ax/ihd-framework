@@ -1,0 +1,52 @@
+{
+  "checks_passed": 20,
+  "checks": [
+    "native energy feedback derivative",
+    "native geometric derivative",
+    "native energy from original spectrum",
+    "native fixed-point residual",
+    "native feedback bound",
+    "native normalization elasticity bound",
+    "independent normalization derivative",
+    "small-state limit",
+    "large-state limit",
+    "independent fixed-point iteration",
+    "fixed-q feedback bound",
+    "fixed-q derivative control",
+    "one-way support",
+    "probability conservation",
+    "accessibility-loss identity",
+    "positive resolved-jump energy source",
+    "initial energy-injection rate",
+    "leakage solution vs analytic populations",
+    "density positivity and trace",
+    "general one-way generator fails universal energy conservation"
+  ],
+  "native_normalization_derivative_error": 3.0011571006127724e-10,
+  "fixed_q_derivative_error": 5.33615374109786e-11,
+  "native_examples": [
+    {
+      "nu": 0.01,
+      "s": 0.01002496875033985,
+      "fractional_sensitivity": 1.0024875390615668
+    },
+    {
+      "nu": 1.0,
+      "s": 1.2207440846057596,
+      "fractional_sensitivity": 1.1593196400432253
+    },
+    {
+      "nu": 100.0,
+      "s": 464.4917390740957,
+      "fractional_sensitivity": 1.3323792317386136
+    }
+  ],
+  "leakage_example": {
+    "initial_energy": 1.2400000000000002,
+    "initial_energy_rate": 1.384,
+    "final_energy": 3.7401259661291473,
+    "final_accessible_probability": 0.018523599821452158,
+    "minimum_general_Q_L_P_source_for_mixed_P_state": 2.3788868037313
+  },
+  "status": "Source and state audit only. No physical IHD normalization, complete metric stress, finite-k growth or lensing prediction obtained. No cosmological target used as an input."
+}

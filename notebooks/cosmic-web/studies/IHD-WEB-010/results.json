@@ -1,0 +1,52 @@
+{
+  "checks_passed": 19,
+  "checks": [
+    "general conserved local stress",
+    "equivalent local formula",
+    "matter effective pressure",
+    "radiation effective pressure",
+    "de Sitter stress",
+    "mixed-background expansion",
+    "tuned dust plus constant identity",
+    "dust cross-term independent of gamma",
+    "independent conservation IVP",
+    "four independent mode solutions",
+    "retarded Green interior equation",
+    "retarded Green jump normalization",
+    "zero-k Green limit",
+    "Green convolution vs fourth-order IVP",
+    "minimax optimization success",
+    "minimax dense-grid validation",
+    "frozen background sum",
+    "SI Planck normalization",
+    "mixed term normalization"
+  ],
+  "conservation_IVP_max_absolute_error": 2.2055135495691047e-12,
+  "auxiliary_IVP_max_absolute_error": 1.7764789639329592e-11,
+  "minimax": {
+    "A": -0.003570635438702567,
+    "C": 0.3963405336959851,
+    "max_relative_error": 0.6072302317267266,
+    "interval": [
+      0.1,
+      1
+    ],
+    "signed_coefficients_allowed": true
+  },
+  "normalization": {
+    "convention": "WEB-009 lab critical density; Gstar conversion shown separately",
+    "H0_SI": 2.1965334747398207e-18,
+    "Gstar": 6.179907407407407e-11,
+    "Omega_C": 0.2592295073360622,
+    "bprime_one_real_conformal_scalar": -1.7590483271239198e-05,
+    "target_energy_density_J_m3": 2.0103754128649561e-10,
+    "target_if_Gstar_critical_density_J_m3": 2.1712054458941527e-10,
+    "local_H4_energy_density_J_m3": 9.615998318618283e-135,
+    "local_over_target": 4.783185397653997e-125,
+    "dust_cross_energy_density_J_m3": 4.09488604733788e-135,
+    "dust_cross_over_target": 2.036876307347153e-125,
+    "formal_equal_scalar_count_for_dust": 4.909478284925458e+124,
+    "constant_over_dust_for_tuned_background": 1.1258093434222844
+  },
+  "scope": "Free massless conformal sector; fixed anomaly coefficients; conserved homogeneous isotropic stress on a prescribed flat FLRW background. Mixed dust+constant identity is a conditional tuning, not a self-consistent IHD cosmology."
+}

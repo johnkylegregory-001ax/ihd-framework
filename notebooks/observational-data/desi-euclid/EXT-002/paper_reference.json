@@ -1,0 +1,36 @@
+{
+  "id": "EXT-002",
+  "arxiv_id": "2607.23593",
+  "research_category": "08_EXTERNAL_COSMOLOGY",
+  "secondary_categories": [],
+  "ihd_relevance": "Model-agnostic expansion inference is a comparison or potential likelihood input, subject to covariance review.",
+  "verification_status": "VERIFIED",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/EXT-002",
+  "associated_datasets": [
+    "PantheonPlus"
+  ],
+  "associated_code": [],
+  "canonical_source_url": "https://arxiv.org/abs/2607.23593",
+  "title": "Hierarchical Gaussian-process reconstruction of late-time expansion with DESI BAO and compressed Planck priors",
+  "authors": [
+    "Enkun Li",
+    "Yu-Hao Mu",
+    "Zhihuan Zhou"
+  ],
+  "date": "2026-07-26",
+  "updated": "2026-09-19T13:51:06Z",
+  "arxiv_version": "v2",
+  "doi": "",
+  "pdf_source_url": "https://arxiv.org/pdf/2607.23593v2",
+  "associated_dataset_ids": [
+    "DS-0023",
+    "DS-0024",
+    "DS-0025"
+  ],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "product_availability_note": "DESI BAO and SN inputs are local; the paper-specific compressed Planck prior and GP likelihood are not independently verified.",
+  "pdf_location": "08_EXTERNAL_COSMOLOGY/2026_Li_DESI_BAO_Planck_Hierarchical_Expansion_arxiv260723593v2.pdf",
+  "pdf_sha256": "02981b799d6e59ae5cfb63795d6d2b3a84239909484d292f8adbe611d9bd2772",
+  "pdf_pages": 18,
+  "pdf_bytes": 915625
+}

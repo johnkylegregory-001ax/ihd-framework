@@ -1,0 +1,68 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "api_tool_source": "files/read",
+    "results": [
+      {
+        "version_id": null,
+        "name": "IHD_Revision_10_1.pdf",
+        "mime_type": "application/pdf",
+        "size_bytes": 1137491,
+        "created_at": "2026-08-25T20:50:46.413945Z",
+        "modified_at": "2026-08-25T20:50:46.413945Z",
+        "file_provider": "native",
+        "library_file_id": "libfile_14cf64814bac819190c8fab1ae0dbe52",
+        "library_artifact_type": "report",
+        "ref_id": "libfile_14cf64814bac819190c8fab1ae0dbe52",
+        "file_id": "file_000000003e5081fd9ec3c9fc69108eaf",
+        "surface": "library",
+        "requested_file_id": "libfile_14cf64814bac819190c8fab1ae0dbe52",
+        "start_line": 1790,
+        "end_line": 1854,
+        "total_lines": 2024,
+        "has_more": true,
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ],
+        "num_pages": 40,
+        "warnings": [],
+        "api_tool_source": "files/read",
+        "read_index": 0,
+        "mode": "full",
+        "include_text": true,
+        "include_images": false,
+        "requested_start_page": null,
+        "requested_end_page": null,
+        "next_start_line": 1855,
+        "next_start_page": null,
+        "next_read": {
+          "ref_id": "libfile_14cf64814bac819190c8fab1ae0dbe52",
+          "mode": "full",
+          "start_line": 1855,
+          "max_lines": 65
+        },
+        "next_image_read": null,
+        "content": [
+          "Coordinate time depends on the chosen frame; proper time is the invariant interval accumulated along a timelike\nworldline. Different worldlines can accumulate different proper times, so Δτ_A  Δτ_B without any clock ceasing to\nfunction.\nc² dτ² = g_μν dx^μ dx^ν\nIn general relativity the Minkowski metric η_μν is replaced by the spacetime metric g_μν(x). Local freely falling\nframes recover Lorentzian tangent-space physics. The earlier IHD language that associated proper-time\naccumulation with accessible coherent phase is therefore an IHD interpretation layered on top of the Lorentzian\nmetric; the metric definition of proper time itself remains standard GR.\nGuardrail. IHD may use proper-time accumulation as a phase-accessibility interpretation, but it must not\nredefine proper time in a way that violates the invariant metric relation.",
+          "<PARSED TEXT FOR PAGE: 32 / 40>",
+          "IHD Revision 10.1 - Einstein / Relativity Closure Page 2\n3. Einstein field equations as the geometric baseline\nG_μν + Λ g_μν = (8πG/c⁴) T_μν\nGR specifies how stress-energy sources spacetime curvature. Any IHD gravitational completion must recover this\nstructure in its appropriate limit and preserve covariant conservation.\n3.1 Schematic IHD source extension\nS_total = S_EH + S_matter + S_IHD\nG_μν + Λ g_μν = (8πG/c⁴)[T_μν + T^(I)_μν]\nThis form is a bridge, not yet the final IHD field equation. A complete nonlinear action must generate T^(I)_μν by\nmetric variation, including the metric dependence of Z_Φ, the spectral measure, and any interaction sector.\nT^(I)_μν = −(2/√−g) δS_IHD / δg^μν\nRevision 10 already moved in this direction by showing that the gravitational source of the mismatch mode is not\nobtained by simply inserting its canonical oscillator energy into Friedmann. Revision 10.1 places that result\nexplicitly inside the Einstein variational framework.\n3.2 Bianchi compatibility and conservation\n∇^μ G_μν = 0 ⇒ ∇^μ [T_μν + T^(I)_μν] = 0\nThe contracted Bianchi identity is not optional. If matter and IHD exchange energy-momentum, only the total\nsource must be covariantly conserved; if they do not exchange it, the sectors must conserve separately. Any\nmicroscopic PSD evolution or accessibility leakage used in cosmology must be compatible with this bookkeeping.\n3.3 Scalar schematic used in the earlier bridge\n□φ_I − V′(φ_I) = J[g_μν, T_μν, H]\nThis schematic equation was previously used only to illustrate what a covariant IHD sector would have to look\nlike. It is not the canonical Spectral Mismatch equation and should not replace the Rev. 10 Φ dynamics.",
+          "<PARSED TEXT FOR PAGE: 33 / 40>",
+          "IHD Revision 10.1 - Einstein / Relativity Closure Page 3\n4. ADM / Hamiltonian bridge\nThe earlier GR-side development also used the ADM decomposition to connect covariant field equations with a\nconstrained Hamiltonian description. The conceptual chain was\naction  field equations  ADM split  Hamiltonian and momentum constraints\nℋ_total = ℋ_GR + ℋ_m + ℋ_I + ℋ_int = 0\nThe Hamiltonian constraint expresses time-reparameterization invariance rather than ordinary unconstrained\nHamiltonian evolution. A future fundamental IHD action should reproduce the Rev. 10 reduced mismatch sector\nonly after satisfying the gravitational constraints.\n4.1 Why this matters for Z_Φ(N)\nRevision 10 showed that Z_Φ is geometry-dependent. Therefore the kinetic metric of the mismatch sector\nparticipates in the gravitational constraint through its metric dependence. This is precisely why the lapse variation\nrepaired the naive kinetic source term.\nZ_Φ = (ε_I ħ / 2HE_*) M_Z\n∂ln Z_Φ / ∂ln H = −1 + η_M\nρ_Φ^grav = ½ Z_Φ η_M Φ̇² + ε_I(coshΦ − 1)\nThe Einstein/ADM bridge and the microscopic Spectral-Inertia Law now point to the same requirement:\ngravity couples to the metric variation of the reduced IHD action, not merely to a mechanically guessed\noscillator energy.",
+          "<PARSED TEXT FOR PAGE: 34 / 40>",
+          "IHD Revision 10.1 - Einstein / Relativity Closure Page 4\n5. Lorentz transform versus IHD Spacetime Transform\nThis comparison was one of the most important Einstein-related discussions and is now stated in one place.\nLorentz / Einstein SR IHD Spacetime Transform\nx′^μ = Λ^μ_ν x^ν S_L  Δ(S_L)\nPreserves ds² and changes inertial-frame coordinates Maps coarse-grained geometry to dressed accessibility response\nΛ^TηΛ = η Δ = E*_0/E*eff\nγ = (1β²)^1/2 Δ = (1+u_I²)^1/2\nRapidity composes additively for collinear boosts No additive-rapidity group law has been established\nFrame  frame Geometry  response"
+        ]
+      }
+    ],
+    "warnings": [],
+    "external_connectors_accessed": false
+  },
+  "isError": false
+}

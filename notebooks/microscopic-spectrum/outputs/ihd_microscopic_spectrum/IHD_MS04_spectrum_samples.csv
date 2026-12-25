@@ -1,0 +1,545 @@
+domain,ell,k,degeneracy,radius,scenario,branch,omega_squared,energy,kt_positive,root_nonnegative,note
+horizon_bounded_L8,0,0.0,1,1.0,best_accessibility_aligned,0,1.0,1.0,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,0,0.0,1,1.0,best_accessibility_aligned,1,16.0,4.0,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,1,1.4142135623730951,3,1.0,best_accessibility_aligned,0,3.0512820512820515,1.746791931307805,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,1,1.4142135623730951,3,1.0,best_accessibility_aligned,1,16.983606557377048,4.121117149193535,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,2,2.449489742783178,5,1.0,best_accessibility_aligned,0,7.153846153846152,2.6746674847251857,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,2,2.449489742783178,5,1.0,best_accessibility_aligned,1,18.950819672131146,4.353253917718463,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,3,3.4641016151377544,7,1.0,best_accessibility_aligned,0,13.307692307692303,3.6479709850398074,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,3,3.4641016151377544,7,1.0,best_accessibility_aligned,1,21.901639344262296,4.67991873265576,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,4,4.47213595499958,9,1.0,best_accessibility_aligned,0,21.51282051282051,4.63819151316766,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,4,4.47213595499958,9,1.0,best_accessibility_aligned,1,25.836065573770494,5.0829190012994,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,5,5.477225575051661,11,1.0,best_accessibility_aligned,0,30.754098360655735,5.545637777628082,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,5,5.477225575051661,11,1.0,best_accessibility_aligned,1,31.769230769230763,5.63642003129919,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,6,6.48074069840786,13,1.0,best_accessibility_aligned,0,36.65573770491803,6.054398211624177,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,6,6.48074069840786,13,1.0,best_accessibility_aligned,1,44.076923076923066,6.639045343791762,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,7,7.483314773547883,15,1.0,best_accessibility_aligned,0,43.54098360655738,6.598559206869131,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,7,7.483314773547883,15,1.0,best_accessibility_aligned,1,58.43589743589743,7.644337606091023,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,8,8.48528137423857,17,1.0,best_accessibility_aligned,0,51.40983606557376,7.170065276242173,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,8,8.48528137423857,17,1.0,best_accessibility_aligned,1,74.84615384615383,8.651367166301164,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,0,0.0,1,1.0,best_accessibility_aligned,0,1.0,1.0,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,0,0.0,1,1.0,best_accessibility_aligned,1,16.0,4.0,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,1,1.4142135623730951,3,1.0,best_accessibility_aligned,0,3.0512820512820515,1.746791931307805,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,1,1.4142135623730951,3,1.0,best_accessibility_aligned,1,16.983606557377048,4.121117149193535,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,2,2.449489742783178,5,1.0,best_accessibility_aligned,0,7.153846153846152,2.6746674847251857,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,2,2.449489742783178,5,1.0,best_accessibility_aligned,1,18.950819672131146,4.353253917718463,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,3,3.4641016151377544,7,1.0,best_accessibility_aligned,0,13.307692307692303,3.6479709850398074,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,3,3.4641016151377544,7,1.0,best_accessibility_aligned,1,21.901639344262296,4.67991873265576,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,4,4.47213595499958,9,1.0,best_accessibility_aligned,0,21.51282051282051,4.63819151316766,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,4,4.47213595499958,9,1.0,best_accessibility_aligned,1,25.836065573770494,5.0829190012994,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,5,5.477225575051661,11,1.0,best_accessibility_aligned,0,30.754098360655735,5.545637777628082,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,5,5.477225575051661,11,1.0,best_accessibility_aligned,1,31.769230769230763,5.63642003129919,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,6,6.48074069840786,13,1.0,best_accessibility_aligned,0,36.65573770491803,6.054398211624177,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,6,6.48074069840786,13,1.0,best_accessibility_aligned,1,44.076923076923066,6.639045343791762,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,7,7.483314773547883,15,1.0,best_accessibility_aligned,0,43.54098360655738,6.598559206869131,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,7,7.483314773547883,15,1.0,best_accessibility_aligned,1,58.43589743589743,7.644337606091023,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,8,8.48528137423857,17,1.0,best_accessibility_aligned,0,51.40983606557376,7.170065276242173,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I64,8,8.48528137423857,17,1.0,best_accessibility_aligned,1,74.84615384615383,8.651367166301164,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,0,0.0,1,1.0,best_accessibility_aligned,0,1.0,1.0,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,0,0.0,1,1.0,best_accessibility_aligned,1,16.0,4.0,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,1,1.4142135623730951,3,1.0,best_accessibility_aligned,0,3.0512820512820515,1.746791931307805,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,1,1.4142135623730951,3,1.0,best_accessibility_aligned,1,16.983606557377048,4.121117149193535,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,2,2.449489742783178,5,1.0,best_accessibility_aligned,0,7.153846153846152,2.6746674847251857,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,2,2.449489742783178,5,1.0,best_accessibility_aligned,1,18.950819672131146,4.353253917718463,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,3,3.4641016151377544,7,1.0,best_accessibility_aligned,0,13.307692307692303,3.6479709850398074,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,3,3.4641016151377544,7,1.0,best_accessibility_aligned,1,21.901639344262296,4.67991873265576,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,4,4.47213595499958,9,1.0,best_accessibility_aligned,0,21.51282051282051,4.63819151316766,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,4,4.47213595499958,9,1.0,best_accessibility_aligned,1,25.836065573770494,5.0829190012994,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,5,5.477225575051661,11,1.0,best_accessibility_aligned,0,30.754098360655735,5.545637777628082,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,5,5.477225575051661,11,1.0,best_accessibility_aligned,1,31.769230769230763,5.63642003129919,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,6,6.48074069840786,13,1.0,best_accessibility_aligned,0,36.65573770491803,6.054398211624177,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,6,6.48074069840786,13,1.0,best_accessibility_aligned,1,44.076923076923066,6.639045343791762,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,7,7.483314773547883,15,1.0,best_accessibility_aligned,0,43.54098360655738,6.598559206869131,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,7,7.483314773547883,15,1.0,best_accessibility_aligned,1,58.43589743589743,7.644337606091023,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,8,8.48528137423857,17,1.0,best_accessibility_aligned,0,51.40983606557376,7.170065276242173,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,8,8.48528137423857,17,1.0,best_accessibility_aligned,1,74.84615384615383,8.651367166301164,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,9,9.486832980505138,19,1.0,best_accessibility_aligned,0,60.26229508196721,7.762879303581063,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,9,9.486832980505138,19,1.0,best_accessibility_aligned,1,93.3076923076923,9.65959069048437,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,10,10.488088481701515,21,1.0,best_accessibility_aligned,0,70.09836065573771,8.372476375346645,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,10,10.488088481701515,21,1.0,best_accessibility_aligned,1,113.82051282051279,10.668669683728744,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,11,11.489125293076057,23,1.0,best_accessibility_aligned,0,80.91803278688525,8.995445113327369,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,11,11.489125293076057,23,1.0,best_accessibility_aligned,1,136.38461538461536,11.678382395889225,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,12,12.489995996796797,25,1.0,best_accessibility_aligned,0,92.72131147540983,9.629190592952755,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,12,12.489995996796797,25,1.0,best_accessibility_aligned,1,160.99999999999997,12.688577540449518,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,13,13.490737563232042,27,1.0,best_accessibility_aligned,0,105.50819672131148,10.271718294487611,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,13,13.490737563232042,27,1.0,best_accessibility_aligned,1,187.66666666666666,13.69914839202301,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,14,14.491376746189438,29,1.0,best_accessibility_aligned,0,119.27868852459015,10.921478312233658,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,14,14.491376746189438,29,1.0,best_accessibility_aligned,1,216.38461538461533,14.710017518161402,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,15,15.491933384829668,31,1.0,best_accessibility_aligned,0,134.0327868852459,11.577252993920704,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,15,15.491933384829668,31,1.0,best_accessibility_aligned,1,247.15384615384613,15.721127381770245,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,16,16.492422502470642,33,1.0,best_accessibility_aligned,0,149.7704918032787,12.238075494262924,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I256,16,16.492422502470642,33,1.0,best_accessibility_aligned,1,279.97435897435895,16.732434340954665,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,0,0.0,1,1.0,best_accessibility_aligned,0,1.0,1.0,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,0,0.0,1,1.0,best_accessibility_aligned,1,16.0,4.0,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,1,1.4142135623730951,3,1.0,best_accessibility_aligned,0,3.0512820512820515,1.746791931307805,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,1,1.4142135623730951,3,1.0,best_accessibility_aligned,1,16.983606557377048,4.121117149193535,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,2,2.449489742783178,5,1.0,best_accessibility_aligned,0,7.153846153846152,2.6746674847251857,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,2,2.449489742783178,5,1.0,best_accessibility_aligned,1,18.950819672131146,4.353253917718463,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,3,3.4641016151377544,7,1.0,best_accessibility_aligned,0,13.307692307692303,3.6479709850398074,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,3,3.4641016151377544,7,1.0,best_accessibility_aligned,1,21.901639344262296,4.67991873265576,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,4,4.47213595499958,9,1.0,best_accessibility_aligned,0,21.51282051282051,4.63819151316766,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,4,4.47213595499958,9,1.0,best_accessibility_aligned,1,25.836065573770494,5.0829190012994,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,5,5.477225575051661,11,1.0,best_accessibility_aligned,0,30.754098360655735,5.545637777628082,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,5,5.477225575051661,11,1.0,best_accessibility_aligned,1,31.769230769230763,5.63642003129919,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,6,6.48074069840786,13,1.0,best_accessibility_aligned,0,36.65573770491803,6.054398211624177,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,6,6.48074069840786,13,1.0,best_accessibility_aligned,1,44.076923076923066,6.639045343791762,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,7,7.483314773547883,15,1.0,best_accessibility_aligned,0,43.54098360655738,6.598559206869131,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,7,7.483314773547883,15,1.0,best_accessibility_aligned,1,58.43589743589743,7.644337606091023,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,8,8.48528137423857,17,1.0,best_accessibility_aligned,0,51.40983606557376,7.170065276242173,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,8,8.48528137423857,17,1.0,best_accessibility_aligned,1,74.84615384615383,8.651367166301164,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,9,9.486832980505138,19,1.0,best_accessibility_aligned,0,60.26229508196721,7.762879303581063,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,9,9.486832980505138,19,1.0,best_accessibility_aligned,1,93.3076923076923,9.65959069048437,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,10,10.488088481701515,21,1.0,best_accessibility_aligned,0,70.09836065573771,8.372476375346645,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,10,10.488088481701515,21,1.0,best_accessibility_aligned,1,113.82051282051279,10.668669683728744,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,11,11.489125293076057,23,1.0,best_accessibility_aligned,0,80.91803278688525,8.995445113327369,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,11,11.489125293076057,23,1.0,best_accessibility_aligned,1,136.38461538461536,11.678382395889225,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,12,12.489995996796797,25,1.0,best_accessibility_aligned,0,92.72131147540983,9.629190592952755,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,12,12.489995996796797,25,1.0,best_accessibility_aligned,1,160.99999999999997,12.688577540449518,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,13,13.490737563232042,27,1.0,best_accessibility_aligned,0,105.50819672131148,10.271718294487611,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,13,13.490737563232042,27,1.0,best_accessibility_aligned,1,187.66666666666666,13.69914839202301,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,14,14.491376746189438,29,1.0,best_accessibility_aligned,0,119.27868852459015,10.921478312233658,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,14,14.491376746189438,29,1.0,best_accessibility_aligned,1,216.38461538461533,14.710017518161402,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,15,15.491933384829668,31,1.0,best_accessibility_aligned,0,134.0327868852459,11.577252993920704,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,15,15.491933384829668,31,1.0,best_accessibility_aligned,1,247.15384615384613,15.721127381770245,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,16,16.492422502470642,33,1.0,best_accessibility_aligned,0,149.7704918032787,12.238075494262924,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,16,16.492422502470642,33,1.0,best_accessibility_aligned,1,279.97435897435895,16.732434340954665,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,17,17.4928556845359,35,1.0,best_accessibility_aligned,0,166.4918032786885,12.903170280155514,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,17,17.4928556845359,35,1.0,best_accessibility_aligned,1,314.8461538461537,17.743904695589237,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,18,18.49324200890693,37,1.0,best_accessibility_aligned,0,184.19672131147541,13.571909272886973,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,18,18.49324200890693,37,1.0,best_accessibility_aligned,1,351.76923076923066,18.755512010319276,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,19,19.493588689617926,39,1.0,best_accessibility_aligned,0,202.88524590163934,14.243779200115373,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,19,19.493588689617926,39,1.0,best_accessibility_aligned,1,390.7435897435896,19.76723525796133,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,20,20.493901531919196,41,1.0,best_accessibility_aligned,0,222.55737704918027,14.918357049259154,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,20,20.493901531919196,41,1.0,best_accessibility_aligned,1,431.7692307692306,20.779057504353528,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,21,21.494185260204677,43,1.0,best_accessibility_aligned,0,243.21311475409834,15.595291428956957,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,21,21.494185260204677,43,1.0,best_accessibility_aligned,1,474.8461538461537,21.790964959041023,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,22,22.494443758403985,45,1.0,best_accessibility_aligned,0,264.8524590163934,16.27428827987244,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,22,22.494443758403985,45,1.0,best_accessibility_aligned,1,519.9743589743588,22.80294627837286,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,23,23.49468024894146,47,1.0,best_accessibility_aligned,0,287.4754098360656,16.955099817932823,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,23,23.49468024894146,47,1.0,best_accessibility_aligned,1,567.1538461538461,23.814992046058844,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,24,24.49489742783178,49,1.0,best_accessibility_aligned,0,311.08196721311475,17.637515902561642,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,24,24.49489742783178,49,1.0,best_accessibility_aligned,1,616.3846153846152,24.827094380628097,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,25,25.495097567963924,51,1.0,best_accessibility_aligned,0,335.672131147541,18.32135724086895,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,25,25.495097567963924,51,1.0,best_accessibility_aligned,1,667.6666666666666,25.839246635044656,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,26,26.49528259898354,53,1.0,best_accessibility_aligned,0,361.24590163934425,19.00646999417157,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,26,26.49528259898354,53,1.0,best_accessibility_aligned,1,720.9999999999998,26.8514431641951,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,27,27.49545416973504,55,1.0,best_accessibility_aligned,0,387.8032786885246,19.692721464757597,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,27,27.49545416973504,55,1.0,best_accessibility_aligned,1,776.3846153846152,27.863679143010085,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,28,28.495613697550013,57,1.0,best_accessibility_aligned,0,415.34426229508193,20.379996621566992,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,28,28.495613697550013,57,1.0,best_accessibility_aligned,1,833.8205128205126,28.875950422808817,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,29,29.49576240750525,59,1.0,best_accessibility_aligned,0,443.8688524590163,21.068195282439746,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,29,29.49576240750525,59,1.0,best_accessibility_aligned,1,893.307692307692,29.88825341681397,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,30,30.495901363953813,61,1.0,best_accessibility_aligned,0,473.37704918032784,21.757229814025678,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,30,30.495901363953813,61,1.0,best_accessibility_aligned,1,954.8461538461536,30.900585008154028,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,31,31.496031496047245,63,1.0,best_accessibility_aligned,0,503.86885245901635,22.447023242715645,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,31,31.496031496047245,63,1.0,best_accessibility_aligned,1,1018.4358974358972,31.912942475364087,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,32,32.49615361854384,65,1.0,best_accessibility_aligned,0,535.3442622950821,23.137507694111786,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+information_cutoff_I1024,32,32.49615361854384,65,1.0,best_accessibility_aligned,1,1084.076923076923,32.9253234316221,True,True,co-aligned accessibility Gram operators; k=0 roots preserve the selected branch energies
+horizon_bounded_L8,0,0.0,1,1.0,accessibility_tilted_spatial,0,0.9512195121951219,0.9753048303966929,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,0,0.0,1,1.0,accessibility_tilted_spatial,1,16.542372881355934,4.06723159917848,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,1,1.4142135623730951,3,1.0,accessibility_tilted_spatial,0,2.4692011290998193,1.5713691893058803,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,1,1.4142135623730951,3,1.0,accessibility_tilted_spatial,1,17.928588176073813,4.234216359147678,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,2,2.449489742783178,5,1.0,accessibility_tilted_spatial,0,5.496978215194057,2.3445635447123325,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,2,2.449489742783178,5,1.0,accessibility_tilted_spatial,1,20.709204913224717,4.5507367440036255,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,3,3.4641016151377544,7,1.0,accessibility_tilted_spatial,0,10.017181417625045,3.1649931149411756,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,3,3.4641016151377544,7,1.0,accessibility_tilted_spatial,1,24.90159244566148,4.99014954141271,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,4,4.47213595499958,9,1.0,accessibility_tilted_spatial,0,16.001415220909525,4.000176898702047,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,4,4.47213595499958,9,1.0,accessibility_tilted_spatial,1,30.534146288867294,5.525771103553539,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,5,5.477225575051661,11,1.0,accessibility_tilted_spatial,0,23.408166291147165,4.838198661810733,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,5,5.477225575051661,11,1.0,accessibility_tilted_spatial,1,37.64837977674255,6.13582755435178,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,6,6.48074069840786,13,1.0,accessibility_tilted_spatial,0,32.182074275158314,5.672924666797393,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,6,6.48074069840786,13,1.0,accessibility_tilted_spatial,1,46.29965326246683,6.8043848555521045,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,7,7.483314773547883,15,1.0,accessibility_tilted_spatial,0,42.2574852668977,6.500575764261017,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,7,7.483314773547883,15,1.0,accessibility_tilted_spatial,1,56.55362065208546,7.520214136052608,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,8,8.48528137423857,17,1.0,accessibility_tilted_spatial,0,53.56884811141817,7.319074266013303,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,8,8.48528137423857,17,1.0,accessibility_tilted_spatial,1,68.47583310054559,8.27501257404154,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,0,0.0,1,1.0,accessibility_tilted_spatial,0,0.9512195121951219,0.9753048303966929,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,0,0.0,1,1.0,accessibility_tilted_spatial,1,16.542372881355934,4.06723159917848,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,1,1.4142135623730951,3,1.0,accessibility_tilted_spatial,0,2.4692011290998193,1.5713691893058803,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,1,1.4142135623730951,3,1.0,accessibility_tilted_spatial,1,17.928588176073813,4.234216359147678,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,2,2.449489742783178,5,1.0,accessibility_tilted_spatial,0,5.496978215194057,2.3445635447123325,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,2,2.449489742783178,5,1.0,accessibility_tilted_spatial,1,20.709204913224717,4.5507367440036255,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,3,3.4641016151377544,7,1.0,accessibility_tilted_spatial,0,10.017181417625045,3.1649931149411756,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,3,3.4641016151377544,7,1.0,accessibility_tilted_spatial,1,24.90159244566148,4.99014954141271,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,4,4.47213595499958,9,1.0,accessibility_tilted_spatial,0,16.001415220909525,4.000176898702047,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,4,4.47213595499958,9,1.0,accessibility_tilted_spatial,1,30.534146288867294,5.525771103553539,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,5,5.477225575051661,11,1.0,accessibility_tilted_spatial,0,23.408166291147165,4.838198661810733,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,5,5.477225575051661,11,1.0,accessibility_tilted_spatial,1,37.64837977674255,6.13582755435178,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,6,6.48074069840786,13,1.0,accessibility_tilted_spatial,0,32.182074275158314,5.672924666797393,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,6,6.48074069840786,13,1.0,accessibility_tilted_spatial,1,46.29965326246683,6.8043848555521045,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,7,7.483314773547883,15,1.0,accessibility_tilted_spatial,0,42.2574852668977,6.500575764261017,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,7,7.483314773547883,15,1.0,accessibility_tilted_spatial,1,56.55362065208546,7.520214136052608,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,8,8.48528137423857,17,1.0,accessibility_tilted_spatial,0,53.56884811141817,7.319074266013303,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I64,8,8.48528137423857,17,1.0,accessibility_tilted_spatial,1,68.47583310054559,8.27501257404154,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,0,0.0,1,1.0,accessibility_tilted_spatial,0,0.9512195121951219,0.9753048303966929,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,0,0.0,1,1.0,accessibility_tilted_spatial,1,16.542372881355934,4.06723159917848,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,1,1.4142135623730951,3,1.0,accessibility_tilted_spatial,0,2.4692011290998193,1.5713691893058803,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,1,1.4142135623730951,3,1.0,accessibility_tilted_spatial,1,17.928588176073813,4.234216359147678,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,2,2.449489742783178,5,1.0,accessibility_tilted_spatial,0,5.496978215194057,2.3445635447123325,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,2,2.449489742783178,5,1.0,accessibility_tilted_spatial,1,20.709204913224717,4.5507367440036255,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,3,3.4641016151377544,7,1.0,accessibility_tilted_spatial,0,10.017181417625045,3.1649931149411756,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,3,3.4641016151377544,7,1.0,accessibility_tilted_spatial,1,24.90159244566148,4.99014954141271,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,4,4.47213595499958,9,1.0,accessibility_tilted_spatial,0,16.001415220909525,4.000176898702047,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,4,4.47213595499958,9,1.0,accessibility_tilted_spatial,1,30.534146288867294,5.525771103553539,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,5,5.477225575051661,11,1.0,accessibility_tilted_spatial,0,23.408166291147165,4.838198661810733,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,5,5.477225575051661,11,1.0,accessibility_tilted_spatial,1,37.64837977674255,6.13582755435178,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,6,6.48074069840786,13,1.0,accessibility_tilted_spatial,0,32.182074275158314,5.672924666797393,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,6,6.48074069840786,13,1.0,accessibility_tilted_spatial,1,46.29965326246683,6.8043848555521045,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,7,7.483314773547883,15,1.0,accessibility_tilted_spatial,0,42.2574852668977,6.500575764261017,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,7,7.483314773547883,15,1.0,accessibility_tilted_spatial,1,56.55362065208546,7.520214136052608,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,8,8.48528137423857,17,1.0,accessibility_tilted_spatial,0,53.56884811141817,7.319074266013303,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,8,8.48528137423857,17,1.0,accessibility_tilted_spatial,1,68.47583310054559,8.27501257404154,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,9,9.486832980505138,19,1.0,accessibility_tilted_spatial,0,66.06566794019689,8.128078982157893,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,9,9.486832980505138,19,1.0,accessibility_tilted_spatial,1,82.11678547637007,9.06183124298671,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,10,10.488088481701515,21,1.0,accessibility_tilted_spatial,0,79.72319805546341,8.928784802842065,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,10,10.488088481701515,21,1.0,accessibility_tilted_spatial,1,97.50122447732926,9.87427083269085,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,11,11.489125293076057,23,1.0,accessibility_tilted_spatial,0,94.54166455735857,9.723253805046877,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,11,11.489125293076057,23,1.0,accessibility_tilted_spatial,1,114.62892400328249,10.706489807741962,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,12,12.489995996796797,25,1.0,accessibility_tilted_spatial,0,110.5368108288614,10.513648787593269,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,12,12.489995996796797,25,1.0,accessibility_tilted_spatial,1,133.48414067125063,11.553533687632136,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,13,13.490737563232042,27,1.0,accessibility_tilted_spatial,0,127.72978870469603,11.301760425026538,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,13,13.490737563232042,27,1.0,accessibility_tilted_spatial,1,154.04572264650952,12.411515727199056,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,14,14.491376746189438,29,1.0,accessibility_tilted_spatial,0,146.1409143339066,12.088875643909429,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,14,14.491376746189438,29,1.0,accessibility_tilted_spatial,1,176.29335378001485,13.277550744772729,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,15,15.491933384829668,31,1.0,accessibility_tilted_spatial,0,165.78719053853072,12.875837469404882,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,15,15.491933384829668,31,1.0,accessibility_tilted_spatial,1,200.2100312497294,14.149559401258028,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,16,16.492422502470642,33,1.0,accessibility_tilted_spatial,0,186.6819571763021,13.663160585175822,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I256,16,16.492422502470642,33,1.0,accessibility_tilted_spatial,1,225.78241519791916,15.026057872839408,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,0,0.0,1,1.0,accessibility_tilted_spatial,0,0.9512195121951219,0.9753048303966929,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,0,0.0,1,1.0,accessibility_tilted_spatial,1,16.542372881355934,4.06723159917848,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,1,1.4142135623730951,3,1.0,accessibility_tilted_spatial,0,2.4692011290998193,1.5713691893058803,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,1,1.4142135623730951,3,1.0,accessibility_tilted_spatial,1,17.928588176073813,4.234216359147678,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,2,2.449489742783178,5,1.0,accessibility_tilted_spatial,0,5.496978215194057,2.3445635447123325,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,2,2.449489742783178,5,1.0,accessibility_tilted_spatial,1,20.709204913224717,4.5507367440036255,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,3,3.4641016151377544,7,1.0,accessibility_tilted_spatial,0,10.017181417625045,3.1649931149411756,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,3,3.4641016151377544,7,1.0,accessibility_tilted_spatial,1,24.90159244566148,4.99014954141271,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,4,4.47213595499958,9,1.0,accessibility_tilted_spatial,0,16.001415220909525,4.000176898702047,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,4,4.47213595499958,9,1.0,accessibility_tilted_spatial,1,30.534146288867294,5.525771103553539,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,5,5.477225575051661,11,1.0,accessibility_tilted_spatial,0,23.408166291147165,4.838198661810733,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,5,5.477225575051661,11,1.0,accessibility_tilted_spatial,1,37.64837977674255,6.13582755435178,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,6,6.48074069840786,13,1.0,accessibility_tilted_spatial,0,32.182074275158314,5.672924666797393,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,6,6.48074069840786,13,1.0,accessibility_tilted_spatial,1,46.29965326246683,6.8043848555521045,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,7,7.483314773547883,15,1.0,accessibility_tilted_spatial,0,42.2574852668977,6.500575764261017,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,7,7.483314773547883,15,1.0,accessibility_tilted_spatial,1,56.55362065208546,7.520214136052608,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,8,8.48528137423857,17,1.0,accessibility_tilted_spatial,0,53.56884811141817,7.319074266013303,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,8,8.48528137423857,17,1.0,accessibility_tilted_spatial,1,68.47583310054559,8.27501257404154,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,9,9.486832980505138,19,1.0,accessibility_tilted_spatial,0,66.06566794019689,8.128078982157893,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,9,9.486832980505138,19,1.0,accessibility_tilted_spatial,1,82.11678547637007,9.06183124298671,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,10,10.488088481701515,21,1.0,accessibility_tilted_spatial,0,79.72319805546341,8.928784802842065,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,10,10.488088481701515,21,1.0,accessibility_tilted_spatial,1,97.50122447732926,9.87427083269085,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,11,11.489125293076057,23,1.0,accessibility_tilted_spatial,0,94.54166455735857,9.723253805046877,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,11,11.489125293076057,23,1.0,accessibility_tilted_spatial,1,114.62892400328249,10.706489807741962,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,12,12.489995996796797,25,1.0,accessibility_tilted_spatial,0,110.5368108288614,10.513648787593269,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,12,12.489995996796797,25,1.0,accessibility_tilted_spatial,1,133.48414067125063,11.553533687632136,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,13,13.490737563232042,27,1.0,accessibility_tilted_spatial,0,127.72978870469603,11.301760425026538,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,13,13.490737563232042,27,1.0,accessibility_tilted_spatial,1,154.04572264650952,12.411515727199056,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,14,14.491376746189438,29,1.0,accessibility_tilted_spatial,0,146.1409143339066,12.088875643909429,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,14,14.491376746189438,29,1.0,accessibility_tilted_spatial,1,176.29335378001485,13.277550744772729,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,15,15.491933384829668,31,1.0,accessibility_tilted_spatial,0,165.78719053853072,12.875837469404882,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,15,15.491933384829668,31,1.0,accessibility_tilted_spatial,1,200.2100312497294,14.149559401258028,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,16,16.492422502470642,33,1.0,accessibility_tilted_spatial,0,186.6819571763021,13.663160585175822,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,16,16.492422502470642,33,1.0,accessibility_tilted_spatial,1,225.78241519791916,15.026057872839408,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,17,17.4928556845359,35,1.0,accessibility_tilted_spatial,0,208.83538069627764,14.451137695568388,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,17,17.4928556845359,35,1.0,accessibility_tilted_spatial,1,253.00033917552742,15.905984382474648,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,18,18.49324200890693,37,1.0,accessibility_tilted_spatial,0,232.2551301540226,15.239918968092402,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,18,18.49324200890693,37,1.0,accessibility_tilted_spatial,1,281.85613412698893,16.788571533248113,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,19,19.493588689617926,39,1.0,accessibility_tilted_spatial,0,256.94699035303154,16.029566131153754,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,19,19.493588689617926,39,1.0,accessibility_tilted_spatial,1,312.3440152488089,17.673257063959912,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,20,20.493901531919196,41,1.0,accessibility_tilted_spatial,0,282.91534843208007,16.8200876463852,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,20,20.493901531919196,41,1.0,accessibility_tilted_spatial,1,344.45959540221185,18.559622717130104,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,21,21.494185260204677,43,1.0,accessibility_tilted_spatial,0,310.1635590084054,17.611461012886053,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,21,21.494185260204677,43,1.0,accessibility_tilted_spatial,1,378.1995199699608,19.447352518272528,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,22,22.494443758403985,45,1.0,accessibility_tilted_spatial,0,338.6942117464712,18.403646696958493,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,22,22.494443758403985,45,1.0,accessibility_tilted_spatial,1,413.56119928759153,20.336204151404253,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,23,23.49468024894146,47,1.0,accessibility_tilted_spatial,0,368.50932585589464,19.19659672587552,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,23,23.49468024894146,47,1.0,accessibility_tilted_spatial,1,450.5426141454872,21.225989120544824,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,24,24.49489742783178,49,1.0,accessibility_tilted_spatial,0,399.6104915135847,19.990259916108762,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,24,24.49489742783178,49,1.0,accessibility_tilted_spatial,1,489.1421743667392,22.116558827420217,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,25,25.495097567963924,51,1.0,accessibility_tilted_spatial,0,431.99897319082856,20.784584989622203,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,25,25.495097567963924,51,1.0,accessibility_tilted_spatial,1,529.3586154800596,23.00779466789591,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,26,26.49528259898354,53,1.0,accessibility_tilted_spatial,0,465.67578569906505,21.57952236957679,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,26,26.49528259898354,53,1.0,accessibility_tilted_spatial,1,571.1909226740104,23.899600889429312,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,27,27.49545416973504,55,1.0,accessibility_tilted_spatial,0,500.64175063840605,22.375025153916724,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,27,27.49545416973504,55,1.0,accessibility_tilted_spatial,1,614.6382743484785,24.79189936952146,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,28,28.495613697550013,57,1.0,accessibility_tilted_spatial,0,536.8975386834431,23.171049580962947,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,28,28.495613697550013,57,1.0,accessibility_tilted_spatial,1,659.6999998288735,25.68462574827349,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,29,29.49576240750525,59,1.0,accessibility_tilted_spatial,0,574.4437015550426,23.967555185188218,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,29,29.49576240750525,59,1.0,accessibility_tilted_spatial,1,706.3755473943288,26.577726527946833,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,30,30.495901363953813,61,1.0,accessibility_tilted_spatial,0,613.2806964168423,24.764504768253335,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,30,30.495901363953813,61,1.0,accessibility_tilted_spatial,1,754.6644598812068,27.47115687191216,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,31,31.496031496047245,63,1.0,accessibility_tilted_spatial,0,653.4089046584512,25.561864264142613,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,31,31.496031496047245,63,1.0,accessibility_tilted_spatial,1,804.5663558998976,28.364878915657258,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,32,32.49615361854384,65,1.0,accessibility_tilted_spatial,0,694.8286464819597,26.359602547875408,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+information_cutoff_I1024,32,32.49615361854384,65,1.0,accessibility_tilted_spatial,1,856.0809152483118,29.258860457104475,True,True,positive K_t with a tilted K_x axis; tests noncommuting spatial accessibility
+horizon_bounded_L8,0,0.0,1,1.0,identity_baseline,0,1.0,1.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,0,0.0,1,1.0,identity_baseline,1,16.0,4.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,1,1.4142135623730951,3,1.0,identity_baseline,0,2.5000000000000004,1.5811388300841898,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,1,1.4142135623730951,3,1.0,identity_baseline,1,17.5,4.183300132670378,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,2,2.449489742783178,5,1.0,identity_baseline,0,5.499999999999999,2.3452078799117144,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,2,2.449489742783178,5,1.0,identity_baseline,1,20.5,4.527692569068709,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,3,3.4641016151377544,7,1.0,identity_baseline,0,9.999999999999998,3.162277660168379,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,3,3.4641016151377544,7,1.0,identity_baseline,1,25.0,5.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,4,4.47213595499958,9,1.0,identity_baseline,0,16.000000000000004,4.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,4,4.47213595499958,9,1.0,identity_baseline,1,31.000000000000004,5.567764362830022,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,5,5.477225575051661,11,1.0,identity_baseline,0,23.5,4.847679857416329,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,5,5.477225575051661,11,1.0,identity_baseline,1,38.5,6.2048368229954285,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,6,6.48074069840786,13,1.0,identity_baseline,0,32.5,5.70087712549569,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,6,6.48074069840786,13,1.0,identity_baseline,1,47.5,6.892024376045111,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,7,7.483314773547883,15,1.0,identity_baseline,0,43.0,6.557438524302,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,7,7.483314773547883,15,1.0,identity_baseline,1,58.0,7.615773105863909,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,8,8.48528137423857,17,1.0,identity_baseline,0,54.999999999999986,7.416198487095662,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,8,8.48528137423857,17,1.0,identity_baseline,1,69.99999999999999,8.366600265340754,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,0,0.0,1,1.0,identity_baseline,0,1.0,1.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,0,0.0,1,1.0,identity_baseline,1,16.0,4.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,1,1.4142135623730951,3,1.0,identity_baseline,0,2.5000000000000004,1.5811388300841898,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,1,1.4142135623730951,3,1.0,identity_baseline,1,17.5,4.183300132670378,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,2,2.449489742783178,5,1.0,identity_baseline,0,5.499999999999999,2.3452078799117144,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,2,2.449489742783178,5,1.0,identity_baseline,1,20.5,4.527692569068709,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,3,3.4641016151377544,7,1.0,identity_baseline,0,9.999999999999998,3.162277660168379,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,3,3.4641016151377544,7,1.0,identity_baseline,1,25.0,5.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,4,4.47213595499958,9,1.0,identity_baseline,0,16.000000000000004,4.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,4,4.47213595499958,9,1.0,identity_baseline,1,31.000000000000004,5.567764362830022,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,5,5.477225575051661,11,1.0,identity_baseline,0,23.5,4.847679857416329,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,5,5.477225575051661,11,1.0,identity_baseline,1,38.5,6.2048368229954285,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,6,6.48074069840786,13,1.0,identity_baseline,0,32.5,5.70087712549569,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,6,6.48074069840786,13,1.0,identity_baseline,1,47.5,6.892024376045111,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,7,7.483314773547883,15,1.0,identity_baseline,0,43.0,6.557438524302,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,7,7.483314773547883,15,1.0,identity_baseline,1,58.0,7.615773105863909,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,8,8.48528137423857,17,1.0,identity_baseline,0,54.999999999999986,7.416198487095662,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I64,8,8.48528137423857,17,1.0,identity_baseline,1,69.99999999999999,8.366600265340754,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,0,0.0,1,1.0,identity_baseline,0,1.0,1.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,0,0.0,1,1.0,identity_baseline,1,16.0,4.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,1,1.4142135623730951,3,1.0,identity_baseline,0,2.5000000000000004,1.5811388300841898,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,1,1.4142135623730951,3,1.0,identity_baseline,1,17.5,4.183300132670378,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,2,2.449489742783178,5,1.0,identity_baseline,0,5.499999999999999,2.3452078799117144,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,2,2.449489742783178,5,1.0,identity_baseline,1,20.5,4.527692569068709,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,3,3.4641016151377544,7,1.0,identity_baseline,0,9.999999999999998,3.162277660168379,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,3,3.4641016151377544,7,1.0,identity_baseline,1,25.0,5.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,4,4.47213595499958,9,1.0,identity_baseline,0,16.000000000000004,4.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,4,4.47213595499958,9,1.0,identity_baseline,1,31.000000000000004,5.567764362830022,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,5,5.477225575051661,11,1.0,identity_baseline,0,23.5,4.847679857416329,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,5,5.477225575051661,11,1.0,identity_baseline,1,38.5,6.2048368229954285,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,6,6.48074069840786,13,1.0,identity_baseline,0,32.5,5.70087712549569,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,6,6.48074069840786,13,1.0,identity_baseline,1,47.5,6.892024376045111,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,7,7.483314773547883,15,1.0,identity_baseline,0,43.0,6.557438524302,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,7,7.483314773547883,15,1.0,identity_baseline,1,58.0,7.615773105863909,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,8,8.48528137423857,17,1.0,identity_baseline,0,54.999999999999986,7.416198487095662,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,8,8.48528137423857,17,1.0,identity_baseline,1,69.99999999999999,8.366600265340754,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,9,9.486832980505138,19,1.0,identity_baseline,0,68.5,8.276472678623424,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,9,9.486832980505138,19,1.0,identity_baseline,1,83.5,9.137833441248533,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,10,10.488088481701515,21,1.0,identity_baseline,0,83.5,9.137833441248533,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,10,10.488088481701515,21,1.0,identity_baseline,1,98.5,9.924716620639604,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,11,11.489125293076057,23,1.0,identity_baseline,0,100.0,10.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,11,11.489125293076057,23,1.0,identity_baseline,1,115.0,10.723805294763608,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,12,12.489995996796797,25,1.0,identity_baseline,0,118.0,10.862780491200215,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,12,12.489995996796797,25,1.0,identity_baseline,1,133.0,11.532562594670797,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,13,13.490737563232042,27,1.0,identity_baseline,0,137.5,11.726039399558575,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,13,13.490737563232042,27,1.0,identity_baseline,1,152.5,12.349089035228468,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,14,14.491376746189438,29,1.0,identity_baseline,0,158.49999999999997,12.58967831201417,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,14,14.491376746189438,29,1.0,identity_baseline,1,173.49999999999997,13.17193987231949,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,15,15.491933384829668,31,1.0,identity_baseline,0,181.00000000000003,13.453624047073712,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,15,15.491933384829668,31,1.0,identity_baseline,1,196.00000000000003,14.000000000000002,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,16,16.492422502470642,33,1.0,identity_baseline,0,205.0,14.317821063276353,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I256,16,16.492422502470642,33,1.0,identity_baseline,1,220.0,14.832396974191326,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,0,0.0,1,1.0,identity_baseline,0,1.0,1.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,0,0.0,1,1.0,identity_baseline,1,16.0,4.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,1,1.4142135623730951,3,1.0,identity_baseline,0,2.5000000000000004,1.5811388300841898,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,1,1.4142135623730951,3,1.0,identity_baseline,1,17.5,4.183300132670378,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,2,2.449489742783178,5,1.0,identity_baseline,0,5.499999999999999,2.3452078799117144,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,2,2.449489742783178,5,1.0,identity_baseline,1,20.5,4.527692569068709,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,3,3.4641016151377544,7,1.0,identity_baseline,0,9.999999999999998,3.162277660168379,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,3,3.4641016151377544,7,1.0,identity_baseline,1,25.0,5.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,4,4.47213595499958,9,1.0,identity_baseline,0,16.000000000000004,4.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,4,4.47213595499958,9,1.0,identity_baseline,1,31.000000000000004,5.567764362830022,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,5,5.477225575051661,11,1.0,identity_baseline,0,23.5,4.847679857416329,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,5,5.477225575051661,11,1.0,identity_baseline,1,38.5,6.2048368229954285,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,6,6.48074069840786,13,1.0,identity_baseline,0,32.5,5.70087712549569,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,6,6.48074069840786,13,1.0,identity_baseline,1,47.5,6.892024376045111,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,7,7.483314773547883,15,1.0,identity_baseline,0,43.0,6.557438524302,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,7,7.483314773547883,15,1.0,identity_baseline,1,58.0,7.615773105863909,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,8,8.48528137423857,17,1.0,identity_baseline,0,54.999999999999986,7.416198487095662,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,8,8.48528137423857,17,1.0,identity_baseline,1,69.99999999999999,8.366600265340754,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,9,9.486832980505138,19,1.0,identity_baseline,0,68.5,8.276472678623424,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,9,9.486832980505138,19,1.0,identity_baseline,1,83.5,9.137833441248533,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,10,10.488088481701515,21,1.0,identity_baseline,0,83.5,9.137833441248533,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,10,10.488088481701515,21,1.0,identity_baseline,1,98.5,9.924716620639604,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,11,11.489125293076057,23,1.0,identity_baseline,0,100.0,10.0,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,11,11.489125293076057,23,1.0,identity_baseline,1,115.0,10.723805294763608,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,12,12.489995996796797,25,1.0,identity_baseline,0,118.0,10.862780491200215,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,12,12.489995996796797,25,1.0,identity_baseline,1,133.0,11.532562594670797,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,13,13.490737563232042,27,1.0,identity_baseline,0,137.5,11.726039399558575,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,13,13.490737563232042,27,1.0,identity_baseline,1,152.5,12.349089035228468,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,14,14.491376746189438,29,1.0,identity_baseline,0,158.49999999999997,12.58967831201417,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,14,14.491376746189438,29,1.0,identity_baseline,1,173.49999999999997,13.17193987231949,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,15,15.491933384829668,31,1.0,identity_baseline,0,181.00000000000003,13.453624047073712,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,15,15.491933384829668,31,1.0,identity_baseline,1,196.00000000000003,14.000000000000002,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,16,16.492422502470642,33,1.0,identity_baseline,0,205.0,14.317821063276353,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,16,16.492422502470642,33,1.0,identity_baseline,1,220.0,14.832396974191326,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,17,17.4928556845359,35,1.0,identity_baseline,0,230.49999999999994,15.182226450688974,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,17,17.4928556845359,35,1.0,identity_baseline,1,245.49999999999994,15.668439615992396,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,18,18.49324200890693,37,1.0,identity_baseline,0,257.5,16.046806535881213,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,18,18.49324200890693,37,1.0,identity_baseline,1,272.5,16.507574019219177,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,19,19.493588689617926,39,1.0,identity_baseline,0,285.99999999999994,16.91153452528776,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,19,19.493588689617926,39,1.0,identity_baseline,1,300.99999999999994,17.349351572897472,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,20,20.493901531919196,41,1.0,identity_baseline,0,315.99999999999994,17.776388834631177,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,20,20.493901531919196,41,1.0,identity_baseline,1,330.99999999999994,18.19340539866025,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,21,21.494185260204677,43,1.0,identity_baseline,0,347.5,18.641351882307248,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,21,21.494185260204677,43,1.0,identity_baseline,1,362.5,19.03943276465977,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,22,22.494443758403985,45,1.0,identity_baseline,0,380.5,19.50640920313116,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,22,22.494443758403985,45,1.0,identity_baseline,1,395.5,19.887181801351343,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,23,23.49468024894146,47,1.0,identity_baseline,0,415.0,20.37154878746336,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,23,23.49468024894146,47,1.0,identity_baseline,1,430.0,20.73644135332772,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,24,24.49489742783178,49,1.0,identity_baseline,0,451.0,21.236760581595302,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,24,24.49489742783178,49,1.0,identity_baseline,1,466.0,21.587033144922902,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,25,25.495097567963924,51,1.0,identity_baseline,0,488.5,22.102036105300343,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,25,25.495097567963924,51,1.0,identity_baseline,1,503.5,22.438805672316875,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,26,26.49528259898354,53,1.0,identity_baseline,0,527.5,22.967368155711704,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,26,26.49528259898354,53,1.0,identity_baseline,1,542.5,23.29162939770423,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,27,27.49545416973504,55,1.0,identity_baseline,0,568.0,23.83275057562597,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,27,27.49545416973504,55,1.0,identity_baseline,1,583.0,24.145392935299274,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,28,28.495613697550013,57,1.0,identity_baseline,0,609.9999999999999,24.698178070456937,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,28,28.495613697550013,57,1.0,identity_baseline,1,624.9999999999999,24.999999999999996,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,29,29.49576240750525,59,1.0,identity_baseline,0,653.4999999999999,25.56364606232843,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,29,29.49576240750525,59,1.0,identity_baseline,1,668.4999999999999,25.85536694769579,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,30,30.495901363953813,61,1.0,identity_baseline,0,698.5,26.42915057280502,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,30,30.495901363953813,61,1.0,identity_baseline,1,713.5,26.711420778386163,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,31,31.496031496047245,63,1.0,identity_baseline,0,745.0,27.294688127912362,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,31,31.496031496047245,63,1.0,identity_baseline,1,760.0,27.568097504180443,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,32,32.49615361854384,65,1.0,identity_baseline,0,793.0000000000002,28.16025568065745,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+information_cutoff_I1024,32,32.49615361854384,65,1.0,identity_baseline,1,808.0000000000002,28.425340807103794,True,True,"minimal baseline, useful as a null comparison but not a physical closure"
+horizon_bounded_L8,0,0.0,1,1.0,failed_overpolarized_Kt,0,-15.599999999999987,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,0,0.0,1,1.0,failed_overpolarized_Kt,1,9.521951219512196,3.0857659048463475,False,True,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,1,1.4142135623730951,3,1.0,failed_overpolarized_Kt,0,-47.599999999999966,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,1,1.4142135623730951,3,1.0,failed_overpolarized_Kt,1,10.107317073170732,3.1792006972147466,False,True,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,2,2.449489742783178,5,1.0,failed_overpolarized_Kt,0,-111.59999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,2,2.449489742783178,5,1.0,failed_overpolarized_Kt,1,11.278048780487804,3.3582806286086044,False,True,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,3,3.4641016151377544,7,1.0,failed_overpolarized_Kt,0,-207.59999999999977,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,3,3.4641016151377544,7,1.0,failed_overpolarized_Kt,1,13.034146341463416,3.6102834156702177,False,True,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,4,4.47213595499958,9,1.0,failed_overpolarized_Kt,0,-335.59999999999974,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,4,4.47213595499958,9,1.0,failed_overpolarized_Kt,1,15.375609756097564,3.921174537826334,False,True,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,5,5.477225575051661,11,1.0,failed_overpolarized_Kt,0,-495.5999999999995,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,5,5.477225575051661,11,1.0,failed_overpolarized_Kt,1,18.302439024390242,4.278134993708151,False,True,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,6,6.48074069840786,13,1.0,failed_overpolarized_Kt,0,-687.5999999999993,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,6,6.48074069840786,13,1.0,failed_overpolarized_Kt,1,21.814634146341465,4.670613893948146,False,True,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,7,7.483314773547883,15,1.0,failed_overpolarized_Kt,0,-911.5999999999991,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,7,7.483314773547883,15,1.0,failed_overpolarized_Kt,1,25.912195121951225,5.09040225541668,False,True,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,8,8.48528137423857,17,1.0,failed_overpolarized_Kt,0,-1167.5999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+horizon_bounded_L8,8,8.48528137423857,17,1.0,failed_overpolarized_Kt,1,30.595121951219507,5.531285741237701,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,0,0.0,1,1.0,failed_overpolarized_Kt,0,-15.599999999999987,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,0,0.0,1,1.0,failed_overpolarized_Kt,1,9.521951219512196,3.0857659048463475,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,1,1.4142135623730951,3,1.0,failed_overpolarized_Kt,0,-47.599999999999966,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,1,1.4142135623730951,3,1.0,failed_overpolarized_Kt,1,10.107317073170732,3.1792006972147466,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,2,2.449489742783178,5,1.0,failed_overpolarized_Kt,0,-111.59999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,2,2.449489742783178,5,1.0,failed_overpolarized_Kt,1,11.278048780487804,3.3582806286086044,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,3,3.4641016151377544,7,1.0,failed_overpolarized_Kt,0,-207.59999999999977,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,3,3.4641016151377544,7,1.0,failed_overpolarized_Kt,1,13.034146341463416,3.6102834156702177,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,4,4.47213595499958,9,1.0,failed_overpolarized_Kt,0,-335.59999999999974,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,4,4.47213595499958,9,1.0,failed_overpolarized_Kt,1,15.375609756097564,3.921174537826334,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,5,5.477225575051661,11,1.0,failed_overpolarized_Kt,0,-495.5999999999995,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,5,5.477225575051661,11,1.0,failed_overpolarized_Kt,1,18.302439024390242,4.278134993708151,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,6,6.48074069840786,13,1.0,failed_overpolarized_Kt,0,-687.5999999999993,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,6,6.48074069840786,13,1.0,failed_overpolarized_Kt,1,21.814634146341465,4.670613893948146,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,7,7.483314773547883,15,1.0,failed_overpolarized_Kt,0,-911.5999999999991,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,7,7.483314773547883,15,1.0,failed_overpolarized_Kt,1,25.912195121951225,5.09040225541668,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,8,8.48528137423857,17,1.0,failed_overpolarized_Kt,0,-1167.5999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I64,8,8.48528137423857,17,1.0,failed_overpolarized_Kt,1,30.595121951219507,5.531285741237701,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,0,0.0,1,1.0,failed_overpolarized_Kt,0,-15.599999999999987,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,0,0.0,1,1.0,failed_overpolarized_Kt,1,9.521951219512196,3.0857659048463475,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,1,1.4142135623730951,3,1.0,failed_overpolarized_Kt,0,-47.599999999999966,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,1,1.4142135623730951,3,1.0,failed_overpolarized_Kt,1,10.107317073170732,3.1792006972147466,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,2,2.449489742783178,5,1.0,failed_overpolarized_Kt,0,-111.59999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,2,2.449489742783178,5,1.0,failed_overpolarized_Kt,1,11.278048780487804,3.3582806286086044,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,3,3.4641016151377544,7,1.0,failed_overpolarized_Kt,0,-207.59999999999977,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,3,3.4641016151377544,7,1.0,failed_overpolarized_Kt,1,13.034146341463416,3.6102834156702177,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,4,4.47213595499958,9,1.0,failed_overpolarized_Kt,0,-335.59999999999974,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,4,4.47213595499958,9,1.0,failed_overpolarized_Kt,1,15.375609756097564,3.921174537826334,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,5,5.477225575051661,11,1.0,failed_overpolarized_Kt,0,-495.5999999999995,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,5,5.477225575051661,11,1.0,failed_overpolarized_Kt,1,18.302439024390242,4.278134993708151,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,6,6.48074069840786,13,1.0,failed_overpolarized_Kt,0,-687.5999999999993,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,6,6.48074069840786,13,1.0,failed_overpolarized_Kt,1,21.814634146341465,4.670613893948146,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,7,7.483314773547883,15,1.0,failed_overpolarized_Kt,0,-911.5999999999991,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,7,7.483314773547883,15,1.0,failed_overpolarized_Kt,1,25.912195121951225,5.09040225541668,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,8,8.48528137423857,17,1.0,failed_overpolarized_Kt,0,-1167.5999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,8,8.48528137423857,17,1.0,failed_overpolarized_Kt,1,30.595121951219507,5.531285741237701,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,9,9.486832980505138,19,1.0,failed_overpolarized_Kt,0,-1455.5999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,9,9.486832980505138,19,1.0,failed_overpolarized_Kt,1,35.863414634146345,5.98860706960695,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,10,10.488088481701515,21,1.0,failed_overpolarized_Kt,0,-1775.599999999998,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,10,10.488088481701515,21,1.0,failed_overpolarized_Kt,1,41.71707317073171,6.458875534544052,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,11,11.489125293076057,23,1.0,failed_overpolarized_Kt,0,-2127.599999999998,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,11,11.489125293076057,23,1.0,failed_overpolarized_Kt,1,48.15609756097562,6.939459457405571,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,12,12.489995996796797,25,1.0,failed_overpolarized_Kt,0,-2511.5999999999976,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,12,12.489995996796797,25,1.0,failed_overpolarized_Kt,1,55.18048780487805,7.428357005750198,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,13,13.490737563232042,27,1.0,failed_overpolarized_Kt,0,-2927.599999999997,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,13,13.490737563232042,27,1.0,failed_overpolarized_Kt,1,62.79024390243903,7.924029524329085,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,14,14.491376746189438,29,1.0,failed_overpolarized_Kt,0,-3375.5999999999963,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,14,14.491376746189438,29,1.0,failed_overpolarized_Kt,1,70.98536585365854,8.425281351602363,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,15,15.491933384829668,31,1.0,failed_overpolarized_Kt,0,-3855.5999999999967,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,15,15.491933384829668,31,1.0,failed_overpolarized_Kt,1,79.7658536585366,8.931173140105201,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,16,16.492422502470642,33,1.0,failed_overpolarized_Kt,0,-4367.599999999996,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I256,16,16.492422502470642,33,1.0,failed_overpolarized_Kt,1,89.13170731707318,9.440959025283034,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,0,0.0,1,1.0,failed_overpolarized_Kt,0,-15.599999999999987,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,0,0.0,1,1.0,failed_overpolarized_Kt,1,9.521951219512196,3.0857659048463475,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,1,1.4142135623730951,3,1.0,failed_overpolarized_Kt,0,-47.599999999999966,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,1,1.4142135623730951,3,1.0,failed_overpolarized_Kt,1,10.107317073170732,3.1792006972147466,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,2,2.449489742783178,5,1.0,failed_overpolarized_Kt,0,-111.59999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,2,2.449489742783178,5,1.0,failed_overpolarized_Kt,1,11.278048780487804,3.3582806286086044,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,3,3.4641016151377544,7,1.0,failed_overpolarized_Kt,0,-207.59999999999977,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,3,3.4641016151377544,7,1.0,failed_overpolarized_Kt,1,13.034146341463416,3.6102834156702177,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,4,4.47213595499958,9,1.0,failed_overpolarized_Kt,0,-335.59999999999974,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,4,4.47213595499958,9,1.0,failed_overpolarized_Kt,1,15.375609756097564,3.921174537826334,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,5,5.477225575051661,11,1.0,failed_overpolarized_Kt,0,-495.5999999999995,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,5,5.477225575051661,11,1.0,failed_overpolarized_Kt,1,18.302439024390242,4.278134993708151,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,6,6.48074069840786,13,1.0,failed_overpolarized_Kt,0,-687.5999999999993,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,6,6.48074069840786,13,1.0,failed_overpolarized_Kt,1,21.814634146341465,4.670613893948146,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,7,7.483314773547883,15,1.0,failed_overpolarized_Kt,0,-911.5999999999991,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,7,7.483314773547883,15,1.0,failed_overpolarized_Kt,1,25.912195121951225,5.09040225541668,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,8,8.48528137423857,17,1.0,failed_overpolarized_Kt,0,-1167.5999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,8,8.48528137423857,17,1.0,failed_overpolarized_Kt,1,30.595121951219507,5.531285741237701,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,9,9.486832980505138,19,1.0,failed_overpolarized_Kt,0,-1455.5999999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,9,9.486832980505138,19,1.0,failed_overpolarized_Kt,1,35.863414634146345,5.98860706960695,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,10,10.488088481701515,21,1.0,failed_overpolarized_Kt,0,-1775.599999999998,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,10,10.488088481701515,21,1.0,failed_overpolarized_Kt,1,41.71707317073171,6.458875534544052,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,11,11.489125293076057,23,1.0,failed_overpolarized_Kt,0,-2127.599999999998,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,11,11.489125293076057,23,1.0,failed_overpolarized_Kt,1,48.15609756097562,6.939459457405571,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,12,12.489995996796797,25,1.0,failed_overpolarized_Kt,0,-2511.5999999999976,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,12,12.489995996796797,25,1.0,failed_overpolarized_Kt,1,55.18048780487805,7.428357005750198,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,13,13.490737563232042,27,1.0,failed_overpolarized_Kt,0,-2927.599999999997,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,13,13.490737563232042,27,1.0,failed_overpolarized_Kt,1,62.79024390243903,7.924029524329085,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,14,14.491376746189438,29,1.0,failed_overpolarized_Kt,0,-3375.5999999999963,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,14,14.491376746189438,29,1.0,failed_overpolarized_Kt,1,70.98536585365854,8.425281351602363,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,15,15.491933384829668,31,1.0,failed_overpolarized_Kt,0,-3855.5999999999967,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,15,15.491933384829668,31,1.0,failed_overpolarized_Kt,1,79.7658536585366,8.931173140105201,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,16,16.492422502470642,33,1.0,failed_overpolarized_Kt,0,-4367.599999999996,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,16,16.492422502470642,33,1.0,failed_overpolarized_Kt,1,89.13170731707318,9.440959025283034,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,17,17.4928556845359,35,1.0,failed_overpolarized_Kt,0,-4911.599999999994,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,17,17.4928556845359,35,1.0,failed_overpolarized_Kt,1,99.08292682926829,9.954040728732643,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,18,18.49324200890693,37,1.0,failed_overpolarized_Kt,0,-5487.599999999994,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,18,18.49324200890693,37,1.0,failed_overpolarized_Kt,1,109.61951219512196,10.46993372448565,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,19,19.493588689617926,39,1.0,failed_overpolarized_Kt,0,-6095.599999999993,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,19,19.493588689617926,39,1.0,failed_overpolarized_Kt,1,120.74146341463415,10.988242052968898,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,20,20.493901531919196,41,1.0,failed_overpolarized_Kt,0,-6735.599999999992,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,20,20.493901531919196,41,1.0,failed_overpolarized_Kt,1,132.44878048780487,11.508639384732014,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,21,21.494185260204677,43,1.0,failed_overpolarized_Kt,0,-7407.599999999992,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,21,21.494185260204677,43,1.0,failed_overpolarized_Kt,1,144.74146341463415,12.030854641904462,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,22,22.494443758403985,45,1.0,failed_overpolarized_Kt,0,-8111.599999999991,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,22,22.494443758403985,45,1.0,failed_overpolarized_Kt,1,157.61951219512193,12.554660974917718,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,23,23.49468024894146,47,1.0,failed_overpolarized_Kt,0,-8847.599999999991,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,23,23.49468024894146,47,1.0,failed_overpolarized_Kt,1,171.0829268292683,13.079867232860902,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,24,24.49489742783178,49,1.0,failed_overpolarized_Kt,0,-9615.59999999999,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,24,24.49489742783178,49,1.0,failed_overpolarized_Kt,1,185.13170731707316,13.606311304577488,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,25,25.495097567963924,51,1.0,failed_overpolarized_Kt,0,-10415.59999999999,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,25,25.495097567963924,51,1.0,failed_overpolarized_Kt,1,199.7658536585366,14.133854876095786,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,26,26.49528259898354,53,1.0,failed_overpolarized_Kt,0,-11247.599999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,26,26.49528259898354,53,1.0,failed_overpolarized_Kt,1,214.98536585365855,14.662379269874945,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,27,27.49545416973504,55,1.0,failed_overpolarized_Kt,0,-12111.599999999988,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,27,27.49545416973504,55,1.0,failed_overpolarized_Kt,1,230.79024390243902,15.191782117396201,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,28,28.495613697550013,57,1.0,failed_overpolarized_Kt,0,-13007.599999999986,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,28,28.495613697550013,57,1.0,failed_overpolarized_Kt,1,247.18048780487803,15.72197467892879,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,29,29.49576240750525,59,1.0,failed_overpolarized_Kt,0,-13935.599999999984,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,29,29.49576240750525,59,1.0,failed_overpolarized_Kt,1,264.1560975609756,16.252879669799306,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,30,30.495901363953813,61,1.0,failed_overpolarized_Kt,0,-14895.599999999984,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,30,30.495901363953813,61,1.0,failed_overpolarized_Kt,1,281.71707317073174,16.78442948600672,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,31,31.496031496047245,63,1.0,failed_overpolarized_Kt,0,-15887.599999999984,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,31,31.496031496047245,63,1.0,failed_overpolarized_Kt,1,299.86341463414635,17.316564746916356,False,True,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,32,32.49615361854384,65,1.0,failed_overpolarized_Kt,0,-16911.599999999984,,False,False,negative kinetic eigenvalue; included as a falsification check
+information_cutoff_I1024,32,32.49615361854384,65,1.0,failed_overpolarized_Kt,1,318.5951219512196,17.849233091402542,False,True,negative kinetic eigenvalue; included as a falsification check

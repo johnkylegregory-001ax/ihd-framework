@@ -1,0 +1,80 @@
+{
+  "notebook_id": "IHD-LSS-003",
+  "paper_id": "DESI-LSS-003",
+  "paper_arxiv_id": "2610.29591",
+  "paper_url": "https://arxiv.org/abs/2610.29591",
+  "source": {
+    "status": "PASS",
+    "sha256": "a1fa12d46c55f8befd312847f5c256eb7ffffd71fff77e4bee8a5c7ea0d0be46",
+    "expected_sha256": "a1fa12d46c55f8befd312847f5c256eb7ffffd71fff77e4bee8a5c7ea0d0be46",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/04_DESI_LSS_GROWTH/2026_Moon_HETDEX_Growth_Power_Spectrum_arxiv261029591v1.pdf",
+    "bytes": 2189950
+  },
+  "sample_overlap": "DESI DR1 BGS/LRG for voids/groups; HETDEX PDR1 is a separate survey",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "PASS",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "growth",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {
+      "gamma_ap_free": [
+        0.6,
+        0.07
+      ],
+      "gamma_ap_fixed": [
+        0.55,
+        0.05
+      ]
+    },
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "geometry": {
+      "rows": [
+        {
+          "z": 0.48,
+          "E_IHD": 1.2955395523043978,
+          "E_LCDM": 1.2945977049646684,
+          "H_ratio_IHD_to_LCDM": 1.000727521249356,
+          "dimensionless_DM_IHD": 0.4252186953341424,
+          "dimensionless_DH_IHD": 0.7718791743727803,
+          "dimensionless_DM_LCDM": 0.42539360340314225,
+          "F_AP_IHD": 0.550887638184655,
+          "F_AP_LCDM": 0.5507135826723584,
+          "AP_ratio_IHD_to_LCDM": 1.000316054511407
+        }
+      ],
+      "units": "E and F_AP dimensionless; DM and DH in c/H0",
+      "status": "PASS",
+      "interpretation": "Kinematic diagnostic at the existing Rev 15.4 observational IHD fit; not a new fit or perturbation prediction"
+    },
+    "published_growth": {
+      "gamma_AP_free": [
+        0.6,
+        0.07
+      ],
+      "gamma_AP_fixed": [
+        0.55,
+        0.05
+      ],
+      "note": "Same HETDEX sample; estimates are correlated. No IHD growth law is supplied."
+    }
+  }
+}

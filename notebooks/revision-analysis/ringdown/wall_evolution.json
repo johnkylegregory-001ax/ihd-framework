@@ -1,0 +1,93 @@
+{
+ "grid": {
+  "dx": 0.05,
+  "dt": 0.025,
+  "observer": 50.0,
+  "pulse_centre": 20.0,
+  "pulse_width": 1.0
+ },
+ "black_hole": {
+  "t_peak": 73.8,
+  "fitted_omega": [
+   0.37394129628835804,
+   -0.08873300583936097
+  ]
+ },
+ "layers": [
+  {
+   "depth": 10.0,
+   "echo_onset_after_direct": 16.85000000000001,
+   "echo_over_primary": 0.11781873094616192,
+   "max_change_before_light_return": 3.3307001008837245e-14
+  },
+  {
+   "depth": 20.0,
+   "echo_onset_after_direct": 36.85000000000001,
+   "echo_over_primary": 0.11796454272073746,
+   "max_change_before_light_return": 6.34353255728477e-14
+  },
+  {
+   "depth": 40.0,
+   "echo_onset_after_direct": 76.82500000000002,
+   "echo_over_primary": 0.11784559684598195,
+   "max_change_before_light_return": 1.4988366396670024e-13
+  },
+  {
+   "depth": 80.0,
+   "echo_onset_after_direct": 156.8,
+   "echo_over_primary": 0.11759573654140464,
+   "max_change_before_light_return": 6.603652686532665e-13
+  }
+ ],
+ "memory_tail": [
+  {
+   "r0": 0.1,
+   "tau": 0.0,
+   "late_efolding_time": 16.046080777597815,
+   "slow_term_bound_at_return": null
+  },
+  {
+   "r0": 0.05,
+   "tau": 20.0,
+   "late_efolding_time": 12.57147527899059,
+   "slow_term_bound_at_return": 1.0239056478982686e-06
+  },
+  {
+   "r0": 0.1,
+   "tau": 20.0,
+   "late_efolding_time": 12.66393411389526,
+   "slow_term_bound_at_return": 2.1510167703213138e-06
+  },
+  {
+   "r0": 0.1,
+   "tau": 40.0,
+   "late_efolding_time": 12.550567466133135,
+   "slow_term_bound_at_return": 1.9158574520809646e-10
+  }
+ ],
+ "smooth_profile": [
+  {
+   "amplitude": 0.002,
+   "fitted_shift": [
+    0.0007800103417984205,
+    0.0008107978860965454
+   ],
+   "mode_shift": [
+    0.0008148582104652302,
+    0.0008075329962449473
+   ]
+  },
+  {
+   "amplitude": 0.005,
+   "fitted_shift": [
+    0.0020078072202732167,
+    0.001964188924106103
+   ],
+   "mode_shift": [
+    0.002090332993536892,
+    0.0019537782760279815
+   ]
+  }
+ ],
+ "t_peak": 73.8
+}

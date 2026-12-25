@@ -1,0 +1,8 @@
+{
+  "paper_id": "DESI-BAO-003",
+  "dataset_ids": [],
+  "dataset_groups": [],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "review_status": "REVIEWED",
+  "availability_note": "DR2 BAO compressed likelihood is local; validation mock realizations were not acquired."
+}

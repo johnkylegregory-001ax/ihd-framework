@@ -1,0 +1,30 @@
+{
+  "id": "JWL-LIT-INT-001",
+  "title": "Hydrodynamic description of correlation matrix eigenvalues in a finite temperature expanding free fermionic gas",
+  "authors": [
+    "Atharva Naik",
+    "Madhumita Saha",
+    "David A. Huse",
+    "Manas Kulkarni",
+    "Abhishek Dhar"
+  ],
+  "date": "2026-10-21",
+  "updated": "2026-10-21T17:21:38Z",
+  "arxiv_id": "2610.30062",
+  "doi": "",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/2610.30062v1",
+  "pdf_location": "05_INTEGRABLE_ANYONS/2026_Naik_Hydrodynamic_description_of_correlation_matrix_eigenvalues_in_a_arxiv261030062v1.pdf",
+  "pdf_sha256": "1fa8bb33c8f265dc1963d58beceae86674b1c05abda3b294c1e2a11089c7d7bd",
+  "pdf_pages": 16,
+  "pdf_bytes": 815308,
+  "research_category": "05_INTEGRABLE_ANYONS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Integrable models and anyons (Calogero-Sutherland, Lieb-Liniger, Yang-Yang): exact realisations of exclusion statistics.",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2610.30062",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-INT-001"
+}

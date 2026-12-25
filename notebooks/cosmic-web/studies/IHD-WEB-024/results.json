@@ -1,0 +1,378 @@
+{
+  "study": "IHD-WEB-024",
+  "date": "2026-12-11",
+  "background_preflight": [
+    {
+      "z": 0,
+      "computed_xi": 0.35289599694184814,
+      "published_rounded_xi": 0.3529,
+      "error": 4.003058151846872e-06
+    },
+    {
+      "z": 1,
+      "computed_xi": 0.11170540303706064,
+      "published_rounded_xi": 0.11171,
+      "error": 4.5969629393627365e-06
+    },
+    {
+      "z": 3,
+      "computed_xi": 0.017291791315361387,
+      "published_rounded_xi": 0.01729,
+      "error": 1.7913153613872967e-06
+    }
+  ],
+  "symbolic_checks": {
+    "weighted_covariance_bridge": true,
+    "running_threshold_squared": true,
+    "two_component_fraction_evolution": true,
+    "constant_floor_complement_stress": true
+  },
+  "today": {
+    "z": 0.0,
+    "a": 1.0,
+    "N": 0.0,
+    "H_over_H0": 1.000000000000001,
+    "epsilon_H": 0.46375788453246874,
+    "Delta": 0.6432433839148048,
+    "f_geometric": 0.010327430753343216,
+    "f_geometric_prime": 0.00403407239318208,
+    "band_edge": 0.38184335982314227,
+    "F_I": 0.9809739087435605,
+    "F_I_prime": -0.0063989987192796865,
+    "E_star_running": 2.6121194412841846,
+    "A_min_running": 0.7656617719658145,
+    "A_cut_for_retained_band": 0.9999999999999999,
+    "old_bare_A_cut": 1.554621508757634,
+    "Omega_I_calibrated": 0.6923635310000007,
+    "Omega_m_calibrated": 0.3075464689999993,
+    "Omega_r_calibrated": 8.99999999999998e-05,
+    "naive_complement_Omega": 0.013428462883695598,
+    "w_I": -0.9978256306777565,
+    "w_complement_if_conserved": -1.1121091844007267,
+    "complement_dust_Q_over_H_epsilon": 0.06347727248859819
+  },
+  "NETP_profiles": [
+    {
+      "profile": "uniform_variance",
+      "NETP_total": 1.0000000000000144,
+      "energy_share": 4.9576572234739996e-17,
+      "variance_share": 0.010327430753343216,
+      "mean_variance_density_contrast": 1.0,
+      "covariance_over_mean_energy": -0.010327430753343166,
+      "fraction_quadrature_error": 7.1490519535654195e-31,
+      "variance_quadrature_error": 0.0,
+      "covariance_identity_error": 0.0
+    },
+    {
+      "profile": "uniform_energy",
+      "NETP_total": 1.0,
+      "energy_share": 0.010327430753343216,
+      "variance_share": 0.27837201178994286,
+      "mean_variance_density_contrast": 36.966764485492384,
+      "covariance_over_mean_energy": -0.2680445810365996,
+      "fraction_quadrature_error": 0.0,
+      "variance_quadrature_error": 5.551115123125783e-17,
+      "covariance_identity_error": 5.551115123125783e-17
+    },
+    {
+      "profile": "gaussian_energy_sigma_1",
+      "NETP_total": 1.0000000000000002,
+      "energy_share": 0.2974224452392406,
+      "variance_share": 0.43033509364075306,
+      "mean_variance_density_contrast": 72.39132729378592,
+      "covariance_over_mean_energy": -0.13291264840151243,
+      "fraction_quadrature_error": 5.551115123125783e-17,
+      "variance_quadrature_error": 1.1102230246251565e-16,
+      "covariance_identity_error": 2.7755575615628914e-17
+    },
+    {
+      "profile": "gaussian_energy_sigma_0p25",
+      "NETP_total": 0.9999999999999998,
+      "energy_share": 0.8733318227696266,
+      "variance_share": 0.8916836407729583,
+      "mean_variance_density_contrast": 788.8891562728809,
+      "covariance_over_mean_energy": -0.01835181800333147,
+      "fraction_quadrature_error": 2.220446049250313e-16,
+      "variance_quadrature_error": 1.1102230246251565e-16,
+      "covariance_identity_error": 1.6306400674181987e-16
+    }
+  ],
+  "fixed_moments_counterexample": {
+    "u": [
+      0.0,
+      0.30547468785851384,
+      0.8,
+      1.5
+    ],
+    "mode_energies": [
+      2.2856593977599493,
+      2.4959854606768443,
+      3.669508156259481,
+      7.252301100678193
+    ],
+    "controls": [
+      {
+        "fixed_variance_share": 0.010327430753343216,
+        "energy_share_separation": 0.00016003303791765205,
+        "states": [
+          {
+            "sign": -1,
+            "populations": [
+              0.0005706605105124962,
+              0.0013315411911958245,
+              0.09116585658641867,
+              0.09112118946766515
+            ],
+            "NETP": 1.0,
+            "total_power": 0.18418924775579215,
+            "variance_accessible": 0.010327430753343214,
+            "energy_accessible": 0.004627843012300481
+          },
+          {
+            "sign": 1,
+            "populations": [
+              0.0013315411911958245,
+              0.0005706605105124962,
+              0.09112118946766515,
+              0.09116585658641867
+            ],
+            "NETP": 1.0,
+            "total_power": 0.18418924775579215,
+            "variance_accessible": 0.010327430753343214,
+            "energy_accessible": 0.004467809974382829
+          }
+        ]
+      },
+      {
+        "fixed_variance_share": 0.6666666666666666,
+        "energy_share_separation": 0.01642763362272498,
+        "states": [
+          {
+            "sign": -1,
+            "populations": [
+              0.05857916535009738,
+              0.13668471915022723,
+              0.05110854480678331,
+              0.046523397443379
+            ],
+            "NETP": 1.0000000000000002,
+            "total_power": 0.2928958267504869,
+            "variance_accessible": 0.6666666666666666,
+            "energy_accessible": 0.47505509149104896
+          },
+          {
+            "sign": 1,
+            "populations": [
+              0.13668471915022723,
+              0.05857916535009738,
+              0.046523397443379,
+              0.05110854480678331
+            ],
+            "NETP": 1.0,
+            "total_power": 0.2928958267504869,
+            "variance_accessible": 0.6666666666666666,
+            "energy_accessible": 0.458627457868324
+          }
+        ]
+      }
+    ]
+  },
+  "moving_gate_checks": [
+    {
+      "profile": "uniform_variance",
+      "N": -1.2,
+      "boundary_flux_derivative": 2.0951111278825647e-17,
+      "independent_finite_derivative": 2.0951111278806384e-17,
+      "relative_error": 9.193966217558592e-13
+    },
+    {
+      "profile": "uniform_energy",
+      "N": -1.2,
+      "boundary_flux_derivative": 0.0045087180022627795,
+      "independent_finite_derivative": 0.004508718002261235,
+      "relative_error": 3.426187343236095e-13
+    },
+    {
+      "profile": "gaussian_energy_sigma_1",
+      "N": -1.2,
+      "boundary_flux_derivative": 0.13205218754630946,
+      "independent_finite_derivative": 0.13205218754624876,
+      "relative_error": 4.59677685006869e-13
+    },
+    {
+      "profile": "gaussian_energy_sigma_0p25",
+      "N": -1.2,
+      "boundary_flux_derivative": 0.4739126545788952,
+      "independent_finite_derivative": 0.47391265457855564,
+      "relative_error": 7.165069529179985e-13
+    },
+    {
+      "profile": "uniform_variance",
+      "N": -0.7,
+      "boundary_flux_derivative": 3.24937155825617e-17,
+      "independent_finite_derivative": 3.249371558253744e-17,
+      "relative_error": 7.467177999302007e-13
+    },
+    {
+      "profile": "uniform_energy",
+      "N": -0.7,
+      "boundary_flux_derivative": 0.00674979110510767,
+      "independent_finite_derivative": 0.006749791105105373,
+      "relative_error": 3.40273327933851e-13
+    },
+    {
+      "profile": "gaussian_energy_sigma_1",
+      "N": -0.7,
+      "boundary_flux_derivative": 0.19407658388800222,
+      "independent_finite_derivative": 0.19407658388786994,
+      "relative_error": 6.816024413353512e-13
+    },
+    {
+      "profile": "gaussian_energy_sigma_0p25",
+      "N": -0.7,
+      "boundary_flux_derivative": 0.5281776807420632,
+      "independent_finite_derivative": 0.5281776807416575,
+      "relative_error": 7.680663306864434e-13
+    },
+    {
+      "profile": "uniform_variance",
+      "N": -0.2,
+      "boundary_flux_derivative": 2.797837389719758e-17,
+      "independent_finite_derivative": 2.7978373897215845e-17,
+      "relative_error": 6.528992858428329e-13
+    },
+    {
+      "profile": "uniform_energy",
+      "N": -0.2,
+      "boundary_flux_derivative": 0.005462767793492929,
+      "independent_finite_derivative": 0.005462767793498688,
+      "relative_error": 1.0542791050176559e-12
+    },
+    {
+      "profile": "gaussian_energy_sigma_1",
+      "N": -0.2,
+      "boundary_flux_derivative": 0.15175770375904213,
+      "independent_finite_derivative": 0.1517577037592893,
+      "relative_error": 1.6286711958268466e-12
+    },
+    {
+      "profile": "gaussian_energy_sigma_0p25",
+      "N": -0.2,
+      "boundary_flux_derivative": 0.24648224725478193,
+      "independent_finite_derivative": 0.24648224725504206,
+      "relative_error": 1.0553508723928091e-12
+    }
+  ],
+  "internal_stationarity_checks": [
+    {
+      "profile": "uniform_variance",
+      "z": 0.0,
+      "max_relative_energy_profile_change": 0.0
+    },
+    {
+      "profile": "uniform_variance",
+      "z": 1.0,
+      "max_relative_energy_profile_change": 9.860761315262637e-32
+    },
+    {
+      "profile": "uniform_variance",
+      "z": 3.0,
+      "max_relative_energy_profile_change": 0.0
+    },
+    {
+      "profile": "uniform_energy",
+      "z": 0.0,
+      "max_relative_energy_profile_change": 1.282783019806999e-16
+    },
+    {
+      "profile": "uniform_energy",
+      "z": 1.0,
+      "max_relative_energy_profile_change": 0.0
+    },
+    {
+      "profile": "uniform_energy",
+      "z": 3.0,
+      "max_relative_energy_profile_change": 0.0
+    },
+    {
+      "profile": "gaussian_energy_sigma_1",
+      "z": 0.0,
+      "max_relative_energy_profile_change": 5.866513028901253e-308
+    },
+    {
+      "profile": "gaussian_energy_sigma_1",
+      "z": 1.0,
+      "max_relative_energy_profile_change": 9.864931512888848e-308
+    },
+    {
+      "profile": "gaussian_energy_sigma_1",
+      "z": 3.0,
+      "max_relative_energy_profile_change": 1.7884151062824007e-308
+    },
+    {
+      "profile": "gaussian_energy_sigma_0p25",
+      "z": 0.0,
+      "max_relative_energy_profile_change": 0.0
+    },
+    {
+      "profile": "gaussian_energy_sigma_0p25",
+      "z": 1.0,
+      "max_relative_energy_profile_change": 0.0
+    },
+    {
+      "profile": "gaussian_energy_sigma_0p25",
+      "z": 3.0,
+      "max_relative_energy_profile_change": 0.0
+    }
+  ],
+  "calibration_ancestry_controls": [
+    {
+      "input_Omega_m": 0.2,
+      "solved_alpha": 0.8162672201937152,
+      "returned_Omega_I": 0.7999100000000027,
+      "closure_identity_residual": 2.6645352591003757e-15
+    },
+    {
+      "input_Omega_m": 0.307546469,
+      "solved_alpha": 0.7057919938836978,
+      "returned_Omega_I": 0.6923635310000023,
+      "closure_identity_residual": 2.3314683517128287e-15
+    },
+    {
+      "input_Omega_m": 0.4,
+      "solved_alpha": 0.6109317615914092,
+      "returned_Omega_I": 0.5999100000000019,
+      "closure_identity_residual": 1.9984014443252818e-15
+    }
+  ],
+  "naive_complement_tests": {
+    "today_Omega_m_input": 0.3075464689999993,
+    "today_floor_complement": 0.013428462883695598,
+    "matter_over_complement": 22.902581752183433,
+    "conditional_dark_matter_reference": 0.264156592027754,
+    "dm_reference_over_complement": 19.6713945829559,
+    "exact_two_thirds_constant_fraction_required_Q_over_Hrho": -0.6666666666666666
+  },
+  "decoherence_partition": {
+    "gamma_benchmark": 0.1825016286575924,
+    "initial_z": 3.0,
+    "final_z": 0.0,
+    "coherent_survival": 0.7764671218924962,
+    "geometric_coherent_share": 0.008018910433592461,
+    "geometric_decohered_share": 0.0023085203197507555,
+    "inaccessible_share": 0.9896725692466568,
+    "partition_error": 1.1102230246251565e-16,
+    "status": "Conditional clock/partition check only; gamma and energy conversion are not derived."
+  },
+  "necessary_variance_contrast_bounds": [
+    {
+      "target_energy_share": 0.3333333333333333,
+      "minimum_mean_variance_density_contrast": 47.91475212391417
+    },
+    {
+      "target_energy_share": 0.6666666666666666,
+      "minimum_mean_variance_density_contrast": 191.65900849565668
+    }
+  ],
+  "verdict": "The recovered count, NETP total and stationarity do not select a 2/3:1/3 energy or gravitational split."
+}

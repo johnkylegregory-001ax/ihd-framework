@@ -1,0 +1,95 @@
+{
+  "study": "IHD-WEB-038",
+  "date_pacific": "2026-12-17",
+  "excludes": [
+    "manifest.json",
+    "__pycache__/"
+  ],
+  "files": [
+    {
+      "path": "01_coarse_energy_budget.png",
+      "bytes": 155312,
+      "sha256": "b0d8f97b2c36f981b1d5586d0568779d2c5f3326f42cfaf9e9840f5de2fcc577"
+    },
+    {
+      "path": "02_conserved_metric_response.png",
+      "bytes": 105534,
+      "sha256": "d6cf1111beb1cc4656f70dd09efd13409a58ebd8db6389a73b66cce95fe0872d"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 2634,
+      "sha256": "cb93bee2c83f03838e2509d9e9eb60e70014506bba626ab043ca4fc8302f77aa"
+    },
+    {
+      "path": "IHD-WEB-038_Coarse_Energy_Exchange_and_Coupling.ipynb",
+      "bytes": 381658,
+      "sha256": "6c1f857d0b8cb5f341d38db2a7a341f2416e8ce34cfa8a84c67d212f645dcb53"
+    },
+    {
+      "path": "IHD-WEB-038_Coarse_Energy_Exchange_and_Coupling.md",
+      "bytes": 19337,
+      "sha256": "328d3757572d5521dc091ea189002a622a15258455cb1bf3eff3494e69f58688"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3065,
+      "sha256": "ca76af3dfea0bd5613b5d18ae2b40f48f842549555ac42e350086a5c956b50c4"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 4315,
+      "sha256": "e1bdcca384eb171a9564363a9f9aca2941eea2097210f945d0d4d252e90f21a1"
+    },
+    {
+      "path": "coarse_exchange_coupling.py",
+      "bytes": 15879,
+      "sha256": "644ef42edb12da4f6c1568b1b3a22cf42ce1b0929d1732551b4d8bd525248d3e"
+    },
+    {
+      "path": "conserved_population_controls.csv",
+      "bytes": 2274,
+      "sha256": "a641e48c8413c7fb5824112d2cf7afb46fbede13aef58dd0227371a60399abe4"
+    },
+    {
+      "path": "continuity_controls.csv",
+      "bytes": 8629,
+      "sha256": "9919d381c622852159ec710aa655b142fbdebdc3f3bb9073e7b6a33f607e3ddb"
+    },
+    {
+      "path": "coupling_force_controls.csv",
+      "bytes": 2645,
+      "sha256": "0b9127b4d088c87aa528fa6477e6ee7a4fdaa86f847e802bc6780c0ecf865ca8"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 146,
+      "sha256": "b6dfe4e22f8b199bacc4cb8b63b9b3e5393f2af7105286a2e9863905792e5acf"
+    },
+    {
+      "path": "expanding_energy_budget.csv",
+      "bytes": 81008,
+      "sha256": "261feafb3ed06a7fc5b200ca3d510e4a78bc7745ad11354930173f92fac3eaa9"
+    },
+    {
+      "path": "fixed_volume_energy_budget.csv",
+      "bytes": 77070,
+      "sha256": "e05780eb553e8e9a32172f900b4a6dab6eba7e66d4f166e75775db17da1dcfab"
+    },
+    {
+      "path": "metric_exchange_response.csv",
+      "bytes": 18435,
+      "sha256": "6d4a756607b3162a3087dba1efab8bb800e7b18e0c65a40db84c4f17d1a71fa8"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 3828,
+      "sha256": "fa9138cdd2e74b8b27f73801bc8039a0b07be4b69f73dfea3e3a0e6295f41071"
+    },
+    {
+      "path": "results.json",
+      "bytes": 20806,
+      "sha256": "362fd174047dd1cbc863b31be9a6e994af19cdb5a0e9fb115cf3fae60c2541d3"
+    }
+  ]
+}

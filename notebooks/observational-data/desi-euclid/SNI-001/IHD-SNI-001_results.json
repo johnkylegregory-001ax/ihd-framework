@@ -1,0 +1,51 @@
+{
+  "notebook_id": "IHD-SNI-001",
+  "paper_id": "SNI-001",
+  "paper_arxiv_id": "2610.23657",
+  "paper_url": "https://arxiv.org/abs/2610.23657",
+  "source": {
+    "status": "PASS",
+    "sha256": "79c9c3ca6af94fc6f5208dde006c0ca2eb0ee7622031d802674983b7ae79f61f",
+    "expected_sha256": "79c9c3ca6af94fc6f5208dde006c0ca2eb0ee7622031d802674983b7ae79f61f",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/06_SUPERNOVAE_DISTANCE_LADDER/2026_Najera_Inverse_Distance_Ladder_DES_Dovekie_DESI_arxiv261023657v1.pdf",
+    "bytes": 14073209
+  },
+  "sample_overlap": "DES-Dovekie/Pantheon+ SN; SNI-001 additionally reuses DESI DR2 BAO",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "UNRESOLVED",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "inverse_ladder",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {
+      "H0_DES": 76.25,
+      "H0_DES_sigma": 2.87,
+      "H0_DES_legacy": 67.98,
+      "H0_DES_legacy_sigma": 0.69,
+      "rd_Mpc": 147.05
+    },
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "published_H0_shift": {
+      "DES_minus_DES_legacy_km_s_Mpc": 8.269999999999996,
+      "note": "Nested overlapping SN samples; no independent-sample significance calculated"
+    }
+  }
+}

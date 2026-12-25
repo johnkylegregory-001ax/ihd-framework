@@ -1,0 +1,126 @@
+{
+  "study": "IHD-WEB-023",
+  "date": "2026-12-11",
+  "vendor_preservation": {
+    "ihd_observation_extensions.py": true,
+    "local_parent.py": true
+  },
+  "notebook_code_cells_executed": 5,
+  "files": [
+    {
+      "path": "01_expanding_stress_test.png",
+      "sha256": "44df94c599e732769c1d108cae65836ba9693446187a5aca1becc76e34673d3e",
+      "bytes": 105749
+    },
+    {
+      "path": "02_covariance_pressure_gate.png",
+      "sha256": "131056b95d797aba729f34d802e07051cdec9f505053ec262e9a6e6ffbb0647f",
+      "bytes": 135174
+    },
+    {
+      "path": "Continuation_Record.md",
+      "sha256": "22076e6ca80ed7534ffa202d4ea51320ac19e1283539f6ba8ec91aa0e511071b",
+      "bytes": 2713
+    },
+    {
+      "path": "IHD-WEB-023_Executed.ipynb",
+      "sha256": "a54f66a01d8ec828d917e66ad54d61f341c2e6821461be534af9c08d5ae79643",
+      "bytes": 335105
+    },
+    {
+      "path": "IHD-WEB-023_Mode_Measure_and_Interaction_Stress.md",
+      "sha256": "8a0a8c74ea76b0fd6b039d299e595a06eff06d6ffdc61179d81f175b4130d668",
+      "bytes": 21438
+    },
+    {
+      "path": "README.md",
+      "sha256": "b4a450f7904c8753f5885eaa9f8e7257506550bab8fafcc3d7c35ee6fedcedb7",
+      "bytes": 1510
+    },
+    {
+      "path": "build_package.py",
+      "sha256": "122febe81180fde0b6912845ae957d7fbaa243ee97fdc7cb1210ff0e53f45316",
+      "bytes": 5987
+    },
+    {
+      "path": "environment.json",
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80",
+      "bytes": 167
+    },
+    {
+      "path": "expanding_stress.csv",
+      "sha256": "633307fb7eae10f90c8fe986795a4c08de43d29cdd8c309489cab5435bf63a00",
+      "bytes": 67038
+    },
+    {
+      "path": "inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60",
+      "bytes": 31577
+    },
+    {
+      "path": "inputs/IHD-SPR-003_Derivation.md",
+      "sha256": "ac9c8ae95768e3dcbe4859c4a52b64c5c9ee0b3c29096bc90da6cf276bc2e119",
+      "bytes": 15990
+    },
+    {
+      "path": "inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684",
+      "bytes": 22375
+    },
+    {
+      "path": "inputs/IHD-WEB-022_State_Source_Balance.md",
+      "sha256": "ec671ab20c20b64d962807fc259f3e1ef96ca84581785dbe6bef5ce9a5ee6e59",
+      "bytes": 16837
+    },
+    {
+      "path": "inputs/IHD_Closure_Ledger_Supplement_2026-12-09.md",
+      "sha256": "17f615f9dbf6ad7842e73645866e04133f34344ff874659d16aba141d386934b",
+      "bytes": 6666
+    },
+    {
+      "path": "inputs/WEB022_Continuation_Record.md",
+      "sha256": "9072547225fa49243ef2d508244624f0075d7c372f781873d4fec70a4a8b0402",
+      "bytes": 1460
+    },
+    {
+      "path": "mode_measure_and_stress.py",
+      "sha256": "1bb071de898be64e340a9fa4aa749f48cf37f6c48e932f8b1d35dab877aeafd0",
+      "bytes": 16629
+    },
+    {
+      "path": "mode_shells.csv",
+      "sha256": "04ae354b08038b4b8ed5d45c97e19057bc1b51b39c754692ed94c66c9e141526",
+      "bytes": 72
+    },
+    {
+      "path": "pressure_bound.csv",
+      "sha256": "fd84e10314daef7a14b57b52aeb732ca60c21b3ae8bf59cfd36cc892f1dd213d",
+      "bytes": 9785
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a",
+      "bytes": 37
+    },
+    {
+      "path": "results.json",
+      "sha256": "a7a222078398e2c21235230e8969de0216f0500c9d367e7dc5e91c570360c74c",
+      "bytes": 4366
+    },
+    {
+      "path": "vendor/ihd_observation_extensions.py",
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582",
+      "bytes": 13073
+    },
+    {
+      "path": "vendor/local_parent.py",
+      "sha256": "82f5936483139ab986835ce51792779a56c8da88e941d1a0623044c17e0c37ee",
+      "bytes": 3620
+    },
+    {
+      "path": "vendor_provenance.json",
+      "sha256": "caa880e8c3112f377db54d2c8717d9396c3ce957ca4da3e9746bbfc781ff0283",
+      "bytes": 494
+    }
+  ]
+}

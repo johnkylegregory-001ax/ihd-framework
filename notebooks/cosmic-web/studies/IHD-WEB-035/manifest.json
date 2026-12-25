@@ -1,0 +1,78 @@
+{
+  "study": "IHD-WEB-035",
+  "date_pacific": "2026-12-17",
+  "algorithm": "SHA-256",
+  "scope": "Every regular study file except manifest.json; generated __pycache__ excluded",
+  "files": [
+    {
+      "path": "01_canonical_weight_per_decade.png",
+      "bytes": 95776,
+      "sha256": "9f71b33c1d297b7d7519d42c8479aaa9337e71872bf70f413fb9d1ea551cf30c"
+    },
+    {
+      "path": "02_ground_shift_per_decade.png",
+      "bytes": 148336,
+      "sha256": "862b4b9e4307e4d13c64da020a8b1fec00b2c067697b56aa287c5560204470f8"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 1603,
+      "sha256": "81ab05d3c1fd73f5535ec93cf26940aef4d4515365fe178d5ef528f69de25513"
+    },
+    {
+      "path": "IHD-WEB-035_Logarithmic_Spectral_Measure.ipynb",
+      "bytes": 340623,
+      "sha256": "35fcaec9a15166b3a196d06b94db5211b11a1608d6b5c779f8c6ea3e13e91863"
+    },
+    {
+      "path": "IHD-WEB-035_Logarithmic_Spectral_Measure.md",
+      "bytes": 14559,
+      "sha256": "24eb4041be3b823f222af6fce6d3fa4282f188c2cff41a5d3bc43d6248717a85"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2383,
+      "sha256": "6b9dddad6737c9b2e3be9f01bc675d9f2a187227c18f61af94646bf4c7e34340"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 6615,
+      "sha256": "6fb49666354b0d2c1e178604da3417b19a2bd7694cfd98c6fd25a449f9e9b8b9"
+    },
+    {
+      "path": "canonical_convergence.csv",
+      "bytes": 1966,
+      "sha256": "58b7fa25a176203320f87adf99dedc90623d2863dfcabaffb67dec1cd09899b6"
+    },
+    {
+      "path": "canonical_log_bins.csv",
+      "bytes": 9951,
+      "sha256": "5b829cc719c3b280926998d90dfe9c72da15bc71112351523faf3d7a40b681c0"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 146,
+      "sha256": "b6dfe4e22f8b199bacc4cb8b63b9b3e5393f2af7105286a2e9863905792e5acf"
+    },
+    {
+      "path": "ground_shift_log_bins.csv",
+      "bytes": 68628,
+      "sha256": "268c9ff7a0c589d764c381b4fd974e30198957945b15440debb41931f2b1d730"
+    },
+    {
+      "path": "log_spectral_measure.py",
+      "bytes": 14487,
+      "sha256": "1d6d507ca75d89573bcb95f2b48633037c6ee5066f62b12f5b45c923d21a1b83"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 2954,
+      "sha256": "c7e88bd9e671aa88a3202f202f29c3bec018e6b1005e5860e230c112347dca66"
+    },
+    {
+      "path": "results.json",
+      "bytes": 11489,
+      "sha256": "4533b7a5fd7713f8a60f5cf1be217d60502835ab2b3fa38ce94059a7afd42352"
+    }
+  ]
+}

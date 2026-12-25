@@ -1,0 +1,1726 @@
+{
+  "date": "2026-12-13",
+  "scope": "all collection files except this manifest and the ZIP itself",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9055,
+      "sha256": "dee60c339b8f7be055c40ef2e7c07bdf9797f2c9befe5ad5120644a7c85603fe"
+    },
+    {
+      "path": "build_archive.py",
+      "bytes": 1216,
+      "sha256": "03cbd5ef2ddd8abdad2f64f7dc66a008659b8304bb12a1310bf1698020dab8e7"
+    },
+    {
+      "path": "catalogue.json",
+      "bytes": 27352,
+      "sha256": "b13bf305778697192d3bfedac397298c515e0c6a7ea2228ffbfd65d06b7c5a17"
+    },
+    {
+      "path": "studies/IHD-WEB-001/IHD-WEB-001.ipynb",
+      "bytes": 535017,
+      "sha256": "fef47ebb286ac761e2057d08a6b99692cfe08a6b5ed713564a036d56754b4b1f"
+    },
+    {
+      "path": "studies/IHD-WEB-001/IHD-WEB-001_Derivation.md",
+      "bytes": 14559,
+      "sha256": "e154b6c12ae10be07d91c94f412f5c4944ed8f81d3a5d6628632f240b5c85fbe"
+    },
+    {
+      "path": "studies/IHD-WEB-002/IHD-WEB-002.ipynb",
+      "bytes": 586725,
+      "sha256": "a8cfd08f853a1a4b94bf496a2d0c8f04d2b5bb0c0a8bbe4944c741555ba4f6f9"
+    },
+    {
+      "path": "studies/IHD-WEB-002/IHD-WEB-002_Derivation.md",
+      "bytes": 12986,
+      "sha256": "39fba35caa6fe98c899e1061a4efbb884523f7151ea90b5f01cddf873a849090"
+    },
+    {
+      "path": "studies/IHD-WEB-003/IHD-WEB-003.ipynb",
+      "bytes": 604698,
+      "sha256": "de8f1c7682e95590b6bc2ef63d62e9583dd23265611e22ae817a0cf6a7e7be95"
+    },
+    {
+      "path": "studies/IHD-WEB-003/IHD-WEB-003_Derivation.md",
+      "bytes": 15318,
+      "sha256": "0235ee83a80515d3102343340c3689db704ef34bf4f112f32e86e84d9960c931"
+    },
+    {
+      "path": "studies/IHD-WEB-004/IHD-WEB-004.ipynb",
+      "bytes": 401628,
+      "sha256": "d7bd8fad44a0a8aeef3cd890436c5f6429511a82ce9b45adf72ee72a7dd6dd52"
+    },
+    {
+      "path": "studies/IHD-WEB-004/IHD-WEB-004_Derivation.md",
+      "bytes": 13120,
+      "sha256": "b245792469a6575e3b533c8b9bb0883ad53d699fd49bdd71f0031d0162f7a208"
+    },
+    {
+      "path": "studies/IHD-WEB-005/IHD-WEB-005.ipynb",
+      "bytes": 372636,
+      "sha256": "ad512484c5866ed29147868a03f39e90afd3802e5154d338b854332b63f33e6d"
+    },
+    {
+      "path": "studies/IHD-WEB-005/IHD-WEB-005_Derivation.md",
+      "bytes": 17517,
+      "sha256": "0761474ec83ab7c551158d62ff3737054106ce7f26f96fcc682a368876aea951"
+    },
+    {
+      "path": "studies/IHD-WEB-006/IHD-WEB-006.ipynb",
+      "bytes": 199080,
+      "sha256": "e07124114bb3c62404678e7570089d26164b92cd4204c3364eb3f5fd9b3c6ac6"
+    },
+    {
+      "path": "studies/IHD-WEB-006/IHD-WEB-006_Derivation.md",
+      "bytes": 13574,
+      "sha256": "69b918ebd1a602b67343339b18903f9a99c2f0d859443d58858218cb5a091a59"
+    },
+    {
+      "path": "studies/IHD-WEB-007/IHD-WEB-007.ipynb",
+      "bytes": 588672,
+      "sha256": "fb285b82c7394d35b08a09119d6239feaf791cb2541492558b96442d5e4a437f"
+    },
+    {
+      "path": "studies/IHD-WEB-007/IHD-WEB-007_Derivation.md",
+      "bytes": 13383,
+      "sha256": "4f191da760cde7a315deac8bfe2f0efe2f2a2001cb097f90cd42fb2f9a434fa0"
+    },
+    {
+      "path": "studies/IHD-WEB-007/build_notebook.py",
+      "bytes": 2807,
+      "sha256": "136e547e458d444d18a5fc1bd090127a306a6724062a12f690cd284b7105033c"
+    },
+    {
+      "path": "studies/IHD-WEB-007/gapped_occupation_test.png",
+      "bytes": 117859,
+      "sha256": "ce90796b1b2f4db9d75c40c503479911dda419000240f31cd4679f1be3f25002"
+    },
+    {
+      "path": "studies/IHD-WEB-007/inverse_spectrum_compression.png",
+      "bytes": 103606,
+      "sha256": "54b207d5537dce1fd2d3e8bcf6bd592d5e9df65f5828b85e4c585658cfd49e3e"
+    },
+    {
+      "path": "studies/IHD-WEB-007/manifest.json",
+      "bytes": 856,
+      "sha256": "0b71166a0f8ce1ff8563f2f91f6b1d0bdcf576add26edf72c56c685728b83683"
+    },
+    {
+      "path": "studies/IHD-WEB-007/results.json",
+      "bytes": 1957,
+      "sha256": "0bd7c69ca66b1f10fc21724a5e97498c94f7d76201e2dd5ad1a0c05037c2953b"
+    },
+    {
+      "path": "studies/IHD-WEB-007/source_excerpts.json",
+      "bytes": 43325,
+      "sha256": "fd0225a273b829dc0e0a04a7f9ea27d2ba5b7d9f3af3f870d5a25a6443e17a26"
+    },
+    {
+      "path": "studies/IHD-WEB-007/spectral_audit.py",
+      "bytes": 7745,
+      "sha256": "6baf4f841cf1b485a4e0534b0a157c16a2ab2bc7b71be37f347f312cf531014e"
+    },
+    {
+      "path": "studies/IHD-WEB-007/spectral_channels.png",
+      "bytes": 209340,
+      "sha256": "f3d0316b0de332f32e7a63fefdc159f3d25ed7db85139b3a2bb62b97dc5e801e"
+    },
+    {
+      "path": "studies/IHD-WEB-008/01_forced_response_memory.png",
+      "bytes": 106239,
+      "sha256": "3ecbf16f2ab1769c51b31f88180a43b1d9cb4c79b061bd4e06416964e28dea2c"
+    },
+    {
+      "path": "studies/IHD-WEB-008/02_collective_growth_modes.png",
+      "bytes": 98032,
+      "sha256": "20d95ae8a2d25ac89e2686730d84404b278c7c47933aa22900e25fbd120911c4"
+    },
+    {
+      "path": "studies/IHD-WEB-008/IHD-WEB-008.ipynb",
+      "bytes": 286182,
+      "sha256": "e9a303856d0f98a91ef92ce6adc38694ec9d0afd0e68971fea634d0820689318"
+    },
+    {
+      "path": "studies/IHD-WEB-008/IHD-WEB-008_Derivation.md",
+      "bytes": 14374,
+      "sha256": "490e0d07eb050b2cb114182bcea39b32ce8e6015368372d9d434d6a3c5ee30b9"
+    },
+    {
+      "path": "studies/IHD-WEB-008/build_notebook.py",
+      "bytes": 2789,
+      "sha256": "13028438ae1cb76bf52ccb6d092bf044701d9dd81344f55e3aaeb1ec6c491595"
+    },
+    {
+      "path": "studies/IHD-WEB-008/manifest.json",
+      "bytes": 761,
+      "sha256": "df4f14f04e0c2fd3176a43f346bdac496c8db408fb8509ff40eea0e75e7d8cd4"
+    },
+    {
+      "path": "studies/IHD-WEB-008/ode_solutions.py",
+      "bytes": 7776,
+      "sha256": "317a84ec4263a4823e6a02da2548149c11e166d17aa31bcc17f27de299ffe353"
+    },
+    {
+      "path": "studies/IHD-WEB-008/results.json",
+      "bytes": 2047,
+      "sha256": "2c12b2f032a1940c9ac486652390183e644f5dc3c1693d86c9ba5040b93a58bd"
+    },
+    {
+      "path": "studies/IHD-WEB-008/source_excerpts.json",
+      "bytes": 54770,
+      "sha256": "5290e1804a85f4c0787af4879822c67086b06398f0a7cc6524424815f43f72c1"
+    },
+    {
+      "path": "studies/IHD-WEB-009/01_massive_vacuum_threshold.png",
+      "bytes": 102437,
+      "sha256": "8e2acc7e7241d209e67b1f0e68a3e88ab1e22321ad694037a6d267d6939d9d27"
+    },
+    {
+      "path": "studies/IHD-WEB-009/02_massive_and_massless_limits.png",
+      "bytes": 96510,
+      "sha256": "8b5f24500d44c7fc403bb6bb004fe591832fe8ccc726a875e4bc09a152ff692d"
+    },
+    {
+      "path": "studies/IHD-WEB-009/IHD-WEB-009.ipynb",
+      "bytes": 280080,
+      "sha256": "e7a315502a9c8bf68411276f20bbf0a881ff5483fafa458d055bb3cb2409ba07"
+    },
+    {
+      "path": "studies/IHD-WEB-009/IHD-WEB-009_Derivation.md",
+      "bytes": 10455,
+      "sha256": "9244087480e3c6e401a924782f13ca51fc580b1a02059f7123d19d7077d6ba16"
+    },
+    {
+      "path": "studies/IHD-WEB-009/build_notebook.py",
+      "bytes": 2862,
+      "sha256": "2c7e609f52b1ea5467d3aaf2b34e100d404becb23430d2ef6b675ce1805e1628"
+    },
+    {
+      "path": "studies/IHD-WEB-009/manifest.json",
+      "bytes": 675,
+      "sha256": "e5605aa4461040b56a3beab0db824787661d7a37be4b264cba21021bfdf5e3dc"
+    },
+    {
+      "path": "studies/IHD-WEB-009/results.json",
+      "bytes": 3230,
+      "sha256": "051a3ede7e96237fe3785c773fc7a20c26e6b9f5e6a6df5ba88843fadba13dc0"
+    },
+    {
+      "path": "studies/IHD-WEB-009/vacuum_response.py",
+      "bytes": 7208,
+      "sha256": "6856e1eea7099f74d3f95fbd68aed39f908b31ca3acc0bb652b132d56a7094d4"
+    },
+    {
+      "path": "studies/IHD-WEB-010/01_dilution_test.png",
+      "bytes": 115054,
+      "sha256": "9e75f74c199da8cf8abc2b29feab4e158050e06d169be3ffeccef9353384c19e"
+    },
+    {
+      "path": "studies/IHD-WEB-010/02_auxiliary_green_test.png",
+      "bytes": 131937,
+      "sha256": "ab9b0ac36540474be2fdcd0e5530eb611f9ef67880ecc6560ec0551a9f4d27a3"
+    },
+    {
+      "path": "studies/IHD-WEB-010/IHD-WEB-010.ipynb",
+      "bytes": 343149,
+      "sha256": "fa4bd514130062cd76aed645052e190dcbc9be5b2768e2c82e634b877765c6db"
+    },
+    {
+      "path": "studies/IHD-WEB-010/IHD-WEB-010_Derivation.md",
+      "bytes": 12922,
+      "sha256": "412f9004d362e8643c9ca328ed9cdc09755d89f429b153cc74b26e28a42814ac"
+    },
+    {
+      "path": "studies/IHD-WEB-010/anomaly_response.py",
+      "bytes": 7680,
+      "sha256": "38cecf2576cfe480844d95849c034b8ad7937819222f510fef8d4774deae86eb"
+    },
+    {
+      "path": "studies/IHD-WEB-010/build_notebook.py",
+      "bytes": 2885,
+      "sha256": "58fa18e313c234143cbda25dab67d1e490a51519e293c506a3b23554f7c2f3a4"
+    },
+    {
+      "path": "studies/IHD-WEB-010/manifest.json",
+      "bytes": 658,
+      "sha256": "83cdc118977ac0f6f6581dbf450c3b3fdb760bed19ca8fce086c2f77b3f4dc95"
+    },
+    {
+      "path": "studies/IHD-WEB-010/results.json",
+      "bytes": 2065,
+      "sha256": "e4898c4dd8c336b5aa033a90c3334a65cb95f1f84cbb720bdbe552a2f7cab37f"
+    },
+    {
+      "path": "studies/IHD-WEB-011/01_state_normalization_feedback.png",
+      "bytes": 98818,
+      "sha256": "d448ffad1d3d231d365d8207efc22830c71de48c4c95092323b49e0b8f152c45"
+    },
+    {
+      "path": "studies/IHD-WEB-011/02_leakage_energy_budget.png",
+      "bytes": 119706,
+      "sha256": "96886bbefafbfc0a42dd9016e1360f58f53e2d4a6f483e31c93196f5ded4c13d"
+    },
+    {
+      "path": "studies/IHD-WEB-011/IHD-WEB-011.ipynb",
+      "bytes": 304796,
+      "sha256": "759018543f65c72de69b9ab22624f503d7f36dcfdbb0d7345f74a7d923739fcf"
+    },
+    {
+      "path": "studies/IHD-WEB-011/IHD-WEB-011_Derivation.md",
+      "bytes": 14161,
+      "sha256": "400e6f91c6930975cae51292eb6733e1ee31ab773a6a1d0af39f4b45c8b171c7"
+    },
+    {
+      "path": "studies/IHD-WEB-011/build_notebook.py",
+      "bytes": 2829,
+      "sha256": "cf3f54e404f3ea6b4fa4e1138f459cb66ee7623d919d219d071eec9f3ba9eab2"
+    },
+    {
+      "path": "studies/IHD-WEB-011/manifest.json",
+      "bytes": 874,
+      "sha256": "38c8e0ad291b2b6d169a7285f9bd1c2f87ec800f9fe5cbd10c97c471cecb4e21"
+    },
+    {
+      "path": "studies/IHD-WEB-011/results.json",
+      "bytes": 1741,
+      "sha256": "df9f9719ec2ecaf327f69751ebc5a85bb7287a0374bef24aeb5f84c2506ff65a"
+    },
+    {
+      "path": "studies/IHD-WEB-011/source_excerpts.json",
+      "bytes": 60885,
+      "sha256": "38cafdd73d4e38a095a1f6e541b18122c3732723c837a1436f428c5eb5b7f2ca"
+    },
+    {
+      "path": "studies/IHD-WEB-011/state_closure_audit.py",
+      "bytes": 7626,
+      "sha256": "8f46eb75e4628c7e7845fc46ffc3e33ee0395f7780dee5ac477f4dc3dd02226a"
+    },
+    {
+      "path": "studies/IHD-WEB-011/threshold_source_excerpt.json",
+      "bytes": 3992,
+      "sha256": "fd6b923f2c1a5f5b664ce45766980353f40a68d4ad3cfde7de30f9c670248c93"
+    },
+    {
+      "path": "studies/IHD-WEB-012/01_geometric_work.png",
+      "bytes": 128301,
+      "sha256": "fc3ca5bb2cd23e853161e1b0d41865f73ba3e04dbebeb5db245c48c03b6b4803"
+    },
+    {
+      "path": "studies/IHD-WEB-012/02_information_state.png",
+      "bytes": 146126,
+      "sha256": "f6e8f4a8742533c6dd51d8be64ac5d54e570ff7277893105a1200fc1bd2a1927"
+    },
+    {
+      "path": "studies/IHD-WEB-012/IHD-WEB-012.ipynb",
+      "bytes": 382914,
+      "sha256": "58cc78be2b5cebc1704ec3da10f788badb3f4b997a2f165eaffbd6a8975d2377"
+    },
+    {
+      "path": "studies/IHD-WEB-012/IHD-WEB-012_Derivation.md",
+      "bytes": 14816,
+      "sha256": "db0fd3201d304466a1831e28cfc3070e621b2ce81b300c26053ae28b99fd0bfa"
+    },
+    {
+      "path": "studies/IHD-WEB-012/build_notebook.py",
+      "bytes": 2922,
+      "sha256": "93f508dea3cb1969e30bbb6c93aea3951197e8952a212c7fa5158d14833383e2"
+    },
+    {
+      "path": "studies/IHD-WEB-012/geometric_work.py",
+      "bytes": 8593,
+      "sha256": "848159119c793f114456bb6ab43d72b34a190552334bba4ff00773267a9cb818"
+    },
+    {
+      "path": "studies/IHD-WEB-012/manifest.json",
+      "bytes": 748,
+      "sha256": "acc13ff4202235b2fe967965a800b986452b7a551d61a233cdd5b6dba6446ec8"
+    },
+    {
+      "path": "studies/IHD-WEB-012/results.json",
+      "bytes": 3578,
+      "sha256": "25c39111e56fdbdc4d3d77f3c01bde32bedc8b14c9c5448432d9f464972567c5"
+    },
+    {
+      "path": "studies/IHD-WEB-012/source_excerpts.json",
+      "bytes": 22854,
+      "sha256": "8c1355f2f6ca9921d66d30857dbb30b17677bbbd878390b1e8e9538fa4f21dbd"
+    },
+    {
+      "path": "studies/IHD-WEB-013/01_state_observability.png",
+      "bytes": 95236,
+      "sha256": "0c96591be060a9bb76f3906d1b115fadeabc82e927e0b3955b0c0fa0e80a72b2"
+    },
+    {
+      "path": "studies/IHD-WEB-013/02_mode_density_scale.png",
+      "bytes": 104547,
+      "sha256": "0ac4c49075d84e66095834e57d9f620a0d796a892a7c3bc3eac927ee3de81e6d"
+    },
+    {
+      "path": "studies/IHD-WEB-013/IHD-WEB-013.ipynb",
+      "bytes": 283500,
+      "sha256": "ffac8c52a03c5c559901099bb80845c7c785063e9fcbd7b7db9c0c1bd66e19fb"
+    },
+    {
+      "path": "studies/IHD-WEB-013/IHD-WEB-013_Derivation.md",
+      "bytes": 15630,
+      "sha256": "d4b453910e1abb0a39d55a55f365be599451d93dca966d38e9e7ccac12fdb2e4"
+    },
+    {
+      "path": "studies/IHD-WEB-013/build_notebook.py",
+      "bytes": 2890,
+      "sha256": "b16f62190c21b1d7f356f1a628f07c7591e21758db4346d31c489c63a8e141e5"
+    },
+    {
+      "path": "studies/IHD-WEB-013/manifest.json",
+      "bytes": 767,
+      "sha256": "56ea930b7fd8b0403a4551383e15da6cecf9f1f44f36c0aba59e9cda759b4043"
+    },
+    {
+      "path": "studies/IHD-WEB-013/results.json",
+      "bytes": 2447,
+      "sha256": "0790e311a6844bc4e789e76e3e1a1aed8d4bdc863ed4780ca5d61c96fd7e2a00"
+    },
+    {
+      "path": "studies/IHD-WEB-013/spatial_source_excerpts.json",
+      "bytes": 25117,
+      "sha256": "e89201a3bb2783a6012785ae35a898573892037cdaa36676417ffddc7e6bd46f"
+    },
+    {
+      "path": "studies/IHD-WEB-013/spatial_state_chain.py",
+      "bytes": 10104,
+      "sha256": "cfe56e2a643ffbc1845c1115908d52069441d6a73c621bc66220b1d506a0b5d9"
+    },
+    {
+      "path": "studies/IHD-WEB-014/01_recovered_spatial_map.png",
+      "bytes": 102556,
+      "sha256": "e66e8ddaa3e322d8a00b568117fb64905cdd4629017e94b99c0932bde22e6e42"
+    },
+    {
+      "path": "studies/IHD-WEB-014/02_collective_spatial_response.png",
+      "bytes": 103695,
+      "sha256": "7b7b6254f62db9fbb30e583f16ab8316618df9ffa76c59b95f86d626a3e38a6d"
+    },
+    {
+      "path": "studies/IHD-WEB-014/IHD-WEB-014.ipynb",
+      "bytes": 288152,
+      "sha256": "403f477ed31d73d1536ad87f1f6502fdcc0d381b883303722ab41e34f3816ef9"
+    },
+    {
+      "path": "studies/IHD-WEB-014/IHD-WEB-014_Spatial_Map.md",
+      "bytes": 13798,
+      "sha256": "ba42a3399c6e0e95a99ec20503feb42540f876a26ddd24aa5ddb7518bef1ff1c"
+    },
+    {
+      "path": "studies/IHD-WEB-014/build_notebook.py",
+      "bytes": 2590,
+      "sha256": "d82ccb2f97064e1e86c0e1dea2f442db844b70abffc87cfc73d0c3fe14a95a69"
+    },
+    {
+      "path": "studies/IHD-WEB-014/manifest.json",
+      "bytes": 763,
+      "sha256": "63a4a7a40550c0fcad5ab7251d013214777920bd4b60368740c1155b342478b0"
+    },
+    {
+      "path": "studies/IHD-WEB-014/results.json",
+      "bytes": 1907,
+      "sha256": "9c377f9e4a6786b14bcc3d72e0741148349ae5b99826ceb4633ba126db9d130d"
+    },
+    {
+      "path": "studies/IHD-WEB-014/source_excerpts.json",
+      "bytes": 22387,
+      "sha256": "1bd70055f479ecd2eefc1a10391e3501e4564a3f2fc0bbcf80d8f6565c24be00"
+    },
+    {
+      "path": "studies/IHD-WEB-014/spatial_map.py",
+      "bytes": 7384,
+      "sha256": "8c8b524dfc115817304d4980b0d2605eb27a1cf0e1b6665f8167206bcfcd7dad"
+    },
+    {
+      "path": "studies/IHD-WEB-015/01_motion_lensing_test.png",
+      "bytes": 91108,
+      "sha256": "036a52a9142c300e0bd179982c51c3628edbe6e0d7ddca0221354ea869409e49"
+    },
+    {
+      "path": "studies/IHD-WEB-015/02_force_and_deflection.png",
+      "bytes": 81494,
+      "sha256": "482772e5491492893b1912ea739aa68531d820530622af16cb5d09c4737cb935"
+    },
+    {
+      "path": "studies/IHD-WEB-015/IHD-WEB-015.ipynb",
+      "bytes": 244179,
+      "sha256": "401a8a1f030491c2f8d1fec80693baff06d38aef352b1b01deb8d3ee0125f334"
+    },
+    {
+      "path": "studies/IHD-WEB-015/IHD-WEB-015_Metric_Mixing.md",
+      "bytes": 15642,
+      "sha256": "d9fec299bc33a7f2214b0f27c18c933a60660762eb423dd61a2b40f87dadc342"
+    },
+    {
+      "path": "studies/IHD-WEB-015/build_notebook.py",
+      "bytes": 2536,
+      "sha256": "614dfa6916eb2705fe4607a93de18e3f7d3cccb4eeeb8af72bb437fd6cf73210"
+    },
+    {
+      "path": "studies/IHD-WEB-015/manifest.json",
+      "bytes": 758,
+      "sha256": "931568d0f450b9f28405fbc536c5a079be68c62f0fee369a1b31caba0c706926"
+    },
+    {
+      "path": "studies/IHD-WEB-015/metric_mixing.py",
+      "bytes": 8378,
+      "sha256": "7c418ddc8a877cd042cf7640d94f852b7e7c23b8e1a75029f85f81464cb5fe92"
+    },
+    {
+      "path": "studies/IHD-WEB-015/results.json",
+      "bytes": 1827,
+      "sha256": "eb4afd5c47d5210dc619db0d6f2c6d14c77ac40f560775fd2f98acd33484e0ab"
+    },
+    {
+      "path": "studies/IHD-WEB-015/source_excerpts.json",
+      "bytes": 6420,
+      "sha256": "925d741fdd541af7090fb9fd26b5f87afe1e3fcedd844792d9a846d92b39520a"
+    },
+    {
+      "path": "studies/IHD-WEB-016/IHD-WEB-016_State_Dynamics.md",
+      "bytes": 10494,
+      "sha256": "debbbc72bfe329cb49473489431fb4254a9131a48b752fca8831b683d73c429f"
+    },
+    {
+      "path": "studies/IHD-WEB-016/WEB-007_compression_excerpt.md",
+      "bytes": 2681,
+      "sha256": "18f4fe254224d52fcd327e5bfa9574bc54f7e5e044e19588e6f5a4d412b25263"
+    },
+    {
+      "path": "studies/IHD-WEB-016/manifest.json",
+      "bytes": 389,
+      "sha256": "7cd07ae455bf86a25d0d06eaa7b587023004ecaffd40e49dd59b0943f5f2bdca"
+    },
+    {
+      "path": "studies/IHD-WEB-016/results.json",
+      "bytes": 505,
+      "sha256": "f6d0cfd440b9ab986b3187628bb0ff0a60931c005e6ac3607194e62115e41055"
+    },
+    {
+      "path": "studies/IHD-WEB-016/state_relaxation.py",
+      "bytes": 2549,
+      "sha256": "54235d486b1c4f2555537cdb077376a4338234c71dcd58a47fb17b23c3990ac7"
+    },
+    {
+      "path": "studies/IHD-WEB-017/01_covariance_channels.png",
+      "bytes": 292923,
+      "sha256": "014876b0590ac40777246d94aed7466a7d966efcf0755ee29716af679686b9f5"
+    },
+    {
+      "path": "studies/IHD-WEB-017/IHD-WEB-017.ipynb",
+      "bytes": 422560,
+      "sha256": "58f0bca80c4dec502509ccd4cb8ad27f9cd7d1ae64bed7620be4f102a1e2043d"
+    },
+    {
+      "path": "studies/IHD-WEB-017/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "bytes": 22113,
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+    },
+    {
+      "path": "studies/IHD-WEB-017/build_notebook.py",
+      "bytes": 3574,
+      "sha256": "f6261cb123706d90a89c9275427f07de51d261c62fcea84f0c117a594b6930cd"
+    },
+    {
+      "path": "studies/IHD-WEB-017/coarse_covariance.py",
+      "bytes": 7227,
+      "sha256": "9568fca3c2fe7846024cb7b7de0046fa0cc7f5c66090552a4a3f0528484a0d1e"
+    },
+    {
+      "path": "studies/IHD-WEB-017/manifest.json",
+      "bytes": 943,
+      "sha256": "a5cfe072dc2331154c53de5061c96957d0c32b4822e9edde1af177afe4664bb3"
+    },
+    {
+      "path": "studies/IHD-WEB-017/results.json",
+      "bytes": 3174,
+      "sha256": "f45dc3d63025fe0faaa412e326dc6ff100dc1e0a98f3db5dcd9e30dd91f2040a"
+    },
+    {
+      "path": "studies/IHD-WEB-017/source_provenance.json",
+      "bytes": 1147,
+      "sha256": "7b9d04e438b2991ab313e3797172a86f76b6483739994690646cc2d3efbaf664"
+    },
+    {
+      "path": "studies/IHD-WEB-018/01_weights_and_metric_vertex.png",
+      "bytes": 188469,
+      "sha256": "f14020c447502598f408c899a2b65f25755a2a02a2076a4436571d1b8fc41efe"
+    },
+    {
+      "path": "studies/IHD-WEB-018/IHD-WEB-018.ipynb",
+      "bytes": 285297,
+      "sha256": "4ac953aeb313203190dd137054d77033d09c08f7a582c6fe900902bfa7411649"
+    },
+    {
+      "path": "studies/IHD-WEB-018/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "bytes": 22375,
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "path": "studies/IHD-WEB-018/build_notebook.py",
+      "bytes": 3593,
+      "sha256": "66c49b2bb1a269b0672664a27108569df65920006474496d97db0ffe8e2cf5aa"
+    },
+    {
+      "path": "studies/IHD-WEB-018/manifest.json",
+      "bytes": 955,
+      "sha256": "5564c071d4e706fae8ae69bc7f218da48180129e7bda34d6ebad868299cd969f"
+    },
+    {
+      "path": "studies/IHD-WEB-018/results.json",
+      "bytes": 3420,
+      "sha256": "6e5f7b177407576f3392d7bb1c3f21f85fe30e1304a869ab92f5ca814713da73"
+    },
+    {
+      "path": "studies/IHD-WEB-018/source_provenance.json",
+      "bytes": 1158,
+      "sha256": "8b5463650444b6aef5c94e60befca356a09676750ab9d5095a3cfe4d0a43561f"
+    },
+    {
+      "path": "studies/IHD-WEB-018/weighted_metric.py",
+      "bytes": 8747,
+      "sha256": "2c963b79dd576e9b2829d56252239e7f36b24e98e5391bc45b04bc46aea75273"
+    },
+    {
+      "path": "studies/IHD-WEB-019/01_tensor_state_scalar.png",
+      "bytes": 212672,
+      "sha256": "041f6264033f9521e170da5fa094f2346d98869de7e4d38f86d0a596b4e7b8a9"
+    },
+    {
+      "path": "studies/IHD-WEB-019/IHD-WEB-019.ipynb",
+      "bytes": 312532,
+      "sha256": "167345f8967870806f302eecac86d5e9a5da8798aaaf40046b3df334418b7707"
+    },
+    {
+      "path": "studies/IHD-WEB-019/IHD-WEB-019_Tensor_State_Scalar.md",
+      "bytes": 17254,
+      "sha256": "77241b8cb2916656031da753d628ca20f932b61eb18b7189c7c20925ee286082"
+    },
+    {
+      "path": "studies/IHD-WEB-019/build_notebook.py",
+      "bytes": 3521,
+      "sha256": "1279f2baf388e96ff4f59e75fdd5defeb930b1eaca73c4995e63d28f8072822d"
+    },
+    {
+      "path": "studies/IHD-WEB-019/manifest.json",
+      "bytes": 942,
+      "sha256": "cd167ed6754488bb2c2cde68493befcadb60af3d06a2379d1fe2b48616392d40"
+    },
+    {
+      "path": "studies/IHD-WEB-019/results.json",
+      "bytes": 5991,
+      "sha256": "54398108221d0182e3556a30d939a6e458f398ea5c2039f055659ffbb59f7868"
+    },
+    {
+      "path": "studies/IHD-WEB-019/source_provenance.json",
+      "bytes": 1089,
+      "sha256": "47671a89cde0e0b7609aeeb9f5481788ad1c9ea4daff7456f86b6b60d0d54f0d"
+    },
+    {
+      "path": "studies/IHD-WEB-019/tensor_state_scalar.py",
+      "bytes": 7671,
+      "sha256": "0b239a9a0dfcc828c26ef4900b2a0a0ff6c146ff94430cd42c4049eceaac860c"
+    },
+    {
+      "path": "studies/IHD-WEB-020/01_retarded_tensor.png",
+      "bytes": 212262,
+      "sha256": "9b3cc503f03df6f070f11ab9b94cc502db2d507c987488355883286f0a8d193f"
+    },
+    {
+      "path": "studies/IHD-WEB-020/02_scalar_response.png",
+      "bytes": 156085,
+      "sha256": "401c86d064087c7ff086336c7bbf1f1e66211ae4dae0e1b03c1aacf244432533"
+    },
+    {
+      "path": "studies/IHD-WEB-020/IHD-WEB-020_Executed.ipynb",
+      "bytes": 520383,
+      "sha256": "0b3b3496d9ebc270c6fb2241981e399cf88522cdfdd6d839342432290f266ac8"
+    },
+    {
+      "path": "studies/IHD-WEB-020/IHD-WEB-020_Response_Closure.md",
+      "bytes": 13855,
+      "sha256": "95ba9a25e7d87191a221f2fee3bf7325fb9d8f7d79af80860c952a62cd0ffad9"
+    },
+    {
+      "path": "studies/IHD-WEB-020/manifest.json",
+      "bytes": 678,
+      "sha256": "b8cabebce1388958c5dea7709c19b3d4d7714ff3c833c6a007826bafc47eb196"
+    },
+    {
+      "path": "studies/IHD-WEB-020/results.json",
+      "bytes": 4535,
+      "sha256": "f04511f532a9cfc4c7732e3eaff531796c7309d35fc43edb9e219a3fb4e00201"
+    },
+    {
+      "path": "studies/IHD-WEB-020/retarded_shear.py",
+      "bytes": 8888,
+      "sha256": "57093994d62d56872c4d577088d6ff2ad1471afbf2f159678bb3186773febfdf"
+    },
+    {
+      "path": "studies/IHD-WEB-020/source_read_provenance.json",
+      "bytes": 19219,
+      "sha256": "6591bc5b9e44c45e19941b4a66aaa84beef2003f751164c967ce960b8a7591cd"
+    },
+    {
+      "path": "studies/IHD-WEB-021/IHD-WEB-021_Expansion_First.md",
+      "bytes": 11456,
+      "sha256": "8588dc1d76a82643733bd16b3c553d06865ef329b7412b7d79bad45f53964f20"
+    },
+    {
+      "path": "studies/IHD-WEB-021/expansion_checks.py",
+      "bytes": 2632,
+      "sha256": "f997852c3160b522ed39f3cf5919dcd1c98a2b988ff73aa2bad176f6fd11d3af"
+    },
+    {
+      "path": "studies/IHD-WEB-021/manifest.json",
+      "bytes": 286,
+      "sha256": "29235eaf57a5bfbb33c337e4334a1f66b6964005535da68e1bffdbb0f06636cd"
+    },
+    {
+      "path": "studies/IHD-WEB-021/results.json",
+      "bytes": 2704,
+      "sha256": "0c14cfc3978affe4b82e38ba420ffa06a9c588bb29626783e81b0d8ab109e77a"
+    },
+    {
+      "path": "studies/IHD-WEB-022/01_required_exchange.png",
+      "bytes": 70514,
+      "sha256": "8b07c79390459667ea5d1e92d6d40796af0c53d78f21636ca3c5298b2087b28c"
+    },
+    {
+      "path": "studies/IHD-WEB-022/02_pressure_mismatch.png",
+      "bytes": 54430,
+      "sha256": "d3bc9f94714aa1c942707ebd0696fc78e1fc7a50b224c9fbdb90b7a3c14e0c5a"
+    },
+    {
+      "path": "studies/IHD-WEB-022/Continuation_Record.md",
+      "bytes": 1460,
+      "sha256": "9072547225fa49243ef2d508244624f0075d7c372f781873d4fec70a4a8b0402"
+    },
+    {
+      "path": "studies/IHD-WEB-022/IHD-WEB-022_Executed.ipynb",
+      "bytes": 175594,
+      "sha256": "12f13bb71a6f06fc98ee1fe07eed27bbc97b5d964d93f73bc3973bdb52809807"
+    },
+    {
+      "path": "studies/IHD-WEB-022/IHD-WEB-022_State_Source_Balance.md",
+      "bytes": 16837,
+      "sha256": "ec671ab20c20b64d962807fc259f3e1ef96ca84581785dbe6bef5ce9a5ee6e59"
+    },
+    {
+      "path": "studies/IHD-WEB-022/README.md",
+      "bytes": 1097,
+      "sha256": "683e66df7814d2027161bd587b0007a50009e1c175306a30edd826a2af939673"
+    },
+    {
+      "path": "studies/IHD-WEB-022/background_constraints.csv",
+      "bytes": 106755,
+      "sha256": "18fed51575e5372595dcee91e52dca867dca18486987bb279b5a0412f52008f3"
+    },
+    {
+      "path": "studies/IHD-WEB-022/build_package.py",
+      "bytes": 9099,
+      "sha256": "d51cd814bbe9441c431177a9a6a3b2dce0ea08eeb1707a109d4e7e20169082e7"
+    },
+    {
+      "path": "studies/IHD-WEB-022/dephasing_control.csv",
+      "bytes": 5160,
+      "sha256": "30a925c282b6618cdfd5f3767ceaacdf3fc8f4913d5e4577b2002ecc6432164d"
+    },
+    {
+      "path": "studies/IHD-WEB-022/environment.json",
+      "bytes": 166,
+      "sha256": "851a5fee715cbd193966a5a272002ef8180cf1c47b3f07cd1d07d03e957e7c55"
+    },
+    {
+      "path": "studies/IHD-WEB-022/inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "bytes": 31577,
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60"
+    },
+    {
+      "path": "studies/IHD-WEB-022/inputs/IHD-SPR-003_Derivation.md",
+      "bytes": 15990,
+      "sha256": "ac9c8ae95768e3dcbe4859c4a52b64c5c9ee0b3c29096bc90da6cf276bc2e119"
+    },
+    {
+      "path": "studies/IHD-WEB-022/inputs/IHD-WEB-012_Derivation.md",
+      "bytes": 14816,
+      "sha256": "db0fd3201d304466a1831e28cfc3070e621b2ce81b300c26053ae28b99fd0bfa"
+    },
+    {
+      "path": "studies/IHD-WEB-022/inputs/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "bytes": 22113,
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+    },
+    {
+      "path": "studies/IHD-WEB-022/inputs/IHD_Closure_Ledger_Supplement_2026-12-09.md",
+      "bytes": 6666,
+      "sha256": "17f615f9dbf6ad7842e73645866e04133f34344ff874659d16aba141d386934b"
+    },
+    {
+      "path": "studies/IHD-WEB-022/inputs/IHD_Revision_14_11_Running_Estar_and_Gate4_Recomputation.pdf",
+      "bytes": 74238,
+      "sha256": "0b83f1f89c7a295af82fdd5d60474a92b874593c14667f9d6cf965cb2880d53e"
+    },
+    {
+      "path": "studies/IHD-WEB-022/inputs/WEB021_Recovery_Correction_2026-12-11.md",
+      "bytes": 1026,
+      "sha256": "d0ab96696333e704fa807d3ce15416c8f85ce2fb4c6f1ae152422ee69929f35c"
+    },
+    {
+      "path": "studies/IHD-WEB-022/manifest.json",
+      "bytes": 4281,
+      "sha256": "a1b2abab6290d6b04c9e1681ba5f6aa4dc87751582b8209376153344dd9e1ee6"
+    },
+    {
+      "path": "studies/IHD-WEB-022/projected_exchange_control.csv",
+      "bytes": 26252,
+      "sha256": "9e19fde96cb8bc7ac103f021ed7962a42088462f47beffbc4e172b5245778cef"
+    },
+    {
+      "path": "studies/IHD-WEB-022/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-022/results.json",
+      "bytes": 6682,
+      "sha256": "8fa26797d6497806f68d67c4a92c28042af289a2acf5b67a418c442681153746"
+    },
+    {
+      "path": "studies/IHD-WEB-022/state_source_balance.py",
+      "bytes": 16532,
+      "sha256": "5e1f1885818be1933a97886fb7ba8d1474724213710f509a28eb668101b1d057"
+    },
+    {
+      "path": "studies/IHD-WEB-022/vendor/ihd_metric_stress.py",
+      "bytes": 12967,
+      "sha256": "891931c63d2e71f4b3b58928ab423ec51110d8dc68719ed9d55edc0fb12d2dcd"
+    },
+    {
+      "path": "studies/IHD-WEB-022/vendor/ihd_observation_extensions.py",
+      "bytes": 13073,
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "path": "studies/IHD-WEB-022/vendor/local_parent.py",
+      "bytes": 3620,
+      "sha256": "82f5936483139ab986835ce51792779a56c8da88e941d1a0623044c17e0c37ee"
+    },
+    {
+      "path": "studies/IHD-WEB-023/01_expanding_stress_test.png",
+      "bytes": 105749,
+      "sha256": "44df94c599e732769c1d108cae65836ba9693446187a5aca1becc76e34673d3e"
+    },
+    {
+      "path": "studies/IHD-WEB-023/02_covariance_pressure_gate.png",
+      "bytes": 135174,
+      "sha256": "131056b95d797aba729f34d802e07051cdec9f505053ec262e9a6e6ffbb0647f"
+    },
+    {
+      "path": "studies/IHD-WEB-023/Continuation_Record.md",
+      "bytes": 2713,
+      "sha256": "22076e6ca80ed7534ffa202d4ea51320ac19e1283539f6ba8ec91aa0e511071b"
+    },
+    {
+      "path": "studies/IHD-WEB-023/IHD-WEB-023_Executed.ipynb",
+      "bytes": 335105,
+      "sha256": "a54f66a01d8ec828d917e66ad54d61f341c2e6821461be534af9c08d5ae79643"
+    },
+    {
+      "path": "studies/IHD-WEB-023/IHD-WEB-023_Mode_Measure_and_Interaction_Stress.md",
+      "bytes": 21438,
+      "sha256": "8a0a8c74ea76b0fd6b039d299e595a06eff06d6ffdc61179d81f175b4130d668"
+    },
+    {
+      "path": "studies/IHD-WEB-023/README.md",
+      "bytes": 1510,
+      "sha256": "b4a450f7904c8753f5885eaa9f8e7257506550bab8fafcc3d7c35ee6fedcedb7"
+    },
+    {
+      "path": "studies/IHD-WEB-023/build_package.py",
+      "bytes": 5987,
+      "sha256": "122febe81180fde0b6912845ae957d7fbaa243ee97fdc7cb1210ff0e53f45316"
+    },
+    {
+      "path": "studies/IHD-WEB-023/environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "studies/IHD-WEB-023/expanding_stress.csv",
+      "bytes": 67038,
+      "sha256": "633307fb7eae10f90c8fe986795a4c08de43d29cdd8c309489cab5435bf63a00"
+    },
+    {
+      "path": "studies/IHD-WEB-023/inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "bytes": 31577,
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60"
+    },
+    {
+      "path": "studies/IHD-WEB-023/inputs/IHD-SPR-003_Derivation.md",
+      "bytes": 15990,
+      "sha256": "ac9c8ae95768e3dcbe4859c4a52b64c5c9ee0b3c29096bc90da6cf276bc2e119"
+    },
+    {
+      "path": "studies/IHD-WEB-023/inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "bytes": 22375,
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "path": "studies/IHD-WEB-023/inputs/IHD-WEB-022_State_Source_Balance.md",
+      "bytes": 16837,
+      "sha256": "ec671ab20c20b64d962807fc259f3e1ef96ca84581785dbe6bef5ce9a5ee6e59"
+    },
+    {
+      "path": "studies/IHD-WEB-023/inputs/IHD_Closure_Ledger_Supplement_2026-12-09.md",
+      "bytes": 6666,
+      "sha256": "17f615f9dbf6ad7842e73645866e04133f34344ff874659d16aba141d386934b"
+    },
+    {
+      "path": "studies/IHD-WEB-023/inputs/WEB022_Continuation_Record.md",
+      "bytes": 1460,
+      "sha256": "9072547225fa49243ef2d508244624f0075d7c372f781873d4fec70a4a8b0402"
+    },
+    {
+      "path": "studies/IHD-WEB-023/manifest.json",
+      "bytes": 3975,
+      "sha256": "4efba04d37c626fd1525b71609f9b169297ff0dfb899f254f91da232ddf7bb61"
+    },
+    {
+      "path": "studies/IHD-WEB-023/mode_measure_and_stress.py",
+      "bytes": 16629,
+      "sha256": "1bb071de898be64e340a9fa4aa749f48cf37f6c48e932f8b1d35dab877aeafd0"
+    },
+    {
+      "path": "studies/IHD-WEB-023/mode_shells.csv",
+      "bytes": 72,
+      "sha256": "04ae354b08038b4b8ed5d45c97e19057bc1b51b39c754692ed94c66c9e141526"
+    },
+    {
+      "path": "studies/IHD-WEB-023/pressure_bound.csv",
+      "bytes": 9785,
+      "sha256": "fd84e10314daef7a14b57b52aeb732ca60c21b3ae8bf59cfd36cc892f1dd213d"
+    },
+    {
+      "path": "studies/IHD-WEB-023/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-023/results.json",
+      "bytes": 4366,
+      "sha256": "a7a222078398e2c21235230e8969de0216f0500c9d367e7dc5e91c570360c74c"
+    },
+    {
+      "path": "studies/IHD-WEB-023/vendor/ihd_observation_extensions.py",
+      "bytes": 13073,
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "path": "studies/IHD-WEB-023/vendor/local_parent.py",
+      "bytes": 3620,
+      "sha256": "82f5936483139ab986835ce51792779a56c8da88e941d1a0623044c17e0c37ee"
+    },
+    {
+      "path": "studies/IHD-WEB-023/vendor_provenance.json",
+      "bytes": 494,
+      "sha256": "caa880e8c3112f377db54d2c8717d9396c3ce957ca4da3e9746bbfc781ff0283"
+    },
+    {
+      "path": "studies/IHD-WEB-024/01_energy_partition_nonuniqueness.png",
+      "bytes": 135571,
+      "sha256": "6d597841c7f6d1fd6b2d598b92e7561163e94df19ec3355ca6e3df142a0012cc"
+    },
+    {
+      "path": "studies/IHD-WEB-024/02_complement_and_cosmic_fractions.png",
+      "bytes": 128961,
+      "sha256": "a01adcba1c7c2a39b5c7761b54a912356d9701b22e4ea02769a0987d5bfa2575"
+    },
+    {
+      "path": "studies/IHD-WEB-024/Continuation_Record.md",
+      "bytes": 3582,
+      "sha256": "b4d118dd5465edc334fe44bb0a0e95bb51f1f5f2f3d2d25ac4bfebe18b701b63"
+    },
+    {
+      "path": "studies/IHD-WEB-024/IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md",
+      "bytes": 20594,
+      "sha256": "48539723aa390ac92adc64ae00abe858f552e966184575a75f6e4b16fc033d7b"
+    },
+    {
+      "path": "studies/IHD-WEB-024/IHD-WEB-024_Executed.ipynb",
+      "bytes": 374841,
+      "sha256": "d27152442bf355533d3ff093fb35a2d8281f7077083f5df2bfec63d4bb6b4825"
+    },
+    {
+      "path": "studies/IHD-WEB-024/README.md",
+      "bytes": 1759,
+      "sha256": "0d08d0c0b8b2953423bd2c6bff9f30f7d3e196267fb08eece0bf1276fecf7ff7"
+    },
+    {
+      "path": "studies/IHD-WEB-024/accessibility_fraction_test.py",
+      "bytes": 16027,
+      "sha256": "5406a87f922d3ae8ddfe9bf79fac874d23c21248648fbe57a3b549514a2542a9"
+    },
+    {
+      "path": "studies/IHD-WEB-024/background_fraction_checks.csv",
+      "bytes": 76714,
+      "sha256": "0be13cbe1cb38c57ce16c7f483c5dfae30883037f523435e0e40af71bed4768a"
+    },
+    {
+      "path": "studies/IHD-WEB-024/build_package.py",
+      "bytes": 6287,
+      "sha256": "588217e552d27b726d5c5f4e94670d975f80b1989ff02799b0ecdf173615481d"
+    },
+    {
+      "path": "studies/IHD-WEB-024/environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "studies/IHD-WEB-024/input_provenance.json",
+      "bytes": 2440,
+      "sha256": "879e9176728cd0b207bca43a323bedfb53634af81b6aaff24f006e33ac2c9a2a"
+    },
+    {
+      "path": "studies/IHD-WEB-024/inputs/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "bytes": 22113,
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+    },
+    {
+      "path": "studies/IHD-WEB-024/inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "bytes": 22375,
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "path": "studies/IHD-WEB-024/inputs/IHD-WEB-023_Mode_Measure_and_Interaction_Stress.md",
+      "bytes": 21438,
+      "sha256": "8a0a8c74ea76b0fd6b039d299e595a06eff06d6ffdc61179d81f175b4130d668"
+    },
+    {
+      "path": "studies/IHD-WEB-024/inputs/IHD_Closure_Ledger_Supplement_2026-12-09.md",
+      "bytes": 6666,
+      "sha256": "17f615f9dbf6ad7842e73645866e04133f34344ff874659d16aba141d386934b"
+    },
+    {
+      "path": "studies/IHD-WEB-024/inputs/IHD_Revision_14_11_Running_Estar_and_Gate4_Recomputation.txt",
+      "bytes": 9984,
+      "sha256": "7d5728680ed29985725fbd20fce106b78c5f069a559ebe291a49cebf80b97232"
+    },
+    {
+      "path": "studies/IHD-WEB-024/inputs/IHD_Revision_15_3_Fork_Resolution.txt",
+      "bytes": 16643,
+      "sha256": "eeee36c98ecddfd26866c19239782feb6dcae9ef89c560ac903ea6fef305d58d"
+    },
+    {
+      "path": "studies/IHD-WEB-024/inputs/IHD_Revision_15_4_Open_Item_Closure_and_PSD_Gate_Freeze.txt",
+      "bytes": 35578,
+      "sha256": "c213fecba7ea64a4e121c90ebae8a13617064eb631c3cbdda829f6f4523fd049"
+    },
+    {
+      "path": "studies/IHD-WEB-024/inputs/IHD_Revision_9_1_Theoretical_Derivation_Addendum_2026-08-23.txt",
+      "bytes": 73581,
+      "sha256": "0532daf9b4be98daeb1cf684ca689d849e82b5db7fb21cb8453e50ffdcafb6d5"
+    },
+    {
+      "path": "studies/IHD-WEB-024/manifest.json",
+      "bytes": 4657,
+      "sha256": "c15a1344232d5e992d7a077c0b44ee848082dab3b28cda3f38ac19ba8c80a243"
+    },
+    {
+      "path": "studies/IHD-WEB-024/moving_gate_checks.csv",
+      "bytes": 1163,
+      "sha256": "c7b3e2f7558b266d185a2b77ff1056abf2d3bd7a9ae7c05693110276424b6de4"
+    },
+    {
+      "path": "studies/IHD-WEB-024/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-024/results.json",
+      "bytes": 11951,
+      "sha256": "8e497fe569b85f38003541bcd9b68ffbac374df7f29b82fe7558e444d9e338c7"
+    },
+    {
+      "path": "studies/IHD-WEB-024/spectral_partition_controls.csv",
+      "bytes": 86619,
+      "sha256": "543d2fa7ecbee81084a115c21fd5193d2e3f10fa36118d7235c58283eff229c1"
+    },
+    {
+      "path": "studies/IHD-WEB-024/vendor/ihd_core_integrals.py",
+      "bytes": 16147,
+      "sha256": "b96b71a14f8db32beab5c499960bccf76405a7953a7fedf4ca527be40316a13d"
+    },
+    {
+      "path": "studies/IHD-WEB-024/vendor/ihd_observation_extensions.py",
+      "bytes": 13073,
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "path": "studies/IHD-WEB-024/vendor_provenance.json",
+      "bytes": 592,
+      "sha256": "bde05187548854b6b929407e0d2691ef5f02c94909a409a5067b2da8c8a6e2c6"
+    },
+    {
+      "path": "studies/IHD-WEB-025/01_accessibility_gate_motion.png",
+      "bytes": 115370,
+      "sha256": "45caed8f262bb3d701cc717271a387034bbbee425f1ca692fa7c9b2c15dcc451"
+    },
+    {
+      "path": "studies/IHD-WEB-025/02_energy_share_budget.png",
+      "bytes": 147390,
+      "sha256": "1f7b5c55bb8440ffed16ca6d603d20a7ffe6e09c2f78ab6c147bfad1cbb3449c"
+    },
+    {
+      "path": "studies/IHD-WEB-025/03_conditional_expansion_current.png",
+      "bytes": 96400,
+      "sha256": "697c9f4fdd74ad0a3f4734f7c14edeb931fe40602f52a3367517081e6035ee6f"
+    },
+    {
+      "path": "studies/IHD-WEB-025/Continuation_Record.md",
+      "bytes": 2400,
+      "sha256": "2cd87fd35ca2255a49618f141843411d4c6402f53dfc616f5abb7e9348c786dc"
+    },
+    {
+      "path": "studies/IHD-WEB-025/IHD-WEB-025_Covariance_Transport_and_Moving_Accessibility.md",
+      "bytes": 19100,
+      "sha256": "8226f1a63efe9fe7903b90cfe14ebaf1cc89a0c6f2f0f5a3cbb7b6ea2e781784"
+    },
+    {
+      "path": "studies/IHD-WEB-025/IHD-WEB-025_Executed.ipynb",
+      "bytes": 493395,
+      "sha256": "9542b60e680e3b246d3d2f3a2d8a12546f5a9d42a892640a326aed5ab9fe5729"
+    },
+    {
+      "path": "studies/IHD-WEB-025/README.md",
+      "bytes": 1156,
+      "sha256": "5554ecdaf5eb03a6b83d8260a522cf81957ceee69a7850966cb53bf38c6a71a2"
+    },
+    {
+      "path": "studies/IHD-WEB-025/build_package.py",
+      "bytes": 6790,
+      "sha256": "2c26d5b851ab95030f5060cab3859d58d451d4772dbd7059858b752f283bc341"
+    },
+    {
+      "path": "studies/IHD-WEB-025/covariance_transport.py",
+      "bytes": 21743,
+      "sha256": "3b724bd63f04d31059bd5d554af5629d3a8254c8b89510885950a8e84b422801"
+    },
+    {
+      "path": "studies/IHD-WEB-025/diagonal_state_history.csv",
+      "bytes": 31520,
+      "sha256": "85977c506493f35c89bb973da40490d2304de70e95d1429424e1471b3626db99"
+    },
+    {
+      "path": "studies/IHD-WEB-025/environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "studies/IHD-WEB-025/inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "bytes": 31577,
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60"
+    },
+    {
+      "path": "studies/IHD-WEB-025/inputs/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "bytes": 22113,
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+    },
+    {
+      "path": "studies/IHD-WEB-025/inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "bytes": 22375,
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "path": "studies/IHD-WEB-025/inputs/IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md",
+      "bytes": 20594,
+      "sha256": "48539723aa390ac92adc64ae00abe858f552e966184575a75f6e4b16fc033d7b"
+    },
+    {
+      "path": "studies/IHD-WEB-025/inputs/results.json",
+      "bytes": 11951,
+      "sha256": "8e497fe569b85f38003541bcd9b68ffbac374df7f29b82fe7558e444d9e338c7"
+    },
+    {
+      "path": "studies/IHD-WEB-025/manifest.json",
+      "bytes": 4683,
+      "sha256": "3e03a0f060e49a814f005fc131ac926ba5a7c310b2bfe810c94b379d6dae2508"
+    },
+    {
+      "path": "studies/IHD-WEB-025/matrix_expansion_probe.csv",
+      "bytes": 35543,
+      "sha256": "7de5442e2d2c018413326ab1110a3c95b146cd1069d3fd14450df888f7824e5b"
+    },
+    {
+      "path": "studies/IHD-WEB-025/moving_gate_derivative_checks.csv",
+      "bytes": 589,
+      "sha256": "7bc17682a5292ea04d3d704869787daf0fc47a21b6da72d965f3c479f44f4be9"
+    },
+    {
+      "path": "studies/IHD-WEB-025/native_gate_history.csv",
+      "bytes": 62616,
+      "sha256": "1939a20d6171fb00d2cafbe00315558bb816b0cc9c74a2d3365b3eaeeb898fb7"
+    },
+    {
+      "path": "studies/IHD-WEB-025/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-025/results.json",
+      "bytes": 6909,
+      "sha256": "7eaf18d5e26f9d74f419cdfb965ba22807b278f0ade94baa92f3c01ba547b8b9"
+    },
+    {
+      "path": "studies/IHD-WEB-025/vendor/ihd_core_integrals.py",
+      "bytes": 16147,
+      "sha256": "b96b71a14f8db32beab5c499960bccf76405a7953a7fedf4ca527be40316a13d"
+    },
+    {
+      "path": "studies/IHD-WEB-025/vendor/ihd_metric_stress.py",
+      "bytes": 12967,
+      "sha256": "891931c63d2e71f4b3b58928ab423ec51110d8dc68719ed9d55edc0fb12d2dcd"
+    },
+    {
+      "path": "studies/IHD-WEB-025/vendor/ihd_observation_extensions.py",
+      "bytes": 13073,
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "path": "studies/IHD-WEB-025/vendor_provenance.json",
+      "bytes": 2076,
+      "sha256": "6f08efbf21af72bb0409d18a744ff41fe012151eaa0de3a70dc2d04b1c100c78"
+    },
+    {
+      "path": "studies/IHD-WEB-026/01_dynamical_state.png",
+      "bytes": 108309,
+      "sha256": "5bf16b95667bd67379e7beaddb827d8fa69f983a2a845d09de3fb57ebc216850"
+    },
+    {
+      "path": "studies/IHD-WEB-026/02_passive_state_source_test.png",
+      "bytes": 86130,
+      "sha256": "0955ba994b84aabe5acd2393295dfbdd1f3755f5b181bc1ff0ee7057b73b6c1b"
+    },
+    {
+      "path": "studies/IHD-WEB-026/Continuation_Record.md",
+      "bytes": 3618,
+      "sha256": "fa7d15165dbfa2c2f35cb494e04e7bd1610a9ce53def2144b65b14103214eff8"
+    },
+    {
+      "path": "studies/IHD-WEB-026/IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md",
+      "bytes": 29627,
+      "sha256": "3528bcb3eabbf9b816f3c60311a4c625e5c28b17b31c3fd86c824b82c878aaf3"
+    },
+    {
+      "path": "studies/IHD-WEB-026/IHD-WEB-026_Executed.ipynb",
+      "bytes": 275804,
+      "sha256": "6aea00d172d3b6310485d0a87e0e6563e0d6e9daba930b321d7d1f706969045d"
+    },
+    {
+      "path": "studies/IHD-WEB-026/README.md",
+      "bytes": 1540,
+      "sha256": "da40da0de45df93bb8ddb474a24ab48bfc0cb353fb4046d02d3618e850306069"
+    },
+    {
+      "path": "studies/IHD-WEB-026/ancestor/covariance_transport.py",
+      "bytes": 21743,
+      "sha256": "3b724bd63f04d31059bd5d554af5629d3a8254c8b89510885950a8e84b422801"
+    },
+    {
+      "path": "studies/IHD-WEB-026/ancestor/vendor/ihd_core_integrals.py",
+      "bytes": 16147,
+      "sha256": "b96b71a14f8db32beab5c499960bccf76405a7953a7fedf4ca527be40316a13d"
+    },
+    {
+      "path": "studies/IHD-WEB-026/ancestor/vendor/ihd_metric_stress.py",
+      "bytes": 12967,
+      "sha256": "891931c63d2e71f4b3b58928ab423ec51110d8dc68719ed9d55edc0fb12d2dcd"
+    },
+    {
+      "path": "studies/IHD-WEB-026/ancestor/vendor/ihd_observation_extensions.py",
+      "bytes": 13073,
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "path": "studies/IHD-WEB-026/build_package.py",
+      "bytes": 7278,
+      "sha256": "39e57e088ba7cd82247a3666dabe6ca50b772f31ddd80708640a3ebf93e1d303"
+    },
+    {
+      "path": "studies/IHD-WEB-026/environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "studies/IHD-WEB-026/inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "bytes": 31577,
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60"
+    },
+    {
+      "path": "studies/IHD-WEB-026/inputs/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "bytes": 22113,
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+    },
+    {
+      "path": "studies/IHD-WEB-026/inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "bytes": 22375,
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "path": "studies/IHD-WEB-026/inputs/IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md",
+      "bytes": 20594,
+      "sha256": "48539723aa390ac92adc64ae00abe858f552e966184575a75f6e4b16fc033d7b"
+    },
+    {
+      "path": "studies/IHD-WEB-026/inputs/IHD-WEB-025_Covariance_Transport_and_Moving_Accessibility.md",
+      "bytes": 19100,
+      "sha256": "8226f1a63efe9fe7903b90cfe14ebaf1cc89a0c6f2f0f5a3cbb7b6ea2e781784"
+    },
+    {
+      "path": "studies/IHD-WEB-026/manifest.json",
+      "bytes": 4995,
+      "sha256": "00b4e48caceca290f809c6cb090c1c473f58d254c75e6f4ee5257642ddd19b2c"
+    },
+    {
+      "path": "studies/IHD-WEB-026/matrix_form_check.py",
+      "bytes": 4793,
+      "sha256": "bf273b1f4d4903a47d25545038dacdd3e49bbe2926e9dbc268de7cff6504fa36"
+    },
+    {
+      "path": "studies/IHD-WEB-026/matrix_form_results.json",
+      "bytes": 1252,
+      "sha256": "35a1b2dd0380218e5fe8a0b520cce15df59591b8398d30392ac866bd402d9b68"
+    },
+    {
+      "path": "studies/IHD-WEB-026/passive_source_gate.csv",
+      "bytes": 13037,
+      "sha256": "09d32a88fe283c762e778b0138876ed25e471d0ce9180b2f0bf7c4838bbd8bf8"
+    },
+    {
+      "path": "studies/IHD-WEB-026/physical_state.py",
+      "bytes": 17691,
+      "sha256": "4003fcb1558c9d38520238c756777cdfc845db82b6e606761810c6022b736a42"
+    },
+    {
+      "path": "studies/IHD-WEB-026/provenance.json",
+      "bytes": 2330,
+      "sha256": "b691c090307e0a192fc54a1a0940e7012450711d295b34b7f33f0a1f07b6ddaf"
+    },
+    {
+      "path": "studies/IHD-WEB-026/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-026/results.json",
+      "bytes": 6896,
+      "sha256": "172dc77a3893ef33a5d038b8e8f7b594ffe16b23d56523698d2d4616e008e2a4"
+    },
+    {
+      "path": "studies/IHD-WEB-026/state_native_history.csv",
+      "bytes": 43369,
+      "sha256": "0e2a11bbb7a8fd77d9717f35647452e631956c624821b3480237594c5aa6de5d"
+    },
+    {
+      "path": "studies/IHD-WEB-026/state_probe_history.csv",
+      "bytes": 18498,
+      "sha256": "eacedb4842efb7d1a3bdc3380cc45a96815cc6f6424bf6a56e62a0997fc1ac2d"
+    },
+    {
+      "path": "studies/IHD-WEB-027/01_coarse_background_action.png",
+      "bytes": 155783,
+      "sha256": "4502e5b4c5542dfb1dcc29048b6aa9407e770135e021837c9c07f2c5a2a5cc08"
+    },
+    {
+      "path": "studies/IHD-WEB-027/02_background_response_freedom.png",
+      "bytes": 81624,
+      "sha256": "73ebd63c78c8d24b2fc41dd67e1d09503445a8985e3e33041b2171b382f60917"
+    },
+    {
+      "path": "studies/IHD-WEB-027/Continuation_Record.md",
+      "bytes": 2724,
+      "sha256": "a4f67b018119f5c62b0e85b800a17512e97a756bf14fb456211b13a64bae4d42"
+    },
+    {
+      "path": "studies/IHD-WEB-027/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "bytes": 16755,
+      "sha256": "2b933baeabeac9bc0aea29313183779c10e48c74247d2b5cf5009ef35f701384"
+    },
+    {
+      "path": "studies/IHD-WEB-027/IHD-WEB-027_Executed.ipynb",
+      "bytes": 325353,
+      "sha256": "3a36df01f17608d2d6b68ea7d4ba15e5d7668e4fdb76a8f77b5179e58a2c578b"
+    },
+    {
+      "path": "studies/IHD-WEB-027/README.md",
+      "bytes": 1278,
+      "sha256": "0f3e314daf5372e58a6869d179ba7c3a9a9713c6fb88bcf6bff394a67d43b387"
+    },
+    {
+      "path": "studies/IHD-WEB-027/ancestor/ihd_observation_extensions.py",
+      "bytes": 13073,
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "path": "studies/IHD-WEB-027/background_action.csv",
+      "bytes": 73055,
+      "sha256": "f55cb905a85a0ef08e9b592d2f4de892edd4090d24ee1e6ba0f62aecb54c138a"
+    },
+    {
+      "path": "studies/IHD-WEB-027/build_package.py",
+      "bytes": 5913,
+      "sha256": "c1b766e99a720ba29572d3b34f6cfc9245b256a029ed3f72ef6ab9801e4015b1"
+    },
+    {
+      "path": "studies/IHD-WEB-027/coarse_action.py",
+      "bytes": 11371,
+      "sha256": "af76b32a3be1437a514429271b5aa2f710f0626e31d069508c03c4b24a891e12"
+    },
+    {
+      "path": "studies/IHD-WEB-027/environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "studies/IHD-WEB-027/inputs/IHD-WEB-015_Metric_Mixing.md",
+      "bytes": 15642,
+      "sha256": "d9fec299bc33a7f2214b0f27c18c933a60660762eb423dd61a2b40f87dadc342"
+    },
+    {
+      "path": "studies/IHD-WEB-027/inputs/IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md",
+      "bytes": 29627,
+      "sha256": "3528bcb3eabbf9b816f3c60311a4c625e5c28b17b31c3fd86c824b82c878aaf3"
+    },
+    {
+      "path": "studies/IHD-WEB-027/manifest.json",
+      "bytes": 3024,
+      "sha256": "dfefb8d15f45a6257902b6202eea632f54948119deff7424595a7fdf1a8b7f67"
+    },
+    {
+      "path": "studies/IHD-WEB-027/provenance.json",
+      "bytes": 764,
+      "sha256": "dd1ce7c2b212e49eff806beb730108817a3a7aa9ff7e8e9385160e51723809da"
+    },
+    {
+      "path": "studies/IHD-WEB-027/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-027/response_family.csv",
+      "bytes": 448,
+      "sha256": "96a0c1d8cf0ca8789c72e2ed881f3c12e431025b8f049525fd74e5af4a9d90fb"
+    },
+    {
+      "path": "studies/IHD-WEB-027/results.json",
+      "bytes": 3953,
+      "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+    },
+    {
+      "path": "studies/IHD-WEB-028/01_covariance_and_metric_contact.png",
+      "bytes": 61532,
+      "sha256": "d891af5ce22bcc415291d38faed6421d8930530098b95fe4cd526de2590796e3"
+    },
+    {
+      "path": "studies/IHD-WEB-028/02_response_memory_window.png",
+      "bytes": 92223,
+      "sha256": "efc2875f2eb2b1cd42ea7995e5961375d1ea43bd3a75e858c40611661e382ac5"
+    },
+    {
+      "path": "studies/IHD-WEB-028/03_evolving_metric_pulse.png",
+      "bytes": 164227,
+      "sha256": "b4edb7133b07653d4aa988e1947d5362b04837134bacbec5a2978f8b160a6c0a"
+    },
+    {
+      "path": "studies/IHD-WEB-028/Continuation_Record.md",
+      "bytes": 2592,
+      "sha256": "16f07a16920532eda78afe6a10a76ef2114d378bc6f8f27dc5402a137307d397"
+    },
+    {
+      "path": "studies/IHD-WEB-028/IHD-WEB-028_Executed.ipynb",
+      "bytes": 432580,
+      "sha256": "4e23e9221c2b6c2300e42fdfdf14b37cc89d06482a8a645589334b491cfc3984"
+    },
+    {
+      "path": "studies/IHD-WEB-028/IHD-WEB-028_Joint_Metric_Response_Matching.md",
+      "bytes": 15665,
+      "sha256": "cd53635cc18fbf88dea2fff094ad68822ecf8ff9566b9227cc8757fbf6fef391"
+    },
+    {
+      "path": "studies/IHD-WEB-028/README.md",
+      "bytes": 1188,
+      "sha256": "60551e20ede34f9ee6b59ae62dfd7a7d6f0882158f8b44668cf439ce03832458"
+    },
+    {
+      "path": "studies/IHD-WEB-028/build_package.py",
+      "bytes": 5748,
+      "sha256": "6ab73df5fb892753f68828ad0c6239e4fb65acda6e6fd74ce65682e038f3ba68"
+    },
+    {
+      "path": "studies/IHD-WEB-028/environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "studies/IHD-WEB-028/evolving_lapse_pulse.csv",
+      "bytes": 22595,
+      "sha256": "e71aa12245af18604f03cb0d96d94828b0d95d7c284f4c1a54c801d053e1c6ec"
+    },
+    {
+      "path": "studies/IHD-WEB-028/inputs/IHD-MEM-005_Causal_Stress_Addendum_2026-11-28.md",
+      "bytes": 31577,
+      "sha256": "55110ee071b0978f67a00bdde6d213c64f04f37398b5160c014395519fb3dd60"
+    },
+    {
+      "path": "studies/IHD-WEB-028/inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "bytes": 22375,
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "path": "studies/IHD-WEB-028/inputs/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "bytes": 16755,
+      "sha256": "2b933baeabeac9bc0aea29313183779c10e48c74247d2b5cf5009ef35f701384"
+    },
+    {
+      "path": "studies/IHD-WEB-028/inputs/WEB026_results.json",
+      "bytes": 6896,
+      "sha256": "172dc77a3893ef33a5d038b8e8f7b594ffe16b23d56523698d2d4616e008e2a4"
+    },
+    {
+      "path": "studies/IHD-WEB-028/inputs/WEB027_results.json",
+      "bytes": 3953,
+      "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+    },
+    {
+      "path": "studies/IHD-WEB-028/joint_response.csv",
+      "bytes": 23014,
+      "sha256": "b0d4181e5dd3bec7bce7da2e3c9fdf84d80f8e8bc5690932b6d36d3b30c54c70"
+    },
+    {
+      "path": "studies/IHD-WEB-028/manifest.json",
+      "bytes": 3656,
+      "sha256": "a7ee80d5846adc332a9d466fff476a8ca98db38603fe0f42f94ba37669cb19f2"
+    },
+    {
+      "path": "studies/IHD-WEB-028/provenance.json",
+      "bytes": 1236,
+      "sha256": "155e73934fe95a857054c09fd1bb767d04840e1b96d554877c995a265354b7a8"
+    },
+    {
+      "path": "studies/IHD-WEB-028/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-028/response_matching.py",
+      "bytes": 17805,
+      "sha256": "18f02a899a5e70e62bca4002d6209c6ec674cfd055f185cc61c02ee408fa0353"
+    },
+    {
+      "path": "studies/IHD-WEB-028/results.json",
+      "bytes": 3203,
+      "sha256": "3e1b575a187ee6b166c37485758e7b87b0f74085bba8ede591ae0209b091a027"
+    },
+    {
+      "path": "studies/IHD-WEB-029/01_density_momentum_cancellation.png",
+      "bytes": 107310,
+      "sha256": "fc9d7f08694e3202712f26d4a9d1d544363de7bd6ff04191e5c634c4ee9b59d9"
+    },
+    {
+      "path": "studies/IHD-WEB-029/02_constraint_reduced_jeans_control.png",
+      "bytes": 93615,
+      "sha256": "e3778075a4770aedf362c9b14ca225f14c00919a9ce7ed1a0dcceb504b9b7f89"
+    },
+    {
+      "path": "studies/IHD-WEB-029/03_retarded_constraint_response.png",
+      "bytes": 140220,
+      "sha256": "f3caa87078fff9f096893d6c59038b3dc25746d9d0cabf60bba1b33a76fab2c7"
+    },
+    {
+      "path": "studies/IHD-WEB-029/Continuation_Record.md",
+      "bytes": 3121,
+      "sha256": "d85e011732beab173933420e2ceab03316541a410dcf42b7f4f1b7fc6d95482a"
+    },
+    {
+      "path": "studies/IHD-WEB-029/IHD-WEB-029_Constraint_Reduction_and_Causal_Response.md",
+      "bytes": 17160,
+      "sha256": "6d075ae72e28003b1878ca3a4c0fecc81b2ac4e56b7a685a7bc93ab6e2c118a5"
+    },
+    {
+      "path": "studies/IHD-WEB-029/IHD-WEB-029_Executed.ipynb",
+      "bytes": 467426,
+      "sha256": "46b89b450339b0706d9f2e8881ca1c17b7080d050847e0e500b6cce744115244"
+    },
+    {
+      "path": "studies/IHD-WEB-029/README.md",
+      "bytes": 1493,
+      "sha256": "be623d9e7c95ce75a8a0d203d0d69391bf2d65b01f710c85bb18f9f881a0c779"
+    },
+    {
+      "path": "studies/IHD-WEB-029/build_package.py",
+      "bytes": 6085,
+      "sha256": "8244e6da7b0f79e306df66eef9e76a03ab9ca359e04bc80ae4ebfdb14e0897b7"
+    },
+    {
+      "path": "studies/IHD-WEB-029/constraint_controls.csv",
+      "bytes": 110266,
+      "sha256": "8a8aabb81f01aab2b3afe5e5d4db6e8d955481780bac65bf6febe6764779dffa"
+    },
+    {
+      "path": "studies/IHD-WEB-029/constraint_response.py",
+      "bytes": 16728,
+      "sha256": "22dfaa2083daf8d2c07434a56439a13fec346b33bc0ed4bae124f3714e9359a3"
+    },
+    {
+      "path": "studies/IHD-WEB-029/environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "studies/IHD-WEB-029/inputs/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "bytes": 16755,
+      "sha256": "2b933baeabeac9bc0aea29313183779c10e48c74247d2b5cf5009ef35f701384"
+    },
+    {
+      "path": "studies/IHD-WEB-029/inputs/IHD-WEB-028_Joint_Metric_Response_Matching.md",
+      "bytes": 15665,
+      "sha256": "cd53635cc18fbf88dea2fff094ad68822ecf8ff9566b9227cc8757fbf6fef391"
+    },
+    {
+      "path": "studies/IHD-WEB-029/inputs/WEB027_results.json",
+      "bytes": 3953,
+      "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+    },
+    {
+      "path": "studies/IHD-WEB-029/inputs/WEB028_results.json",
+      "bytes": 3203,
+      "sha256": "3e1b575a187ee6b166c37485758e7b87b0f74085bba8ede591ae0209b091a027"
+    },
+    {
+      "path": "studies/IHD-WEB-029/manifest.json",
+      "bytes": 3436,
+      "sha256": "05c06638fcec6426d8c9e9ff7bff710fd285490da7458b9c82272c9211c30362"
+    },
+    {
+      "path": "studies/IHD-WEB-029/provenance.json",
+      "bytes": 951,
+      "sha256": "666d245ab1b87ba98f0275179cecc86be9034d03884e36f7e5dd16a833081be4"
+    },
+    {
+      "path": "studies/IHD-WEB-029/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-029/results.json",
+      "bytes": 5791,
+      "sha256": "bc5075bbc7bbe4604d017dcfa2a831e2061cce5aeaf9f1500e7c7710ae96b48f"
+    },
+    {
+      "path": "studies/IHD-WEB-029/retarded_constraint_pulse.csv",
+      "bytes": 47855,
+      "sha256": "772afaf4b9cbb5ba428a931eccd7fb50138acf5a9563a49e879c8c8c25934fec"
+    },
+    {
+      "path": "studies/IHD-WEB-030/01_compression_identifiability.png",
+      "bytes": 82666,
+      "sha256": "72f3cda6967579cfd9072f68d6ad980a2f023facaa2a98bc534bd1fef361e63b"
+    },
+    {
+      "path": "studies/IHD-WEB-030/02_projected_native_response.png",
+      "bytes": 86334,
+      "sha256": "b43e3f77fb52e124372b3535e6070755dd5d8c1c16ec10c892de7dba3b576104"
+    },
+    {
+      "path": "studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md",
+      "bytes": 11634,
+      "sha256": "a5b16ba8678db338e7ad1271057205eeb688c2c60410ead02f1dcde639b7cbe1"
+    },
+    {
+      "path": "studies/IHD-WEB-030/IHD-WEB-030_Continuation_Record.md",
+      "bytes": 1615,
+      "sha256": "3e72061e0a36c158b5eb0b2c4b0af3afc0c5e8cfe0a837b99c3c1fb03c92c283"
+    },
+    {
+      "path": "studies/IHD-WEB-030/IHD-WEB-030_Executed.ipynb",
+      "bytes": 232123,
+      "sha256": "a5534db36583608f9e8948e59582c9afd79ff1e87325df0bfddbfd0d8a2c192d"
+    },
+    {
+      "path": "studies/IHD-WEB-030/README.md",
+      "bytes": 595,
+      "sha256": "9a693d512f47655c534f8123cb8ac85ce2f09be760e9e83dd18c3187e023e00f"
+    },
+    {
+      "path": "studies/IHD-WEB-030/build_package.py",
+      "bytes": 5097,
+      "sha256": "0b894dfeedd3dd042fab9217f9ee1f891a55b42b10184e7cd6a38e8e6aa49b2e"
+    },
+    {
+      "path": "studies/IHD-WEB-030/compression_projection.py",
+      "bytes": 6704,
+      "sha256": "2d197947ec9d352ada0cacbdddc53ec5924c98cee94c3692c643d846ed114975"
+    },
+    {
+      "path": "studies/IHD-WEB-030/environment.json",
+      "bytes": 167,
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80"
+    },
+    {
+      "path": "studies/IHD-WEB-030/inputs/IHD-WEB-027_results.json",
+      "bytes": 3953,
+      "sha256": "3e3d668147b38c2fbc2aa4fcd9437ee7d4b4cf61b60222ad71b29205e5fb1c7e"
+    },
+    {
+      "path": "studies/IHD-WEB-030/inputs/IHD-WEB-028_results.json",
+      "bytes": 3203,
+      "sha256": "3e1b575a187ee6b166c37485758e7b87b0f74085bba8ede591ae0209b091a027"
+    },
+    {
+      "path": "studies/IHD-WEB-030/inputs/IHD-WEB-029_Continuation_Record.md",
+      "bytes": 3121,
+      "sha256": "d85e011732beab173933420e2ceab03316541a410dcf42b7f4f1b7fc6d95482a"
+    },
+    {
+      "path": "studies/IHD-WEB-030/manifest.json",
+      "bytes": 2968,
+      "sha256": "3f59eeb162a08fd11b9e1eecbab9bbbbcf0c0fe5084dfa06e2899a7396944a98"
+    },
+    {
+      "path": "studies/IHD-WEB-030/native_projection.csv",
+      "bytes": 3140,
+      "sha256": "665cf5a83d5a3252a754f8b1cffd8e8403040cd2cd6ec1a4fc150c32647b6500"
+    },
+    {
+      "path": "studies/IHD-WEB-030/provenance.json",
+      "bytes": 656,
+      "sha256": "65baef8cc15421ebb3e2272306df1bb4fa21a3319e3fc427187b5831502db039"
+    },
+    {
+      "path": "studies/IHD-WEB-030/requirements.txt",
+      "bytes": 37,
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a"
+    },
+    {
+      "path": "studies/IHD-WEB-030/response_family.csv",
+      "bytes": 489,
+      "sha256": "db5d1ba87d134d39c801c1c0a8e469ece4d871ba31702685d4de3c5f78df4bd8"
+    },
+    {
+      "path": "studies/IHD-WEB-030/results.json",
+      "bytes": 2492,
+      "sha256": "d1351c5e6f185e8135bfe15ea71ab260cb8057d310d5311d3bb18a6b818e0118"
+    },
+    {
+      "path": "verify_collection.py",
+      "bytes": 2549,
+      "sha256": "13162b1e18e5fe55f877b092d2bcc1003ee05aa7ffceaa2ccaf0a2c02b1e36ef"
+    }
+  ]
+}

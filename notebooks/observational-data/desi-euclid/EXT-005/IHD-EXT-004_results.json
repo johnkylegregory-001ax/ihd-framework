@@ -1,0 +1,21 @@
+{
+  "paper_id": "EXT-005",
+  "notebook_id": "IHD-EXT-004",
+  "kind": "screening_diagnostic",
+  "historical_omega_m_obs_given_IHD": 0.3013845222952827,
+  "grid_redshifts": [
+    0.3,
+    0.7,
+    1.3,
+    2.33
+  ],
+  "source_sha256": "eb1a5c9acf4a21f269d5cda7b7b98792927428c7dd7bd7cd603cb9b163153936",
+  "quadrature_max_relative_error": 2.220446049250313e-16,
+  "gates": {
+    "source_integrity": "PASS",
+    "IHD_background_quadrature": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_theory_matter_fraction": "UNRESOLVED"
+  },
+  "claim": "No new observational IHD constraint or matter-fraction closure"
+}

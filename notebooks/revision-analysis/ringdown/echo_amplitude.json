@@ -1,0 +1,92 @@
+{
+ "resonant_drive": {
+  "predicted": [
+   198.16056814447515,
+   -193.90490573086146
+  ],
+  "fits": [
+   {
+    "window": [
+     115.0,
+     200.0
+    ],
+    "fitted": [
+     195.94368216161456,
+     -194.38501517125678
+    ],
+    "relative_difference": 0.0081813927632613
+   },
+   {
+    "window": [
+     125.0,
+     220.0
+    ],
+    "fitted": [
+     195.94001229097194,
+     -195.19317659667354
+    ],
+    "relative_difference": 0.009259559607823282
+   },
+   {
+    "window": [
+     135.0,
+     240.0
+    ],
+    "fitted": [
+     195.88320071480484,
+     -195.2773429820072
+    ],
+    "relative_difference": 0.009590474740492974
+   }
+  ]
+ },
+ "first_echo": {
+  "no spin, even parity": {
+   "abs_D_energy_normalised": 0.08525767183579655,
+   "peak_per_unit_reflectivity": 0.35255989491378364,
+   "snr_ratio_per_unit_reflectivity": 0.6776608436560422,
+   "damping_time": 11.240714590862071
+  },
+  "spin 0.68": {
+   "abs_D_energy_normalised": 0.04209596881102832,
+   "peak_per_unit_reflectivity": 0.1899858057810777,
+   "snr_ratio_per_unit_reflectivity": 0.36517466474671534,
+   "damping_time": 12.268038439456397
+  }
+ },
+ "sn_to_energy_sqrt_g": 0.7833013962333127,
+ "parity_factor": {
+  "0.0, real part of the mode frequency": {
+   "D_TS": [
+    24.0,
+    0.0
+   ],
+   "modulus": 0.9999999999999998,
+   "phase_deg": 158.8342203982499
+  },
+  "0.0, mode frequency": {
+   "D_TS": [
+    24.0,
+    0.0
+   ],
+   "modulus": 0.9175859465731026,
+   "phase_deg": 158.79459836858408
+  },
+  "0.68, real part of the mode frequency": {
+   "D_TS": [
+    14.729423306761358,
+    0.0
+   ],
+   "modulus": 1.0,
+   "phase_deg": 133.7666334876895
+  },
+  "0.68, mode frequency": {
+   "D_TS": [
+    14.689131356344719,
+    1.147226963973783
+   ],
+   "modulus": 0.8443666208812382,
+   "phase_deg": 134.06140813906268
+  }
+ }
+}

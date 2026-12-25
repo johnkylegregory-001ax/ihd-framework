@@ -1,0 +1,162 @@
+{
+ "L_log": 73.94740646,
+ "rows": [
+  {
+   "rule": "band bottom at the CMB temperature (L_log)",
+   "spin": 0.0,
+   "log_width": 73.94740646,
+   "depth": 293.78962567251926,
+   "delay": 587.5792513450385,
+   "delay_seconds": 0.1814610929057777,
+   "height_m": 2.842151162018939e-27,
+   "height_planck_lengths": 175847942.43599796,
+   "depth_equator": 293.78962567251926
+  },
+  {
+   "rule": "band bottom at the Hawking temperature",
+   "spin": 0.0,
+   "log_width": 95.68935227575311,
+   "depth": 380.7574089355317,
+   "delay": 761.5148178710634,
+   "delay_seconds": 0.23517731573826828,
+   "height_m": 1.0262190654689594e-36,
+   "height_planck_lengths": 0.06349363593424054,
+   "depth_equator": 380.7574089355317
+  },
+  {
+   "rule": "band bottom at the CMB temperature (L_log)",
+   "spin": 0.68,
+   "log_width": 73.94740646,
+   "depth": 347.36165651836234,
+   "delay": 694.7233130367247,
+   "delay_seconds": 0.21455020980095618,
+   "height_m": 3.3592263007205546e-27,
+   "height_planck_lengths": 207840118.09526062,
+   "depth_equator": 347.02322057456286
+  },
+  {
+   "rule": "band bottom at the Hawking temperature",
+   "spin": 0.68,
+   "log_width": 95.85650173870317,
+   "depth": 450.94180393449307,
+   "delay": 901.8836078689861,
+   "delay_seconds": 0.2785271685191101,
+   "height_m": 1.026219065468965e-36,
+   "height_planck_lengths": 0.06349363593424087,
+   "depth_equator": 450.6033679906936
+  }
+ ],
+ "sensitivity": {
+  "pole_to_equator": -0.3384359437994817,
+  "redshift_0p1": -0.45060018904507615,
+  "without_sqrt_2pi": -4.344487416065363
+ },
+ "bits": {
+  "band_width_bits": 106.68355658644249,
+  "rows": [
+   {
+    "redshift": 0.0,
+    "band_bits": 106.68355658644249,
+    "outermost_bit": 107,
+    "depth": 348.39864421207693,
+    "depth_at_band_edge": 347.36165651836234
+   },
+   {
+    "redshift": 0.09,
+    "band_bits": 106.55922845144029,
+    "outermost_bit": 107,
+    "depth": 348.39864421207693,
+    "depth_at_band_edge": 346.9542321876412
+   },
+   {
+    "redshift": 0.5,
+    "band_bits": 106.09859408572133,
+    "outermost_bit": 107,
+    "depth": 348.39864421207693,
+    "depth_at_band_edge": 345.4447295464501
+   },
+   {
+    "redshift": 0.7,
+    "band_bits": 105.91802184007952,
+    "outermost_bit": 106,
+    "depth": 345.12163590889685,
+    "depth_at_band_edge": 344.85299279815797
+   },
+   {
+    "redshift": 2.0,
+    "band_bits": 105.09859408572133,
+    "outermost_bit": 106,
+    "depth": 345.12163590889685,
+    "depth_at_band_edge": 342.16772124327
+   },
+   {
+    "redshift": 2.5,
+    "band_bits": 104.8762016643849,
+    "outermost_bit": 105,
+    "depth": 341.8446276057167,
+    "depth_at_band_edge": 341.43893943198606
+   }
+  ],
+  "step_redshifts": [
+   0.6060942831921119,
+   2.212188566384224,
+   5.424377132768448
+  ]
+ },
+ "floor": {
+  "rows": [
+   {
+    "mass": 62.7,
+    "spin": 0.68,
+    "redshift": 0.09,
+    "floor_bit": 134.3144555011829,
+    "films": 28,
+    "span_bits": 27.7552270497426,
+    "outermost_bit": 107.31445550118289,
+    "depth": 349.4291175004339
+   },
+   {
+    "mass": 62.7,
+    "spin": 0.0,
+    "redshift": 0.09,
+    "floor_bit": 134.07330979989757,
+    "films": 28,
+    "span_bits": 27.51408134845728,
+    "outermost_bit": 107.07330979989757,
+    "depth": 294.87025103660153
+   },
+   {
+    "mass": 10.0,
+    "spin": 0.0,
+    "redshift": 0.0,
+    "floor_bit": 131.42484435687024,
+    "films": 25,
+    "span_bits": 24.741287770427746,
+    "outermost_bit": 107.42484435687024,
+    "depth": 295.8449117847415
+   },
+   {
+    "mass": 1000000.0,
+    "spin": 0.0,
+    "redshift": 0.0,
+    "floor_bit": 148.03448483130705,
+    "films": 42,
+    "span_bits": 41.35092824486456,
+    "outermost_bit": 107.03448483130705,
+    "depth": 294.76260536654615
+   },
+   {
+    "mass": 1000000000.0,
+    "spin": 0.0,
+    "redshift": 0.0,
+    "floor_bit": 158.00026911596916,
+    "films": 52,
+    "span_bits": 51.31671252952667,
+    "outermost_bit": 107.00026911596916,
+    "depth": 294.6677392600769
+   }
+  ],
+  "min_mass_solar_spin_0.0": 3.5655555892468114e-07,
+  "min_mass_solar_spin_0.68": 3.0167208321294807e-07
+ }
+}

@@ -1,0 +1,903 @@
+<title>IHD Foundational Corpus</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+:root{
+  --paper:#F2F4F5;
+  --surface:#FBFCFC;
+  --surface-2:#E8ECEE;
+  --ink:#12191C;
+  --ink-2:#3B4A50;
+  --ink-3:#69787E;
+  --rule:#D2DADD;
+  --rule-strong:#B4C0C4;
+  --accent:#0E5A69;
+  --accent-soft:#D6E7EA;
+
+  --t1:#1A6E52;  --t1-bg:#DCEDE5;
+  --t2:#2B6289;  --t2-bg:#DCE7F0;
+  --t3:#8A6212;  --t3-bg:#F0E7D0;
+  --t4:#93342F;  --t4-bg:#F1DCDA;
+
+  --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --serif:"Spectral",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0C1214;
+    --surface:#131C1F;
+    --surface-2:#1B262A;
+    --ink:#E2EAEC;
+    --ink-2:#AFC0C4;
+    --ink-3:#7E9095;
+    --rule:#28373C;
+    --rule-strong:#3B4E54;
+    --accent:#57B6C6;
+    --accent-soft:#16333A;
+
+    --t1:#5FC49B;  --t1-bg:#12312A;
+    --t2:#74AEDC;  --t2-bg:#132836;
+    --t3:#D6AC55;  --t3-bg:#2E2611;
+    --t4:#E08079;  --t4-bg:#331917;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0C1214;
+  --surface:#131C1F;
+  --surface-2:#1B262A;
+  --ink:#E2EAEC;
+  --ink-2:#AFC0C4;
+  --ink-3:#7E9095;
+  --rule:#28373C;
+  --rule-strong:#3B4E54;
+  --accent:#57B6C6;
+  --accent-soft:#16333A;
+
+  --t1:#5FC49B;  --t1-bg:#12312A;
+  --t2:#74AEDC;  --t2-bg:#132836;
+  --t3:#D6AC55;  --t3-bg:#2E2611;
+  --t4:#E08079;  --t4-bg:#331917;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px 96px}
+
+/* ---------- masthead ---------- */
+.mast{
+  border-bottom:1px solid var(--rule-strong);
+  padding:56px 0 30px;
+  margin-bottom:44px;
+}
+.eyebrow{
+  font-family:var(--mono);
+  font-size:11.5px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--ink-3);
+  margin:0 0 18px;
+}
+h1{
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:clamp(2.3rem,5.2vw,3.5rem);
+  line-height:1.06;
+  letter-spacing:-.015em;
+  margin:0 0 16px;
+  text-wrap:balance;
+}
+.standfirst{
+  font-family:var(--serif);
+  font-size:clamp(1.06rem,1.9vw,1.26rem);
+  line-height:1.58;
+  color:var(--ink-2);
+  max-width:62ch;
+  margin:0 0 32px;
+}
+.tally{
+  display:flex;flex-wrap:wrap;gap:0;
+  border-top:1px solid var(--rule);
+}
+.tally div{
+  padding:14px 26px 12px 0;
+  margin-right:26px;
+  border-right:1px solid var(--rule);
+}
+.tally div:last-child{border-right:0}
+.tally b{
+  display:block;
+  font-family:var(--mono);
+  font-size:1.55rem;
+  font-weight:500;
+  line-height:1.1;
+  font-variant-numeric:tabular-nums;
+  color:var(--ink);
+}
+.tally span{
+  font-family:var(--mono);
+  font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--ink-3);
+}
+
+/* ---------- layout ---------- */
+.cols{display:grid;grid-template-columns:184px minmax(0,1fr);gap:52px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:1fr;gap:0}.rail{display:none}}
+.rail{position:sticky;top:26px}
+.rail p{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-3);margin:0 0 12px;
+}
+.rail a{
+  display:block;padding:5px 0 5px 12px;
+  border-left:2px solid var(--rule);
+  color:var(--ink-2);text-decoration:none;font-size:13.5px;line-height:1.35;
+}
+.rail a:hover{border-left-color:var(--accent);color:var(--accent)}
+
+h2{
+  font-family:var(--serif);font-weight:500;
+  font-size:clamp(1.5rem,3vw,1.95rem);line-height:1.18;
+  letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance;
+}
+h2 .num{
+  font-family:var(--mono);font-size:.62em;font-weight:400;
+  color:var(--accent);margin-right:.7em;letter-spacing:.04em;
+}
+h3{
+  font-family:var(--sans);font-weight:600;font-size:1.03rem;
+  line-height:1.35;margin:0 0 8px;letter-spacing:-.005em;
+}
+section{margin:0 0 68px;scroll-margin-top:22px}
+section > p, .body{max-width:var(--measure)}
+p{margin:0 0 15px}
+.lede{color:var(--ink-2);font-size:1.02rem;margin-bottom:26px;max-width:var(--measure)}
+.hr{height:1px;background:var(--rule);border:0;margin:0 0 26px}
+
+/* ---------- equation ---------- */
+.eq{
+  font-family:var(--serif);font-style:italic;
+  font-size:1.12rem;line-height:1.75;
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-left:3px solid var(--accent);
+  padding:14px 18px;margin:0 0 16px;
+  overflow-x:auto;white-space:nowrap;
+}
+.eq .src{
+  font-family:var(--mono);font-style:normal;
+  font-size:11px;color:var(--ink-3);
+  display:block;white-space:normal;margin-top:8px;letter-spacing:.02em;
+}
+code,.m{font-family:var(--mono);font-size:.87em;background:var(--surface-2);padding:1px 4px;border-radius:2px}
+.mi{font-family:var(--serif);font-style:italic;font-size:1.03em;background:none;padding:0}
+
+/* ---------- findings ---------- */
+.finds{display:grid;gap:0;border-top:1px solid var(--rule-strong)}
+.find{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:18px;
+  padding:22px 0;border-bottom:1px solid var(--rule);
+}
+.find .fno{
+  font-family:var(--mono);font-size:12px;color:var(--accent);
+  padding-top:3px;font-variant-numeric:tabular-nums;letter-spacing:.03em;
+}
+.find .fbody{max-width:var(--measure)}
+.find p{margin:0 0 10px;color:var(--ink-2)}
+.find p:last-child{margin-bottom:0}
+.find h3{color:var(--ink)}
+.verdict{
+  display:inline-block;font-family:var(--mono);font-size:10.5px;
+  letter-spacing:.1em;text-transform:uppercase;
+  padding:2px 7px;border-radius:2px;margin-left:8px;vertical-align:2px;
+}
+.v-keep{background:var(--t1-bg);color:var(--t1)}
+.v-fix{background:var(--t3-bg);color:var(--t3)}
+.v-cut{background:var(--t4-bg);color:var(--t4)}
+
+/* ---------- layer cards ---------- */
+.layer{
+  border-top:1px solid var(--rule-strong);
+  padding:26px 0 4px;
+  display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:44px;
+}
+@media(max-width:820px){.layer{grid-template-columns:1fr;gap:20px}}
+.layer-h{display:flex;align-items:baseline;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.layer-id{
+  font-family:var(--mono);font-size:12px;color:var(--accent);
+  letter-spacing:.06em;
+}
+.layer-h h3{margin:0;font-size:1.16rem;font-family:var(--serif);font-weight:500}
+.layer-main p{color:var(--ink-2);max-width:60ch}
+.anchors{border-left:2px solid var(--rule);padding-left:16px}
+.anchors p{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-3);margin:0 0 10px;
+}
+.anchors ul{margin:0;padding:0;list-style:none}
+.anchors li{
+  font-size:13px;line-height:1.45;color:var(--ink-2);
+  padding:5px 0;border-bottom:1px solid var(--rule);
+}
+.anchors li:last-child{border-bottom:0}
+.anchors li em{font-family:var(--serif);font-style:italic;color:var(--ink)}
+.gap{
+  margin-top:14px;padding:12px 14px;background:var(--surface);
+  border:1px solid var(--rule);border-left:3px solid var(--t3);
+  font-size:14px;color:var(--ink-2);max-width:60ch;
+}
+.gap b{color:var(--ink);font-weight:600}
+
+/* ---------- tier chips ---------- */
+.chip{
+  display:inline-block;font-family:var(--mono);font-size:10px;font-weight:500;
+  letter-spacing:.08em;padding:1px 5px;border-radius:2px;vertical-align:1px;
+}
+.c1{background:var(--t1-bg);color:var(--t1)}
+.c2{background:var(--t2-bg);color:var(--t2)}
+.c3{background:var(--t3-bg);color:var(--t3)}
+.c4{background:var(--t4-bg);color:var(--t4)}
+
+/* ---------- table ---------- */
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:13.5px}
+th{
+  text-align:left;font-family:var(--mono);font-size:10px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);
+  padding:11px 14px;border-bottom:1px solid var(--rule-strong);
+  background:var(--surface-2);position:sticky;top:0;
+}
+td{padding:9px 14px;border-bottom:1px solid var(--rule);vertical-align:top;color:var(--ink-2)}
+tr:last-child td{border-bottom:0}
+td.work{color:var(--ink);width:36%}
+td.work em{font-family:var(--serif);font-style:italic}
+td.ref{font-family:var(--mono);font-size:11.5px;white-space:nowrap;color:var(--ink-3)}
+td.tier{white-space:nowrap;width:52px}
+td.role{width:30%}
+tbody.grp td{background:transparent}
+tr.sec td{
+  background:var(--surface-2);font-family:var(--mono);font-size:10.5px;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);
+  padding:9px 14px;
+}
+
+/* ---------- legend ---------- */
+.legend{display:flex;flex-wrap:wrap;gap:22px;margin:0 0 22px;padding:0;list-style:none}
+.legend li{font-size:13px;color:var(--ink-2);max-width:34ch}
+.legend b{display:block;margin-bottom:2px}
+
+/* ---------- missing list ---------- */
+.missing{display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:0 34px;list-style:none;margin:0;padding:0}
+.missing li{padding:13px 0;border-bottom:1px solid var(--rule);font-size:13.5px;color:var(--ink-2)}
+.missing li b{display:block;color:var(--ink);font-weight:600;font-size:14px;margin-bottom:2px}
+.missing li span{font-family:var(--mono);font-size:11px;color:var(--ink-3);display:block;margin-top:3px}
+
+/* ---------- diagram ---------- */
+.figure{margin:0 0 12px}
+.figwrap{overflow-x:auto;border:1px solid var(--rule);background:var(--surface);padding:26px 22px}
+figcaption{font-size:13px;color:var(--ink-3);margin-top:12px;max-width:var(--measure)}
+svg{display:block;min-width:660px;width:100%;height:auto}
+.foot{
+  border-top:1px solid var(--rule-strong);padding-top:22px;margin-top:8px;
+  font-size:13px;color:var(--ink-3);max-width:var(--measure);
+}
+</style>
+
+<div class="wrap">
+
+<header class="mast">
+  <p class="eyebrow">Information Horizon Dynamics · Literature review · 27 Aug 2026</p>
+  <h1>The Foundational Corpus</h1>
+  <p class="standfirst">Seventy-one papers read against the Rev3 spine, sorted into the eight layers of the formalism they would have to support, and graded on whether each can actually carry a derivation. The horizon sector is well founded. Eleven documents cannot enter the bibliography at all.</p>
+  <div class="tally">
+    <div><b>71</b><span>documents</span></div>
+    <div><b>26</b><span>tier 1 · load-bearing</span></div>
+    <div><b>8</b><span>spine layers</span></div>
+    <div><b>11</b><span>excluded</span></div>
+    <div><b>14</b><span>sources missing</span></div>
+  </div>
+</header>
+
+<div class="cols">
+  <nav class="rail" aria-label="Sections">
+    <p>Contents</p>
+    <a href="#verdict">Where the corpus stands</a>
+    <a href="#spine">The spine</a>
+    <a href="#findings">Nine findings for Rev4</a>
+    <a href="#layers">Layer by layer</a>
+    <a href="#register">Full register</a>
+    <a href="#missing">What is missing</a>
+    <a href="#excluded">Excluded set</a>
+  </nav>
+
+  <main>
+
+  <!-- ============ VERDICT ============ -->
+  <section id="verdict">
+    <h2><span class="num">01</span>Where the corpus stands</h2>
+    <hr class="hr">
+    <div class="body">
+      <p>The collection is not a grab bag. Read against Rev3, it lines up almost exactly with the theory's own architecture: information axioms at the bottom, a Kubo–Mori response layer above it, modular theory beside that, and the horizon sector on top. Five of the eight layers have a complete T1 backbone — every link in the chain has a primary, refereed source that can carry a derivation.</p>
+      <p><strong>The strongest result of the review is that IHD's most contested move is the best supported one.</strong> The Rev1 switch from a global event horizon to a quasi-local MOTS leaf is independently licensed twice over. Jacobson derives the Einstein equation from local Rindler horizons defined by <span class="mi">θ</span> = <span class="mi">σ</span> = 0 at a point — the marginal condition itself — and states outright that the horizon "need not be a black hole event horizon." Bousso's covariant bound then names the marginally-outer-trapped case explicitly, assigns it three admissible light-sheets, and singles out the apparent horizon as "the largest region one can hope to treat as a Bekenstein system." Two unrelated arguments, one background-free, both selecting IHD's leaf.</p>
+      <p>Three things follow that the Rev3 text does not yet say. The <em>1/4</em> in <span class="mi">I<sub>H</sub></span> should be sourced from Jacobson, not from Casini and not from Ryu–Takayanagi — neither of those contains an area, a <span class="mi">G</span>, or an <span class="mi">ℓ<sub>P</sub></span>. The AdS/CFT half of the corpus cannot support an area law at all, on the authors' own admission. And the response spine and the capacity spine have different dependencies on the null energy condition, which should be declared rather than left implicit.</p>
+      <p>The weak points are localized and fixable: the cosmology branch has no horizon thermodynamics behind it, the shear map is a name rather than a derivation, and one sign in the no-double-counting criterion reads backwards. Section 03 lists the nine items that change Rev4.</p>
+    </div>
+  </section>
+
+  <!-- ============ SPINE ============ -->
+  <section id="spine">
+    <h2><span class="num">02</span>The spine</h2>
+    <hr class="hr">
+    <p class="lede">Eight layers, bottom-up. Bar width shows how much primary support the corpus actually holds for each; the split at L4 marks where the horizon branch and the cosmology branch part company.</p>
+
+    <figure class="figure">
+      <div class="figwrap">
+      <svg viewBox="0 0 900 500" role="img" aria-labelledby="spine-title spine-desc">
+        <title id="spine-title">IHD spine coverage by layer</title>
+        <desc id="spine-desc">Eight stacked layers from information axioms up to the cosmology branch, each with a bar showing the count of tier-1, tier-2 and tier-3 sources in the corpus. The horizon branch is well covered; the cosmology branch has no horizon thermodynamics.</desc>
+
+        <g font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="1.1" fill="var(--ink-3)">
+          <text x="0" y="12">LAYER</text>
+          <text x="196" y="12">CONSTRUCT IT MUST SUPPORT</text>
+          <text x="600" y="12">SUPPORT IN CORPUS</text>
+        </g>
+        <line x1="0" y1="22" x2="900" y2="22" stroke="var(--rule-strong)" stroke-width="1"/>
+
+        <!-- spine line -->
+        <line x1="26" y1="34" x2="26" y2="466" stroke="var(--rule)" stroke-width="2"/>
+
+        <g id="rows">
+          <!-- row template: y positions -->
+          <!-- L8 -->
+          <g transform="translate(0,40)">
+            <circle cx="26" cy="14" r="4.5" fill="var(--paper)" stroke="var(--t3)" stroke-width="2"/>
+            <text x="44" y="13" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--accent)">L8</text>
+            <text x="44" y="28" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="var(--ink)">Cosmology branch</text>
+            <text x="196" y="19" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="var(--ink-2)">gauge-invariant ζ, super-horizon flux</text>
+            <rect x="600" y="9" width="52" height="14" fill="var(--t1)"/>
+            <rect x="654" y="9" width="34" height="14" fill="var(--t2)"/>
+            <rect x="690" y="9" width="52" height="14" fill="var(--t3)"/>
+            <rect x="744" y="9" width="34" height="14" fill="var(--t4)"/>
+            <text x="790" y="20" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--t3)">no horizon thermo</text>
+          </g>
+          <!-- L7 -->
+          <g transform="translate(0,94)">
+            <circle cx="26" cy="14" r="4.5" fill="var(--paper)" stroke="var(--t1)" stroke-width="2"/>
+            <text x="44" y="13" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--accent)">L7</text>
+            <text x="44" y="28" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="var(--ink)">Complementarity</text>
+            <text x="196" y="19" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="var(--ink-2)">the postulate set IHD inherits</text>
+            <rect x="600" y="9" width="104" height="14" fill="var(--t1)"/>
+            <text x="716" y="20" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--ink-3)">binding constraint</text>
+          </g>
+          <!-- L6 -->
+          <g transform="translate(0,148)">
+            <circle cx="26" cy="14" r="4.5" fill="var(--paper)" stroke="var(--t1)" stroke-width="2"/>
+            <text x="44" y="13" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--accent)">L6</text>
+            <text x="44" y="28" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="var(--ink)">Entropy bounds</text>
+            <text x="196" y="19" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="var(--ink-2)">I_H ≤ A/4ℓ_P² on a light-sheet</text>
+            <rect x="600" y="9" width="52" height="14" fill="var(--t1)"/>
+            <rect x="654" y="9" width="104" height="14" fill="var(--t2)"/>
+            <rect x="760" y="9" width="104" height="14" fill="var(--t3)"/>
+            <text x="600" y="40" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--ink-3)">Bousso only; AdS set is lineage</text>
+          </g>
+          <!-- L5 -->
+          <g transform="translate(0,210)">
+            <circle cx="26" cy="14" r="4.5" fill="var(--paper)" stroke="var(--t1)" stroke-width="2"/>
+            <text x="44" y="13" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--accent)">L5</text>
+            <text x="44" y="28" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="var(--ink)">Horizon thermodynamics</text>
+            <text x="196" y="19" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="var(--ink-2)">the 1/4, T = κ/2π, the clocks t_g, t_S, t_E</text>
+            <rect x="600" y="9" width="208" height="14" fill="var(--t1)"/>
+            <rect x="810" y="9" width="52" height="14" fill="var(--t2)"/>
+          </g>
+          <!-- L4 -->
+          <g transform="translate(0,264)">
+            <circle cx="26" cy="14" r="4.5" fill="var(--paper)" stroke="var(--t1)" stroke-width="2"/>
+            <text x="44" y="13" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--accent)">L4</text>
+            <text x="44" y="28" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="var(--ink)">Null geometry</text>
+            <text x="196" y="19" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="var(--ink-2)">the MOTS leaf, shear as canonical momentum</text>
+            <rect x="600" y="9" width="156" height="14" fill="var(--t1)"/>
+            <rect x="758" y="9" width="52" height="14" fill="var(--t2)"/>
+            <rect x="812" y="9" width="34" height="14" fill="var(--t3)"/>
+          </g>
+          <!-- L3 -->
+          <g transform="translate(0,318)">
+            <circle cx="26" cy="14" r="4.5" fill="var(--paper)" stroke="var(--t2)" stroke-width="2"/>
+            <text x="44" y="13" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--accent)">L3</text>
+            <text x="44" y="28" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="var(--ink)">Accessibility basis</text>
+            <text x="196" y="19" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="var(--ink-2)">a principled E_acc, not an ansatz</text>
+            <rect x="600" y="9" width="52" height="14" fill="var(--t1)"/>
+            <rect x="654" y="9" width="52" height="14" fill="var(--t2)"/>
+            <text x="716" y="20" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--t3)">spec list, not a construction</text>
+          </g>
+          <!-- L2 -->
+          <g transform="translate(0,372)">
+            <circle cx="26" cy="14" r="4.5" fill="var(--paper)" stroke="var(--t1)" stroke-width="2"/>
+            <text x="44" y="13" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--accent)">L2</text>
+            <text x="44" y="28" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="var(--ink)">Modular theory</text>
+            <text x="196" y="19" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="var(--ink-2)">D = −ln f as a relative entropy; BKM metric</text>
+            <rect x="600" y="9" width="156" height="14" fill="var(--t1)"/>
+            <rect x="758" y="9" width="104" height="14" fill="var(--t2)"/>
+          </g>
+          <!-- L1 -->
+          <g transform="translate(0,426)">
+            <circle cx="26" cy="14" r="4.5" fill="var(--paper)" stroke="var(--t1)" stroke-width="2"/>
+            <text x="44" y="13" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--accent)">L1</text>
+            <text x="44" y="28" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="var(--ink)">Response &amp; memory</text>
+            <text x="196" y="19" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="var(--ink-2)">R_H(ω), the kernel Σ, HIMI</text>
+            <rect x="600" y="9" width="260" height="14" fill="var(--t1)"/>
+          </g>
+        </g>
+
+        <line x1="0" y1="478" x2="900" y2="478" stroke="var(--rule)" stroke-width="1"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="1" fill="var(--ink-3)">
+          <text x="0" y="496">L0 · INFORMATION AXIOMS — Shannon, Jaynes, Landauer, Bennett, von Neumann, Callen–Welton — complete</text>
+        </g>
+      </svg>
+      </div>
+      <figcaption>Bar segments are counts of documents at each tier, not a quality score: a wide amber segment means many weak sources, not strong support. L6 is the clearest case — one T1 paper (Bousso) doing all the work, with eight AdS papers behind it that cannot be load-bearing.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ FINDINGS ============ -->
+  <section id="findings">
+    <h2><span class="num">03</span>Nine findings for Rev4</h2>
+    <hr class="hr">
+    <p class="lede">Items that change the text, ordered by how much they change it. The first two strengthen Rev3; the rest are corrections or declarations that are currently missing.</p>
+
+    <div class="finds">
+
+      <div class="find">
+        <div class="fno">01</div>
+        <div class="fbody">
+          <h3>The quasi-local leaf is doubly licensed — lead with Jacobson<span class="verdict v-keep">strengthen</span></h3>
+          <p>Jacobson's derivation imposes <span class="mi">δQ = T dS</span> on local causal horizons whose defining condition at the point <span class="mi">p</span> is vanishing expansion <em>and</em> shear — exactly the marginal condition. He states the horizon "can be simply the boundary of the past of any set," and the Einstein equation drops out with <span class="mi">η = (4ħG)<sup>−1</sup></span>.</p>
+          <div class="eq">R<sub>ab</sub> − ½R g<sub>ab</sub> + Λg<sub>ab</sub> = (2π/ħη) T<sub>ab</sub>,&nbsp;&nbsp; G = (4ħη)<sup>−1</sup>
+          <span class="src">Jacobson 1995, Phys. Rev. Lett. 75, 1260, eq. (6) — a route to the 1/4 with no global horizon and no teleology.</span></div>
+          <p>Bousso independently arrives at the same surface from covariance: his classification gives a marginally outer trapped surface two future-directed light-sheets and a past-directed ingoing one, and his cosmological corollary picks out the apparent horizon. Rev4 should open the horizon sector with these two, not with Bekenstein and Hawking.</p>
+        </div>
+      </div>
+
+      <div class="find">
+        <div class="fno">02</div>
+        <div class="fbody">
+          <h3>The equilibrium shear vanishes identically — the shear map needs an ε-expansion<span class="verdict v-fix">correct</span></h3>
+          <p>On a strictly non-expanding leaf, <span class="mi">θ ≡ 0</span> along the generators, and the null Raychaudhuri equation reduces to <span class="mi">R<sub>LL</sub> = −σ<sub>AB</sub>σ<sup>AB</sup></span>. Imposing the NEC (<span class="mi">T<sub>LL</sub> ≥ 0</span>) then forces both to vanish:</p>
+          <div class="eq">θ ≡ 0&nbsp; and&nbsp; T<sub>LL</sub> ≥ 0&nbsp; ⟹&nbsp; σ<sub>AB</sub> = 0&nbsp; and&nbsp; T<sub>LL</sub> = 0
+          <span class="src">Consequence of the null Raychaudhuri equation on an isolated horizon.</span></div>
+          <p>So <span class="mi">B<sub>σ</sub></span> cannot live on an isolated horizon at all. It must be an <span class="mi">O(ε)</span> object on a slowly-evolving or dynamical leaf with <span class="mi">θ = O(ε)</span>, with <span class="mi">σ²</span> and <span class="mi">T<sub>LL</sub></span> entering the capacity balance at <span class="mi">O(ε²)</span>. That is a perfectly good scheme — but it is a perturbative one, and it induces an ordering in <span class="mi">ε</span> among <span class="mi">t<sub>g</sub></span>, <span class="mi">t<sub>S</sub></span>, <span class="mi">t<sub>E</sub></span> that Rev3 has not stated.</p>
+        </div>
+      </div>
+
+      <div class="find">
+        <div class="fno">03</div>
+        <div class="fbody">
+          <h3>HIMI is modelled on Mori–Zwanzig, not yet a specialization of it<span class="verdict v-fix">correct</span></h3>
+          <p>Mori's generalized Langevin equation gives exactly IHD's dressed response, <span class="mi">Ξ(z) = [z − iω + φ(z)]<sup>−1</sup></span>, with the kernel <em>defined</em> by the reduced propagator. Four conditions must hold for HIMI to be an instance rather than a resemblance:</p>
+          <div class="eq">φ(t) = (f, f(−t)*)(A, A*)<sup>−1</sup>,&nbsp;&nbsp; f(t) = e<sup>t(1−𝒫)iL</sup>(1−𝒫)Ȧ
+          <span class="src">Mori 1965a, Prog. Theor. Phys. 33, 423, eqs. (3.4), (3.8), (3.12).</span></div>
+          <p>(i) a KMS reference state, which a quasi-stationary horizon supplies; (ii) <span class="mi">P</span> in <span class="mi">B<sub>σ</sub> = −iMωP</span> must be the Mori-orthogonal projector in the BKM product, not a geometric polarization projector chosen for tensorial reasons; (iii) <span class="mi">Σ</span> must be built with the <em>reduced</em> propagator <span class="mi">e<sup>t(1−P)iL</sup></span> — Mori's eq. (3.14) is the explicit statement that the full-propagator kernel is a different object; (iv) the second FDT must hold as an identity. Condition (iii) is the one most easily violated silently. Until (ii) and (iii) are discharged, the honest phrasing is "modelled on."</p>
+        </div>
+      </div>
+
+      <div class="find">
+        <div class="fno">04</div>
+        <div class="fbody">
+          <h3>The Schur complement subtracts<span class="verdict v-fix">correct</span></h3>
+          <p>For a positive block form with <span class="mi">M = [[Ω<sub>I</sub>, C],[Cᵀ, Ω<sub>B</sub>]]</span>, the Schur complement is</p>
+          <div class="eq">M/Ω<sub>B</sub> = Ω<sub>I</sub> − Cᵀ Ω<sub>B</sub><sup>−1</sup> C
+          <span class="src">Standard; the minus sign is what removes the part of the I-block already carried by B.</span></div>
+          <p>Rev3 writes a plus. That form is correct only if <span class="mi">Ω</span> denotes an inverse metric — a covariance, going from conditional to marginal — rather than a metric. Either state the convention explicitly or the criterion reads backwards: as written it double-counts harder rather than less.</p>
+        </div>
+      </div>
+
+      <div class="find">
+        <div class="fno">05</div>
+        <div class="fbody">
+          <h3>The passivity bound is a tautology unless it is derived from Re R<sub>H</sub> ⪰ 0<span class="verdict v-fix">correct</span></h3>
+          <p>If <span class="mi">Γ</span> is a positive-semidefinite spectral matrix, <span class="mi">|Γ<sub>SE</sub>|² ≤ Γ<sub>SS</sub>Γ<sub>EE</sub></span> is automatic Cauchy–Schwarz and constrains nothing. It becomes a physical statement when it is derived as the two-port form of passivity, which is where Callen–Welton put it:</p>
+          <div class="eq">⟨V²⟩ = (2/π)∫ R(ω) E(ω,T) dω,&nbsp;&nbsp; E(ω,T) = ½ħω + ħω/(e<sup>ħω/kT</sup> − 1)
+          <span class="src">Callen &amp; Welton 1951, Phys. Rev. 83, 34, eqs. (4-8) and (4-9). E(ω,T) is "the expression for the mean energy at the temperature T of an oscillator of natural frequency ω" — the zero-point term is retained.</span></div>
+          <p>Fluctuation positivity and <span class="mi">R(ω) ≥ 0</span> are the same statement; the multi-port generalization is <span class="mi">Re R<sub>H</sub>(ω) ⪰ 0</span>, whose 2×2 minor is IHD's bound. Two cautions attach. Callen–Welton require densely distributed levels, whereas <span class="mi">t<sub>spec</sub> = 1/min(−Im ω<sub>p</sub>)</span> is explicitly a discrete-spectrum clock — a real gap. And Susskind–Thorlacius–Uglum report a horizon fluid with <em>negative bulk viscosity</em>, so a horizon is not a passive linear system in the textbook sense.</p>
+        </div>
+      </div>
+
+      <div class="find">
+        <div class="fno">06</div>
+        <div class="fbody">
+          <h3>E<sub>acc</sub> has a rigorous algebraic reading, at a price<span class="verdict v-fix">decide</span></h3>
+          <p>The horizon algebra is type III₁ and has no trace, so <span class="mi">Tr(ρE<sub>acc</sub>)</span> is not defined on it and must be rewritten as <span class="mi">⟨Ψ|E<sub>acc</sub>Ψ⟩</span>. Identifying <span class="mi">E<sub>acc</sub></span> with a power of the relative modular operator against the vacuum then makes <span class="mi">D</span> a Petz–Rényi divergence with the right limit:</p>
+          <div class="eq">S(φ|ψ) = −lim<sub>α→0⁺</sub> ⟨ψ|(Δ<sup>α</sup><sub>η,ψ</sub> − 1)ψ⟩ / α
+          <span class="src">Araki 1976, Publ. RIMS 11, 809, eq. (4.16); restated as Faulkner &amp; Hollands 2022, eq. (5).</span></div>
+          <p>Then <span class="mi">g<sub>I</sub> = 1 − e<sup>−D<sub>I</sub></sup></span> is one minus the Rényi overlap with the vacuum, <span class="mi">D<sub>I</sub> = 0</span> iff <span class="mi">ρ = ρ<sub>vac</sub></span> by strict positivity, and monotonicity gives accessibility its ordering for free. The price: <span class="mi">E<sub>acc</sub></span> becomes state-dependent and is not an element of the algebra, which breaks its presentation as a fixed accessibility observable. Rev4 has to pick one reading. Bisognano–Wichmann adds a hard constraint either way — the modular flow on a wedge <em>is</em> the boost, <span class="mi">Δ = e<sup>2πK₃</sup></span>, so the accessibility flow rate is fixed at 2π, not chosen.</p>
+        </div>
+      </div>
+
+      <div class="find">
+        <div class="fno">07</div>
+        <div class="fbody">
+          <h3>Casini does not give the 1/4, and AdS/CFT cannot give an area law<span class="verdict v-cut">re-source</span></h3>
+          <p>Casini's result is that the Bekenstein bound <em>is</em> positivity of relative entropy against the vacuum — an important and citable thing, but his inequality contains no area, no <span class="mi">G</span>, and no <span class="mi">ℓ<sub>P</sub></span>, and he states plainly that relative entropy "becomes ill-defined once the backreaction is included." Cite him for the vacuum-subtraction prescription that makes <span class="mi">I<sub>H</sub></span> finite and cutoff-independent, and for monotonicity in region size. Cite Jacobson for the 1/4.</p>
+          <p>The AdS half of the corpus is worse than merely inapplicable. The canonical review says it outright: in AdS, volume and boundary area scale together, so "any field theory in AdS would be holographic in the sense that the number of degrees of freedom within some (large enough) volume is proportional to the area (and also to the volume)." AdS/CFT's success therefore cannot be evidence that a general spacetime obeys an area law. Maldacena, Ryu–Takayanagi, Almheiri–Dong–Harlow and Penington are lineage and structural template only.</p>
+        </div>
+      </div>
+
+      <div class="find">
+        <div class="fno">08</div>
+        <div class="fbody">
+          <h3>A perturbative kernel is structurally blind to information return<span class="verdict v-fix">declare</span></h3>
+          <p>Page's rate result is non-analytic in the expansion parameter:</p>
+          <div class="eq">dI<sub>r</sub>/dt ∼ e<sup>−4π/y</sup>,&nbsp;&nbsp; y ≡ M<sub>Pl</sub>/M
+          <span class="src">Page 1993, Phys. Rev. Lett. 71, 3743, eq. (7).</span></div>
+          <p>Nothing built order-by-order can see this. Rev4 should state explicitly that the dressed retarded response describes capacity and energy transport, not information recovery, and that the two clocks decouple before the Page time. Independently, this supports the Rev3 retirement of <span class="mi">t<sub>scr</sub> ∼ t<sub>R</sub> ln I<sub>H</sub></span>: Page's turnover is an entropy-halving statement, not a scrambling logarithm. Note also that <span class="mi">t<sub>E</sub></span> is two scales, not one — capacity depletion (<span class="mi">∼M³</span>) and the Page time are different clocks.</p>
+        </div>
+      </div>
+
+      <div class="find">
+        <div class="fno">09</div>
+        <div class="fbody">
+          <h3>IHD holds AMPS postulates 1–3 and the MOTS leaf does not dodge it<span class="verdict v-fix">declare</span></h3>
+          <p><span class="mi">I<sub>H</sub> = A<sub>H</sub>/4ℓ<sub>P</sub>²</span> as a state count is postulate 3. A unitary dressed response returning information to the exterior is postulate 1. Doing linear response in QFT on a curved background outside the horizon is postulate 2. The monogamy argument is a counting statement about <span class="mi">S<sub>A</sub></span>, <span class="mi">S<sub>B</sub></span>, <span class="mi">S<sub>C</sub></span> at the Page time and is indifferent to whether the surface is teleological or quasi-local — if anything a MOTS leaf sharpens it, being exactly the observer-independent surface postulate 2 needs. Rev4 must state that it abandons no-drama, or identify which of 1 and 2 it breaks and at what scale. AMPS's own conclusions extend the question to cosmological horizons, which is a live constraint on the cosmology branch.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ LAYERS ============ -->
+  <section id="layers">
+    <h2><span class="num">04</span>Layer by layer</h2>
+    <hr class="hr">
+    <p class="lede">What each layer contributes, its primary anchors, and the specific thing it does not license.</p>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L0</span><h3>Information axioms</h3></div>
+        <p>Complete and uncontested. Shannon fixes the measure by uniqueness; Jaynes turns it into a physics generator, with the variance-as-second-derivative identity that is the classical ancestor of the BKM metric; Landauer prices erasure by merge multiplicity rather than a universal per-bit constant; Bennett locates the charge at erasure, not at measurement.</p>
+        <div class="eq">Δf<sub>k</sub>² = ∂²(ln Z)/∂λ<sub>k</sub>²
+        <span class="src">Jaynes 1957, Phys. Rev. 106, 620, eq. (2-14) — the classical Fisher metric; G_I is its non-commuting generalization, and this is why G_I is positive while H_D, not being a covariance, is not.</span></div>
+        <div class="gap"><b>Obligation.</b> Bennett's demon resolution means measurement can be reversible and the charge falls at record reset. If <span class="mi">D<sub>I</sub></span> is a thermodynamic cost, IHD must locate the corresponding reset — otherwise it is charging at the step shown to be free. Landauer's data-dependence clause (no information, no cost) also sits awkwardly with area-only bookkeeping.</div>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>Shannon 1948</em> · BSTJ 27, 379 <span class="chip c1">T1</span></li>
+          <li><em>Jaynes 1957</em> · Phys. Rev. 106, 620 <span class="chip c1">T1</span></li>
+          <li><em>Landauer 1961</em> · IBM JRD 5, 183 <span class="chip c1">T1</span></li>
+          <li><em>Bennett 1982</em> · IJTP 21, 905 <span class="chip c1">T1</span></li>
+          <li><em>Callen &amp; Welton 1951</em> · Phys. Rev. 83, 34 <span class="chip c1">T1</span></li>
+          <li><em>von Neumann 1932</em> · extraction stops at p. 12 <span class="chip c3">T3</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L1</span><h3>Response and memory</h3></div>
+        <p>The best-covered layer in the corpus, and the chain is complete: Onsager's reciprocity from fluctuation reversibility → Kubo's exact quantum linear response and the canonical correlation → Nakajima and Zwanzig removing the regression hypothesis by projection → Mori's exact generalized Langevin equation → Mori's continued fraction making the kernel constructive → Grabert generalizing the projector to a maximum-entropy relevant state.</p>
+        <div class="eq">Ξ<sub>j</sub>(z) = 1 / (z − iω<sub>j</sub> + Δ²<sub>j+1</sub> Ξ<sub>j+1</sub>(z))
+        <span class="src">Mori 1965b, Prog. Theor. Phys. 34, 399, eq. (3.6) — each level is a static correlation, computable without solving the dynamics; truncation gives poles e^(iΩ−Γ)t, structurally a ringdown.</span></div>
+        <p>Two precise imports beyond the kernel. Zwanzig's eq. (49) gives Onsager symmetry <em>time-resolved</em> — it holds instant by instant, hence at every frequency in <span class="mi">R<sub>H</sub>(ω)</span>, which is stronger than the static statement. And Grabert, not Mori, is the right home for a projector built from <span class="mi">E<sub>acc</sub></span>, since IHD's relevant state is a maximum-entropy construction rather than a fixed linear subspace.</p>
+        <div class="gap"><b>Three limits.</b> Kubo requires a KMS reference state, so the whole layer applies only in the quasi-stationary regime <span class="mi">t<sub>E</sub> ≫ t<sub>S</sub></span> — never on a rapidly evaporating horizon. Onsager symmetry for a rotating horizon holds only under simultaneous reversal of <span class="mi">Ω<sub>H</sub></span> (Onsager II, eq. 6.3). And Mori's continued fraction and Leaver's QNM continued fraction are formally similar but genealogically unrelated — do not present the coincidence as evidence.</div>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>Mori 1965a</em> · PTP 33, 423 <span class="chip c1">T1</span></li>
+          <li><em>Mori 1965b</em> · PTP 34, 399 <span class="chip c1">T1</span></li>
+          <li><em>Zwanzig 1961</em> · Phys. Rev. 124, 983 <span class="chip c1">T1</span></li>
+          <li><em>Kubo 1957</em> · JPSJ 12, 570 <span class="chip c1">T1</span></li>
+          <li><em>Onsager 1931 II</em> · Phys. Rev. 38, 2265 <span class="chip c1">T1</span></li>
+          <li><em>Nakajima 1958</em> · PTP 20, 948 <span class="chip c2">T2</span></li>
+          <li><em>Grabert 1982</em> · STMP 95 <span class="chip c2">T2</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L2</span><h3>Modular theory and relative entropy</h3></div>
+        <p>Supplies four things, all theorems: Araki's trace-free relative entropy on any von Neumann algebra; Araki's perturbation calculus, with the Connes cocycle and the exact statement that a change of state shifts the modular Hamiltonian by <span class="mi">h − JhJ</span>; Bisognano–Wichmann's geometric modular data for wedges; and Casini's identification of the Bekenstein bound with relative-entropy positivity.</p>
+        <div class="eq">Δ = e<sup>2πK₃</sup>,&nbsp;&nbsp; J = U(R(e₃,π))·Θ₀,&nbsp;&nbsp; γ = V(e₃, iπ)
+        <span class="src">Bisognano &amp; Wichmann 1975, J. Math. Phys. 16, 985 — the 2π is the analytic continuation of a boost to imaginary rapidity, not a fitted parameter.</span></div>
+        <div class="gap"><b>The gap that matters.</b> Bisognano–Wichmann is a flat-space, global-wedge theorem for tempered Wightman fields of finite component number. A MOTS leaf is not a Killing horizon and has no exact boost. Nothing in the corpus licenses the transfer — IHD needs either the curved-space generalization (Hollands–Sanders, Sewell) or an explicit approximate-boost error bound. Separately, no paper here proves the BKM metric is the second derivative of relative entropy; Araki 1973's expansional gives the Duhamel kernel, but the theorem itself is owed to Petz–Hasegawa and, in QFT, Lashkari–Van Raamsdonk. Both are absent.</div>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>Araki 1976</em> · Publ. RIMS 11, 809 <span class="chip c1">T1</span></li>
+          <li><em>Araki 1973</em> · Publ. RIMS 9, 165 <span class="chip c1">T1</span></li>
+          <li><em>Bisognano–Wichmann 1975</em> · JMP 16, 985 <span class="chip c1">T1</span></li>
+          <li><em>Bisognano–Wichmann 1976</em> · JMP 17, 303 <span class="chip c2">T2</span></li>
+          <li><em>Casini 2008</em> · CQG 25, 205021 <span class="chip c2">T2</span></li>
+          <li><em>Faulkner–Hollands 2022</em> · LMP 112, 26 <span class="chip c2">T2</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L3</span><h3>Accessibility basis</h3></div>
+        <p>Einselection gives a dynamical criterion for a preferred basis that needs no new axiom, and quantum Darwinism attaches a number to accessibility through redundancy — the only place in the corpus where it does. The defensible construction is <span class="mi">E<sub>acc</sub> = Σ<sub>i</sub> λ(R<sub>i</sub>) Π<sub>i</sub></span> over sieve-selected pointer projectors.</p>
+        <div class="eq">[H<sub>A</sub> + H<sub>AE</sub>, P<sub>A</sub>] = 0
+        <span class="src">Zurek 2003, Rev. Mod. Phys. 75, 715, eq. (4.41) — the version including the self-Hamiltonian, which the bare commutant condition omits.</span></div>
+        <div class="gap"><b>This layer is a specification list, not a construction.</b> Einselection presupposes a fixed tensor factorization and a fixed interaction Hamiltonian; a horizon supplies neither, and Zurek lists "what constitutes a system" as unsolved. To make <span class="mi">D = −ln⟨E<sub>acc</sub>⟩</span> non-arbitrary, IHD must fix: the factorization; the evaluation time, since pointer states are quasi-stationary only between <span class="mi">τ<sub>D</sub></span> and <span class="mi">τ<sub>R</sub></span>; the bounds <span class="mi">0 ≤ E<sub>acc</sub> ≤ 1</span> that put <span class="mi">g<sub>I</sub></span> in [0,1); and whether <span class="mi">E<sub>acc</sub></span> is state-independent — if not, <span class="mi">f</span> is not affine in <span class="mi">ρ</span>. It should also be said plainly that <span class="mi">−ln⟨E⟩</span> is a one-shot / Rényi quantity, not a von Neumann entropy.</div>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>Zurek 2003</em> · Rev. Mod. Phys. 75, 715 <span class="chip c1">T1</span></li>
+          <li><em>Zurek 2002</em> · Los Alamos Sci. 27, 2 <span class="chip c2">T2</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L4</span><h3>Null geometry</h3></div>
+        <p>Penrose's trapped surface is defined by the sign of two null expansions on a compact spacelike 2-surface — no event horizon, no asymptotics, no global data. That is what makes the MOTS leaf geometrically legitimate. Hopfmüller's null canonical analysis then supplies what Penrose does not: the shear as a genuine canonical momentum, conformally invariant and intrinsic to the surface.</p>
+        <div class="eq">Θ<sup>bulk</sup><sub>B</sub> = ∫<sub>B</sub> [ ½ δγ<sub>ab</sub> σ̃<sup>ab</sup> − (D−2)μ δφ − δL<sup>a</sup> η̄<sub>a</sub> ] ε<sub>B</sub>
+        <span class="src">Freidel–Hopfmüller; pairs (γ_ab, ½σ̃^ab) spin-2, (L^a, −η̄_a) spin-1, ((D−2)φ, −μ) spin-0. Cite the journal papers, not the thesis.</span></div>
+        <p>Fourier-transforming the kinematic identity <span class="mi">σ̃<sup>AB</sup> = −½∂₀γ<sup>AB</sup> + e<sup>2φ</sup>d<sup>⟨A</sup>A₀<sup>B⟩</sup></span> gives <span class="mi">σ̃ ∼ (iω/2)γ</span> — that, and only that, is the honest origin of a <span class="mi">−iMωP</span> structure in this geometry.</p>
+        <div class="gap"><b>Four open steps for the shear map.</b> Show that <span class="mi">P</span> is the traceless spin-2 projector; that <span class="mi">M</span> is the conformal weight <span class="mi">e<sup>2φ</sup></span> plus whatever the shift-gradient term contributes; that the sign of <span class="mi">−i</span> is fixed by the retarded prescription and the boost gauge rather than chosen; and that <span class="mi">ω</span> exists at all, which needs a preferred leaf time. Kinematics is also not response: the identity has no poles and no imaginary part, so <span class="mi">t<sub>spec</sub></span> requires linearized dynamics with ingoing boundary conditions that this layer does not supply. For the Schur criterion, note the bulk/corner split is explicitly "a choice of polarization," and <span class="mi">Ω = δΘ</span> is <em>pre</em>-symplectic — degenerate precisely along the edge modes a Schur complement would invert.</div>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>Penrose 1965</em> · Phys. Rev. Lett. 14, 57 <span class="chip c1">T1</span></li>
+          <li><em>Raychaudhuri 1955</em> · Phys. Rev. 98, 1123 <span class="chip c1">T1</span></li>
+          <li><em>Hopfmüller 2020</em> · Waterloo thesis <span class="chip c1">T1</span></li>
+          <li><em>Jeans 1902</em> · Phil. Trans. A 199, 1 <span class="chip c1">T1</span></li>
+          <li><em>Clarke 1975</em> · Commun. Math. Phys. 41, 65 <span class="chip c2">T2</span></li>
+          <li><em>Mandal 2021</em> · arXiv:2109.05321 <span class="chip c3">T3</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L5</span><h3>Horizon thermodynamics</h3></div>
+        <p>The chain runs Bekenstein → Hawking → Bardeen–Carter–Hawking → Unruh → Jacobson, and only the third link is missing from the folder. Hawking fixes <span class="mi">T = κ/2π</span> and pins Bekenstein's <span class="mi">η</span> to 1/4; Unruh localizes the mechanism to a Rindler wedge, which is the physical bridge to a quasi-local leaf; Jacobson closes the loop by deriving the field equations from it.</p>
+        <div class="eq">⟨N⟩ = Γ<sub>jn</sub> (e<sup>2πω/κ</sup> ∓ 1)<sup>−1</sup>
+        <span class="src">Hawking 1975, Commun. Math. Phys. 43, 199, eq. (2.29). The greybody Γ_jn comes from the same Regge–Wheeler barrier at r = 3M as the (2,2,0) QNM — a checkable cross-link for the dressed response.</span></div>
+        <p>Note the price honestly. Hawking's derivation is structurally teleological: wave packets are traced back from future null infinity, and the exponential redshift arises because late rays hug the ray that just fails to escape. On a MOTS leaf IHD loses the Killing surface gravity that makes <span class="mi">T = κ/2π</span> well defined, the zeroth law (a Killing-horizon theorem), the area theorem, and foliation independence. What it buys is a horizon computable at finite time. Corichi et al. show a quasi-local isolated horizon does recover <span class="mi">S = A/4</span> with the interior excised — the best in-corpus existence proof for the move.</p>
+        <div class="gap"><b>Quantization is a soft conflict.</b> If <span class="mi">I<sub>H</sub></span> is fed by an LQG area spectrum, it carries a ladder of step <span class="mi">ΔS ≈ 2γ₀ ln 3 ≈ 0.60</span> nats, so <span class="mi">g<sub>I</sub></span> is not strictly continuous. Coarse-graining is valid for <span class="mi">A<sub>H</sub> ≫ ℓ<sub>P</sub>²</span> — say so, and flag O(1)-nat corrections where <span class="mi">t<sub>E</sub></span> terminates.</div>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>Jacobson 1995</em> · Phys. Rev. Lett. 75, 1260 <span class="chip c1">T1</span></li>
+          <li><em>Hawking 1975</em> · CMP 43, 199 <span class="chip c1">T1</span></li>
+          <li><em>Bekenstein 1973</em> · Phys. Rev. D 7, 2333 <span class="chip c1">T1</span></li>
+          <li><em>Unruh 1976</em> · Phys. Rev. D 14, 870 <span class="chip c1">T1</span></li>
+          <li><em>Page 1993</em> · Phys. Rev. Lett. 71, 3743 <span class="chip c1">T1</span></li>
+          <li><em>Corichi et al. 2007</em> · PRL 98, 181301 <span class="chip c2">T2</span></li>
+          <li><em>Gibbons–Hawking 1977</em> · PRD 15, 2738 <span class="chip c2">T2</span></li>
+          <li><em>Bekenstein 1981</em> · PRD 23, 287 <span class="chip c2">T2</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L6</span><h3>Entropy bounds and holography</h3></div>
+        <p>One paper carries this layer. Bousso's bound needs no asymptotics, no large <span class="mi">N</span>, no CFT and no preferred slicing — only Einstein's equation and the dominant energy condition — and it selects IHD's surface independently.</p>
+        <div class="eq">S(L) ≤ A(B)/4,&nbsp;&nbsp; θ ≤ 0 on L
+        <span class="src">Bousso 1999, JHEP 07, 004. Light-sheets terminate at caustics, not at an entropy limit; a marginally outer trapped surface has three admissible ones.</span></div>
+        <div class="gap"><b>Three caveats to state, not bury.</b> It bounds entropy <em>on a light-sheet</em>, not capacity <em>on the leaf</em> — <span class="mi">I<sub>H</sub></span> as an equality still comes from Bekenstein–Hawking on a stationary horizon, and conflating the two is the likeliest place to overclaim. It is a conjecture, not a theorem; do not write "guarantees." And a MOTS leaf sits at <span class="mi">θ = 0</span>, the boundary of the allowed region, where saturation is generic and the DEC decides the sign of <span class="mi">dθ/dλ</span> under perturbation. Separately, the island phenomenon is a live threat to any purely local bulk/edge partition: an entropy contribution from a region spatially disconnected from the one being described is exactly what a local no-double-counting criterion assumes away.</div>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>Bousso 1999</em> · JHEP 07, 004 <span class="chip c1">T1</span></li>
+          <li><em>'t Hooft 1993</em> · gr-qc/9310026 <span class="chip c2">T2</span></li>
+          <li><em>Susskind 1994</em> · JMP 36, 6377 <span class="chip c2">T2</span></li>
+          <li><em>Almheiri–Dong–Harlow 2015</em> · JHEP 04, 163 <span class="chip c2">T2</span></li>
+          <li><em>Almheiri et al. 2020</em> · JHEP 05, 013 <span class="chip c2">T2</span></li>
+          <li>Maldacena, MAGOO, RT, Penington <span class="chip c3">T3</span></li>
+          <li><em>Chang et al. 2025</em> · TT̄ in dS <span class="chip c4">T4</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L7</span><h3>Complementarity</h3></div>
+        <p>Susskind–Thorlacius–Uglum supply the postulate set IHD inherits wholesale, plus a working horizon response — but a Markovian one. Their Ohm law is local and instantaneous with a real, frequency-independent conductivity, which in Kubo language is a delta-function kernel: a memoryless horizon.</p>
+        <div class="eq">∇<sub>σ</sub>E + ∇<sub>t</sub>B = −4π ρ<sub>s</sub><sup>−1</sup> δ(σ−σ<sub>s</sub>) E,&nbsp;&nbsp; complete absorption at ρ = 4π
+        <span class="src">Susskind, Thorlacius &amp; Uglum 1993, Phys. Rev. D 48, 3743, eqs. (3.11)–(3.14).</span></div>
+        <p>So <span class="mi">R<sub>H</sub>(ω)</span> and HIMI are IHD's own strict generalization, and the frequency dependence needs an independent source — quasinormal ringdown is the natural completion. What the membrane paradigm <em>does</em> legitimately supply is the fluctuation half of the pair: horizon-area Brownian motion and the Einstein relation, which is the honest justification for building a Kubo construction at all.</p>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>Susskind–Thorlacius–Uglum 1993</em> · PRD 48, 3743 <span class="chip c1">T1</span></li>
+          <li><em>AMPS 2013</em> · JHEP 02, 062 <span class="chip c1">T1</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-main">
+        <div class="layer-h"><span class="layer-id">L8</span><h3>Cosmology branch</h3></div>
+        <p>The linear-perturbation spine is solid — Bardeen's gauge-invariant potentials, the Mukhanov–Sasaki variable from both parents, and the conserved curvature perturbation. That gives a sharp target: exact super-horizon conservation of <span class="mi">ζ</span> makes "no information flux" a theorem, so any IHD memory term must appear as a violation and is immediately falsifiable.</p>
+        <div class="eq">ζ = ⅔ (H<sup>−1</sup>Ψ̇ + Ψ)/(1+w) + Ψ,&nbsp;&nbsp; v″ + (c<sub>s</sub>²k² − z″/z) v = 0
+        <span class="src">Mukhanov, Feldman &amp; Brandenberger 1992, Phys. Rep. 215, 203, eq. (6.58) and ch. 11.</span></div>
+        <div class="gap"><b>This branch cannot be grounded on this cluster.</b> Nine of eleven documents never write "event horizon" or "apparent horizon" at all; none discusses horizon area, temperature, or entropy. The literature here is careful in the opposite direction — Bardeen substitutes an "effective particle horizon" when <span class="mi">w &lt; −1/3</span>, and MFB deliberately say "Hubble radius." There is no bridge from Hubble crossing to a thermodynamic surface. Worse, Chung, Yoo and Zhou show that super-Hubble <span class="mi">ζ</span> is a spatial dilatation — effectively a gauge mode — protected by a Ward identity: a diffeomorphism-violating estimate inflates the cross-correlation by a factor of ~10⁵. Any cosmological information-memory term must respect that identity or explicitly break diffeomorphism invariance. Before any cosmological <span class="mi">I<sub>H</sub></span> statement, Gibbons–Hawking, Bousso and the apparent-horizon Clausius literature have to be bolted on.</div>
+      </div>
+      <div class="anchors">
+        <p>Anchors</p>
+        <ul>
+          <li><em>MFB 1992</em> · Phys. Rep. 215, 203 <span class="chip c1">T1</span></li>
+          <li><em>Bardeen 1980</em> · Phys. Rev. D 22, 1882 <span class="chip c1">T1</span></li>
+          <li><em>Sasaki 1986</em> · PTP 76, 1036 <span class="chip c1">T1</span></li>
+          <li><em>Chung–Yoo–Zhou 2013</em> · PRD 87, 123502 <span class="chip c2">T2</span></li>
+          <li><em>Uggla–Wainwright 2011</em> · arXiv:1102.5039 <span class="chip c2">T2</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REGISTER ============ -->
+  <section id="register">
+    <h2><span class="num">05</span>Full register</h2>
+    <hr class="hr">
+    <ul class="legend">
+      <li><span class="chip c1">T1</span> <b>Load-bearing</b> Primary, refereed, can carry a derivation.</li>
+      <li><span class="chip c2">T2</span> <b>Supporting</b> Solid specialist work; safe if attributed, not a foundation.</li>
+      <li><span class="chip c3">T3</span> <b>Pointer only</b> Cite as an example of an approach, or for its bibliography.</li>
+      <li><span class="chip c4">T4</span> <b>Do not cite</b> Fails on its own equations, its venue, or both.</li>
+    </ul>
+
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>Work</th><th>Reference</th><th>Tier</th><th>Role in IHD</th></tr></thead>
+      <tbody>
+        <tr class="sec"><td colspan="4">L0 · Information axioms</td></tr>
+        <tr><td class="work">Shannon, <em>A Mathematical Theory of Communication</em></td><td class="ref">BSTJ 27, 379 (1948)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Uniqueness of the measure; capacity as a rate for t<sub>E</sub></td></tr>
+        <tr><td class="work">Jaynes, <em>Information Theory and Statistical Mechanics</em></td><td class="ref">Phys. Rev. 106, 620 (1957)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">MaxEnt origin of the Jewel distribution; ∂²lnZ as G<sub>I</sub>'s ancestor</td></tr>
+        <tr><td class="work">Jaynes, same paper — duplicate scan</td><td class="ref">Phys. Rev. 106, 620</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Cleaner Appendix A; flag as duplicate, do not double-count</td></tr>
+        <tr><td class="work">Landauer, <em>Irreversibility and Heat Generation</em></td><td class="ref">IBM JRD 5, 183 (1961)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Erasure cost by merge multiplicity — template for the excess kernel</td></tr>
+        <tr><td class="work">Bennett, <em>The Thermodynamics of Computation</em></td><td class="ref">IJTP 21, 905 (1982)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Charge falls at erasure, not measurement; algorithmic-entropy bracket</td></tr>
+        <tr><td class="work">Callen &amp; Welton, <em>Irreversibility and Generalized Noise</em></td><td class="ref">Phys. Rev. 83, 34 (1951)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">FDT; passivity as the source of the History Exchange bound</td></tr>
+        <tr><td class="work">von Neumann, <em>Mathematical Foundations of QM</em></td><td class="ref">Princeton 2018 / 1932</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">T1 as a work; extraction stops at p. 12 — re-extract before citing</td></tr>
+
+        <tr class="sec"><td colspan="4">L1 · Response and memory</td></tr>
+        <tr><td class="work">Mori, <em>Transport, Collective Motion, Brownian Motion</em></td><td class="ref">PTP 33, 423 (1965)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">GLE, second FDT, dressed resolvent, BKM inner product derived</td></tr>
+        <tr><td class="work">Mori, <em>Continued-Fraction Representation</em></td><td class="ref">PTP 34, 399 (1965)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Constructive Σ from static data; truncation poles as ringdown</td></tr>
+        <tr><td class="work">Zwanzig, <em>Memory Effects in Irreversible Thermodynamics</em></td><td class="ref">Phys. Rev. 124, 983 (1961)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Time-resolved Onsager symmetry of the kernel; memory ≡ ω-dependence</td></tr>
+        <tr><td class="work">Kubo, <em>Statistical-Mechanical Theory I</em></td><td class="ref">JPSJ 12, 570 (1957)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Kubo formula for R<sub>H</sub>(ω); canonical correlation. Scan — OCR pending</td></tr>
+        <tr><td class="work">Onsager, <em>Reciprocal Relations II</em></td><td class="ref">Phys. Rev. 38, 2265 (1931)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">General reciprocity; field-reversal caveat for a rotating horizon</td></tr>
+        <tr><td class="work">Onsager, <em>Reciprocal Relations I</em></td><td class="ref">Phys. Rev. 37, 405 (1931)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Passivity inequality; regression hypothesis</td></tr>
+        <tr><td class="work">Kubo, Yokota &amp; Nakajima, <em>Theory II</em></td><td class="ref">JPSJ 12, 1203 (1957)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Thermal-disturbance response — poses IHD's actual problem. Scan</td></tr>
+        <tr><td class="work">Nakajima, <em>Quantum Theory of Transport Phenomena</em></td><td class="ref">PTP 20, 948 (1958)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Nakajima–Zwanzig projection; boundary-condition method</td></tr>
+        <tr><td class="work">Grabert, <em>Projection Operator Techniques</em></td><td class="ref">STMP 95, Springer (1982)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Maximum-entropy projector — the right home for an E<sub>acc</sub> projector</td></tr>
+
+        <tr class="sec"><td colspan="4">L2 · Modular theory</td></tr>
+        <tr><td class="work">Araki, <em>Relative Entropy of States of vN Algebras</em></td><td class="ref">Publ. RIMS 11, 809 (1976)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Trace-free relative entropy — the only entropy that survives type III₁</td></tr>
+        <tr><td class="work">Araki, <em>Relative Hamiltonian</em></td><td class="ref">Publ. RIMS 9, 165 (1973)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Connes cocycle; expansional → Duhamel kernel → BKM</td></tr>
+        <tr><td class="work">Bisognano &amp; Wichmann, <em>Hermitian scalar field</em></td><td class="ref">JMP 16, 985 (1975)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Modular flow = boost; fixes the accessibility flow rate at 2π</td></tr>
+        <tr><td class="work">Bisognano &amp; Wichmann, <em>Quantum fields</em></td><td class="ref">JMP 17, 303 (1976)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Survives fermionic matter; γ = V(e₃, iπ) fixes the 2π</td></tr>
+        <tr><td class="work">Casini, <em>Relative entropy and the Bekenstein bound</em></td><td class="ref">CQG 25, 205021 (2008)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Vacuum-subtraction regularization of I<sub>H</sub>. Contains no 1/4</td></tr>
+        <tr><td class="work">Faulkner &amp; Hollands, <em>Approximate recoverability II</em></td><td class="ref">LMP 112, 26 (2022)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Rigorous KMS inner product; a modular-time kernel fixed by theorem</td></tr>
+
+        <tr class="sec"><td colspan="4">L3 · Accessibility basis</td></tr>
+        <tr><td class="work">Zurek, <em>Decoherence, einselection…</em></td><td class="ref">Rev. Mod. Phys. 75, 715 (2003)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Pointer condition, predictability sieve, redundancy ratio</td></tr>
+        <tr><td class="work">Zurek, <em>Decoherence and the Transition…</em></td><td class="ref">Los Alamos Sci. 27 (2002)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Exposition only; superseded technically by the RMP</td></tr>
+
+        <tr class="sec"><td colspan="4">L4 · Null geometry</td></tr>
+        <tr><td class="work">Penrose, <em>Gravitational Collapse and Space-Time Singularities</em></td><td class="ref">PRL 14, 57 (1965)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Trapped surface — the definition the MOTS leaf is the marginal case of</td></tr>
+        <tr><td class="work">Raychaudhuri, <em>Relativistic Cosmology I</em></td><td class="ref">Phys. Rev. 98, 1123 (1955)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">The focusing equation. <b>Mis-filed</b> — belongs here, not in cosmology</td></tr>
+        <tr><td class="work">Hopfmüller, <em>Canonical Structure on Null Surfaces</em></td><td class="ref">Waterloo thesis (2020)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Shear as canonical momentum; bulk/corner split. Cite the journal papers</td></tr>
+        <tr><td class="work">Jeans, <em>The Stability of a Spherical Nebula</em></td><td class="ref">Phil. Trans. A 199, 1 (1902)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Gravitational instability criterion. Image-only scan — OCR pending</td></tr>
+        <tr><td class="work">Clarke, <em>Singularities in Globally Hyperbolic Space-Time</em></td><td class="ref">CMP 41, 65 (1975)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Hygiene: the interior singularity is real. <b>Not</b> Hawking's theorem</td></tr>
+        <tr><td class="work">Mandal, <em>Classification of quantum states / NEC</em></td><td class="ref">arXiv:2109.05321 (2021)</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">Right question, non-covariant subtraction. Route NEC input via ANEC/QNEC</td></tr>
+
+        <tr class="sec"><td colspan="4">L5 · Horizon thermodynamics</td></tr>
+        <tr><td class="work">Jacobson, <em>Thermodynamics of Spacetime</em></td><td class="ref">PRL 75, 1260 (1995)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">The licence for the whole quasi-local programme; fixes the 1/4</td></tr>
+        <tr><td class="work">Hawking, <em>Particle Creation by Black Holes</em></td><td class="ref">CMP 43, 199 (1975)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">T = κ/2π, greybody factors, the evaporation clock — and the MOTS objection</td></tr>
+        <tr><td class="work">Bekenstein, <em>Black Holes and Entropy</em></td><td class="ref">PRD 7, 2333 (1973)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">I<sub>H</sub> as inaccessible information. His own η = ln2/8π, not 1/4</td></tr>
+        <tr><td class="work">Unruh, <em>Notes on Black Hole Evaporation</em></td><td class="ref">PRD 14, 870 (1976)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">The local-wedge bridge; KMS reference state. Blank scan — OCR pending</td></tr>
+        <tr><td class="work">Page, <em>Information in Black Hole Radiation</em></td><td class="ref">PRL 71, 3743 (1993)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Horizon-agnostic; sets t<sub>E</sub> structure; non-analyticity limit on Σ</td></tr>
+        <tr><td class="work">Corichi, Díaz-Polo &amp; Fernández-Borja, <em>Entropy quantization</em></td><td class="ref">PRL 98, 181301 (2007)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Isolated-horizon existence proof for a quasi-local S = A/4; ladder in g<sub>I</sub></td></tr>
+        <tr><td class="work">Gibbons &amp; Hawking, <em>Cosmological event horizons</em></td><td class="ref">PRD 15, 2738 (1977)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Two-horizon first law; observer-dependence of what is inaccessible</td></tr>
+        <tr><td class="work">Bekenstein, <em>Universal upper bound</em></td><td class="ref">PRD 23, 287 (1981)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Capacity ceiling. Use Casini's relative-entropy form, not eq. (1)</td></tr>
+
+        <tr class="sec"><td colspan="4">L6 · Entropy bounds and holography</td></tr>
+        <tr><td class="work">Bousso, <em>A covariant entropy conjecture</em></td><td class="ref">JHEP 07, 004 (1999)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">The only background-free bound; names the MOTS case explicitly</td></tr>
+        <tr><td class="work">'t Hooft, <em>Dimensional Reduction in Quantum Gravity</em></td><td class="ref">gr-qc/9310026 (1993)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Provenance of I<sub>H</sub> as a d.o.f. count. Gives ≤, not equality</td></tr>
+        <tr><td class="work">Susskind, <em>The World as a Hologram</em></td><td class="ref">JMP 36, 6377 (1995)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Focusing theorem does the work; the screen construction does not transfer</td></tr>
+        <tr><td class="work">Almheiri, Dong &amp; Harlow, <em>Bulk locality and QEC</em></td><td class="ref">JHEP 04, 163 (2015)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Complementary recovery as the real no-double-counting theorem</td></tr>
+        <tr><td class="work">Almheiri et al., <em>Replica wormholes</em></td><td class="ref">JHEP 05, 013 (2020)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Least AdS-dependent; islands threaten local bulk/edge partition</td></tr>
+        <tr><td class="work">Maldacena, <em>The Large N Limit</em></td><td class="ref">ATMP 2, 231 (1998)</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">Existence proof only. Never load-bearing</td></tr>
+        <tr><td class="work">Aharony et al., <em>Large N Field Theories</em></td><td class="ref">Phys. Rep. 323, 183 (2000)</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">Value is its own caveat: AdS area laws are partly geometric artifact</td></tr>
+        <tr><td class="work">Ryu &amp; Takayanagi, <em>Holographic Derivation of EE</em></td><td class="ref">PRL 96, 181602 (2006)</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">Where area becomes equality — but only with AdS + large N</td></tr>
+        <tr><td class="work">Penington, <em>Entanglement wedge reconstruction</em></td><td class="ref">JHEP 09, 002 (2020)</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">QES form is importable; the Page-time transition is not</td></tr>
+        <tr><td class="work">Chang, He, Liu &amp; Zhao, <em>Holographic TT̄ deformation</em></td><td class="ref">PRD 112, 026013 (2025)</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">Cautionary datum: a finite cutoff screen costs locality; imaginary c in dS</td></tr>
+
+        <tr class="sec"><td colspan="4">L7 · Complementarity</td></tr>
+        <tr><td class="work">Susskind, Thorlacius &amp; Uglum, <em>The stretched horizon</em></td><td class="ref">PRD 48, 3743 (1993)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">The postulate set; a Markovian membrane response; negative bulk viscosity</td></tr>
+        <tr><td class="work">Almheiri, Marolf, Polchinski &amp; Sully, <em>Firewalls</em></td><td class="ref">JHEP 02, 062 (2013)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Binding constraint; indifferent to the MOTS choice</td></tr>
+
+        <tr class="sec"><td colspan="4">L8 · Cosmology branch</td></tr>
+        <tr><td class="work">Mukhanov, Feldman &amp; Brandenberger</td><td class="ref">Phys. Rep. 215, 203 (1992)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">v, z, ζ. The falsifiable target for a cosmological memory term</td></tr>
+        <tr><td class="work">Bardeen, <em>Gauge-invariant cosmological perturbations</em></td><td class="ref">PRD 22, 1882 (1980)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">Φ, Ψ. Note: ζ is <b>not</b> here — that is Bardeen–Steinhardt–Turner 1983</td></tr>
+        <tr><td class="work">Sasaki, <em>Large Scale Quantum Fluctuations</em></td><td class="ref">PTP 76, 1036 (1986)</td><td class="tier"><span class="chip c1">T1</span></td><td class="role">MS variable; and the standing objection to horizon-crossing classicalization</td></tr>
+        <tr><td class="work">Chung, Yoo &amp; Zhou, <em>Isocurvature Ward identity</em></td><td class="ref">PRD 87, 123502 (2013)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Super-Hubble ζ is a dilatation — a hard constraint on cosmological flux</td></tr>
+        <tr><td class="work">Uggla &amp; Wainwright, <em>Perturbation Theory Revisited</em></td><td class="ref">arXiv:1102.5039 (2011)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role">Factorized operator 𝕃 — the natural insertion point for a memory kernel</td></tr>
+        <tr><td class="work">Braglia, <em>Initial Conditions in Scalar-Tensor DE</em></td><td class="ref">MSc thesis, Bologna (2017)</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">Only in-corpus horizon taxonomy (§1.4.1). Cite the published paper</td></tr>
+        <tr><td class="work">O'Raifeartaigh et al., <em>Einstein's 1933 cosmology review</em></td><td class="ref">preprint</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">History; Einstein's own note that ρ→∞ is a homogeneity artifact</td></tr>
+        <tr><td class="work">Kohli, <em>Past Singularities in k=0 FLRW</em></td><td class="ref">arXiv:1602.02456 (2016)</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">Compactification technique only; conflates WEC with NEC, Λ≥0 with Λ&gt;0</td></tr>
+        <tr><td class="work">Vázquez, <em>Relativistic Perturbation Theory</em></td><td class="ref">lecture notes, in progress</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">Notation crib only. No independent content</td></tr>
+        <tr><td class="work">Porcelli &amp; Scibona, <em>Large-Scale Structure Formation</em></td><td class="ref">Int. J. Geosci. 5, 634 (2014)</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">Predatory venue; internally inconsistent ℛ/ζ signs</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- ============ MISSING ============ -->
+  <section id="missing">
+    <h2><span class="num">06</span>What is missing</h2>
+    <hr class="hr">
+    <p class="lede">Fourteen sources the corpus depends on but does not contain. Several are cited by papers in the folder and are load-bearing for claims Rev3 already makes. The first four are the urgent ones.</p>
+    <ul class="missing">
+      <li><b>Bardeen, Carter &amp; Hawking 1973</b> The four laws of black hole mechanics. Cited by nearly every L5 paper; present in the folder only through a student seminar's paraphrase.<span>Commun. Math. Phys. 31, 161</span></li>
+      <li><b>Haldane 1991 · Wu 1994</b> Fractional exclusion statistics. The Jewel distribution's own comparison anchor is absent from its own corpus.<span>PRL 67, 937 · PRL 73, 922</span></li>
+      <li><b>Petz &amp; Hasegawa; Lashkari &amp; Van Raamsdonk</b> The BKM metric as the second derivative of relative entropy. Nothing in the corpus proves this, and G<sub>I</sub>'s positivity rests on it.<span>LMP 38, 221 · JHEP 04 (2016) 153</span></li>
+      <li><b>Ashtekar &amp; Krishnan; Hayward</b> Dynamical horizons and the MOTS area-balance law. Required the moment the leaf is allowed to evolve — which finding 02 says it must.<span>Living Rev. Rel. 7, 10 · PRD 49, 6467</span></li>
+      <li><b>Jaynes 1957, Part II</b> The density-matrix MaxEnt formulation. This is the version IHD actually needs, since f = ⟨E<sub>acc</sub>⟩ is an operator expectation.<span>Phys. Rev. 108, 171</span></li>
+      <li><b>Leaver 1985</b> The continued-fraction method for quasinormal modes — the source of the benchmark (2,2,0) pole, and the thing to compare Mori's continued fraction against.<span>Proc. R. Soc. A 402, 285</span></li>
+      <li><b>Hollands &amp; Sanders; Sewell</b> Curved-spacetime Bisognano–Wichmann. Without it the modular-flow-equals-boost transfer to a horizon is unlicensed.<span>Ann. Henri Poincaré · Phys. Lett. A 79, 23</span></li>
+      <li><b>Hawking 1967</b> The singularity theorem proper. The file with that shape is Clarke 1975, which asks a different question.<span>Proc. R. Soc. A 300, 187</span></li>
+      <li><b>Wald 1993; Iyer &amp; Wald 1994</b> Entropy as a Noether charge — the general-covariance route to the 1/4 and the natural companion to Jacobson.<span>PRD 48, R3427 · PRD 50, 846</span></li>
+      <li><b>Faulkner, Lewkowycz &amp; Maldacena; Jacobson 2016</b> First law of entanglement → linearized Einstein; entanglement equilibrium. The refereed version of the decoherence-sources-stress-energy motif.<span>JHEP 11 (2013) 074 · PRL 116, 201101</span></li>
+      <li><b>Bousso et al., quantum focusing / QNEC</b> The proved successors to the covariant bound, and the right home for IHD's energy-condition input.<span>PRD 93, 064044</span></li>
+      <li><b>Damour 1979; Price &amp; Thorne 1986</b> The membrane paradigm's own primaries — the frequency-dependent horizon response the STU delta-kernel does not supply.<span>thesis · PRD 33, 915</span></li>
+      <li><b>Bardeen, Steinhardt &amp; Turner 1983</b> Conservation of ζ. MFB credit it; Bardeen 1980 does not contain it.<span>PRD 28, 679</span></li>
+      <li><b>Lifshitz 1946</b> The origin of cosmological perturbation theory, referenced by every L8 paper and present in none of them.<span>J. Phys. USSR 10, 116</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ EXCLUDED ============ -->
+  <section id="excluded">
+    <h2><span class="num">07</span>Excluded set</h2>
+    <hr class="hr">
+    <p class="lede">Eleven documents that should not enter a formalism bibliography. Each was read; the grounds are specific, not venue-based. Three of them fail on their own equations in ways a referee would catch in under a minute.</p>
+
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>Work</th><th>Venue</th><th>Tier</th><th>Grounds</th></tr></thead>
+      <tbody>
+        <tr><td class="work">Shimizu, <em>Information Flux Theory</em></td><td class="ref">Zenodo, self-deposited</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">Born rule "proved" by assuming it; κ defined as the mass ratio then "predicted," giving χ² ≈ 10⁻²⁰ from a tautology; β = 0 claimed while mistaking the 2-to-3-loop difference for the total measured running of α<sub>s</sub></td></tr>
+        <tr><td class="work">Seshavatharam &amp; Lakshminarayana, <em>Gödel–Planck–Hubble</em></td><td class="ref">Athens J. Sci. 6, 211 (2019)</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">Four asserted relations, no derivation; the authors ask readers "not to show more focus on" the key equations; recombination off by a factor of 19; superluminal expansion unremarked</td></tr>
+        <tr><td class="work">Meitei et al., <em>Varying G and Λ</em></td><td class="ref">East Eur. J. Phys. 1, 14 (2026)</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">ρ−p written as (W−1)ρ and ρ+3p as (W+3)ρ; the SEC/DEC conclusions come out exactly backwards and contradict the paper's own accelerated expansion. No Ġ/G bound anywhere</td></tr>
+        <tr><td class="work">Bin Li, <em>Chronon Phase Transition Cosmology</em></td><td class="ref">Preprints.org, not reviewed</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">The one load-bearing derivation obtains an exponential profile then asserts it "is well approximated by" a power law at large radius; the horizon problem is solved by a correlation length that cannot exceed the causal horizon</td></tr>
+        <tr><td class="work">Socolovsky, <em>Quantum Propagators for Geodesic Congruences</em></td><td class="ref">Theor. Phys. 6, 9 (2021), ISP</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">Predatory venue; eq. (34) fails the paper's own Raychaudhuri equation; nonsensical radial ranges. For the oscillator form cite Kar &amp; Sengupta or Tipler</td></tr>
+        <tr><td class="work">Meyer, <em>Black Holes, Entropy and the Third Law</em></td><td class="ref">self-published</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">Inner-horizon-as-negentropy asserted, not derived; mass-inflation instability unmentioned; promotes a private framework. Not the BCH paper despite the title</td></tr>
+        <tr><td class="work">Albanay, <em>Black Hole Entropy</em></td><td class="ref">Leipzig seminar report (2015)</td><td class="tier"><span class="chip c4">T4</span></td><td class="role">Unrefereed student report with derivation errors and the false claim that Hawking radiation violates energy conservation. Useful only as an index to primary sources</td></tr>
+        <tr><td class="work">Kazlauskas, <em>A VP Cosmological Model</em></td><td class="ref">self-published (2026)</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">Competent dimensional work and an exemplary falsification list, but the trajectory is prescribed and the potential reconstructed to match; the promised MCMC was never run. Use its bibliography</td></tr>
+        <tr><td class="work">Kumar et al., <em>Finsler–Randers in Brans–Dicke</em></td><td class="ref">SSRN, not reviewed</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">Real group, sound geometry, near-zero physical content: Λ = ±3K is empty notation, the ansatz violates its own weak-anisotropy condition at large t, and abstract and conclusion disagree. Use its bibliography</td></tr>
+        <tr><td class="work">Marozau, <em>Closed-System Quantum-Gravitational Mechanism</em></td><td class="ref">TechRxiv, not reviewed</td><td class="tier"><span class="chip c3">T3</span></td><td class="role">The most honest of the set — correct conventions, a self-authored risk register, real falsification channels — but L<sub>ent</sub> is never written down and T<sup>ent</sup> is probably double-counted against ⟨T̂⟩. Cite the refereed originals instead</td></tr>
+        <tr><td class="work">Gorard, <em>Wolfram Model Systems</em></td><td class="ref">HAL preprint (2023)</td><td class="tier"><span class="chip c2">T2</span></td><td class="role"><b>Retained.</b> Rigorous and repeatedly self-limiting; cite for the discrete/continuum obstruction analysis, not for a "discrete singularity theorem," and attribute the convergence-to-GR premise as an assumption</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <p class="foot">Compiled 27 August 2026 from the 71 documents in <span class="m">Foundational Docs</span>, read in full against the Rev3 spine. Quotations were checked verbatim against the extracted text — including Jacobson's "not necessary that the horizon be a black hole event horizon," Bousso's "marginally outer trapped and possesses three light-sheets," the Aharony et al. caveat, Chung et al.'s "freezes out after its horizon exit, after which it can be effectively treated as a gauge mode," and Bekenstein's <span class="m">f(α) = (½ln2)ħ⁻¹α</span>, which gives η = ln2/8π. The four image-only scans have since been recovered by OCR and their citations confirmed at source: Unruh, <span class="m">Phys. Rev. D 14, No. 4, 870 (15 Aug 1976)</span>, with the Unruh temperature <span class="m">a/2π</span> in flat spacetime; Kubo, <span class="m">J. Phys. Soc. Jpn. 12, No. 6 (June 1957)</span>, received 2 March 1957; the Kubo–Yokota–Nakajima companion; and Jeans, <span class="m">Phil. Trans. R. Soc. A</span>, paper I, communicated by G. H. Darwin, read 20 June 1901, revised 28 Feb 1902. Their prose is now searchable but the typeset mathematics survives OCR poorly, so any equation lifted from these four must still be read off the PDF before it enters the formalism. Layer assignments and tiers are the reviewer's; the IHD revision documents were not yet available in the project when this was written and will be merged in the next pass.</p>
+
+  </main>
+</div>
+</div>

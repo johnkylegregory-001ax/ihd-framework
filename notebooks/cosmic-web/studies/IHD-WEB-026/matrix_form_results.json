@@ -1,0 +1,26 @@
+{
+  "study": "IHD-WEB-026 matrix correction",
+  "errors": {
+    "N_vs_independent_real_covariance": 8.899114524108741e-16,
+    "M_vs_independent_real_covariance": 3.554447978966673e-16,
+    "N_Hermitian": 2.498001805406602e-16,
+    "M_symmetric": 1.2412670766236366e-16,
+    "Bogoliubov_normal_identity": 4.440892098500626e-16,
+    "Bogoliubov_pair_identity": 5.551115123125783e-17,
+    "lower_Bogoliubov_blocks": 6.206335383118183e-17,
+    "thermal_matrix_reduction": 6.661428497319261e-16,
+    "single_mode_N_reduction": 4.336808689942018e-19,
+    "single_mode_M_reduction": 2.2887833992611187e-16,
+    "stress_basis_invariance_relative": 6.491548049877479e-16
+  },
+  "noncommutation_norm": 0.10086768631699924,
+  "initial_pair_covariance_norm": 0.9105658220353468,
+  "required_background": {
+    "F_I": 0.9809739087435605,
+    "dF_I_dln_a": -0.0063989987192796865,
+    "pressure_over_epsilon_I": -0.9788409091704673,
+    "w_I_required": -0.9978256306777565,
+    "assumption": "Constant epsilon_I and separate conservation of the adopted dressed background."
+  },
+  "conclusion": "Full matrix propagation agrees with independent real canonical propagation. A fixed change of basis preserves stress and cannot repair the failed trial-state source."
+}

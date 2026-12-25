@@ -1,0 +1,32 @@
+{
+  "id": "DESI-FSH-002",
+  "arxiv_id": "2610.10530",
+  "research_category": "02_DESI_FULL_SHAPE_AP",
+  "secondary_categories": [],
+  "ihd_relevance": "Full-shape/AP information may constrain IHD expansion and growth after model-dependent template assumptions are rederived.",
+  "verification_status": "VERIFIED",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/DESI-FSH-002",
+  "associated_datasets": [],
+  "associated_code": [],
+  "canonical_source_url": "https://arxiv.org/abs/2610.10530",
+  "title": "Constraints on Primordial Oscillatory Features from the Power Spectrum and Bispectrum of Redshift-Space Galaxy Clustering in DESI DR1",
+  "authors": [
+    "Shi-Fan Chen",
+    "Anton Chudaykin",
+    "Mikhail M. Ivanov",
+    "Oliver H. E. Philcox",
+    "Mario Ballardini"
+  ],
+  "date": "2026-10-07",
+  "updated": "2026-10-07T17:58:23Z",
+  "arxiv_version": "v1",
+  "doi": "",
+  "pdf_source_url": "https://arxiv.org/pdf/2610.10530v1",
+  "associated_dataset_ids": [],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "product_availability_note": "Official DESI DR1 power-spectrum likelihoods are local; paper-specific bispectrum feature likelihood is not.",
+  "pdf_location": "02_DESI_FULL_SHAPE_AP/2026_Chen_DESI_Primordial_Oscillatory_Features_arxiv261010530v1.pdf",
+  "pdf_sha256": "3f47c17d4ed60d7c8d3a9c6351366f984c9ce7e8f39e124608c9971f52e4717d",
+  "pdf_pages": 18,
+  "pdf_bytes": 1779904
+}

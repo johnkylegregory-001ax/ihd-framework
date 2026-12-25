@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+
+Notebook[{
+Cell["JWL M04C - Cycles, Virial Structure, And Thermodynamic Geometry", "Title"],
+Cell["Status: scaffold only. Do not treat this notebook as executed evidence until it is run in Mathematica and reviewed.", "Text"],
+Cell["Mathematica companion for cycle weights, virial coefficients, independent g, and thermodynamic geometry after 4B promotion.", "Subtitle"],
+Cell["1. Promotion Dependency", "Section"],
+Cell["M04C starts only after M04B/Python 4B validates a thermodynamic object. If 4B rejects ZJ, this notebook becomes a negative-result ledger.", "Text"],
+Cell["2. Cycle Functional", "Section"],
+Cell["ClearAll[Jcycle, XiJ];
+XiJ[z_, beta_, g_, ellMax_] := Sum[(z^ell/ell)*Jcycle[ell, g]*Qacc[ell*beta], {ell, 1, ellMax}];", "Input"],
+Cell["3. Virial Coefficients", "Section"],
+Cell["ClearAll[B2J, B3J, B4J, pressureSeries];
+pressureSeries[rho_, T_, g_] := kB*T*(rho + B2J[T, g]*rho^2 + B3J[T, g]*rho^3 + B4J[T, g]*rho^4);", "Input"],
+Cell["4. Independent Statistics Checks", "Section"],
+Cell["ClearAll[gOccupation, gSaddle, gVirial, gClosureResidual];
+gClosureResidual := {gOccupation - gSaddle, gOccupation - gVirial, gSaddle - gVirial};", "Input"],
+Cell["5. Thermodynamic Geometry", "Section"],
+Cell["ClearAll[metric, scalarCurvature];
+metric[coords_, logZ_] := Table[D[logZ, coords[[i]], coords[[j]]], {i, Length[coords]}, {j, Length[coords]}];
+scalarCurvature[gij_, coords_] := Missing[\"DefineMetricConventionAndCurvatureFormulaBeforeUse\"];", "Input"],
+Cell["6. M04C Gate", "Section"],
+Cell["Cycle weights must be derived, virial endpoints checked, independent g uncertainties propagated, and metric conditioning inspected before any geometric interpretation.", "Text"]
+},
+WindowTitle -> "JWL M04C - Cycles, Virial Structure, And Thermodynamic Geometry",
+StyleDefinitions -> "Default.nb"
+]

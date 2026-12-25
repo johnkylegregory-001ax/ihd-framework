@@ -1,0 +1,80 @@
+{
+  "scope": "Free scalar vacuum at one loop; direct Higgs scale and lifetime controls. Not full Standard Model, curved-state evolution, or a fit.",
+  "checks_passed": 19,
+  "checks": [
+    "no subthreshold free-scalar stress spectral weight",
+    "positive spin spectra",
+    "conformal scalar spectral factor",
+    "unit transformed spectral measure",
+    "small-momentum coefficient",
+    "independent Feynman-parameter and dispersive quadratures",
+    "positive bounded conformal form factor",
+    "monotonic approach to massless limit",
+    "massive low-momentum decoupling",
+    "large momentum-to-mass ratio limit",
+    "projected massive kernel finite at zero momentum",
+    "distributional massless limit against smooth test function",
+    "quadratic-field loop dispersion identity",
+    "analytic low-frequency loop coefficient 1",
+    "analytic low-frequency loop coefficient 2",
+    "analytic low-frequency loop coefficient 3",
+    "Compton conversion",
+    "SM Higgs lifetime conversion",
+    "galactic momentum lies in massive expansion regime"
+  ],
+  "conformal_sum_rule_C": 7.036193308495679e-05,
+  "independent_quadrature_max_error": 5.087041898832467e-13,
+  "smooth_test_mass_ratios": [
+    1.0,
+    0.1,
+    0.01,
+    0.001
+  ],
+  "smooth_test_integrals_normalized": [
+    0.003284993636734373,
+    0.9107208098469669,
+    0.9990024401645863,
+    0.9999900001921459
+  ],
+  "Higgs_mass_energy_eV": 125000000000.0,
+  "SM_predicted_width_eV": 4100000.0,
+  "Higgs_reduced_Compton_m": 1.57861584367442e-18,
+  "SM_predicted_lifetime_s": 1.6053950169534307e-22,
+  "H0_per_s": 2.1965334747398207e-18,
+  "Higgs_lifetime_times_H0": 3.5263038949187123e-40,
+  "Hubble_frequency_over_Higgs_frequency": 1.1566276775333379e-44,
+  "target_mass_density_kg_m3": 2.23684431581301e-27,
+  "target_energy_density_J_m3": 2.0103754128649564e-10,
+  "hypothetical_real_Higgs_replenishment_W_m3": 1252262148340.3254,
+  "scales": [
+    {
+      "L_kpc": 1,
+      "Q_eV_for_inverse_length": 6.394931915211005e-27,
+      "Q_over_Higgs_mass_squared": 2.617289868811795e-75,
+      "conformal_F_over_C_leading": 3.738985526873993e-76,
+      "distance_over_Higgs_exchange_range": 1.9546728824848722e+37
+    },
+    {
+      "L_kpc": 10,
+      "Q_eV_for_inverse_length": 6.394931915211004e-28,
+      "Q_over_Higgs_mass_squared": 2.6172898688117942e-77,
+      "conformal_F_over_C_leading": 3.7389855268739916e-78,
+      "distance_over_Higgs_exchange_range": 1.9546728824848724e+38
+    },
+    {
+      "L_kpc": 100,
+      "Q_eV_for_inverse_length": 6.394931915211004e-29,
+      "Q_over_Higgs_mass_squared": 2.6172898688117946e-79,
+      "conformal_F_over_C_leading": 3.7389855268739925e-80,
+      "distance_over_Higgs_exchange_range": 1.9546728824848724e+39
+    },
+    {
+      "L_kpc": 1000,
+      "Q_eV_for_inverse_length": 6.394931915211005e-30,
+      "Q_over_Higgs_mass_squared": 2.617289868811795e-81,
+      "conformal_F_over_C_leading": 3.738985526873993e-82,
+      "distance_over_Higgs_exchange_range": 1.9546728824848724e+40
+    }
+  ],
+  "warning": "Small F/C is a subtracted form-factor ratio, not a predicted missing-mass fraction. The replenishment estimate applies only to an actual population of real Higgs bosons at the target density."
+}

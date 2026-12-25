@@ -1,0 +1,12 @@
+{
+  "paper_id": "JWL-LIT-INT-003",
+  "program": "INT",
+  "notebook_identifier": "JWL-INT-003",
+  "status": "EXECUTED",
+  "results": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-INT-003/JWL-INT-003_results.json",
+  "ownership": {
+    "Mathematica": "Claude",
+    "Python": "Codex",
+    "R": "Kiro"
+  }
+}

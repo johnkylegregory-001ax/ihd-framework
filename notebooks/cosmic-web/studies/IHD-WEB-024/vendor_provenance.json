@@ -1,0 +1,14 @@
+{
+  "modules": [
+    {
+      "filename": "ihd_observation_extensions.py",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-WEB-023/vendor/ihd_observation_extensions.py",
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582"
+    },
+    {
+      "filename": "ihd_core_integrals.py",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/deliverables/IHD_Current_Toolbox_2026-12-11/observation_extensions/ihd_core_integrals.py",
+      "sha256": "b96b71a14f8db32beab5c499960bccf76405a7953a7fedf4ca527be40316a13d"
+    }
+  ]
+}

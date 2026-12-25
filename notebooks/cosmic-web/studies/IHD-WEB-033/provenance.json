@@ -1,0 +1,69 @@
+{
+  "study": "IHD-WEB-033",
+  "date_pacific": "2026-12-13",
+  "repository": "johnkylegregory-001ax/IHD",
+  "source_commit": "0d08863ca5b8fad23632c6a6c4b126dff901c22c",
+  "internal_sources": [
+    {
+      "path": "corpus/CURRENT_STATUS.md",
+      "git_blob_sha": "8be22c37e626cc4d9c5d6c9178f62a787e99fe63",
+      "read": "Accepted 16.1/16.3 baseline and open floor-mode friction"
+    },
+    {
+      "path": "analysis/revision/IHD_Revision_16_1_Microscopic_Spectrum_Open_Item_Closure_and_Energy_Floor_Closure.tex",
+      "git_blob_sha": "1bd029fa410deb5bd47f297f25c1df5cdd74a5b6",
+      "read": "Sections 10 and 13, especially ground-shift integral, bath bandwidth and undetermined friction"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-017/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "git_blob_sha": "d36113b8cd6688aa168a43d70de4e40b70f56621",
+      "read": "Coarse covariance reconstruction, reference and full metric source"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-027/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "git_blob_sha": "871818026b4c8d8045cf759913c9e09e974afc59",
+      "read": "Clock action, energy offset, tensor source and open compression"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-028/IHD-WEB-028_Joint_Metric_Response_Matching.md",
+      "git_blob_sha": "94a9b883c21077030f88bca48c21be9796590f23",
+      "read": "Inherited full source and contact conventions"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md",
+      "git_blob_sha": "805d9629f13833ccb0fb65ae8bdd36a1aaa148d2",
+      "read": "Fixed-expansion response and source-matching constraints"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-031/IHD-WEB-031_Spectral_Normalization.md",
+      "git_blob_sha": "a75e11cdfc4b47cc80a0f4304971d0811b5ad34b",
+      "read": "Previously read spectral/BKM/retarded and stationary-weight distinctions"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-032/IHD-WEB-032_Horizon_Normalization.md",
+      "git_blob_sha": "51f809e920995f13e3aa4b03ab680a20504326da",
+      "read": "Preceding bound and missing entropy/metric-energy dictionary"
+    }
+  ],
+  "primary_external_sources": [
+    {
+      "title": "Hilt, Thomas and Lutz (2011), Hamiltonian of mean force for damped quantum systems",
+      "url": "https://arxiv.org/abs/1106.1775",
+      "read": "Primary PDF sections II–III: definition and finite-coupling model"
+    },
+    {
+      "title": "Ford, Lewis and O'Connell (1988), Quantum Oscillator in a Blackbody Radiation Field. II. Direct Calculation of the Energy Using the Fluctuation-Dissipation Theorem",
+      "url": "https://doi.org/10.1016/0003-4916(88)90047-4",
+      "read": "Primary PDF sections I and III: total-minus-free-bath energy and bare energy distinction"
+    },
+    {
+      "title": "Wald (1993), Black Hole Entropy is Noether Charge",
+      "url": "https://arxiv.org/abs/gr-qc/9307038",
+      "read": "Primary PDF stationary horizon Noether-entropy construction"
+    }
+  ],
+  "scope": "Exact finite Gaussian equilibrium controls plus conditional geometric action variation; no observed data, cosmological fit or new physical bath assumption",
+  "normalization_reference": "Z_ex=Z_total/Z_free_bath at the same beta and external geometry; square-completion counterterm retained",
+  "new_IHD_physics_selected": false,
+  "assistance": "OpenAI Codex"
+}

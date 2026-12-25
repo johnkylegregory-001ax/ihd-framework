@@ -1,0 +1,5 @@
+scenario,accessibility_source,kt_positive,roots_nonnegative,horizon_domain_valid,information_cutoff_valid,source_priority,score,recommendation
+best_accessibility_aligned,True,True,True,True,True,3,8,BEST
+accessibility_tilted_spatial,True,True,True,True,True,2,7,KEEP
+identity_baseline,False,True,True,True,True,1,5,KEEP
+failed_overpolarized_Kt,False,False,False,False,False,0,0,REJECT_OR_BASELINE

@@ -1,0 +1,155 @@
+[
+  {
+    "expected_expression": "zero 2x2 matrix",
+    "measured_or_derived_expression": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "name": "G1 operator.hermitian",
+    "note": "The Pauli form is Hermitian for real d0,d1,d2,d3.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "lambda_pm = d0 +/- sqrt(d1^2 + d2^2 + d3^2)",
+    "measured_or_derived_expression": "Delta_char(lambda) = d0**2 - 2*d0*lambda - d1**2 - d2**2 - d3**2 + lambda**2; roots = d0 - sqrt(d1**2 + d2**2 + d3**2), d0 + sqrt(d1**2 + d2**2 + d3**2)",
+    "name": "G2 spectrum.characteristic_equation",
+    "note": "Roots were derived from det(O-lambda I)=0 and match the closed form.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "2*d0",
+    "measured_or_derived_expression": "2*d0",
+    "name": "G3 trace.identity",
+    "note": "Trace isolates the common spectral coefficient.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "d0**2 - d1**2 - d2**2 - d3**2",
+    "measured_or_derived_expression": "d0**2 - d1**2 - d2**2 - d3**2",
+    "name": "G4 determinant.minkowski_identity",
+    "note": "The coefficient-space invariant has algebraic Minkowski signature only.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "singular values are nonnegative by construction",
+    "measured_or_derived_expression": "s_minus=Abs(d0 - sqrt(d1**2 + d2**2 + d3**2)), s_plus=Abs(d0 + sqrt(d1**2 + d2**2 + d3**2))",
+    "name": "G5 singular_values.nonnegative",
+    "note": "The expressions are absolute eigenvalue magnitudes for Hermitian O.",
+    "residual": null,
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "s_i=sqrt(g_i)=|lambda_i|=Abs(d0 - sqrt(d1**2 + d2**2 + d3**2)), Abs(d0 + sqrt(d1**2 + d2**2 + d3**2))",
+    "measured_or_derived_expression": "det(O^dagger O - g I)=d0**4 - 2*d0**2*d1**2 - 2*d0**2*d2**2 - 2*d0**2*d3**2 - 2*d0**2*g + d1**4 + 2*d1**2*d2**2 + 2*d1**2*d3**2 - 2*d1**2*g + d2**4 + 2*d2**2*d3**2 - 2*d2**2*g + d3**4 - 2*d3**2*g + g**2; roots verified at g_i=(d0 - sqrt(d1**2 + d2**2 + d3**2))**2, (d0 + sqrt(d1**2 + d2**2 + d3**2))**2",
+    "name": "G6 singular_values_vs_abs_eigenvalues",
+    "note": "O^dagger O eigenvalues reduce to squared Hermitian eigenvalues.",
+    "residual": "0, 0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "2*E_plus*E_minus; IHD closure requires E_plus*E_minus = E_GSP^2",
+    "measured_or_derived_expression": "2*E_minus*E_plus",
+    "name": "G7 energy_metric.branch_identity",
+    "note": "The algebraic branch identity passes; matching the frozen IHD metric is a separate branch-product constraint.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "H1 requires lambda_pm to have dimension E",
+    "measured_or_derived_expression": "lambda_pm have dimension E^2 for the quadratic local operator -omega^2 K_t + k^2 K_x + M^2",
+    "name": "G8 H1_dimension_check",
+    "note": "The first-order realization is not supported by this second-order fluctuation operator without redefining the generator.",
+    "residual": "dimension mismatch",
+    "status": "FAIL",
+    "tolerance": null
+  },
+  {
+    "expected_expression": "H2 requires lambda_pm to have dimension E^2",
+    "measured_or_derived_expression": "lambda_pm have dimension E^2 for the quadratic local operator -omega^2 K_t + k^2 K_x + M^2",
+    "name": "G9 H2_dimension_check",
+    "note": "H2 is selected dimensionally by the constructed quadratic fluctuation operator, not by hard-coding the determinant.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "dimensional analysis"
+  },
+  {
+    "expected_expression": "O is PSD iff d0 >= r_d",
+    "measured_or_derived_expression": "lambda_minus = d0 - r_d",
+    "name": "G10 PSD_condition",
+    "note": "For the two-level Hermitian operator, the lower eigenvalue controls stability.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "zero 2x2 matrix",
+    "measured_or_derived_expression": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "name": "G11 commutator.cross_product_identity",
+    "note": "The accessibility operator commutes with O iff the Pauli coefficient vectors are parallel or one is zero.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "0",
+    "measured_or_derived_expression": "max|U^dagger U-I| = 3.252e-16",
+    "name": "G12 basis_overlap.unitarity",
+    "note": "A representative nonparallel Hermitian pair gives a unitary basis-overlap matrix.",
+    "residual": 3.2522817606895223e-16,
+    "status": "PASS",
+    "tolerance": 1e-12
+  },
+  {
+    "expected_expression": "0, 0",
+    "measured_or_derived_expression": "Eu(0,0)-E_GSP=0; Eg(0,0)-E_GSP=0",
+    "name": "G13 balanced_state_consistency",
+    "note": "The logarithmic coordinates recover the balanced two-sector map.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "E_spec_star^2 equals the frozen E_star^2 definition",
+    "measured_or_derived_expression": "For weights w and 1-w, Var(E)=w*(1-w)*(E_plus-E_minus)^2",
+    "name": "G14 energy_variance_closure",
+    "note": "The microscopic construction has not determined ensemble weights, so the variance closure is not manufactured.",
+    "residual": null,
+    "status": "OPEN",
+    "tolerance": null
+  },
+  {
+    "expected_expression": "A physical rho_0(E) requires derived branch dispersions E_pm(k)",
+    "measured_or_derived_expression": "Generic lambda_pm(omega,k) are derived, but no concrete K_t,K_x,M^2 coefficient functions are fixed.",
+    "name": "G15 spectral_density_available",
+    "note": "No DOS is generated because choosing coefficients would invent a dispersion.",
+    "residual": null,
+    "status": "OPEN",
+    "tolerance": null
+  }
+]

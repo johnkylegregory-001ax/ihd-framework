@@ -1,0 +1,38 @@
+{
+  "id": "DESI-LSS-001",
+  "arxiv_id": "2610.18348",
+  "research_category": "04_DESI_LSS_GROWTH",
+  "secondary_categories": [],
+  "ihd_relevance": "Structure, void or growth measurements can test IHD growth and geometry if a public likelihood is available.",
+  "verification_status": "VERIFIED",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/DESI-LSS-001",
+  "associated_datasets": [
+    "DESI_DR1_void_catalogues"
+  ],
+  "associated_code": [
+    "AVISM",
+    "AVISM_BGS_LRG_voids"
+  ],
+  "canonical_source_url": "https://arxiv.org/abs/2610.18348",
+  "title": "Structure and evolution of cosmic voids within DESI DR1",
+  "authors": [
+    "Óscar Monllor-Berbegal",
+    "Susana Planelles",
+    "Vicent Quilis"
+  ],
+  "date": "2026-10-13",
+  "updated": "2026-10-20T13:06:10Z",
+  "arxiv_version": "v2",
+  "doi": "",
+  "pdf_source_url": "https://arxiv.org/pdf/2610.18348v2",
+  "associated_dataset_ids": [
+    "DS-0029",
+    "DS-0030"
+  ],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "product_availability_note": "Public BGS/LRG clean void catalogues and reader are local; no paper-specific cosmological covariance is supplied.",
+  "pdf_location": "04_DESI_LSS_GROWTH/2026_Monllor_Berbegal_DESI_DR1_Cosmic_Voids_arxiv261018348v2.pdf",
+  "pdf_sha256": "6eca0d5b1b4d644bebe397d18e8d783e46df8b92fe85bc322def38debb25d7c4",
+  "pdf_pages": 17,
+  "pdf_bytes": 7954634
+}

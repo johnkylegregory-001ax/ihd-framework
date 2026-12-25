@@ -1,0 +1,645 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,longtable,array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr,lastpage}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\revno}{16.1}
+\newcommand{\revdate}{11 October 2026}
+\newcommand{\shorttitle}{Microscopic spectrum, open items, cells-law test, energy-floor closure}
+
+\definecolor{ihdblue}{HTML}{1F4E79}
+\definecolor{ihdgrey}{HTML}{F3F4F6}
+\definecolor{ihdline}{HTML}{9AA5B1}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textsc{Information Horizon Dynamics --- Revision \revno}}
+\rhead{\small \revdate}
+\lfoot{\small \shorttitle}
+\rfoot{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}{\large\bfseries\color{ihdblue}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=1pt,topsep=3pt,leftmargin=1.4em}
+\renewcommand{\arraystretch}{1.18}
+
+\newtcolorbox{statusbox}{colback=ihdgrey,colframe=ihdline,boxrule=0.5pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt}
+\newtcolorbox{keybox}[1]{colback=white,colframe=ihdblue,boxrule=0.7pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt,title={#1},fonttitle=\bfseries\small,coltitle=white,colbacktitle=ihdblue}
+
+\newcommand{\lab}[1]{\textsc{\small [#1]}}
+\newcommand{\der}{\lab{derived}}
+\newcommand{\std}{\lab{standard}}
+\newcommand{\aut}{\lab{author}}
+\newcommand{\num}{\lab{experiment}}
+\newcommand{\dat}{\lab{data}}
+\newcommand{\run}[1]{\textbf{#1.}}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\lP}{\ell_{\mathrm P}}
+\newcommand{\TP}{T_{\mathrm P}}
+\newcommand{\EP}{E_{\mathrm P}}
+\newcommand{\MP}{M_{\mathrm P}}
+\newcommand{\THw}{T_{\mathrm H}}
+\newcommand{\OH}{\Omega_{\mathrm H}}
+\newcommand{\kB}{k_{\mathrm B}}
+\newcommand{\Llog}{L_{\log}}
+\newcommand{\rs}{r_*}
+\newcommand{\Rbh}{R_{\mathrm{bh}}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+
+\thispagestyle{fancy}
+\vspace*{0.3cm}
+\begin{center}
+{\LARGE\bfseries\color{ihdblue} Information Horizon Dynamics}\\[6pt]
+{\Large Revision \revno}\\[10pt]
+{\large\bfseries The Microscopic Spectrum, Closure of Open Items,\\[2pt]
+the Cells-Law Test, and the Energy-Floor Closure}\\[12pt]
+{\large John Kyle Gregory}\\[3pt]
+\revdate
+\end{center}
+\vspace{2pt}
+
+\begin{statusbox}
+\textbf{Document class.} Closure and development addendum to Revision 16. It takes the open items Revision 16 listed, closes or reduces seven of them, reports a fourth predeclared test, and opens the energy-floor sector: the exact normalisation of the floor, a candidate closure for it, and the first account of its dynamics.
+
+\textbf{Accepts.} Revision 16 decisions D16-1 to D16-18 and its compliance matrix; Revision 15.4; the gate conditions PSD-1 to PSD-8 of Revision 14.9; the map mode and shape moment $M_Z$ of Revision 10.1; the relation $E_*^0=2\hbar H_\epsilon$ of Revision 15.3; Horizon Sector Rev2 eq.~123 and Rev3 \S12.
+
+\textbf{Amends.} D14.4-1: the formula for $\Llog$ now uses $\hbar$, $\Llog=\ln(\TP/T_\gamma)=73.028468$; its provenance rule stands. D16-6: the $\tfrac14$ is not an independent input.
+
+\textbf{Retires.} The coincidence N6 of Revision 16. The coefficients $12/5$ and $\sqrt6$ for the floor. The present-epoch form of the closure as a law.
+
+\textbf{Adds.} The spectrum of the horizon channel as a ladder of Ohmic baths; a shape constraint on the cosmological spectrum; the critical frequency $\omega_c=\kappa$; the law for how position on the horizon survives; a second strength law without a free number and its test; the floor as one quantum of $4\pi\kB T$ per $4\pi$ nats; the candidate closure CL-$\epsilon$ at the one-bit crossing; the dynamics of the floor as a ground-state shift.
+
+\textbf{Does not claim.} A value or lower bound of $y_0$; a derivation of the constant $K$ of CL-$\epsilon$; that the cells law is excluded for every source; a detection of any kind; that the PSD gate is closed; empirical confirmation of IHD.
+\end{statusbox}
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+\newpage
+
+%=====================================================================
+\section{Revision position and principal findings}
+
+Revision 16 gave the horizon sector a definite model and left twelve open items, N1 to N12, with the microscopic spectrum first among the things the corpus still lacked. The author asked for that spectrum and then for seven of the items by name; for the normalisation of the energy floor; and then, in turn, for the candidate equation to be pursued, for the four things a proof of it must supply, for its dynamics, and for its bandwidth. This revision records that work in the order it was done.
+
+As in Revision 16, each result is given as a derivation, the numerical experiment that checks it, and where possible a test against public data under rules frozen beforehand. Two attempts failed their own tests and are reported as such, because the failures fixed what came next.
+
+\begin{keybox}{Principal findings}
+\begin{enumerate}[leftmargin=1.2em]
+\item \textbf{The horizon channel's spectrum is fixed up to one number.} Each film is an Ohmic bath, one per bit of depth, with the same local noise on every film. Only $y_0$ is missing (Section~\ref{sec:hor}).
+\item \textbf{The cosmological spectrum must be narrow:} under about two bits wide, or the response sector freezes ($M_Z=10^{-16}$ for a spectrum that fills the support) (Section~\ref{sec:cos}).
+\item \textbf{The $\tfrac14$ is $2\pi/8\pi$:} the local temperature over Einstein's equations. It is not a separate input (Section~\ref{sec:closed}).
+\item \textbf{Position on the floor shows outside with weight $(\kappa\lP)^2\simeq1/I_H$.} This is the threshold Horizon Sector Rev2 lacked for its scrambling law (Section~\ref{sec:closed}).
+\item \textbf{A strength law with no free number was put up and tested.} A fourth predeclared test found no echo at its delay ($p=0.996$) and excludes it for three of four choices of the wave entering the horizon (Sections~\ref{sec:strength}, \ref{sec:test}).
+\item \textbf{The energy floor is one quantum of $4\pi\kB T$ for every $4\pi$ nats of its own horizon,} and an $H_0$-free value of it can only have the form $C\,\Llog^2(\kB T_\gamma)^4/(\hbar c)^3$ (Section~\ref{sec:floor}).
+\item \textbf{A closure of that form survives the data but cannot be a law at the present epoch.} It fixes when we observe, not $\epsilon_I$. Stated at the one-bit crossing it reads $H_\times=K\,L_\times H_{\gamma,\times}$ with $K=1.396\pm0.007$ (Sections~\ref{sec:closure}, \ref{sec:proof}).
+\item \textbf{The form of the closure is that of a quantum ground-state shift from a scale-free bath.} The bandwidth is the band's own width, and $K$ reduces to one friction: $K=\gamma/3\pi H_{\gamma,\times}$ (Section~\ref{sec:dyn}).
+\item \textbf{$K$ is not derived.} The friction the bath alone would give yields $K=1/\pi$, which the data exclude. The floor's mode needs a friction $4.39\pm0.02$ times larger (Section~\ref{sec:dyn}).
+\end{enumerate}
+\end{keybox}
+
+%=====================================================================
+\section{Change ledger}
+
+\subsection{The open items of Revision 16}
+
+\begin{tabularx}{\textwidth}{L{1.5cm} L{3.0cm} Y}
+\toprule
+\# & Status & Outcome \\
+\midrule
+N1 & Open; one proposal tested & $y_0$ cannot be derived from the model as adopted. Order-one normalisations are excluded or disfavoured. The cells law is tested and excluded for three of four sources. \\
+N2 & Reduced & The echo's energy is a fixed fraction of the energy of the up-going signal. What remains is the share of the merger signal that came up through the barrier. \\
+N3 & Closed as an input & $\tfrac14=2\pi/8\pi$. A count of states is still open. \\
+N4 & Explained & $\log_22\pi$ is the temperature. The $\sqrt{2\pi}$ was Planck's $h$ in place of $\hbar$ and is removed (D16.1-1). \\
+N6 & Closed & A coincidence, 0.19\% off, and absent in the frame of the films. \\
+N8 & Derived & Position survives with weight (lapse at source / lapse at viewer)$^2$. \\
+N12 & Narrowed & Modulus checked with spin; two candidate phases $24^\circ$ apart at spin 0.68; neither can move an echo by 3~ms. \\
+N5, N7, N9--N11 & Open & Unchanged. N11 now also decides the cells law's fate in light. \\
+\bottomrule
+\end{tabularx}
+
+\subsection{Items of the corpus advanced}
+
+\begin{tabularx}{\textwidth}{L{4.6cm} Y}
+\toprule
+Item & What changed \\
+\midrule
+PSD gate (Rev.~15.4) & Still open. Shape constrained; normalisation exact up to one rate; a candidate closure registered. \\
+Rev2 eq.~123, threshold $\epsilon\sim1/I_H$ & Derived (eq.~\ref{eq:threshold}). \\
+Rev3 \S33 item 4, memory spectral density & Derived for films: Ohmic, $2y_j\nu$ (eq.~\ref{eq:ohmic}). \\
+Rev.~13.2, $\delta\Sigma_A$ & Bounded: $\delta\Sigma_A\le y_0/2$. \\
+D14.4-1, formula for $\Llog$ & Amended to $\hbar$. \\
+Rev.~15.3, independent meaning of $E_*^0$ & Given: eq.~\eqref{eq:floorquanta}, and the closure of Section~\ref{sec:proof}. \\
+\bottomrule
+\end{tabularx}
+
+\subsection{Corrections to earlier statements}
+
+\begin{itemize}
+\item Revision 16 said information is mixed in depth and frozen across the sphere. That holds for transport inside a film. The field outside spreads a deposit over the sphere (Section~\ref{sec:closed}).
+\item The transfer kernels fail their energy check by 3\% to 15\% at the single frequency nearest the horizon's rotation frequency. Elsewhere the check holds to $1.5\times10^{-4}$ (median).
+\item Numbers in Revision 16 were computed with $\sqrt{2\pi}$ in the top of the band: 28 films and an onset of 235~ms for GW250114. With $\hbar$ the remnant has 30 films and the onset is 4.4~ms earlier. Every scanned window covers both.
+\item An argument that the settled ringdown alone fixes part of the echo failed its own test and is withdrawn (Section~\ref{sec:reduced}).
+\item A constant in the map mode's ground-state energy was first written without a term from the bath's cutoff. The value in eq.~\eqref{eq:mapmode} is the corrected one, confirmed numerically.
+\end{itemize}
+
+%=====================================================================
+\section{Convention: $\hbar$ at the top of the band}\label{sec:hbar}
+
+\aut\ The top energy of the band is the Planck energy built with $\hbar$, for the whole corpus. The earlier value, $\sqrt{2\pi}\,\kB\TP$, equals $\sqrt{hc^5/G}$ to seven digits: it was Planck's $h$ in place of $\hbar$. Then
+\begin{equation}
+\Llog=\ln\frac{\TP}{T_\gamma}=73.028468\pm0.000209\ \ (105.358\ \text{bits}),\qquad \omega_c=\kappa,\qquad \text{films}=\Big\lceil\log_2\frac{\kB T_{\rm sky}}{\hbar\kappa}\Big\rceil .
+\label{eq:hbarband}
+\end{equation}
+
+\num\ The background fits do not move at their precision. The DESI fits of Revision 15.4 change in the sixth decimal of $\Omega_m$ and by 0.001 in $\chi^2$; the registry's matter fraction moves from 0.307546 to 0.307715, a fortieth of $C_\Omega$. For GW250114 the adopted stack has 30 films and its onset moves from 236.0 to 231.6~ms; for the seven events of the second search the shift is 2.0 to 5.1~ms, inside every window.
+
+%=====================================================================
+\section{The spectrum of the horizon channel}\label{sec:hor}
+
+\der\ The film rule of Revision 16 is one equation, $\psi''+k^2\psi=\Pi\psi$, with
+\begin{equation}
+\Pi(k;\rs)=-\ii k\sum_j y_j\,\delta(\rs+d_j),\qquad J_j(\nu)\equiv-2\,\mathrm{Im}\,\Pi_j=2y_j\nu ,
+\label{eq:ohmic}
+\end{equation}
+which is the Schur form of Horizon Sector Rev3 \S12. Each film is an Ohmic bath with no memory of its own. What dissipates must fluctuate, and every film is at $\THw$ in terms of frequency at infinity, so its noise is
+\begin{equation}
+S_j(\nu)=\hbar J_j(\nu)\big[n(\nu)+\tfrac12\big],\qquad n(\nu)=\frac{1}{\e^{2\pi\nu/\kappa}-1},
+\end{equation}
+which is Johnson noise $2y_j\kB\THw$ for $\nu\ll\kappa$, and in local units $2y_j\kB T_j$ with $y_jT_j$ the same on every film.
+
+\num\ $\sum y_j/y_0=1.999999993$ for 28 films. The clock ratios of Rev3 \S23 are 1.386, 2.079, 2.002, 1.999 and onward, tending to 2 in units of $1/\kappa$, so the stack's kernel is a discrete comb and exponential only on average. $y_jT_j=1.6800\times10^{23}\,\mathrm{K}\times y_0$ on the films at $2^0$, $2^1$, $2^{13}$ and $2^{27}\,\lP$. The exact stack differs from the weak-film form by 1\% at $y_0=0.01$ and 9\% at 0.1.
+
+The channel's spectrum is fixed up to $y_0$.
+
+%=====================================================================
+\section{The cosmological channel: shape}\label{sec:cos}
+
+\der\ With $A(u)=2r\cosh2u$ and $r=\hbar H/E_*$ (Revision 9.1), the shape moment of Revision 10.1 is the energy-weighted mean $M_Z=\langle\operatorname{sech}2u\rangle_E$. It depends on the shape of $n_I(u)$ and not on its normalisation.
+
+\begin{tabularx}{\textwidth}{Y L{3.2cm} L{3.2cm}}
+\toprule
+Shape of $n_I(u)$ & $M_Z$ & $\omega_{\rm map}/H_0$ \\
+\midrule
+Number-flat over the whole support & $1.6\times10^{-16}$ & $1.4\times10^{8}$ \\
+Energy-flat over the whole support & $\pi/2\Llog=0.021$ & 12.6 \\
+Number-flat inside the accessible band & 0.912 & 1.92 \\
+Balance mode only & 1 & 1.83 \\
+\bottomrule
+\end{tabularx}
+
+\begin{itemize}
+\item The stress-test value $M_Z=0.8$ of Revision 10.1 needs a half-width of 0.62 in $u$. The occupied spectrum must be under about two bits wide, against a support of 105 bits. PSD-4 asks only for $0<M_Z\le1$, so this is stronger than the gate.
+\item The log-flat weight $w(q)$ behind the accessible fraction cannot be the occupation.
+\item $\operatorname{artanh}\tfrac35=\ln2$ exactly. The accessible band is one bit wide where $E_*^0=\tfrac32\hbar H$, which is the crossing of Revision 10.1 eq.~47. This revision calls it the \emph{one-bit crossing}; with $\hbar$ it lies at $z_\times=0.2218$.
+\end{itemize}
+
+%=====================================================================
+\section{Four open items closed}\label{sec:closed}
+
+\subsection{The quarter (N3)}
+
+\std\ On any sheet at lapse $\alpha$ the temperature is $\hbar\kappa/2\pi\kB\alpha$ (D16-7) and Einstein's equations give the surface pressure $\kappa/8\pi G\alpha$ with no surface energy density (D16-10). The Euler relation of a sheet in equilibrium then gives
+\begin{equation}
+\frac{s}{\kB}=\frac{p}{\kB T}=\frac{\kappa}{8\pi G\alpha}\cdot\frac{2\pi\alpha}{\hbar\kappa}=\frac{1}{4G\hbar}=\frac{1}{4\lP^2}
+\label{eq:quarter}
+\end{equation}
+at every height. So $\tfrac14=2\pi/8\pi$, and three properties of the floor are one package: it absorbs everything, it holds $\tfrac14$ nat per cell, and its viscosity per entropy is $\hbar/4\pi\kB$.
+
+\num\ $p/T=0.250000000000$ at lapses $10^{-3}$, $10^{-20}$ and $2^{-134.31}$ for spins 0, 0.68 and 0.95. This is the logic of Bekenstein and Hawking in local form. It is not a new derivation of the area law; a count of states behind the $\tfrac14$ stays open.
+
+\subsection{The critical frequency, the film count and the coincidence (N4, N6)}
+
+\der\ A wave of horizon-frame frequency $k$ has local wavelength $(2\pi\kappa/k)$ times its height, at every height. It reaches the top of the band exactly at the floor when $k=\omega_c$. With $\sqrt{2\pi}$ in the top of the band $\omega_c=\sqrt{2\pi}\,\kappa$; with $\hbar$, $\omega_c=\kappa$. Films exist while $\kB T_{\rm sky}>\hbar\omega_c$, which gives the count of eq.~\eqref{eq:hbarband}. The offset 3.98 of Revision 16 was $\log_22\pi$ for the temperature plus $\log_2\sqrt{2\pi}$ for the $h$.
+
+\num\ With the frequency at infinity, $\omega_{220}/\kappa$ crosses $\sqrt{2\pi}$ at spin 0.68763; the equal-mass remnant, at 0.68642, is 0.189\% short. In the frame of the films the same mode has $k/\kappa=0.614$ and never exceeds 1.495 at any spin. The coincidence is dismissed.
+
+\subsection{Spreading across the horizon (N8)}
+
+\std\ A charge falling past a film at height $h$ leaves on it an image of radius $\propto h\cosh\kappa t$ whose peak falls as $1/\cosh^2\kappa t$. A static multipole seen outside is $\propto(r_0-2M)$ for a source at $r_0$, exactly so for the dipole. Both give one law: the part of the image that still says where the source is has weight (lapse at the source / lapse at the viewer)$^2$.
+
+\der\ With the floor at $\lP$, each film loses two bits of position per step. A deposit stays within a patch far smaller than the horizon on every film of the stack and covers the sphere above a height $\sqrt{\lP r_H}$, about a femtometre for the GW250114 remnant. Seen from outside its position has weight
+\begin{equation}
+(\kappa\lP)^2=\frac{2\pi r_+\kappa^2}{I_H}\quad\Big(=\frac{\pi/4}{I_H}\ \text{without spin}\Big),
+\label{eq:threshold}
+\end{equation}
+reached after the fall to the floor, which is half the scrambling time. This is the resolution $\epsilon\sim1/I_H$ that Horizon Sector Rev2 eq.~123 required and did not derive.
+
+\num\ The regular multipoles match $(r-2M)P_\ell'$ to $10^{-6}$ for $\ell=1$ to 4; $(\kappa\lP)^2I_H=0.4872$ at spin 0.68; the fall takes $440.1\,GM/c^3$ against $\ln(I_H)/2\kappa=438.4$. Only the electric case was checked numerically.
+
+%=====================================================================
+\section{Two open items reduced}\label{sec:reduced}
+
+\run{The wave entering the horizon (N2)} \der\ The first echo is $\rho(k)\,\Rbh(\omega)\,Z(\omega)$, exactly so for the settled mode. \num\ An attempt to show that the settled mode alone fixes part of the echo failed: the predicted relation between echoes of the same mode switched on at three times missed by 127\%. The stack's memory decays at $\kappa/2=0.106$ and the mode at 0.082, so the response to how the wave turned on never dies away under the mode. What holds instead: for the same settled mode reached by four different rises, echo energy over source energy is 1.00, 1.05, 1.06, 0.99. The echo's energy is a fixed fraction of the energy of the up-going signal. What remains open is one function, the share of the merger signal that came up through the barrier.
+
+\run{Parity with spin (N12)} \num\ Two formulas for the modulus of the Starobinsky constant agree to seven digits at spins 0, 0.3, 0.68 and 0.9. Two splittings of it into the pair that gives the parity factor are $24^\circ$ apart at spin 0.68; choosing between them needs the film condition written for the metric with spin. Neither, nor the Sasaki--Nakamura horizon constants, can move an echo by more than $8.65\,GM/c^3$, which is 2.9~ms for GW250114 and inside every scanned window.
+
+%=====================================================================
+\section{The strength of the films}\label{sec:strength}
+
+\der\ Under the halving rule every structural result of the model is either independent of $y_0$ or holds for all $y_0\ge0$. The model as adopted cannot fix it. If no film has less viscosity per entropy than the floor, the films hold at most $2y_0I_H$ nats, which in the notation of Revision 13.2 is $\delta\Sigma_A\le y_0/2$.
+
+\dat\ The natural normalisations of the adopted law, against the tests of Revision 16:
+
+\begin{tabularx}{\textwidth}{Y L{1.3cm} L{5.6cm}}
+\toprule
+Normalisation & $y_0$ & Against the data \\
+\midrule
+The films absorb half of what passes & 0.41 & Above the seven-merger limits (0.09 to 0.29) \\
+The films' total strength equals the floor's & 0.50 & Above those and both light limits (0.16, 0.42) \\
+Unit strength where the sky's quantum tops the band & 0.59 & Above all of them \\
+One film at its largest possible absorption & 2.0 & Excluded by all \\
+\bottomrule
+\end{tabularx}
+
+\run{The cells law} A proposal the author agreed to carry beside the adopted law. The floor has $y=1$ and, per unit area, $4^j$ times the cells of the film at height $2^j\lP$. If each cell dissipates as much as one floor cell,
+\begin{equation}
+y_j=4^{-j}\quad(j\ge1),\qquad\sum_jy_j=\tfrac13 .
+\label{eq:cells}
+\end{equation}
+It has no free number: reflectivity 0.122 at the 220 mode, an echo $869.3\,GM/c^3$ after the merger, and 1.14\% of infalling light returned. In this law the films dissipate and the floor stores.
+
+%=====================================================================
+\section{The fourth predeclared test}\label{sec:test}
+
+The rules were committed (\texttt{f24e468}) before any strain was searched with the cells-law template; only simulated noise had been searched. The seven events, data and method are those of Revision 16's second search. The one scanned number is an amplitude scale $s$ on the predicted echo, with $s=1$ the prediction; it stands for the share of the signal that came up through the barrier. The contract records that the first two searches had already scanned this delay with a different template.
+
+\begin{tabularx}{\textwidth}{L{3.1cm} L{2.6cm} L{1.4cm} L{2.2cm} L{0.9cm} Y}
+\toprule
+Event & Onset, window (ms) & On-source & Background median, 90\% & $p$ & Expected SNR of the prediction (formation / peak / late) \\
+\midrule
+GW250114 & $293.6\pm10.8$ & 0.96 & 2.04, 2.89 & 0.989 & 5.13 / 3.79 / 1.63 \\
+GW230814 & $267.6\pm13.5$ & 1.72 & 2.17, 2.97 & 0.81 & 2.55 / 1.88 / 0.80 \\
+GW240920 & $340.0\pm22.9$ & 2.02 & 2.28, 3.04 & 0.70 & 2.67 / 1.99 / 0.86 \\
+GW231226 & $372.3\pm24.0$ & 2.23 & 2.26, 3.02 & 0.52 & 2.41 / 1.76 / 0.75 \\
+GW240615 & $314.5\pm22.6$ & 1.90 & 2.31, 3.07 & 0.79 & 1.68 / 1.23 / 0.52 \\
+GW150914 & $289.6\pm20.6$ & 2.33 & 2.32, 3.08 & 0.49 & 1.62 / 1.18 / 0.50 \\
+GW190521\_074359 & $382.6\pm38.7$ & 2.16 & 2.46, 3.19 & 0.73 & 1.71 / 1.27 / 0.55 \\
+\bottomrule
+\end{tabularx}
+
+\dat\ \textbf{No echo.} Combined $p=0.996$; without GW250114, 0.92.
+
+\begin{tabularx}{\textwidth}{Y L{2.6cm} L{2.6cm} L{3.4cm}}
+\toprule
+Wave entering the horizon & Limit on $s$, as run & Limit on $s$, typical & Chance of $p<0.05$ had the law been true \\
+\midrule
+From horizon formation & 0.25 & 0.46 & 99.9\% \\
+From the strain peak & 0.25 & 0.64 & 90\% \\
+From the peak, above the rotation frequency & 0.25 & 0.74 & 73\% \\
+From 10 remnant masses after the peak & 0.25 & 1.30 & 25\% \\
+\bottomrule
+\end{tabularx}
+
+\run{Reading} By the contract's rule (``as run'') all four limits are below 1 and the law is excluded. That column is not relied on: GW250114's on-source value fell at the first percentile of its background, so every added echo exceeds it and the limit sits on the bottom of the grid. The ``typical'' column replaces the on-source value by the background's median. It was added after the run and is a departure from the contract. By it the law is excluded for three sources and not for the fourth.
+
+The on-source values are low as a set: percentiles 1, 19, 30, 48, 21, 51, 27, about 1 in 18 together. No cause was found. A signal cannot lower the statistic, so this is chance or a property of the noise just after a loud event.
+
+With the Cyg~X-1 result of Revision 16, which excludes the law for a compact X-ray source inside the capture cone (1.14\% expected against a limit of 0.72\%) and allows it for a spread one, the cells law survives only if the wave entering the horizon is at the small end and the X-ray source is spread out. The adopted law is untouched: this test did not look at its delay.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../ringdown/figures/echo_search_v3.png}
+\caption{Fourth test. Left: GW250114 about the cells law's predicted onset. Middle: where each event's on-source value falls in its own background. Right: share of added echoes above the background median against the amplitude scale; the prediction is $s=1$.}
+\end{figure}
+
+%=====================================================================
+\section{The energy floor: normalisation and form}\label{sec:floor}
+
+\run{What is exact} \der\ With $E_*^0=2\hbar H_\epsilon$ (Revision 15.3), $H_\epsilon=\sqrt{8\pi G\epsilon_I/3c^2}$ the rate the floor alone would give, and $\kB T_\epsilon=\hbar H_\epsilon/2\pi$ its horizon temperature,
+\begin{equation}
+E_*^0=4\pi\,\kB T_\epsilon,\qquad\frac{\epsilon_IV_\epsilon}{E_*^0}=\frac{S_\epsilon}{4\pi},\qquad n_I=\frac{3}{4\pi}\,\frac{H_\epsilon}{c}\,\rho_I^H .
+\label{eq:floorquanta}
+\end{equation}
+The floor is one quantum of $4\pi\kB T_\epsilon$ for every $4\pi$ nats of its own horizon. \num\ The two ratios are 12.566371 and 1.000000000, and $n_I=1.407067\times10^{42}\,\mathrm{m^{-3}}$ both ways. This rests on $\zeta_I=1$. Nothing is free but $H_\epsilon$.
+
+\run{The only $H_0$-free form} \der\ The corpus's inputs that do not involve $H_0$ are $T_\gamma$ and $\TP$. So $\epsilon_I=F\,(\kB T_\gamma)^4/(\hbar c)^3$ with $F$ a function of $T_\gamma/\TP=\e^{-73}$ alone, and the data give $F\simeq8630$. A power of $\e^{-73}$ cannot give that, so $F=C\,\Llog^p$, and only $p=2$ has $C$ of order one ($C=118$, 1.62, 0.022 for $p=1,2,3$). With $H_\gamma$ the rate today's photons alone would give, $\hbar H_\gamma=\sqrt{8\pi^3/45}\,(\kB T_\gamma)^2/\EP$ exactly, and
+\begin{equation}
+\epsilon_I=c\,\Llog^2u_\gamma\iff H_\epsilon=\sqrt{c}\,\Llog H_\gamma,\qquad\sqrt{c}=1.568\ \text{to}\ 1.569\ \text{from the registry}.
+\label{eq:form}
+\end{equation}
+
+%=====================================================================
+\section{The closure at the present epoch, and why it needs a proof}\label{sec:closure}
+
+\aut\ The author chose to pursue $c=\pi^2/4$, noting its convergent series:
+\begin{equation}
+\epsilon_I=\Big(\frac{\pi\Llog}{2}\Big)^2u_\gamma=5.4935\times10^{-10}\ \mathrm{J\,m^{-3}}\ (\pm0.084\%),\qquad E_*^0=\pi\,\Llog\,\hbar H_\gamma .
+\label{eq:closure}
+\end{equation}
+
+\der\ The coefficient arises in the corpus's own mathematics in several exact ways, each checked to ten digits: as the sum of $1/n^2$ over all odd integers, the ladder on which the poles of $\operatorname{sech}2u$ and the thermal frequencies $(n+\tfrac12)\kappa$ sit; as $[\int\operatorname{sech}2u\,\dd u]^2$, the square of the integrated weight $2r/A$ that defines $M_Z$; as the variance of $2u=\ln(E_u/E_g)$ under that weight; and as $\zeta(2)+\eta(2)$, one Bose and one Fermi family. These are identities and do not derive eq.~\eqref{eq:closure}.
+
+\dat\ With eq.~\eqref{eq:form}, $H_0$ is the only free number. The likelihoods are the 13 DESI DR2 distances on the IHD background, with the sound horizon from standard early-universe physics and the nucleosynthesis baryon density; and Planck's $\Omega_mh^3$ and $\Omega_mh^2$. With $\Omega_m$ also free the pipeline gives $H_0=68.48\pm0.60$ against DESI's own $68.51\pm0.58$.
+
+\begin{tabularx}{\textwidth}{L{3.8cm} L{3.3cm} L{2.0cm} Y}
+\toprule
+$c$ & DESI + BBN: $H_0$, $\Delta\chi^2$ & Planck: $\chi^2$ & DESI + Planck: $H_0$, $\Omega_m$, $\Delta\chi^2$ \\
+\midrule
+$12/5$ & 67.12, $+8.9$ & 0.0 & 67.34, 0.3152, $+14.5$ \\
+Kernel over a finite support, 2.428 & 67.37, $+5.8$ & 0.3 & 67.57, 0.3120, $+8.5$ \\
+$\sqrt6$ & 67.56, $+4.0$ & 0.7 & 67.75, 0.3097, $+5.1$ \\
+$\pi^2/4$ & $67.73\pm0.39$, $+2.6$ & 1.3 & 67.90, 0.3077, $+2.8$ \\
+$5/2$ & 68.03, $+0.9$ & 2.6 & 68.17, 0.3041, $+0.5$ \\
+\bottomrule
+\end{tabularx}
+
+The candidate survives at about $1.7\sigma$ for one parameter fewer; $12/5$ is excluded at $3.8\sigma$; the data's own preference is $c=2.52\pm0.03$.
+
+\run{Why agreement is not evidence} \num\ In a fixed family of 1399 simple expressions, 5 land within 0.5\% of the registry's value where 4.7 are expected at random, among them $\sqrt6$ and $\pi^2/4$; twelve land within $1\sigma$ of the data's preferred value where 11.5 are expected. Only a derivation can select a constant. \aut\ The author has no reason for $\sqrt6$ and it is dropped.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../cosmology/figures/closure.png}
+\caption{The closure. Left: DESI and Planck against the coefficient at the present epoch. Middle: the coefficient at other epochs, for the registry's $\epsilon_I$. Right: $K$ for three frictions, against the value the data give (Section~\ref{sec:dyn}).}
+\end{figure}
+
+%=====================================================================
+\section{Towards a proof: the four parts}\label{sec:proof}
+
+\subsection{The link between the floor and the bath}
+
+\der\ Of the energies $T_\gamma$ and $\TP$ can make, only $(\kB T_\gamma)^2/\EP=4.5\times10^{-36}$~eV is of the order of $E_*^0$ (ratio 538); the neighbouring powers miss by $10^{29}$ and $10^{34}$. It equals $\hbar H_\gamma/\sqrt{8\pi^3/45}$ exactly. The link can only be gravitational, through the bath's own rate. $2\hbar H_\gamma$ is already a corpus object: the dressed scale $\sqrt{(E_*^0)^2+4\hbar^2H^2}$ when photons alone drive $H$.
+
+\subsection{The two powers of $\Llog$}
+
+\der\ $\epsilon_I=3c^2(E_*^0)^2/32\pi G\hbar^2$ exactly. The floor is quadratic in its own quantum, so two powers of $\Llog$ in $\epsilon_I$ are one power in $E_*^0$. Written as $E_*^0=\Llog^p\times e_p\,\hbar H_\gamma$: $e_0=229$, $e_{1/2}=26.8$ (addition in quadrature over the e-folds), $e_1=3.138$ (direct addition). Only direct addition leaves a number of order one. \aut\ That the quantum adds directly over the e-folds of the band is adopted as a postulate (D16.1-9).
+
+\subsection{The constant}
+
+\der\ With the temperature of the floor's horizon,
+\begin{equation}
+c=\frac{\pi^2}{4}\iff\kB T_\epsilon=\tfrac14\,\Llog\,\hbar H_\gamma ,
+\label{eq:quarterperfold}
+\end{equation}
+a quarter of the bath's rate quantum for each e-fold, the same $\tfrac14$ as eq.~\eqref{eq:quarter}. The registry gives 0.2496 to 0.2497 and the data $0.2527\pm0.0015$. This is a structural reason to prefer $\pi^2/4$ at the present epoch. It is not a proof.
+
+\subsection{The epoch}
+
+\der\ For constant $\epsilon_I$ the closure holds at one moment. Counting e-folds $N$ of expansion from photon--floor equality ($z_b=9.70$), it reads
+\begin{equation}
+\e^{2N}=\frac{\pi}{2}\,(L_b+N),\qquad L_b=\tfrac14\ln\frac{\pi^2\rho_{\rm P}}{15\,\epsilon_I}=70.658,
+\end{equation}
+and requires $N=2.3712$ against 2.3706 today. $L_b$ is fixed by $\epsilon_I$ alone; it is the hierarchy $\rho_{\rm P}/\epsilon_I=10^{122.93}$. As written the closure fixes the epoch of observation, to 0.07\% in scale factor, and not $\epsilon_I$. Its coefficient changes by 4\% for every 1\% of expansion. In that form it cannot be a law.
+
+\aut\ The closure is therefore registered at the epoch the corpus defines without reference to now, the one-bit crossing $E_*^0=\tfrac32\hbar H_\times$:
+\begin{equation}
+\boxed{\;H_\times=K\,L_\times\,H_{\gamma,\times}\;}\qquad\text{equivalently}\qquad E_*^0=\tfrac32K\,L_\times\,\hbar H_{\gamma,\times}.
+\label{eq:CL}
+\end{equation}
+Because the matter density decides when the crossing happens, eq.~\eqref{eq:CL} constrains $\epsilon_I$, $\Omega_m$ and $T_\gamma$ together.
+
+\dat\ With $K$ fixed and $H_0$ the only free number, DESI and Planck give $\Delta\chi^2=+0.3$ for $K=7/5$, $+1.8$ for the registry's 1.405 and $+7.3$ for $\sqrt2$. The data give
+\begin{equation}
+K=1.396\pm0.007,\qquad\text{that is}\qquad\kB T_\epsilon=(0.1667\pm0.0008)\,L_\times\,\hbar H_{\gamma,\times}.
+\end{equation}
+The best fit sits on $4\pi/9$ and on one sixth to five digits. By the count of simple constants above this carries no weight: the fit itself is uncertain by 0.5\%. $K$ is not derived, and the closure is post hoc for all present data (Revision 14.9, PSD-7).
+
+%=====================================================================
+\section{The dynamics of the floor}\label{sec:dyn}
+
+\aut\ The author takes the gain per e-fold to be a quantum mechanical effect.
+
+\subsection{The kind of effect}
+
+\der\ The form of the closure fixes it.
+\begin{itemize}
+\item \emph{A shift, not a fluctuation.} Energy shifts from independent virtual modes add directly; fluctuation amplitudes add in quadrature. The closure needs direct addition.
+\item \emph{A coupling with no scale of its own.} A shift $\sum|V_k|^2/E_k$ is equal for every e-fold of $k$ only for an Ohmic bath. That is the measure of the corpus's coarse-graining weight, $|L(q)|^2\propto1/q$, and the character of the films (eq.~\ref{eq:ohmic}).
+\item \emph{No dilution.} A ground-state shift is not an excitation. It cannot be radiated or redshifted away, as a stationary floor requires.
+\end{itemize}
+
+\subsection{The known effect of this kind}
+
+\std\ A mode of frequency $\Omega$ with friction $\gamma$ supplied by a bath of bandwidth $\omega_D$ has ground-state energy (Ford, Lewis and O'Connell 1988)
+\begin{equation}
+E_0=\frac{\hbar}{2\pi}\int_0^\infty\dd\nu\,\ln\Big[1+\frac{\Omega^2+\nu\hat\gamma(\nu)}{\nu^2}\Big]=\frac{\hbar}{2\pi}\sum_i\lambda_i\ln\frac{\omega_D}{\lambda_i}\ \longrightarrow\ \frac{\hbar\gamma}{2\pi}\ \text{per e-fold of bandwidth},
+\label{eq:flo}
+\end{equation}
+with $-\lambda_i$ the three roots of the mode's characteristic cubic. \num\ The integral and the closed form agree to $10^{-4}$ or better for four frictions and two bandwidths; with no friction $E_0=0.500000\,\hbar\Omega$; the rise per e-fold for $\gamma=3$ is 0.477465 against $3/2\pi=0.477465$.
+
+\subsection{The corpus already has the ingredients}
+
+\der\ The map mode obeys $\ddot\Phi+3H\dot\Phi+\omega_{\rm map}^2\Phi=0$ (Revision 10.1). Hubble friction is Ohmic, with $\gamma=3H$. At the one-bit crossing its decay rates are $H(\tfrac32\mp\ii\tfrac{\sqrt3}{2})$ and
+\begin{equation}
+E_0=\frac{\hbar H}{2\pi}\Big[3\ln\frac{\omega_D}{\sqrt3H}+3+\frac{\sqrt3\pi}{6}\Big].
+\label{eq:mapmode}
+\end{equation}
+The crossing condition $E_*^0=\tfrac32\hbar H$ is exactly $E_*^0=\tfrac12\hbar\gamma$: the one-bit crossing is where the floor's quantum equals the zero-point energy of the friction rate.
+
+\subsection{The bandwidth}
+
+\der\ Let the friction come from bath oscillators between $\omega_1$ and $\omega_2$, so that
+\begin{equation}
+\hat\gamma(\nu)=\frac{2\gamma}{\pi}\Big[\arctan\frac{\omega_2}{\nu}-\arctan\frac{\omega_1}{\nu}\Big].
+\end{equation}
+Between $\omega_1$ and $\omega_2$ the integrand of eq.~\eqref{eq:flo} is $\gamma/\nu$; below $\omega_1$ the bath only changes the mode's inertia. So a bath lying wholly above the mode contributes $\hbar\gamma/2\pi$ times its own logarithmic width, whatever the mode's frequency.
+
+\num\ For $\gamma/\Omega=3$ and $\omega_1/\Omega=10^4$, $E_0-\gamma L/2\pi=0.499893$, 0.499889, 0.499889 at widths $L=5$, 20 and 72.83.
+
+The band runs from $\kB T_\gamma\sim10^{-4}$~eV to $\EP$, both far above the floor's rates at $10^{-33}$~eV. So the width that enters is the band's own, $L_\times=72.83$. It is not the whole cosmological well (140 e-folds), which would need the bath to reach down to the mode. The bandwidth is fixed.
+
+\subsection{$K$ as a ratio of frictions}
+
+\der\ If the floor's quantum is that shift, $E_*^0=(\hbar\gamma/2\pi)L_\times$, then with eq.~\eqref{eq:CL} the width cancels:
+\begin{equation}
+K=\frac{\gamma}{3\pi\,H_{\gamma,\times}} .
+\label{eq:Kfriction}
+\end{equation}
+
+\begin{tabularx}{\textwidth}{Y L{2.6cm} L{4.2cm}}
+\toprule
+Friction $\gamma$ & $K$ & Against $1.396\pm0.007$ \\
+\midrule
+$3H_{\gamma,\times}$: Hubble friction if the bath alone drove the expansion & $1/\pi=0.318$ & Excluded \\
+$4H_{\gamma,\times}$: the rate at which the bath's energy density falls & 0.424 & Excluded \\
+$4\pi H_{\gamma,\times}$, which is $H_\epsilon=L_\times H_{\gamma,\times}$ exactly & $4/3$ & $9\sigma$ low \\
+$3H_\times$: the full Hubble friction at the crossing & needs $L_\times=\pi$ & Inconsistent \\
+What the data require & $1.396\pm0.007$ & $\gamma=(13.16\pm0.07)\,H_{\gamma,\times}$ \\
+\bottomrule
+\end{tabularx}
+
+\textbf{$K$ is not derived.} The bandwidth is no longer the unknown. The unknown is one number with a physical meaning: why the friction on the floor's mode is $4.39\pm0.02$ times the Hubble friction the bath alone would give.
+
+\run{Two readings closed} \der\ With the full Hubble friction, the map mode's ground-state energy equals $E_*^0$ only for a bath 2.0 to 3.0 e-folds wide, where the band is 72.8; the floor's quantum is not the map mode's whole ground-state energy. And diffusion across a band closed at the bath and absorbing at the floor gives $\Llog^2$ and the series $\sum1/(2n+1)^2$ over its modes, but needs about $10^4$ e-folds of expansion to act, where the universe has had 73.
+
+%=====================================================================
+\section{Candidate register and maturity}\label{sec:register}
+
+\begin{tabularx}{\textwidth}{L{2.0cm} Y L{2.2cm} L{4.2cm}}
+\toprule
+ID & Statement & Baseline & Status \\
+\midrule
+CS-ECHO & Echo of the adopted stack; onset now 231.6~ms for GW250114 & No echo & H2; H3 open (needs $y_0$) \\
+CS-LIGHT & Light returned after the same delay & No return & H2; H3 open \\
+CS-CELLS & Echo of the cells law, eq.~\eqref{eq:cells}: fixed delay and size & No echo & Tested. Excluded for three of four sources; in light, excluded for a compact source \\
+CL-$\epsilon$ & Closure at the one-bit crossing, eq.~\eqref{eq:CL}; at the present epoch it reads $\epsilon_I\simeq(\pi\Llog/2)^2u_\gamma$ & $\epsilon_I$ free & Form derived; $K=1.396\pm0.007$ from data, not derived; post hoc for present data \\
+\bottomrule
+\end{tabularx}
+
+Per Revision 14.8, \emph{falsifier} stays reserved for H3. CS-CELLS had a fixed value and so could be tested as one; its exclusion is conditional on the wave entering the horizon. CL-$\epsilon$ is a closure, not a signature: it can be tested only on data not yet taken, and its two readings ($\tfrac14$ now, $K$ at the crossing) cannot both be exact.
+
+%=====================================================================
+\section{Verification record added in this revision}
+
+\begin{tabularx}{\textwidth}{L{5.6cm} Y}
+\toprule
+Item & Result \\
+\midrule
+DESI DR2 + BBN on the IHD background, $\Omega_m$ free & $H_0=68.48\pm0.60$; DESI's own flat-$\Lambda$CDM value is $68.51\pm0.58$ \\
+Revision 15.4 DESI fits with $\hbar$ in $\Llog$ & $\Omega_m$ 0.30138452 $\to$ 0.30138483; $\chi^2$ changes by 0.001 \\
+Third search on simulated noise, before data & No echo: $p=0.73$. Predicted echo added: recovered at 3.69, $p=0.008$ \\
+Kernel energy balance, spins 0.64 to 0.72 & $1.5\times10^{-4}$ (median); fails by 3\% to 15\% at one frequency \\
+Ground-state energy of a damped mode & Integral and closed form agree; slope $\gamma/2\pi$ to six digits \\
+Constant in eq.~\eqref{eq:mapmode} & $(3+\sqrt3\pi/6)/2\pi=0.6218$, confirmed \\
+\bottomrule
+\end{tabularx}
+
+%=====================================================================
+\section{Append-only compliance matrix}
+
+Rows above the last rule are carried unchanged from Revision 16. Rows below it are added here.
+
+\begin{longtable}{L{2.5cm} L{4.0cm} L{2.4cm} L{5.7cm}}
+\toprule
+Rule & Requirement & \revno\ status & Disposition / location \\
+\midrule
+\endhead
+D14.3-3 & Full variance for closure significance & N/A / preserved & No $Z_\Omega$ quoted. Unchanged. \\
+D14.4-1 & $\Llog$ externally derived and used once & COMPLIED & Used again only as the same number, in the depth rule of Rev.~16 \S6; not refitted. \\
+D14.4-5 & T-B / P-B namespace wall & COMPLIED & Unchanged. \\
+D14.6-2/4 & Report ranks separately & CLOSED & Unchanged from 15.4. \\
+D14.6-7 & AIC/BIC gated & COMPLIED & None used. \\
+D14.8-7 & ``Falsifier'' reserved for H3 & COMPLIED & CS-ECHO and CS-LIGHT are candidate signatures (Section~\ref{sec:register}). \\
+Rev.~14.2 R9 & P-B0 below Stage-IV discrimination & CLOSED & Strengthened: the conserved P-B1 closure is below it too. \\
+Rev.~14.8 Sec.~11 & Computational manifest & CLOSED for DESI and for the echo instrument & Rev.~16 \S5; source excitation open (N2). \\
+D15.1-1 & Circularity measured & COMPLIED & Unchanged. \\
+D15.1-2/3 & Full theory error before $Z_\Omega$ & N/A / preserved & Unchanged. \\
+D15.1-4 & Theory as $C_\Omega(H_0)$ & COMPLIED & Unchanged. \\
+D15.1-5 & Anchor provenance and matched likelihood & PARTIAL & Unchanged. \\
+D15.1-6 & Roman card merge & CLOSED & CS-ROMAN-WEYL now closed as null. \\
+D15.1-8 & Adiabatic / nonequilibrium differ & CLOSED & Unchanged. \\
+G6 / bridge & Resolve $S_L$ & CLOSED & Unchanged. \\
+D15.3-5 & Label $E_*$ & CLOSED / superseded & Unchanged. \\
+PSD gate & Independent physical amplitude / floor & OPEN & Unchanged, and now also the gate for $y_0$ (N1). \\
+\midrule
+K-HR (14.8 \S6) & Kerr channel map & PARTIAL & Rev.~16 \S5; common phase open (N12). \\
+G3a (14.8 \S5) & Passivity & CLOSED for films & Rev.~16 \S4. \\
+C-5$'$a & E/B phase & CLOSED & Fixed by the membrane coupling; $n(a)$ open. \\
+CS-11, 11a, 11b & Pole-shift signatures & RETIRED & D16-12. \\
+Rev3 \S30--33 & Three-mode relation & RETIRED & With the pole shifts. \\
+P-B1 gates & G1, G3, G4, G5, G6, G6b, G7 & MET & Rev.~16 \S12; G2 in a weak sense. \\
+Rev.~7.1 eq.~13, 179, 181 & Curvature and shear coupling & RETIRED & Tested and failed. \\
+H3, horizon sector & Lower bound on $y_0$ & OPEN & N1. \\
+Source excitation & Wave entering the horizon & OPEN & N2. \\
+T-B1 start epoch & Where regularity is imposed & OPEN & Verification record. \\
+\midrule
+D14.4-1 & Formula for $\Llog$ & AMENDED & D16.1-1: $\ln(\TP/T_\gamma)=73.028468$. Provenance (external, used once) unchanged. \\
+D16-6 & The $\tfrac14$ taken as an input & AMENDED & D16.1-3: it follows from D16-7 and D16-10. \\
+D16-17 & Rules frozen before data & COMPLIED & Fourth test, contract commit \texttt{f24e468}. \\
+PSD gate & Independent floor & OPEN & Shape constrained; normalisation exact up to $H_\epsilon$; CL-$\epsilon$ registered, $K$ not derived. \\
+Rev2 eq.~123 & Threshold $\epsilon\sim1/I_H$ & CLOSED & Eq.~\eqref{eq:threshold}. \\
+Rev3 \S33 item 4 & Memory spectral density & CLOSED for films & Eq.~\eqref{eq:ohmic}: Ohmic, $2y_j\nu$. \\
+Rev.~13.2, $\delta\Sigma_A$ & Horizon entropy correction & BOUNDED & $\delta\Sigma_A\le y_0/2$ (D16.1-4). \\
+N3, N4, N6, N8 & The $\tfrac14$; the 3.98; the coincidence; spreading & CLOSED & Section~\ref{sec:closed}. A count of states behind the $\tfrac14$ stays open. \\
+N1, N2, N12 & Strength; horizon-going wave; phase with spin & OPEN & Reduced: Sections~\ref{sec:reduced}, \ref{sec:strength}. \\
+N5, N7, N9--N11 & Remaining items of Revision 16 & OPEN & Unchanged. \\
+CS-CELLS & Cells law & TESTED & Excluded for three of four sources (Section~\ref{sec:test}). \\
+CL-$\epsilon$ & Closure for the energy floor & CANDIDATE & Eq.~\eqref{eq:CL}; $K=1.396\pm0.007$ from data, not derived. \\
+\bottomrule
+\end{longtable}
+
+%=====================================================================
+\section{Formal Revision \revno\ decisions}
+
+\begin{description}[leftmargin=2.2cm,style=nextline,font=\normalfont\bfseries]
+\item[D16.1-1] The top of the band is the Planck energy built with $\hbar$, for the whole corpus: $\Llog=\ln(\TP/T_\gamma)=73.028468\pm0.000209$. This amends the formula of D14.4-1 and leaves its provenance rule in force. The critical frequency of a horizon is $\omega_c=\kappa$.
+\item[D16.1-2] The spectrum of the horizon channel is eq.~\eqref{eq:ohmic}: one Ohmic bath per film.
+\item[D16.1-3] The $\tfrac14$ of D16-6 is not an independent input. It follows from D16-7 and D16-10 through eq.~\eqref{eq:quarter}.
+\item[D16.1-4] The films dissipate and the floor stores. The films hold at most $2y_0I_H$ nats.
+\item[D16.1-5] N4 and N8 are recorded as derived, with eq.~\eqref{eq:threshold} supplying the threshold of Rev2 eq.~123. The coincidence N6 is dismissed.
+\item[D16.1-6] Two strength laws are carried. The halving law with $y_0$ free is the registered model. The cells law, eq.~\eqref{eq:cells}, is recorded as tested and excluded for three of four sources.
+\item[D16.1-7] The fourth test is recorded as null, with its as-run limits, its typical limits marked as added after the run, and the low on-source values stated.
+\item[D16.1-8] The normalisation of the floor is eq.~\eqref{eq:floorquanta}.
+\item[D16.1-9] The bare quantum $E_*^0$ adds directly over the e-folds of the band. This is a postulate.
+\item[D16.1-10] CL-$\epsilon$ is registered at the one-bit crossing, eq.~\eqref{eq:CL}. $K$ is not derived; the data give $1.396\pm0.007$. The form at the present epoch, eq.~\eqref{eq:closure}, is kept as its approximate reading. $\sqrt6$ and $12/5$ are dropped. The closure is post hoc for present data and the PSD gate stays open.
+\item[D16.1-11] The gain per e-fold is a quantum effect: a ground-state shift from a scale-free bath, eq.~\eqref{eq:flo}. Its bandwidth is the band's own width, and $K$ is the friction ratio of eq.~\eqref{eq:Kfriction}.
+\item[D16.1-12] Whether the cosmological horizon carries a film stack is left open.
+\item[D16.1-13] D16-17 and D16-18 stand: tests freeze their rules first, and the compliance matrix remains append-only.
+\end{description}
+
+%=====================================================================
+\section{Execution order after Revision \revno}
+
+\begin{tabularx}{\textwidth}{L{0.6cm} Y Y}
+\toprule
+\# & Action & Exit condition \\
+\midrule
+1 & Derive the friction $\gamma$ on the floor's mode, which by eq.~\eqref{eq:Kfriction} is $K$ & $\gamma=(13.16\pm0.07)H_{\gamma,\times}$ reproduced without adjustment, or the closure retired \\
+2 & Derive $y_0$ or a lower bound on it from the microscopic accessibility channel & H3 definable for CS-ECHO and CS-LIGHT \\
+3 & Obtain the horizon-going wave from inside a simulation & N2 closes; the cells law's exclusion becomes complete or is lifted \\
+4 & Write the film condition for the metric with spin & N12 and K-HR close \\
+5 & Find the cause of the low on-source values of the fourth test, or show it is chance & A statement on the background near loud events \\
+6 & Repeat the light test on a second source, with a model of the source's position & A limit that does not rest on one geometry; N11 \\
+7 & Count the states behind the $\tfrac14$ & N3 closes fully \\
+8 & N5, N7, N9, N10 of Revision 16 & Each closed or recorded as input \\
+9 & Settle where the T-B1 regular mode is started & T-B1 start epoch row closes \\
+10 & Steps 1 to 7 of Revision 15.4 & PSD gate closes \\
+\bottomrule
+\end{tabularx}
+
+%=====================================================================
+\section{Source basis and status ledger}\label{sec:sources}
+
+\begin{tabularx}{\textwidth}{L{6.2cm} Y}
+\toprule
+Source & Role in Revision \revno \\
+\midrule
+Revision 16 & The film stack, its decisions, its open items N1 to N12 and its three tests \\
+Revisions 9.1, 10.1 & The accessibility operator, the support, the map mode, $M_Z$, the one-bit crossing \\
+Revisions 14.4, 14.9 & $\Llog$ and its provenance rule; the gate conditions PSD-1 to PSD-8 \\
+Revisions 15.2, 15.3, 15.4 & The blind equation, $E_*^0$ as a function of $\epsilon_I$, the PSD gate \\
+Horizon Sector Rev2, Rev3 & The threshold of eq.~123; the block response and memory spectral density \\
+\midrule
+\multicolumn{2}{l}{\emph{Working notes, under} \texttt{analysis/}} \\
+{\small\ttfamily MICROSCOPIC\_SPECTRUM\_\allowbreak AND\_OPEN\_ITEMS.md} & Sections~\ref{sec:hor} to \ref{sec:strength} \\
+{\small\ttfamily ECHO\_SEARCH\_V3.md} & Section~\ref{sec:test} \\
+{\small\ttfamily NORMALISATION.md} & Sections~\ref{sec:floor} to \ref{sec:dyn} \\
+\midrule
+\multicolumn{2}{l}{\emph{Frozen rules, under} \texttt{analysis/ringdown/}} \\
+{\small\ttfamily ECHO\_SEARCH\_CONTRACT\_V3.md} & The fourth test (commit \texttt{f24e468}) \\
+\midrule
+Public data & LIGO strain from gwosc.org; SXS:BBH:0389; DESI DR2 distances (CobayaSampler/bao\_data); Planck 2018 parameter values; the COBE/FIRAS temperature (Fixsen 2009) \\
+\bottomrule
+\end{tabularx}
+
+\run{Reproducibility} Every number in this revision is produced by a script under \texttt{analysis/} in the repository at commit \texttt{dbc6f30} or later, run with \texttt{uv run python <script>.py}; outputs are stored beside the scripts as JSON. Search codes use fixed random seeds.
+
+\run{How this revision was prepared} The author set the postulates and made each decision marked \aut. The derivations, numerical experiments and data tests were carried out with Claude (Anthropic) and are recorded, with the corrections made along the way, in the repository's history.
+
+\run{External results used} Bekenstein (1973); Hawking (1975); Thorne, Price and Macdonald (1986); Jacobson (1995); Chandrasekhar (1983); Teukolsky and Press (1974); Ford, Lewis and O'Connell (1988); Weiss, \emph{Quantum Dissipative Systems}; Ma et al.\ (2022); Abedi, Dykaar and Afshordi (2017); Aubourg et al.\ (2015); Fixsen (2009); DESI Collaboration, DR2 (2025); Planck Collaboration (2020); LIGO--Virgo--KAGRA open data.
+
+\begin{keybox}{Revision \revno\ endpoint}
+Seven of the twelve open items of Revision 16 are closed or reduced. The horizon channel's spectrum is fixed up to the strength $y_0$, and the one strength law without a free number has been tested and is excluded unless the wave entering the horizon is small. The energy floor is normalised exactly up to one rate. That rate obeys a closure whose form is forced, whose epoch is the one-bit crossing, and whose dynamics is a quantum ground-state shift with the band as its bandwidth. One number remains underived in each sector: the strength $y_0$ of the leaf, and the friction $\gamma$ on the floor's mode, which the data put at $13.16\pm0.07$ times the bath's rate.
+\end{keybox}
+
+\end{document}

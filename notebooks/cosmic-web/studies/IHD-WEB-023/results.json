@@ -1,0 +1,123 @@
+{
+  "study": "IHD-WEB-023",
+  "date": "2026-12-11",
+  "symbolic_checks": {
+    "general_homogeneous_metric_conservation": true,
+    "canonical_transform_hamiltonian": true,
+    "transformed_second_order_frequency": true,
+    "interaction_full_stress_balance": true,
+    "pressure_budget_identity": true,
+    "moving_window_radiation_control": true
+  },
+  "independent_action_variation": {
+    "lapse": {
+      "action_derivative": -1.795674893631712,
+      "stress_integral": -1.7956748936308853,
+      "scaled_error": 4.603684481350333e-13
+    },
+    "spatial": {
+      "action_derivative": -4.2819693444821425,
+      "stress_integral": -4.281969344480988,
+      "scaled_error": 2.6964974588114767e-13
+    }
+  },
+  "evolution_checks": {
+    "independent_canonical_transform_scaled_error": 5.820786964407594e-11,
+    "max_symplectic_defect": 1.1993150916822515e-10,
+    "minimum_quantum_uncertainty_eigenvalue": -3.540122131635452e-11,
+    "max_total_local_balance_over_Hrho": 1.2917236730369342e-15,
+    "max_sector_balance_over_Hrho": 8.826250512697273e-16,
+    "max_integrated_pressure_work_relative_error": 8.276214959872257e-11,
+    "max_pressure_budget_identity_error": 4.440892098500626e-16,
+    "max_omitted_interaction_residual_over_Hrho": 0.012760482049755157,
+    "max_abs_interaction_energy_fraction": 0.04724774401882626,
+    "physical_real_modes_per_field": 123,
+    "internal_field_components": 2,
+    "total_real_oscillators": 246,
+    "includes_spatial_zero_mode": true,
+    "initial_weights": [
+      0.5,
+      0.8
+    ],
+    "volume_comoving": 248.05021344239853,
+    "a_initial": 0.25,
+    "a_final": 1.0,
+    "rho_final_over_initial": 0.013655157836502903
+  },
+  "initial_state": {
+    "N": -1.3862943611198906,
+    "a": 0.25,
+    "z": 3.0,
+    "H": 4.517554214551274,
+    "rho": 272.8815755139231,
+    "p": 85.94973632817566,
+    "w": 0.31497082998844783,
+    "w_I": -0.9976396731801643,
+    "rho_field1": 149.1806084662084,
+    "rho_field2": 123.70096704771473,
+    "rho_interaction": 0.0,
+    "p_interaction": 0.0,
+    "Q_field1": 0.0,
+    "Q_field2": 0.0,
+    "Q_interaction": 0.0,
+    "kinetic_fraction": 0.5,
+    "gradient_fraction": 0.4724562449826717,
+    "mass_fraction": 0.02754375501732821,
+    "nonzero_band_w": 0.31551929689812397,
+    "zero_mode_energy_fraction": 0.0017382990995104498,
+    "omitted_interaction_residual_over_Hrho": 0.0
+  },
+  "final_state": {
+    "N": 0.0,
+    "a": 1.0,
+    "z": 0.0,
+    "H": 1.000000000000001,
+    "rho": 3.7262409843162057,
+    "p": 0.05381350023249712,
+    "w": 0.014441765967096279,
+    "w_I": -0.9978256306777565,
+    "rho_field1": 1.035566088855007,
+    "rho_field2": 2.86673137564063,
+    "rho_interaction": -0.1760564801794313,
+    "p_interaction": 0.1760564801794313,
+    "Q_field1": 0.1433726843340253,
+    "Q_field2": -0.14841090765834716,
+    "Q_interaction": 0.005038223324321806,
+    "kinetic_fraction": 0.42955981392241427,
+    "gradient_fraction": 0.23298320718340151,
+    "mass_fraction": 0.33745697889418413,
+    "nonzero_band_w": 0.042600572110480586,
+    "zero_mode_energy_fraction": 0.04092975080829556,
+    "omitted_interaction_residual_over_Hrho": 0.001352092724417916
+  },
+  "pressure_gate": {
+    "w_I_today": -0.9978256306777565,
+    "kinetic_plus_one_third_gradient_fraction_required": 0.0010871846611217317,
+    "kinetic_fraction_upper": 0.0010871846611217317,
+    "gradient_fraction_upper": 0.003261553983365195,
+    "mass_fraction_lower": 0.9967384460166349,
+    "mu_max_scaled": 8.593076676053546,
+    "p_max_for_possible_target": 0.16768569839569353,
+    "nonzero_box_band_bound_today": -0.9305054374963129,
+    "analytic_bound_vs_generalized_eigenvalue_error": 4.440892098500626e-16
+  },
+  "moving_window_control": {
+    "rho": 0.19705045115945496,
+    "p": 0.06568348371981832,
+    "w": 0.3333333333333333,
+    "window_flux": 0.5517412632464739,
+    "flux_over_Hrho": 4.0,
+    "balance_error": 1.1102230246251565e-16,
+    "effective_bookkeeping_w": -1.0000000000000002
+  },
+  "model": {
+    "mQ_squared": 2.0,
+    "mX_squared": 2.0,
+    "v": 0.5,
+    "g": 0.9887112824277873,
+    "active_H0_km_s_Mpc": 67.8134755,
+    "alpha": 0.7057919938836978,
+    "frequency_unit_assumption": "SPR003 frequency unit identified with H0 for this diagnostic; not derived from native IHD",
+    "normalization": "hbar=c=H0=1; finite diagnostic, no asserted IHD abundance"
+  }
+}

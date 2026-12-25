@@ -1,0 +1,423 @@
+{
+  "study": "IHD-WEB-032",
+  "date_pacific": "2026-12-13",
+  "scope": "Conditional analytic and synthetic controls, no cosmological fit",
+  "assumptions": [
+    "finite fixed set of positive independent bosonic normal modes",
+    "raw canonical energy retains +1/2 per oscillator",
+    "strictly positive one-quantum gap",
+    "horizon area law and zeta_I=1 as inherited from Revision 16.1",
+    "joint horizon/state identification tested, not adopted"
+  ],
+  "symbolic_residuals": {
+    "E0_over_kT": "0",
+    "horizon_energy_count": "0",
+    "X_area_to_volume": "0",
+    "X_equals_eps_over_E0": "0",
+    "branch_A_substitution_is_identity": "0",
+    "entropy_ratio_derivative": "0",
+    "critical_action_product": "0"
+  },
+  "critical_values": {
+    "xcrit": 0.9624236501192069,
+    "nucrit": 1.118033988749895,
+    "necessary_gap_over_E0_max": 0.07658724063250828,
+    "necessary_gap_frequency_over_H_epsilon_max": 0.15317448126501657,
+    "optimized_nu": 1.1180339888656772,
+    "optimized_ratio": 0.9624236501192068,
+    "Z_single_mode_at_critical_beta": 1.0
+  },
+  "fock_controls": [
+    {
+      "cutoff": 80,
+      "mode_energy_over_gap": 1.0,
+      "log_Z": -5.551115123125783e-17,
+      "analytic_log_Z": -0.0,
+      "U_over_gap": 1.118033988749895,
+      "entropy_nats": 1.0760223524100099,
+      "entropy_over_U_in_gap_units": 0.9624236501192066,
+      "log_Z_error": 5.551115123125783e-17,
+      "gibbs_entropy_identity_error": 1.6653345369377348e-16
+    },
+    {
+      "cutoff": 80,
+      "mode_energy_over_gap": 1.7,
+      "log_Z": -0.6014773484729101,
+      "analytic_log_Z": -0.6014773484729102,
+      "U_over_gap": 1.2611039404396154,
+      "entropy_nats": 0.6122389090646994,
+      "entropy_over_U_in_gap_units": 0.48547854735215207,
+      "log_Z_error": 1.1102230246251565e-16,
+      "gibbs_entropy_identity_error": 0.0
+    },
+    {
+      "cutoff": 100,
+      "mode_energy_over_gap": 1.0,
+      "log_Z": -5.551115123125783e-17,
+      "analytic_log_Z": -0.0,
+      "U_over_gap": 1.118033988749895,
+      "entropy_nats": 1.0760223524100099,
+      "entropy_over_U_in_gap_units": 0.9624236501192066,
+      "log_Z_error": 5.551115123125783e-17,
+      "gibbs_entropy_identity_error": 1.6653345369377348e-16
+    },
+    {
+      "cutoff": 100,
+      "mode_energy_over_gap": 1.7,
+      "log_Z": -0.6014773484729101,
+      "analytic_log_Z": -0.6014773484729102,
+      "U_over_gap": 1.2611039404396154,
+      "entropy_nats": 0.6122389090646994,
+      "entropy_over_U_in_gap_units": 0.48547854735215207,
+      "log_Z_error": 1.1102230246251565e-16,
+      "gibbs_entropy_identity_error": 0.0
+    }
+  ],
+  "fock_80_100_max_difference": 0.0,
+  "density_matrix_controls": {
+    "seed": 32013,
+    "states": 32,
+    "cutoff_per_mode": 10,
+    "mode_energies_over_gap": [
+      1.0,
+      1.7
+    ],
+    "comparison_log_Z": -0.6015435360382337,
+    "min_slack": 0.6015435360382342,
+    "min_relative_entropy": 0.0,
+    "max_certificate_residual": 3.552713678800501e-15,
+    "rows": [
+      {
+        "state": 0,
+        "entropy_nats": 1.6875575197909636,
+        "U_over_gap": 2.3784754827519743,
+        "relative_entropy_to_comparison_Gibbs": 0.0,
+        "bound_slack": 0.6015435360382342,
+        "certificate_residual": 4.440892098500626e-16,
+        "off_diagonal_norm": 0.0
+      },
+      {
+        "state": 1,
+        "entropy_nats": 2.220446049250313e-16,
+        "U_over_gap": 2.6999999999999993,
+        "relative_entropy_to_comparison_Gibbs": 1.9970003192836243,
+        "bound_slack": 2.598543855321858,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.7071067811865474
+      },
+      {
+        "state": 2,
+        "entropy_nats": 2.169992378405108,
+        "U_over_gap": 3.4292854879298393,
+        "relative_entropy_to_comparison_Gibbs": 0.5288895421509183,
+        "bound_slack": 1.1304330781891538,
+        "certificate_residual": 1.7763568394002505e-15,
+        "off_diagonal_norm": 0.009313755129552813
+      },
+      {
+        "state": 3,
+        "entropy_nats": 2.2975254669597223,
+        "U_over_gap": 3.7629733108260055,
+        "relative_entropy_to_comparison_Gibbs": 0.7225055061083645,
+        "bound_slack": 1.3240490421465991,
+        "certificate_residual": 8.881784197001252e-16,
+        "off_diagonal_norm": 0.012507154762458556
+      },
+      {
+        "state": 4,
+        "entropy_nats": 2.4223879158873896,
+        "U_over_gap": 4.124217817655861,
+        "relative_entropy_to_comparison_Gibbs": 0.9453133140293994,
+        "bound_slack": 1.546856850067634,
+        "certificate_residual": 8.881784197001252e-16,
+        "off_diagonal_norm": 0.015581368142380182
+      },
+      {
+        "state": 5,
+        "entropy_nats": 2.5327511187733034,
+        "U_over_gap": 4.448177446088609,
+        "relative_entropy_to_comparison_Gibbs": 1.146736519230994,
+        "bound_slack": 1.7482800552692277,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.018557877855891195
+      },
+      {
+        "state": 6,
+        "entropy_nats": 2.6422093605948604,
+        "U_over_gap": 4.798837125155409,
+        "relative_entropy_to_comparison_Gibbs": 1.3747614456865374,
+        "bound_slack": 1.9763049817247702,
+        "certificate_residual": 8.881784197001252e-16,
+        "off_diagonal_norm": 0.0221146373604225
+      },
+      {
+        "state": 7,
+        "entropy_nats": 2.7545676370970713,
+        "U_over_gap": 5.174240216159922,
+        "relative_entropy_to_comparison_Gibbs": 1.6236999822949216,
+        "bound_slack": 2.2252435183331554,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.02464853753222457
+      },
+      {
+        "state": 8,
+        "entropy_nats": 2.8546429425132063,
+        "U_over_gap": 5.487579651224786,
+        "relative_entropy_to_comparison_Gibbs": 1.8251899597002037,
+        "bound_slack": 2.4267334957384374,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.028114070526867322
+      },
+      {
+        "state": 9,
+        "entropy_nats": 2.9498550096393124,
+        "U_over_gap": 5.821704094335475,
+        "relative_entropy_to_comparison_Gibbs": 2.0515471587067347,
+        "bound_slack": 2.6530906947449675,
+        "certificate_residual": 8.881784197001252e-16,
+        "off_diagonal_norm": 0.0310146957150461
+      },
+      {
+        "state": 10,
+        "entropy_nats": 3.0494065370836907,
+        "U_over_gap": 6.209650326506252,
+        "relative_entropy_to_comparison_Gibbs": 2.3253642600781497,
+        "bound_slack": 2.9269077961163816,
+        "certificate_residual": 1.7763568394002505e-15,
+        "off_diagonal_norm": 0.03423475752912562
+      },
+      {
+        "state": 11,
+        "entropy_nats": 3.1352576200193707,
+        "U_over_gap": 6.533839133957716,
+        "relative_entropy_to_comparison_Gibbs": 2.5515201525376994,
+        "bound_slack": 3.153063688575933,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.037837179670946304
+      },
+      {
+        "state": 12,
+        "entropy_nats": 3.215865726140759,
+        "U_over_gap": 6.925299439841738,
+        "relative_entropy_to_comparison_Gibbs": 2.8476627028819905,
+        "bound_slack": 3.449206238920226,
+        "certificate_residual": 1.7763568394002505e-15,
+        "off_diagonal_norm": 0.04114398151229729
+      },
+      {
+        "state": 13,
+        "entropy_nats": 3.3069049611945998,
+        "U_over_gap": 7.271969089723843,
+        "relative_entropy_to_comparison_Gibbs": 3.0902665376532337,
+        "bound_slack": 3.6918100736914674,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.04375141579318595
+      },
+      {
+        "state": 14,
+        "entropy_nats": 3.3793917588540245,
+        "U_over_gap": 7.547601039858098,
+        "relative_entropy_to_comparison_Gibbs": 3.283054447531495,
+        "bound_slack": 3.8845979835697286,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.0464320535257697
+      },
+      {
+        "state": 15,
+        "entropy_nats": 3.4561385096462516,
+        "U_over_gap": 7.93433722289239,
+        "relative_entropy_to_comparison_Gibbs": 3.578511745648301,
+        "bound_slack": 4.180055281686534,
+        "certificate_residual": 8.881784197001252e-16,
+        "off_diagonal_norm": 0.050180872783115754
+      },
+      {
+        "state": 16,
+        "entropy_nats": 3.5392881406284795,
+        "U_over_gap": 8.322327758856865,
+        "relative_entropy_to_comparison_Gibbs": 3.8687733825007076,
+        "bound_slack": 4.470316918538944,
+        "certificate_residual": 2.6645352591003757e-15,
+        "off_diagonal_norm": 0.052304790673186094
+      },
+      {
+        "state": 17,
+        "entropy_nats": 3.600237355363494,
+        "U_over_gap": 8.616893717888848,
+        "relative_entropy_to_comparison_Gibbs": 4.091321413258122,
+        "bound_slack": 4.692864949296355,
+        "certificate_residual": 8.881784197001252e-16,
+        "off_diagonal_norm": 0.05623267458942234
+      },
+      {
+        "state": 18,
+        "entropy_nats": 3.6640406544688626,
+        "U_over_gap": 8.982175513301435,
+        "relative_entropy_to_comparison_Gibbs": 4.37907395301583,
+        "bound_slack": 4.980617489054065,
+        "certificate_residual": 1.7763568394002505e-15,
+        "off_diagonal_norm": 0.059240318351265156
+      },
+      {
+        "state": 19,
+        "entropy_nats": 3.732358036057498,
+        "U_over_gap": 9.300535863123532,
+        "relative_entropy_to_comparison_Gibbs": 4.617154101356206,
+        "bound_slack": 5.21869763739444,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.061791956687757596
+      },
+      {
+        "state": 20,
+        "entropy_nats": 3.7969239443169833,
+        "U_over_gap": 9.685868582907984,
+        "relative_entropy_to_comparison_Gibbs": 4.923441515782036,
+        "bound_slack": 5.52498505182027,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.0652736835222121
+      },
+      {
+        "state": 21,
+        "entropy_nats": 3.848946900111077,
+        "U_over_gap": 10.06304107004923,
+        "relative_entropy_to_comparison_Gibbs": 5.234418281786962,
+        "bound_slack": 5.8359618178251935,
+        "certificate_residual": 1.7763568394002505e-15,
+        "off_diagonal_norm": 0.06769307789972831
+      },
+      {
+        "state": 22,
+        "entropy_nats": 3.8933725493767373,
+        "U_over_gap": 10.349052499808785,
+        "relative_entropy_to_comparison_Gibbs": 5.465256796726303,
+        "bound_slack": 6.066800332764537,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.07162808972140229
+      },
+      {
+        "state": 23,
+        "entropy_nats": 3.9462817841350795,
+        "U_over_gap": 10.754574762496912,
+        "relative_entropy_to_comparison_Gibbs": 5.802631778228868,
+        "bound_slack": 6.404175314267102,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.07544517407262263
+      },
+      {
+        "state": 24,
+        "entropy_nats": 3.9875684601735726,
+        "U_over_gap": 10.987477834390646,
+        "relative_entropy_to_comparison_Gibbs": 5.98549652676632,
+        "bound_slack": 6.587040062804552,
+        "certificate_residual": 1.7763568394002505e-15,
+        "off_diagonal_norm": 0.07776319018046546
+      },
+      {
+        "state": 25,
+        "entropy_nats": 4.029300800314869,
+        "U_over_gap": 11.38219805445027,
+        "relative_entropy_to_comparison_Gibbs": 6.323652261590662,
+        "bound_slack": 6.925195797628896,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.08077768346812465
+      },
+      {
+        "state": 26,
+        "entropy_nats": 4.052696836650532,
+        "U_over_gap": 11.808105815853832,
+        "relative_entropy_to_comparison_Gibbs": 6.710159927599112,
+        "bound_slack": 7.3117034636373495,
+        "certificate_residual": 3.552713678800501e-15,
+        "off_diagonal_norm": 0.08456564823783758
+      },
+      {
+        "state": 27,
+        "entropy_nats": 4.084448810376477,
+        "U_over_gap": 12.120304391782142,
+        "relative_entropy_to_comparison_Gibbs": 6.978875246880113,
+        "bound_slack": 7.580418782918347,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.08739100969055208
+      },
+      {
+        "state": 28,
+        "entropy_nats": 4.111963773639278,
+        "U_over_gap": 12.558211547621148,
+        "relative_entropy_to_comparison_Gibbs": 7.372812486953208,
+        "bound_slack": 7.974356022991442,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.09047957315711305
+      },
+      {
+        "state": 29,
+        "entropy_nats": 4.122470825375847,
+        "U_over_gap": 12.815447609923108,
+        "relative_entropy_to_comparison_Gibbs": 7.6098755052395815,
+        "bound_slack": 8.211419041277818,
+        "certificate_residual": 3.552713678800501e-15,
+        "off_diagonal_norm": 0.0929915931045031
+      },
+      {
+        "state": 30,
+        "entropy_nats": 4.125607580979516,
+        "U_over_gap": 13.151745873231668,
+        "relative_entropy_to_comparison_Gibbs": 7.930400151738089,
+        "bound_slack": 8.531943687776323,
+        "certificate_residual": 0.0,
+        "off_diagonal_norm": 0.09622572453108859
+      },
+      {
+        "state": 31,
+        "entropy_nats": 4.107934839460009,
+        "U_over_gap": 13.483920454178497,
+        "relative_entropy_to_comparison_Gibbs": 8.26776556592926,
+        "bound_slack": 8.869309101967495,
+        "certificate_residual": 1.7763568394002505e-15,
+        "off_diagonal_norm": 0.09900615110420023
+      }
+    ]
+  },
+  "multiplicity_controls": [
+    {
+      "mode_count": 1,
+      "S_over_U_in_gap_units": 0.9624236501192068
+    },
+    {
+      "mode_count": 2,
+      "S_over_U_in_gap_units": 0.9624236501192068
+    },
+    {
+      "mode_count": 100,
+      "S_over_U_in_gap_units": 0.9624236501192069
+    },
+    {
+      "mode_count": 1000000,
+      "S_over_U_in_gap_units": 0.9624236501192067
+    }
+  ],
+  "floor_reference_gap_controls": [
+    {
+      "branch": "bare_Estar_at_floor_reference",
+      "gap_over_E0": 1.0,
+      "max_horizon_entropy_fraction_at_floor_energy": 0.07658724063250828,
+      "minimum_energy_over_floor_energy": 13.057005210545986,
+      "direct_entropy_energy_identification_compatible": false
+    },
+    {
+      "branch": "running_Estar_at_floor_reference",
+      "gap_over_E0": 1.189207115002721,
+      "max_horizon_entropy_fraction_at_floor_energy": 0.06440193610204985,
+      "minimum_energy_over_floor_energy": 15.52748349700889,
+      "direct_entropy_energy_identification_compatible": false
+    }
+  ],
+  "numerical_tolerance": 5e-11,
+  "normalization_status": {
+    "horizon_relation_fixes": "X = n_I M_(1/2) = epsilon_I/E0, conditional on H_epsilon",
+    "physical_mode_density": "OPEN",
+    "absolute_H_epsilon": "OPEN",
+    "horizon_entropy_to_state_dictionary": "OPEN; simple joint oscillator identification excluded under stated assumptions",
+    "metric_energy_prescription": "OPEN; canonical energy not promoted to complete metric stress",
+    "continuum_PSD8": "OPEN; finite controls do not regularize a continuum"
+  }
+}

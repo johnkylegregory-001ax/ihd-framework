@@ -1,0 +1,18 @@
+plot,source_and_units
+01_l2_fundamental_all_m.png,"Kerr frequency tables, M=1"
+02_l_equals_m_frequency_and_Q.png,"Kerr frequency tables, M=1"
+03_l2m2_overtones.png,"Kerr frequency tables, M=1"
+04_complex_plane_l2.png,"Kerr frequency tables, M=1"
+05_spin_weight_comparison.png,"Kerr frequency tables, M=1"
+06_schwarzschild_spectrum.png,"j=0 row of Kerr frequency tables, M=1"
+07_physical_units.png,Kerr tables scaled with GMsun/c^3 = 4.92549e-6 s
+08_fit_residuals.png,fitcoeffsWEB.dat vs Kerr tables
+09_excitation_l2m2_overtones.png,"Bqs2, 2M=1"
+10_excitation_l2_all_m.png,"Bqs2, 2M=1"
+11_excitation_complex_plane.png,"Bqs2, 2M=1"
+12_excitation_l_equals_m.png,"Bqs2, 2M=1"
+13_mixing_leakage.png,"swsh_s2l2, swsh_s2l3"
+14_mixing_diagonal_departure.png,swsh_s2l2
+15_mixing_matrix.png,swsh_s2l2 to l7
+16_alpha_overlap_matrix.png,swsh_alpha_s2l2; diagonal = 1 by definition
+17_parametrized_basis.png,data_QNM.zip

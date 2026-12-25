@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+
+Notebook[{
+Cell["JWL M13 - Residual Analytic Search", "Title"],
+Cell["Mathematica companion for residual-structure diagnostics after constant-g Haldane-Wu fitting.", "Subtitle"],
+Cell["Status: scaffold only. This notebook must not be treated as executed evidence until it is run in Mathematica and the outputs are reviewed.", "Text"],
+
+Cell["1. Scope And Inputs", "Section"],
+Cell["Fit constant-g Haldane-Wu first. Only after structured residuals appear may this notebook test low-order analytic extensions.", "Text"],
+Cell["projectRoot = ExpandFileName[FileNameJoin[{NotebookDirectory[], \"..\", \"..\"}]];\nfitDir = FileNameJoin[{projectRoot, \"outputs\", \"fits\", \"wei_2026\"}];\ntableDir = FileNameJoin[{projectRoot, \"outputs\", \"tables\", \"wei_2026\"}];\nmathOutDir = FileNameJoin[{projectRoot, \"outputs\", \"mathematica\", \"JWL_M13\"}];\nIf[!DirectoryQ[mathOutDir], CreateDirectory[mathOutDir, CreateIntermediateDirectories -> True]];\n<|\"FitDirectory\" -> fitDir, \"TableDirectory\" -> tableDir, \"OutputDirectory\" -> mathOutDir|>", "Input"],
+
+Cell["2. Constant-g Baseline", "Section"],
+Cell["This baseline must exist before any extension is attempted.", "Text"],
+Cell["ClearAll[constantGBaseline, residualRows];\nconstantGBaseline = Missing[\"LoadConstantGHaldaneWuFit\"];\nresidualRows = Missing[\"LoadReviewedResiduals\"];\n<|\"ConstantGBaseline\" -> constantGBaseline, \"ResidualRows\" -> residualRows|>", "Input"],
+
+Cell["3. Residual Structure", "Section"],
+Cell["Ask whether residuals contain systematic functional structure r(E), r(T), or r(gamma).", "Text"],
+Cell["ClearAll[residualVsE, residualVsT, residualVsGamma];\nresidualVsE = Missing[\"PlotResidualsVersusEnergy\"];\nresidualVsT = Missing[\"PlotResidualsVersusTemperature\"];\nresidualVsGamma = Missing[\"PlotResidualsVersusGamma\"];\n{residualVsE, residualVsT, residualVsGamma}", "Input"],
+
+Cell["4. Minimal Expansion Test", "Section"],
+Cell["Test low-order expansions only after residual structure appears. No gratuitous extra parameters.", "Text"],
+Cell["ClearAll[x, g0, g1, gEffConstant, gEffLinearE, modelComparison];\nx[E_, mu_, T_] := (E - mu)/T;\ngEffConstant[E_, mu_, T_] := g0;\ngEffLinearE[E_, mu_, T_] := g0 + g1*x[E, mu, T];\nmodelComparison = Missing[\"Compare_g0_against_g0_plus_g1_x_using_AIC_BIC_and_likelihood_ratio\"];\nmodelComparison", "Input"],
+
+Cell["5. Gate", "Section"],
+Cell["Gate: JWL_M14 may start only if constant-g Haldane-Wu leaves structured residuals and a penalized comparison supports a minimal extension.", "Text"]
+},
+WindowTitle -> "JWL M13 - Residual Analytic Search",
+StyleDefinitions -> "Default.nb"
+]

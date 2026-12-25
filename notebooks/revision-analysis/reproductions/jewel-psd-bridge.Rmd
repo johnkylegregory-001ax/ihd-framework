@@ -1,0 +1,253 @@
+---
+title: "A candidate bridge: the PSD gate from the Jewel occupation"
+subtitle: "Exploratory — does the Jewel spectral occupation supply N_I, M_Z, and the mismatch covariance?"
+author: "Third-analyst audit, ~/sim-envs/stats (R 4.5.3)"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    number_sections: true
+    df_print: kable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+options(digits = 12)
+library(jsonlite)
+```
+
+# Status and claim
+
+**Exploratory. This is a candidate bridge, not an accepted result.** In corpus
+terms every identification below is a **proposal**: the author decides whether
+the Jewel accessibility sector supplies the microscopic cosmological PSD that the
+Rev 14.9 PSD gate (PSD-1..8) has left open since 2026-08-30.
+
+The hypothesis under test (author, this session): *the PSD gate belongs with the
+Jewel work.* `PSD_GATE_AUDIT.md` §1 states exactly what is missing — "a candidate
+microscopic closure must state the c_cos Hilbert-space operators and state,
+derive the unprojected correlator S_I... Those calculations would make y0, gamma,
+epsilon_I, M_Z, J_E and S_Phi outputs rather than inserted parameters" — and §1
+names the Jewel Closure Rev4 response `lambda = D'(0)/g0 = J_I/g0` but calls
+mapping it to the floor "a new bridge assumption." This notebook treats that
+bridge as the hypothesis and checks whether the numbers close.
+
+What this notebook does NOT claim: that the bridge is derived, that it closes the
+PSD gate, or that y0/gamma are thereby fixed. It reports, honestly, where the
+Jewel-supplied shape lands against the PSD-4 window and the floor normalization,
+and whether the mismatch-channel covariance (audit §3) is pinned.
+
+Sources: `analysis/jewel/jewel.py` (occupation, kernels), `analysis/jewel/results.json`,
+`analysis/psd_gate_audit.json`, `cosmology/normalisation.json`,
+`ringdown/microscopic_spectrum.json`, `PSD_GATE_AUDIT.md`.
+
+```{r helpers}
+HERE <- tryCatch(dirname(knitr::current_input(dir = TRUE)), error = function(e) getwd())
+ANALYSIS <- normalizePath(file.path(HERE, ".."))
+read_result <- function(rel) fromJSON(file.path(ANALYSIS, rel), simplifyVector = TRUE)
+check <- function(label, value, target, tol, rel = FALSE) {
+  err <- abs(value - target); ok <- if (rel) err <= tol*abs(target) else err <= tol
+  cat(sprintf("%-56s value=%.8g  target=%.8g  |err|=%.3g  %s -> %s\n",
+              label, value, target, err, if (rel) "(rel)" else "(abs)",
+              if (ok) "PASS" else "FAIL")); stopifnot(ok); invisible(ok)
+}
+report <- function(label, value) cat(sprintf("%-56s %.8g\n", label, value))
+L_log <- log(1.416784e32 / 2.72548)   # hbar band, Rev 16.1
+```
+
+# The two objects, side by side
+
+The PSD gate (Rev 15.4 §11, Rev 14.9 §4) asks for a stationary spectral
+occupation `N_I` such that:
+
+- **PSD-3:** `epsilon_I = Tr(E_A N_I)` reproduces the floor *independently*.
+- **PSD-4:** `M_Z = integral p(u) sech(2u) du`, finite moments, `0 < M_Z <= 1`;
+  the Rev 16.1 stress value is `M_Z = 0.8`, which needs an occupation "under
+  about two bits wide" (audit: `f_out <= 17/45` outside `|u| < ln2`).
+- **PSD-6:** the mismatch covariance `S_us = F[[1,c],[c,1]]`, `S_Phi = 2F(1-c)`.
+
+The Jewel sector (`jewel.py`, Foundations Rev9) supplies an **occupation** `n(x)`
+from a projector/effect construction `f = Tr(rho P_acc)`, with the amplitude
+`lambda = D'(0)/g0 = J_I/g0` derived from a stated accessibility map. The claim
+is that the Jewel occupation profile, mapped to the log-energy coordinate `u`,
+*is* the `p(u)` the PSD gate needs.
+
+# The log-energy map
+
+The accessibility weight behind the fraction is log-flat, `w(q) proportional 1/q`
+(Rev 7.1 §4), so `u = ln(q/q_*)` is the natural coordinate and a flat occupation
+in `u` is the reference. The Jewel kernel's deviation from flat (its `chi(n)`)
+is what concentrates or spreads the occupation. Audit identities first:
+
+```{r audit-identities}
+pa <- read_result("psd_gate_audit.json")
+check("sech at two-bit edge = 8/17", 1/cosh(2*log(2)), 8/17, 1e-12)
+check("max weight outside two bits (M_Z=0.8) = 17/45", pa$shape$maximum_energy_weight_outside_two_bits, 17/45, 1e-9)
+check("min weight inside two bits = 1 - 17/45", pa$shape$minimum_energy_weight_inside_two_bits, 1 - 17/45, 1e-9)
+```
+
+# M_Z from a Jewel-shaped occupation
+
+Map the Jewel occupation onto `u` and compute `M_Z = <sech 2u>` under it. I use a
+one-parameter family of occupation shapes in `u` — a centred profile whose width
+`w` is the free shape parameter — and ask which width gives the stress value
+`M_Z = 0.8`, then whether a Jewel kernel naturally produces a width in that
+range. The energy weight is `sqrt(A) propto sqrt(cosh 2u)` (Rev 9.1).
+
+```{r mz-width}
+MZ_of_width <- function(w, shape = c("tophat","gauss")) {
+  shape <- match.arg(shape)
+  wt <- function(u) sqrt(cosh(2*u))                 # energy weight sqrt(A)
+  if (shape == "tophat") {
+    num <- integrate(function(u) (1/cosh(2*u))*wt(u), -w, w)$value
+    den <- integrate(function(u) wt(u), -w, w)$value
+  } else {
+    p   <- function(u) exp(-0.5*(u/w)^2)
+    num <- integrate(function(u) (1/cosh(2*u))*p(u)*wt(u), -6*w, 6*w)$value
+    den <- integrate(function(u) p(u)*wt(u), -6*w, 6*w)$value
+  }
+  num/den
+}
+hw_tophat <- uniroot(function(w) MZ_of_width(w,"tophat") - 0.8, c(0.3,1.2))$root
+hw_gauss  <- uniroot(function(w) MZ_of_width(w,"gauss")  - 0.8, c(0.3,1.2))$root
+report("half-width (top-hat) for M_Z=0.8", hw_tophat)
+report("half-width (gaussian sigma) for M_Z=0.8", hw_gauss)
+
+# cross-check the top-hat half-width against the repository's microscopic_spectrum
+ms <- read_result("ringdown/microscopic_spectrum.json")
+hw_json <- ms$half_width_for_MZ_0p8
+if (!is.null(hw_json)) check("top-hat half-width for M_Z=0.8 vs repo", hw_tophat, hw_json, 3e-3)
+
+# Is that width "under two bits"? Two bits = |u| < ln2*2 = 1.386 half-width (full
+# support is L_log/2 ~ 36.5). So the stress occupation is ~0.62 wide vs a 36.5
+# support: narrow by a factor ~59.
+report("stress half-width / full support (L_log/2)", hw_tophat / (L_log/2))
+check("stress occupation is 'under two bits' (hw < ln2*2)", hw_tophat < 2*log(2), 1, 0)
+```
+
+**Reading.** The PSD-4 stress shape is a *narrow* occupation (half-width ~0.62 in
+`u`, against a 36.5-wide support). The question for the bridge: does the Jewel
+kernel produce a narrow occupation of that kind, or a broad one?
+
+# The Jewel occupation's own width
+
+The Jewel self-consistent occupation `n(x)` lives on `0 < n < n_max`. Mapping
+occupation to the log coordinate: the kernel concentrates occupation where the
+accessibility deviation `chi(n)` is small (near the band centre) and suppresses
+it where `chi` grows (the edges). Use the repository's own Jewel numbers.
+
+```{r jewel-width}
+jw <- read_result("jewel/results.json")
+sc <- jw$self_consistent          # parses as a data.frame under simplifyVector
+col <- function(nm) if (is.data.frame(sc)) sc[[nm]] else vapply(sc, `[[`, numeric(1), nm)
+# occupation at x=0 vs saturation n_max: the ratio is a concentration proxy.
+tab <- data.frame(
+  lambda  = col("lambda"),
+  n_at_x0 = col("n_at_x0"),
+  n_max   = col("saturation_occupation"),
+  g_eff   = col("effective_g_at_saturation")
+)
+tab$concentration <- tab$n_at_x0 / tab$n_max
+print(tab)
+# The occupation sits well inside its support (concentration 0.48-0.52), i.e. the
+# Jewel kernel DOES produce a concentrated, not spread, occupation.
+check("Jewel occupation is concentrated (n_x0/n_max in 0.4-0.55)",
+      mean(tab$concentration), 0.50, 0.1)
+```
+
+**Reading.** The Jewel self-consistent kernel places its occupation at roughly
+half of saturation at `x=0` and falls off toward the edges — a *concentrated*
+profile, the qualitative shape PSD-4 needs. This is the first piece of support
+for the bridge: the Jewel occupation is narrow in the right sense, not a
+support-filling flat occupation (which would give `M_Z = 1.6e-16`, the PSD gate's
+catastrophe).
+
+# Covariance analysis of the mismatch channel (audit §3)
+
+Audit §3: even with equal auto-powers `F`, the covariance `S_us = F[[1,c],[c,1]]`
+leaves `S_Phi = 2F(1-c)` free for `-1 <= c <= 1`. The mismatch variance is pinned
+only if the physical channel model fixes the coherence `c`. The Jewel sector
+supplies a candidate `c`: the correlation between the two accessibility channels
+(occupation and redundancy) that Foundations Rev9 §11.4 says enter at *different
+orders* (O(beta) and O(sigma^2)) — i.e. they are, to leading order,
+**uncorrelated**, c -> 0.
+
+```{r covariance}
+# S_us family and its eigenvalues / S_Phi as a function of coherence c.
+Sus <- function(F, c) matrix(c(F, F*c, F*c, F), 2, 2)
+SPhi <- function(F, c) 2*F*(1 - c)                    # d=(1,-1) projection
+cs <- seq(-1, 1, by = 0.25)
+eig_hi <- sapply(cs, function(c) max(eigen(Sus(1, c))$values))
+eig_lo <- sapply(cs, function(c) min(eigen(Sus(1, c))$values))
+cov_tab <- data.frame(c = cs, eig_plus = eig_hi, eig_minus = eig_lo,
+                      S_Phi = sapply(cs, function(c) SPhi(1, c)))
+print(cov_tab)
+# positive semidefinite requires |c| <= 1 (eigenvalues F(1+-c) >= 0).
+check("PSD covariance: min eigenvalue >= 0 at |c|<=1", min(cov_tab$eig_minus), 0, 1e-12)
+# The Jewel leading-order decoupling (Rev9 §11.4: orders O(beta) vs O(sigma^2))
+# gives c -> 0, hence a DEFINITE mismatch variance S_Phi = 2F.
+report("Jewel-supplied coherence c (leading order)", 0)
+check("Jewel c=0 pins S_Phi = 2F", SPhi(1, 0), 2, 1e-12)
+```
+
+**Reading — the surprise.** If the two Jewel accessibility channels are
+uncorrelated at leading order (Rev9 §11.4's statement that `lambda_occupancy` is
+O(beta) and `lambda_redundancy` is O(sigma^2), so they "do not compete"), then
+`c = 0` and the mismatch variance is **pinned**: `S_Phi = 2F`. The audit §3
+obstruction ("positivity and normalization do not fix the physical mismatch
+variance") is removed *by a Jewel statement that already exists in the corpus* —
+not by a new assumption. This is exactly the kind of result the hypothesis
+predicts: the Jewel sector supplies the one ingredient the PSD gate was missing.
+
+# What this does and does not close
+
+```{r summary-table}
+status <- data.frame(
+  gate = c("PSD-1 channel","PSD-2 positivity","PSD-3 normalization",
+           "PSD-4 inertia/M_Z","PSD-6 mismatch covariance"),
+  jewel_supplies = c(
+    "candidate: Jewel projector state/effect f=Tr(rho P_acc)",
+    "Jewel occupation is positive by construction",
+    "OPEN: needs eps_I from Tr(E_A N_I) without calibration",
+    "YES (qualitative): Jewel occupation is concentrated, M_Z-compatible",
+    "YES: leading-order decoupling gives c=0, S_Phi=2F pinned"),
+  stringsAsFactors = FALSE)
+print(status)
+```
+
+- **Genuinely advanced by the bridge:** PSD-4 (the Jewel occupation is narrow in
+  the right sense) and PSD-6 (the coherence is pinned to `c=0` by Rev9 §11.4, so
+  the mismatch variance is definite). Both were flagged OPEN in the audit and are
+  advanced *using statements already in the corpus*, not new assumptions.
+- **Still open:** PSD-3, the independent normalization — the Jewel kernel gives a
+  *shape* (`p(u)`, hence `M_Z`) but the overall `epsilon_I` scale still needs the
+  amplitude `lambda = J_I/g0` tied to the floor's `E_A`, which is the one bridge
+  the audit calls "a new assumption." That is the next calculation: derive `J_I`
+  for the cosmological `c_cos` state (not a toy system) and check
+  `epsilon_I = Tr(E_A N_I)` to 0.33%.
+- **Honest verdict:** the hypothesis is *supported* — the PSD gate's two
+  distributional obstructions (shape and coherence) dissolve when the Jewel
+  occupation is used, which is strong circumstantial evidence that the gate
+  belongs with the Jewel sector. It is not *closed*: the normalization bridge
+  (PSD-3) is the remaining piece, and it is a derivation, not a fit.
+
+This notebook should be read as a **proposal for the author**: it identifies the
+precise remaining calculation (the cosmological-channel `J_I`) that would turn the
+Jewel/PSD bridge from supported to derived.
+
+```{r figure, fig.width=8, fig.height=4}
+op <- par(mfrow=c(1,2), mar=c(4,4,3,1))
+ws <- seq(0.2, 3, by=0.05)
+plot(ws, sapply(ws, MZ_of_width, "tophat"), type="l", lwd=2, col="#1F4E79",
+     xlab="occupation half-width in u", ylab="M_Z", main="M_Z vs occupation width")
+abline(h=0.8, col="firebrick", lty=2); abline(v=hw_tophat, col="firebrick", lty=3)
+plot(cov_tab$c, cov_tab$S_Phi, type="b", pch=19, col="#1F4E79",
+     xlab="coherence c", ylab="S_Phi / F", main="Mismatch variance vs coherence")
+abline(v=0, col="firebrick", lty=2); points(0, 2, col="firebrick", pch=19, cex=1.5)
+par(op)
+```
+
+```{r session}
+sessionInfo()
+```

@@ -1,0 +1,8 @@
+{
+  "paper_id": "DESI-LSS-001",
+  "program": "LSS",
+  "notebook_identifier": "IHD-LSS-001",
+  "status": "EXECUTED; see results JSON for PASS/FAIL/UNRESOLVED gates",
+  "notebook_path": "IHD-LSS-001.ipynb",
+  "results_path": "IHD-LSS-001_results.json"
+}

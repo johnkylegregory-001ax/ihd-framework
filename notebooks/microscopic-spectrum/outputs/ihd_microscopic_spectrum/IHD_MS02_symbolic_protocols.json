@@ -1,0 +1,84 @@
+{
+  "G14_energy_variance_closure": {
+    "P_minus": [
+      [
+        "1/2 - n3/2",
+        "-n1/2 + I*n2/2"
+      ],
+      [
+        "-n1/2 - I*n2/2",
+        "n3/2 + 1/2"
+      ]
+    ],
+    "P_plus": [
+      [
+        "n3/2 + 1/2",
+        "n1/2 - I*n2/2"
+      ],
+      [
+        "n1/2 + I*n2/2",
+        "1/2 - n3/2"
+      ]
+    ],
+    "bloch_alignment": "n1*p1 + n2*p2 + n3*p3",
+    "closure_equation": "E_star^2 = w*(1-w)*(E_plus-E_minus)^2",
+    "closure_weight_solutions": [
+      "(E_minus - E_plus - sqrt(E_minus**2 - 2*E_minus*E_plus + E_plus**2 - 4*E_star**2))/(2*(E_minus - E_plus))",
+      "(E_minus - E_plus + sqrt(E_minus**2 - 2*E_minus*E_plus + E_plus**2 - 4*E_star**2))/(2*(E_minus - E_plus))"
+    ],
+    "feasibility_condition": "(E_plus - E_minus)^2 >= 4*E_star^2",
+    "gate_status": "OPEN until rho or equivalent ensemble rule is derived.",
+    "mean": "-E_minus*(w - 1) + E_plus*w",
+    "projector_unit_condition": "n1^2+n2^2+n3^2=1",
+    "rho": [
+      [
+        "p3/2 + 1/2",
+        "p1/2 - I*p2/2"
+      ],
+      [
+        "p1/2 + I*p2/2",
+        "1/2 - p3/2"
+      ]
+    ],
+    "rho_weighted_variance": "-(E_minus - E_plus)**2*(n1*p1 + n2*p2 + n3*p3 - 1)*(n1*p1 + n2*p2 + n3*p3 + 1)/4",
+    "second_moment": "E_minus**2*(1 - w) + E_plus**2*w",
+    "variance": "-w*(E_minus - E_plus)**2*(w - 1)",
+    "w_minus": "-n1*p1/2 - n2*p2/2 - n3*p3/2 + 1/2",
+    "w_plus": "n1*p1/2 + n2*p2/2 + n3*p3/2 + 1/2"
+  },
+  "G15_spectral_density_availability": {
+    "A_minus_x_Kt": [
+      [
+        "K_x0*k**2 + K_x3*k**2 + M2_0 + M2_3 - x*(K_t0 + K_t3)",
+        "K_x1*k**2 + M2_1 - x*(K_t1 - I*K_t2) - I*(K_x2*k**2 + M2_2)"
+      ],
+      [
+        "K_x1*k**2 + M2_1 - x*(K_t1 + I*K_t2) + I*(K_x2*k**2 + M2_2)",
+        "K_x0*k**2 - K_x3*k**2 + M2_0 - M2_3 - x*(K_t0 - K_t3)"
+      ]
+    ],
+    "A_of_k_coefficients": [
+      "K_x0*k**2 + M2_0",
+      "K_x1*k**2 + M2_1",
+      "K_x2*k**2 + M2_2",
+      "K_x3*k**2 + M2_3"
+    ],
+    "C_cross_invariant": "A0*K_t0 - A1*K_t1 - A2*K_t2 - A3*K_t3",
+    "Delta_A": "A0**2 - A1**2 - A2**2 - A3**2",
+    "Delta_t": "K_t0**2 - K_t1**2 - K_t2**2 - K_t3**2",
+    "det_A_minus_xKt": "A0**2 - 2*A0*K_t0*x - A1**2 + 2*A1*K_t1*x - A2**2 + 2*A2*K_t2*x - A3**2 + 2*A3*K_t3*x + K_t0**2*x**2 - K_t1**2*x**2 - K_t2**2*x**2 - K_t3**2*x**2",
+    "gate_status": "OPEN until coefficient functions and k-domain are derived.",
+    "kinetic_positive_condition": "K_t0 > sqrt(K_t1^2+K_t2^2+K_t3^2)",
+    "omega_squared_roots": [
+      "(-A0*K_t0 + A1*K_t1 + A2*K_t2 + A3*K_t3 + sqrt(A0**2*K_t1**2 + A0**2*K_t2**2 + A0**2*K_t3**2 - 2*A0*A1*K_t0*K_t1 - 2*A0*A2*K_t0*K_t2 - 2*A0*A3*K_t0*K_t3 + A1**2*K_t0**2 - A1**2*K_t2**2 - A1**2*K_t3**2 + 2*A1*A2*K_t1*K_t2 + 2*A1*A3*K_t1*K_t3 + A2**2*K_t0**2 - A2**2*K_t1**2 - A2**2*K_t3**2 + 2*A2*A3*K_t2*K_t3 + A3**2*K_t0**2 - A3**2*K_t1**2 - A3**2*K_t2**2))/(-K_t0**2 + K_t1**2 + K_t2**2 + K_t3**2)",
+      "(-A0*K_t0 + A1*K_t1 + A2*K_t2 + A3*K_t3 - sqrt(A0**2*K_t1**2 + A0**2*K_t2**2 + A0**2*K_t3**2 - 2*A0*A1*K_t0*K_t1 - 2*A0*A2*K_t0*K_t2 - 2*A0*A3*K_t0*K_t3 + A1**2*K_t0**2 - A1**2*K_t2**2 - A1**2*K_t3**2 + 2*A1*A2*K_t1*K_t2 + 2*A1*A3*K_t1*K_t3 + A2**2*K_t0**2 - A2**2*K_t1**2 - A2**2*K_t3**2 + 2*A2*A3*K_t2*K_t3 + A3**2*K_t0**2 - A3**2*K_t1**2 - A3**2*K_t2**2))/(-K_t0**2 + K_t1**2 + K_t2**2 + K_t3**2)"
+    ],
+    "reality_condition": "C^2 - Delta_t*Delta_A >= 0"
+  },
+  "artifact": "IHD_MS02_symbolic_protocols",
+  "provenance": {
+    "python": "/path/to/ihd-workspace/miniforge3/envs/physics-core/bin/python",
+    "source_context": "Continuation from MS01 open gates; exploratory and not canonical IHD promotion."
+  },
+  "status": "continuation_protocols_only"
+}

@@ -1,0 +1,111 @@
+{
+  "study": "IHD-WEB-027",
+  "interpretation": "A local single-clock coarse effective action reconstructed from the retained IHD background; response coefficient C2 remains independent.",
+  "conventions": {
+    "signature": "-+++",
+    "X": "-g^mu_nu d_mu(tau) d_nu(tau); no factor 1/2",
+    "clock_background": "tau=t",
+    "densities": "in units of epsilon_I",
+    "H": "in units of H0"
+  },
+  "inherited_background": {
+    "namespace": "active_theory",
+    "omega_m": 0.307546469,
+    "omega_r": 9e-05,
+    "alpha": 0.7057919938836978,
+    "Llog": 73.947406464
+  },
+  "symbolic_checks": {
+    "lapse_variation_density": true,
+    "scale_variation_pressure": true,
+    "background_density": true,
+    "background_pressure": true,
+    "C2_absent_from_background_density": true,
+    "C2_absent_from_background_pressure": true,
+    "density_X_slope": true,
+    "pressure_X_slope": true,
+    "target_density": true,
+    "target_pressure": true,
+    "continuity": true,
+    "clock_background_equation": true,
+    "principal_quadratic_action": true,
+    "normalized_state_offset": true
+  },
+  "background_checks": {
+    "F_prime_finite_difference_error": 2.0386123344984242e-13,
+    "F_second_finite_difference_error": 1.9754172464470088e-09,
+    "conservation_residual": 3.2959746043559335e-16,
+    "retained_Friedmann_residual": 4.106714968088454e-13,
+    "minimum_K_over_epsilon": 0.0010664997865466146,
+    "maximum_K_over_epsilon": 0.002053110755823868
+  },
+  "independent_metric_variation": {
+    "max_metric_variation_error": 5.1040061066487397e-11,
+    "directions": 12
+  },
+  "independent_linear_stress": {
+    "density": 1.692446183199081e-11,
+    "pressure": 4.7192527663497685e-12,
+    "momentum": 1.0939166239509746e-13,
+    "anisotropic_stress": 4.7192527663497685e-12
+  },
+  "today": {
+    "N": 0.0,
+    "a": 1.0,
+    "z": -0.0,
+    "H": 1.000000000000001,
+    "epsilon_H": 0.46375788453246874,
+    "F_I": 0.9809739087435605,
+    "F_I_prime": -0.006398998719279687,
+    "F_I_second": 0.012399084602507039,
+    "K_over_epsilon": 0.0010664997865466146,
+    "V_over_epsilon": 0.9799074089570139,
+    "rho_over_epsilon": 0.9809739087435605,
+    "p_over_epsilon": -0.9788409091704673,
+    "w": -0.9978256306777565,
+    "K_prime_over_epsilon": -0.0020665141004178396,
+    "V_prime_over_epsilon": -0.004332484618861848,
+    "enthalpy_over_epsilon": 0.002132999573093229,
+    "adiabatic_background_slope": -0.35411329457166696,
+    "clock_H0_tau_since_z3": 0.807437783135959
+  },
+  "response_family": [
+    {
+      "C2_over_K": 0.0,
+      "C2_over_epsilon": 0.0,
+      "kinetic_A_over_epsilon": 0.0010664997865466146,
+      "sound_speed_squared": 1.0,
+      "rho_over_epsilon": 0.9809739087435605,
+      "p_over_epsilon": -0.9788409091704673
+    },
+    {
+      "C2_over_K": 0.5,
+      "C2_over_epsilon": 0.0005332498932733073,
+      "kinetic_A_over_epsilon": 0.002132999573093229,
+      "sound_speed_squared": 0.5,
+      "rho_over_epsilon": 0.9809739087435605,
+      "p_over_epsilon": -0.9788409091704673
+    },
+    {
+      "C2_over_K": 4.5,
+      "C2_over_epsilon": 0.0047992490394597655,
+      "kinetic_A_over_epsilon": 0.010664997865466146,
+      "sound_speed_squared": 0.1,
+      "rho_over_epsilon": 0.9809739087435605,
+      "p_over_epsilon": -0.9788409091704673
+    },
+    {
+      "C2_over_K": 49.5,
+      "C2_over_epsilon": 0.05279173943405742,
+      "kinetic_A_over_epsilon": 0.10664997865466146,
+      "sound_speed_squared": 0.01,
+      "rho_over_epsilon": 0.9809739087435605,
+      "p_over_epsilon": -0.9788409091704673
+    }
+  ],
+  "unstable_controls": {
+    "C2_over_K_minus_0p6_is_ghost": true,
+    "C2_over_K_minus_0p5_is_degenerate": true
+  },
+  "conclusion": "The action gives the required background density, negative pressure and a conserved coarse clock equation. The principal scalar response and linear metric stress are derived. Background data do not fix C2, a full covariance-to-EFT match, or a cluster/lensing amplitude."
+}

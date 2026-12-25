@@ -1,0 +1,8 @@
+{
+  "paper_id": "DESI-FSH-002",
+  "program": "FSH",
+  "notebook_identifier": "IHD-FSH-002",
+  "status": "EXECUTED; see results JSON for PASS/FAIL/UNRESOLVED gates",
+  "notebook_path": "IHD-FSH-002.ipynb",
+  "results_path": "IHD-FSH-002_results.json"
+}

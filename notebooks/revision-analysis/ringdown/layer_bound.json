@@ -1,0 +1,182 @@
+{
+ "GW250114 (single event)": {
+  "spin": 0.68,
+  "inverse_surface_gravity": 4.7277236279499055,
+  "any_phase_limit_on_abs_R": 0.391,
+  "phase_turn_per_unit_depth_rad": 0.26327994737903837,
+  "depth": {
+   "0": {
+    "abs_r_any_phase": 0.391,
+    "r_real_positive": 0.2135,
+    "amplification": 1.0
+   },
+   "5": {
+    "abs_r_any_phase": 0.1730501304103464,
+    "r_real_positive": 0.1625,
+    "amplification": 2.2594608803405025
+   },
+   "10": {
+    "abs_r_any_phase": 0.07658912438628616,
+    "r_real_positive": 0.027,
+    "amplification": 5.105163469789079
+   },
+   "15": {
+    "abs_r_any_phase": 0.033897079189414474,
+    "r_real_positive": 0.007,
+    "amplification": 11.534917147731807
+   }
+  },
+  "kernel": {
+   "0": {
+    "positive": {
+     "limit": 0.2135,
+     "best_fit": 0.0675,
+     "chi2_penalty_of_zero": 0.5785511525846538
+    },
+    "negative": {
+     "limit": 0.1,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    }
+   },
+   "2": {
+    "positive": {
+     "limit": 0.23600000000000002,
+     "best_fit": 0.0955,
+     "chi2_penalty_of_zero": 1.252865896943948
+    },
+    "negative": {
+     "limit": 0.0775,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    }
+   },
+   "4": {
+    "positive": {
+     "limit": 0.2965,
+     "best_fit": 0.14150000000000001,
+     "chi2_penalty_of_zero": 2.2462785155423393
+    },
+    "negative": {
+     "limit": 0.07,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    }
+   },
+   "1/kappa": {
+    "positive": {
+     "limit": 0.324,
+     "best_fit": 0.1595,
+     "chi2_penalty_of_zero": 2.5373025223717995
+    },
+    "negative": {
+     "limit": 0.07050000000000001,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    }
+   },
+   "8": {
+    "positive": {
+     "limit": 0.417,
+     "best_fit": 0.203,
+     "chi2_penalty_of_zero": 2.433186291110529
+    },
+    "negative": {
+     "limit": 0.0925,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    }
+   }
+  }
+ },
+ "GWTC-4.0 hierarchical (17 events)": {
+  "spin": 0.7,
+  "inverse_surface_gravity": 4.80056016805602,
+  "any_phase_limit_on_abs_R": 0.841,
+  "phase_turn_per_unit_depth_rad": 0.24846575239531554,
+  "depth": {
+   "0": {
+    "abs_r_any_phase": 0.841,
+    "r_real_positive": 0.11750000000000001,
+    "amplification": 1.0
+   },
+   "5": {
+    "abs_r_any_phase": 0.3749013513984042,
+    "r_real_positive": 0.355,
+    "amplification": 2.2432567843861335
+   },
+   "10": {
+    "abs_r_any_phase": 0.16712368998852525,
+    "r_real_positive": 0.109,
+    "amplification": 5.032201000694415
+   },
+   "15": {
+    "abs_r_any_phase": 0.07450047232745073,
+    "r_real_positive": 0.0685,
+    "amplification": 11.288519035202437
+   }
+  },
+  "kernel": {
+   "0": {
+    "positive": {
+     "limit": 0.11750000000000001,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    },
+    "negative": {
+     "limit": 0.5825,
+     "best_fit": 0.273,
+     "chi2_penalty_of_zero": 2.5968625834214527
+    }
+   },
+   "2": {
+    "positive": {
+     "limit": 0.1245,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    },
+    "negative": {
+     "limit": 0.5745,
+     "best_fit": 0.2665,
+     "chi2_penalty_of_zero": 2.36090556372999
+    }
+   },
+   "4": {
+    "positive": {
+     "limit": 0.1805,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    },
+    "negative": {
+     "limit": 0.6635,
+     "best_fit": 0.28800000000000003,
+     "chi2_penalty_of_zero": 1.650709700326458
+    }
+   },
+   "1/kappa": {
+    "positive": {
+     "limit": 0.23650000000000002,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    },
+    "negative": {
+     "limit": 0.713,
+     "best_fit": 0.2795,
+     "chi2_penalty_of_zero": 1.1271204698784425
+    }
+   },
+   "8": {
+    "positive": {
+     "limit": 0.8285,
+     "best_fit": 0.192,
+     "chi2_penalty_of_zero": 0.24602678649152265
+    },
+    "negative": {
+     "limit": 0.47350000000000003,
+     "best_fit": 0.0,
+     "chi2_penalty_of_zero": 0.0
+    }
+   }
+  }
+ }
+}

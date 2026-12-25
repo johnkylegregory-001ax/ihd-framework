@@ -1,0 +1,95 @@
+{
+  "study": "IHD-WEB-038",
+  "date_pacific": "2026-12-17",
+  "repository": "johnkylegregory-001ax/IHD",
+  "base_commit": "df2f7f4c42b2eb9edf7e449dc37008aa00010902",
+  "base_tree": "08eaae8a72abab8db5bf549b11f930dd3ecd8d92",
+  "source_inputs": [
+    {
+      "path": "corpus/CURRENT_STATUS.md",
+      "git_blob_sha": "8be22c37e626cc4d9c5d6c9178f62a787e99fe63"
+    },
+    {
+      "path": "corpus/text/IHD_Revision_16_3_Third_Analyst_Audit_Reproduction_and_Open_Item_Localisation.txt",
+      "git_blob_sha": "b3a70101041c0059cbfb34789108ab2604803b1c"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-017/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "git_blob_sha": "d36113b8cd6688aa168a43d70de4e40b70f56621"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-022/IHD-WEB-022_State_Source_Balance.md",
+      "git_blob_sha": "d25bc80c3c0647b2089baa007efc971a77cdda83"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-025/IHD-WEB-025_Covariance_Transport_and_Moving_Accessibility.md",
+      "git_blob_sha": "6b2d6cdc88f513e784983dad7071c251fbaa8e77"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-033/IHD-WEB-033_Coarse_State_and_Metric_Energy.md",
+      "git_blob_sha": "7fcb615a2e74bc8e0d9b4152783d2a19357b660f"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-036/IHD-WEB-036_Metric_Completion_and_Compression.md",
+      "git_blob_sha": "8d0e437a6b023c387ddeb619d501b5c668c5b05a"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-037/IHD-WEB-037_State_Dependence_and_Metric_Response.md",
+      "git_blob_sha": "d117308d4e15138a640496394805313c913c5828"
+    }
+  ],
+  "external_context": [
+    {
+      "title": "Hydro+: hydrodynamics with parametric slowing down and fluctuations near the critical point",
+      "authors": [
+        "M. Stephanov",
+        "Y. Yin"
+      ],
+      "url": "https://arxiv.org/abs/1712.10305",
+      "sections": "II and IV.A",
+      "role": "Conserved densities and coarse relaxing variables; not an IHD interaction"
+    },
+    {
+      "title": "On the generalized Langevin equation and the Mori projection operator technique",
+      "authors": [
+        "Christoph Widder",
+        "Johannes Zimmer",
+        "Tanja Schilling"
+      ],
+      "url": "https://arxiv.org/abs/2503.20457v6",
+      "role": "Projected memory and fluctuating-force conditions; no inferred Markov rate"
+    }
+  ],
+  "request": "Coarse energy exchange and coupling first",
+  "new_results": [
+    "Counterterm-complete coupling force and a dynamical coarse driver's compensating energy",
+    "Homogeneous metric continuity with the same coupling and canonical measure",
+    "Energy-conserving projection of the population susceptibility",
+    "Two-sector metric response proportional to the square of the coupling difference",
+    "Conserved near-equilibrium noise covariance and the conditional conductance target"
+  ],
+  "execution": {
+    "method": "Sequential CPython execution of displayed notebook cells",
+    "jupyter_kernel_used": false,
+    "seeds": [
+      38017,
+      38018
+    ],
+    "environment_file": "environment.json"
+  },
+  "assumptions": [
+    "Finite canonical mode measure inherited from WEB-025 for driver controls",
+    "Deterministic mean-force coarse driver; its quantum fluctuations are not modeled",
+    "Separate additive positive-heat-capacity sectors for the thermal reduction",
+    "Classical low-frequency equilibrium noise only in the declared thermal model"
+  ],
+  "not_claimed": [
+    "Native IHD coupling or conductance derived",
+    "Global KMS imposed on historical state",
+    "Microscopic particle explanation",
+    "Cosmological fit or abundance",
+    "Finite-k gravitational closure",
+    "Continuum PSD-8 convergence"
+  ],
+  "ai_assistance": "Developed with OpenAI Codex assistance; finite consistency is not observational validation"
+}

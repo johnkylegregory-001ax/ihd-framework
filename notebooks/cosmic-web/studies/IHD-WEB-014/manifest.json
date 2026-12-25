@@ -1,0 +1,10 @@
+{
+  "01_recovered_spatial_map.png": "e66e8ddaa3e322d8a00b568117fb64905cdd4629017e94b99c0932bde22e6e42",
+  "02_collective_spatial_response.png": "7b7b6254f62db9fbb30e583f16ab8316618df9ffa76c59b95f86d626a3e38a6d",
+  "IHD-WEB-014.ipynb": "403f477ed31d73d1536ad87f1f6502fdcc0d381b883303722ab41e34f3816ef9",
+  "IHD-WEB-014_Spatial_Map.md": "ba42a3399c6e0e95a99ec20503feb42540f876a26ddd24aa5ddb7518bef1ff1c",
+  "build_notebook.py": "d82ccb2f97064e1e86c0e1dea2f442db844b70abffc87cfc73d0c3fe14a95a69",
+  "results.json": "9c377f9e4a6786b14bcc3d72e0741148349ae5b99826ceb4633ba126db9d130d",
+  "source_excerpts.json": "1bd70055f479ecd2eefc1a10391e3501e4564a3f2fc0bbcf80d8f6565c24be00",
+  "spatial_map.py": "8c8b524dfc115817304d4980b0d2605eb27a1cf0e1b6665f8167206bcfcd7dad"
+}

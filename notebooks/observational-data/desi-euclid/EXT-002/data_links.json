@@ -1,0 +1,14 @@
+{
+  "paper_id": "EXT-002",
+  "dataset_ids": [
+    "DS-0023",
+    "DS-0024",
+    "DS-0025"
+  ],
+  "dataset_groups": [
+    "PantheonPlus"
+  ],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "review_status": "REVIEWED",
+  "availability_note": "DESI BAO and SN inputs are local; the paper-specific compressed Planck prior and GP likelihood are not independently verified."
+}

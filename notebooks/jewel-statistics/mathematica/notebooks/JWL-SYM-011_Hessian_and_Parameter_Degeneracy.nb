@@ -1,0 +1,34 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+
+Notebook[{
+Cell["JWL M11 - Hessian and Parameter Degeneracy", "Title"],
+Cell["Mathematica companion for identifiability checks after blind occupation and EOS fits.", "Subtitle"],
+Cell["Status: scaffold only. This notebook must not be treated as executed evidence until it is run in Mathematica and the outputs are reviewed.", "Text"],
+
+Cell["1. Scope And Inputs", "Section"],
+Cell["Goal: compute the Hessian of the negative log likelihood for parameters theta = {T, mu, g, ...}, then test whether g is identifiable or degenerate with T and mu.", "Text"],
+Cell["Required upstream outputs: JWL_04 blind occupation fits, JWL_06 EOS fits, and any uncertainty model selected before this notebook is run.", "Text"],
+Cell["projectRoot = ExpandFileName[FileNameJoin[{NotebookDirectory[], \"..\", \"..\"}]];\nfitDir = FileNameJoin[{projectRoot, \"outputs\", \"fits\", \"wei_2026\"}];\nmathOutDir = FileNameJoin[{projectRoot, \"outputs\", \"mathematica\", \"JWL_M11\"}];\nIf[!DirectoryQ[mathOutDir], CreateDirectory[mathOutDir, CreateIntermediateDirectories -> True]];\n<|\"ProjectRoot\" -> projectRoot, \"FitDirectory\" -> fitDir, \"OutputDirectory\" -> mathOutDir|>", "Input"],
+
+Cell["2. Objective Definition", "Section"],
+Cell["Replace negLogLikelihood below with the reviewed likelihood from JWL_04/JWL_06. Keep the parameter vector explicit and do not use published alpha(T) values as priors.", "Text"],
+Cell["ClearAll[T, mu, g, theta, negLogLikelihood, hessian];\ntheta = {T, mu, g};\nnegLogLikelihood[T_, mu_, g_] := Missing[\"InsertReviewedObjective\"];\nhessian = D[negLogLikelihood[T, mu, g], {theta, 2}];\nhessian // MatrixForm", "Input"],
+
+Cell["3. Numerical Hessian At Fit Point", "Section"],
+Cell["Use the blind best-fit point from JWL_04/JWL_06 only after it exists on disk. Eigenvalues near zero flag weak identifiability or parameter degeneracy.", "Text"],
+Cell["ClearAll[bestFitRules, hessianAtBestFit, eigensystem];\nbestFitRules = {T -> Missing[\"BestFitT\"], mu -> Missing[\"BestFitMu\"], g -> Missing[\"BestFitG\"]};\nhessianAtBestFit = hessian /. bestFitRules;\neigensystem = Eigensystem[hessianAtBestFit];\n<|\"Hessian\" -> hessianAtBestFit, \"Eigensystem\" -> eigensystem|>", "Input"],
+
+Cell["4. Confidence Contours", "Section"],
+Cell["Plot confidence contours for {g,T}, {g,mu}, and {T,mu}. These plots decide whether a clean fitted g is real or masquerading as shifts in T or mu.", "Text"],
+Cell["ClearAll[deltaNLL, contourGT, contourGMu, contourTMu];\ndeltaNLL[t_, m_, gg_] := negLogLikelihood[t, m, gg] - (negLogLikelihood[T, mu, g] /. bestFitRules);\ncontourGT = ContourPlot[deltaNLL[t, mu /. bestFitRules, gg], {gg, 0, 1}, {t, 0.1, 10}, Contours -> {1.15, 3.0, 5.99}, FrameLabel -> {\"g\", \"T\"}, PlotLabel -> \"Confidence contours: g vs T\"];\ncontourGMu = ContourPlot[deltaNLL[T /. bestFitRules, m, gg], {gg, 0, 1}, {m, -10, 10}, Contours -> {1.15, 3.0, 5.99}, FrameLabel -> {\"g\", \"mu\"}, PlotLabel -> \"Confidence contours: g vs mu\"];\ncontourTMu = ContourPlot[deltaNLL[t, m, g /. bestFitRules], {t, 0.1, 10}, {m, -10, 10}, Contours -> {1.15, 3.0, 5.99}, FrameLabel -> {\"T\", \"mu\"}, PlotLabel -> \"Confidence contours: T vs mu\"];\n{contourGT, contourGMu, contourTMu}", "Input"],
+
+Cell["5. Gate", "Section"],
+Cell["Gate: do not promote any fitted g unless the Hessian/eigenvector structure and confidence contours show that g is identifiable under the chosen likelihood and uncertainty model.", "Text"]
+},
+WindowTitle -> "JWL M11 - Hessian and Parameter Degeneracy",
+StyleDefinitions -> "Default.nb"
+]

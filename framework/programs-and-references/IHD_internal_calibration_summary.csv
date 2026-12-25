@@ -1,0 +1,10 @@
+Quantity,Value
+H0 internal calibration,67.777941 km/s/Mpc
+Omega_m0 total matter,0.307511457  (30.7511%)
+Omega_I0 IHD sector,0.692398543  (69.2399%)
+Omega_r0 radiation,0.000090000  (0.0090%)
+epsilon_I/rho_c0 calibrated,0.705908677
+H residual RMS before,0.4564%
+H residual RMS after,0.0162%
+D_M residual RMS before,0.5212%
+D_M residual RMS after,0.0096%

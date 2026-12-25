@@ -1,0 +1,739 @@
+=== PDF PAGE 1 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+     Information Horizon Dynamics
+                     Revision 15.4
+
+           Open-Item Closure, Bridge-Corrected DESI Inference,
+          Norm Energy Trace Product, and PSD Gate Freeze
+
+                                John Kyle Gregory
+
+                                       31 August 2026
+
+
+
+ Document class. Corrective consolidation and release-gate repair following Revisions 15.1–15.3.
+  This revision closes the carried governance and numerical-identifiability items that can be closed
+  from the existing record, repairs the DESI observational inference so that it obeys the Revision 15.3
+  bridge theorem at every trial point, and freezes the sole remaining matter-fraction physics gate at the
+  microscopic spectral level.
+  Accepts. Revision 15.3 decisions D15.3-1 through D15.3-7; Revision 14.11 running-E∗law; Revision
+  13.1 P-B0 background/growth/lensing baseline; Revision 13.2 canonical lensing integral; Revision
+  15.1 closure-pair governance; Revision 9.1 Unified Accessibility and Gamma Energy Floor operator
+  hierarchy.
+  Corrects. The source-level status of ϵI: the canonical object is the Norm Energy Trace Product,
+  while the Energy Floor Integral is its PSD representation. It also corrects the observational Ωm profile
+  so that αI, ∆0, and x0 co-vary consistently under the bridge theorem rather than freezing ∆0 while
+  varying Ωm.
+  Does not claim. A blind numerical prediction of Ωm0, a microscopic PSD, empirical confirmation of
+  IHD, or a distinctive P-B0 Roman detection signature. The historical closure pair remains retired
+  until an independently normalized ϵI exists and the theory/observation comparison contract is fully
+  provenance-aligned.
+
+
+Contents
+
+
+
+1  Revision position and principal finding                                          3
+
+
+2  Canonical operator hierarchy: from energy vector to floor                         3
+
+    2.1  Unified Accessibility mode energy .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    3
+
+    2.2  The Norm Energy Trace Product  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    4
+
+    2.3  PSD representation: the Energy Floor Integral   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    4
+
+
+3  Bridge theorem and collapse to one upstream input                               4
+
+
+4 The one-input blind matter-fraction closure                                      5
+
+
+5  Bridge-corrected DESI observational inference                                   5
+
+    5.1  Repair of the trial parameterization    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    5
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 1 of 12
+
+=== PDF PAGE 2 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+
+    5.2  Corrected numerical result .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    6
+
+
+6  D14.6 numerical-rank and degree-of-freedom closure                              6
+
+
+7 Roman signature governance repair                                             7
+
+
+8  Adiabatic and nonequilibrium closures: degeneracy resolved                       7
+
+
+9  Historical calibration provenance and closure-pair quarantine                      8
+
+
+10 Reproducibility package for the DESI profile                                     8
+
+
+11 PSD gate freeze: the sole matter-fraction physics gate                             9
+
+   11.1 What the PSD must determine   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    9
+
+   11.2 Stationarity and transport .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    9
+
+   11.3 Mismatch PSD is not the Energy-Floor PSD    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    9
+
+   11.4 Precision requirement   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    9
+
+
+12 Append-only compliance matrix                                               10
+
+
+13 Formal Revision 15.4 decisions                                                10
+
+
+14 Execution order after Revision 15.4                                            11
+
+
+15 Source basis and status ledger                                                 12
+
+
+
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 2 of 12
+
+=== PDF PAGE 3 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+1 Revision position and principal finding
+
+
+Revision 15.3 resolved the Background Expectation Value fork in favor of the present-branch identity
+
+                                        SL(z) = H2(z) .                                          (1)
+
+Within the active background, the BEV therefore carries no independent de-ancestry information. The
+matter-fraction program has one upstream physical object: the stationary Gamma Energy Floor ϵI.
+
+Revision 15.4 sharpens that result one step further. The source-level definition of the floor is not the later
+spectral integral. It is the operator trace product
+
+                                                ϵI ≡TNE ≡Tr bEA bNI   ,                                       (2)
+
+which is canonically named here the Norm Energy Trace Product. The Energy Floor Integral is
+obtained only after resolving bNI into its PSD representation.
+The entire blind matter-fraction program therefore reduces to the chain
+
+             |EA⟩→EA = ∥EA∥→bEA,      bNI →TNE = ϵI →Ωblindm0 (H0).                   (3)
+
+The microscopic PSD is an evaluation mechanism for bNI and hence for TNE; it is not the definition of ϵI
+itself.
+
+
+  Principal decision. All currently resolvable bookkeeping, inference, rank, terminology, and prove-
+  nance defects are closed or quarantined. The one remaining scientific gate in the matter-fraction
+  program is the independent microscopic determination of the Norm Energy Trace Product, equivalently
+  the Gamma Energy Floor, to better than approximately 0.33% combined precision.
+
+
+2 Canonical operator hierarchy: from energy vector to floor
+
+
+2.1 Unified Accessibility mode energy
+
+The Unified Accessibility mode is a two-component energy vector
+
+                                 Eu(q)!           ℏcq         aH
+                     |EA(q)⟩=                ,    Eu =       ,    Eg = E∗      .                       (4)
+                                  Eg(q)            a                cq
+
+
+Its scalar observable energy is the norm,
+
+
+                             q                                EA(q) = ∥EA(q)∥= E∗  Aq,                                    (5)
+
+
+with operator form
+                                             bEA = E∗bA1/2.                                            (6)
+This is the quadratic-action normal-mode energy carried by Revision 9.1.
+
+
+
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 3 of 12
+
+=== PDF PAGE 4 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+2.2 The Norm Energy Trace Product
+
+Let bNI denote the stationary spectral occupation/variance operator. The source-level floor is
+
+                             TNE ≡Tr(bEA bNI),      ϵI ≡TNE.                                   (7)
+
+The name Norm Energy Trace Product records the hierarchy explicitly: the trace is taken with the
+positive norm-energy operator, not directly with either component of |EA⟩.
+
+The symmetric placement
+                                                                                                         (8)                                TNE = Tr bE1/2A  bNI bE1/2A
+
+is equivalent by trace cyclicity where the operator products are trace-class.
+
+
+2.3 PSD representation: the Energy Floor Integral
+
+The PSD representation is
+                                          1 Z
+                                                bNI =     dω SI(ω).c                                            (9)                                       2π
+
+Substitution into Eq. (2) gives
+
+                                     1 Z       h          i
+                                           ϵI =     dω Tr bEA SI(ω)c                                        (10)                                  2π
+                                 E∗ Z       h           i                      =      dω Tr bA1/2 SI(ω)c        .                                (11)                                   2π
+
+This is the Energy Floor Integral. Its status is now fixed:
+
+
+    Object                  Canonical role
+
+     Tr(bEA bNI)                  Source-level definition: Norm Energy Trace Product
+      bNI = (2π)−1 R dω SIc       Spectral representation of the occupation/variance operator
+    Energy Floor Integral  PSD evaluation of the same Norm Energy Trace Product
+       ϵI                         Stationary unprojected Gamma Energy Floor
+
+
+
+ No replacement by representation. Future documents must not write the Energy Floor Integral
+  as though it were the primitive definition of ϵI. The integral is a representation of the Norm Energy
+  Trace Product after a microscopic PSD has been specified.
+
+
+3 Bridge theorem and collapse to one upstream input
+
+
+Revision 14.11 gives
+                            E2∗(z) = 4ℏ2H20 h αI + E2(z)i ,                                 (12)
+
+while the dressed accessibility relation is
+
+                              E2∗,eff = (E∗0)2 + 4ℏ2SL.                                    (13)
+
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 4 of 12
+
+=== PDF PAGE 5 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+Using the active bare identity (E∗0)2 = 4ℏ2H20αI yields
+
+                                        SL(z) = H2(z)                                         (14)
+
+for the present adopted background branch. The bridge is therefore entailed by the active equation set,
+not an independent BEV measurement.
+
+The present branch also gives
+                         s                                             8πGϵI
+                                E∗0 = 2ℏ              .                                       (15)                                                       3c2
+
+The cancellation of H0 is exact, but this does not create a second independent theory input: E∗0 is a
+reparameterization of ϵI unless a future microscopic theory independently predicts E∗0.
+
+Define
+                         H2ϵ ≡8πGϵI ,    E∗0 = 2ℏHϵ .                                (16)                                            3c2
+This is retained as a useful scale identity, not as a second closure equation.
+
+
+4 The one-input blind matter-fraction closure
+
+
+With
+                                             8πGϵI
+                                     αI(H0) =            ,                                       (17)
+                                       3H20c2
+and the bridge theorem
+                                       αI       r  αI
+                         ∆20 =            ,    ∆0 =               ,                               (18)
+                                    1 + αI             1 + αI
+
+the present-day matter fraction becomes
+
+                              s  αI(H0) !
+                             Ωblindm0 (H0) = 1 −Ωr0 −αI(H0)FI                            ,                       (19)
+                                                        1 + αI(H0)
+
+where
+                               FI(∆) = 1 −artanh ∆+ ∆ .                                  (20)
+                                                           Llog
+
+The admissible theory-side pipeline is therefore
+
+                             bEA, bNI →TNE = ϵI →αI(H0) →∆0 →Ωblindm0 (H0).                       (21)
+No calibrated Ωm, αI, ∆0, E∗0, or DESI central value may enter upstream.
+
+
+5 Bridge-corrected DESI observational inference
+
+
+5.1 Repair of the trial parameterization
+
+Revision 15 varied Ωm in the IHD expansion law while holding the active ∆0 fixed. After Revision 15.3
+that parameterization is not internally exact, because the active branch requires
+
+                                           αI               1
+                              ∆2(z) =                x0 =      .                               (22)                                        αI + E2(z),         αI
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 5 of 12
+
+=== PDF PAGE 6 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+Therefore, for every trial Ωm, present normalization must first solve
+
+                            r  αI
+                               1 −Ωm −Ωr = αI FI                    .                               (23)
+                                                     1 + αI
+
+Then ∆0 and x0 follow from that trial αI.
+
+
+5.2 Corrected numerical result
+
+Using the same non-duplicated DESI DR2 low-z BAO block plus the declared zeff = 2.33 Lyα full-shape/AP
+block, with a common profiled ruler nuisance ABAO = c/(H0rd), the bridge-corrected fit gives
+
+                                      ΩDESI|IHDm0    = 0.30138452,                                    (24)
+
+with profile-∆χ2 = 1 interval
+                                 0.29379376 < Ωm0 < 0.30920739.                                (25)
+
+At the best fit,
+
+                                        αI = 0.7121181707,                                     (26)
+                               ∆0 = 0.6449249305,                                     (27)
+                             ABAO = 29.64738721,                                      (28)
+                                     χ2min = 12.65699332.                                      (29)
+
+The shift relative to the earlier fixed-∆0 reconstruction is only
+
+                            ∆Ωm0 ≃−3.5 × 10−7 ,                                    (30)
+
+so the previous observational value survives as a strong numerical regression check while the parameterization
+is now internally exact.
+
+
+6 D14.6 numerical-rank and degree-of-freedom closure
+
+
+The likelihood rank quantities are reported separately as required:
+
+                     rC = 13,     rJ = 2,    rR = 13,    ν = rC −rJ = 11.                    (31)
+
+Here rC is the rank of the supported covariance/data space; rJ is the rank of the covariance-whitened
+model Jacobian with respect to (Ωm, ABAO); and rR is the rank of the declared residual construction on
+the 13 retained non-duplicated rows.
+
+The covariance-whitened Jacobian singular values are
+
+                                       sJ = (313.9471, 5.10592)                                    (32)
+
+in raw parameter coordinates and
+
+                                                 sJ,log = (375.6565, 38.1282)                                  (33)
+
+under fiducial/log column scaling.
+A numerical-rank sweep from 0.1τnum through 106τnum leaves rJ = 2 in both geometries. The identifiability
+conclusion is therefore not a threshold artifact. With χ2min = 12.657 and ν = 11, the ordinary reference
+goodness-of-fit tail probability is approximately
+
+                                         p ≃0.316,                                           (34)
+
+reported only as a conventional fit diagnostic; it is not an IHD validation statistic.
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 6 of 12
+
+=== PDF PAGE 7 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+7 Roman signature governance repair
+
+
+The P-B0 geometry and growth outputs are driven by one frozen HIHD(z) and are therefore not independent
+signature cards. Revision 15.4 freezes the following register.
+
+
+  Canonical label      Meaning                                      Status
+
+  CS-ROMAN-GG    One frozen HIHD(z) predicts geometry, lensing  Consistency-level;
+                             kernels, and P-B0 growth. Former R-IHD-1  falsification-only;   below
+                      and R-IHD-3 are merged.                    Stage-IV   discrimination
+                                                                 under  current   residual
+                                                                        amplitudes.
+  P-B0-CON         µ = Σ = 1 no-slip baseline. Former R-IHD-2.   Branch-consistency
+                                                                          requirement, not a discrim-
+                                                                            inating IHD signature.
+  CS-ROMAN-        Mass-layer localization / material-clustering  Sole  independent  active
+  MASS                    test. Former R-IHD-5.                  Roman  candidate  signa-
+                                                                         ture in the present pro-
+                                                                  gram.
+  CS-ROMAN-       P-B1 Weyl-response candidate. Former R-IHD-  Inactive  until  conserved
+ WEYL                   4.                                               causal P-B1 response is de-
+                                                                            rived and frozen.
+  META-ROMAN-    Cross-instrument persistence. Former R-IHD-  Meta-rule /  multiplicity
+  PERSIST               6.                                       and robustness control, not
+                                                                  a physical signature.
+
+
+Per Revision 14.8, the term falsifier remains reserved for H3 maturity. These objects are candidate
+signatures until amplitude, support, nuisance handling, and predeclared failure boundaries are closed.
+
+
+8 Adiabatic and nonequilibrium closures: degeneracy resolved
+
+
+Revision 14.11 reported identical minimum eigenvalues for the adiabatic and nonequilibrium response
+kernels because both minima occur at z = 0, where the normalized nonequilibrium pulse vanishes. This is
+an endpoint coincidence, not a closure identity.
+
+The coherent regular coefficient vectors are
+
+                              vA = (0.23629124, −0.97168228) ,                               (35)
+
+                             vN = (0.25225903, −0.96765974) .                               (36)
+
+They satisfy
+                                  ∥vN −vA∥≈0.01647,                                     (37)
+with angular separation approximately 0.9435◦. Therefore
+
+                                        vA ̸= vN                                            (38)
+
+and D15.1-8 is closed: the closures remain distinct even though one reported scalar minimum coincides at
+the endpoint.
+
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 7 of 12
+
+=== PDF PAGE 8 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+9 Historical calibration provenance and closure-pair quarantine
+
+
+The recovered Revision 10.2 source states that
+
+                 H0 = 67.8134755 km s−1 Mpc−1,    Ωm0 = 0.307546469                    (39)
+
+are the recovered post-batch recalibration from the 23 August 2026 IHD object-processing workflow.
+Later unified-framework auditing associates H0 and Ωm0 with DESI DR2 background anchoring, but the
+surviving source stack does not specify a complete historical likelihood contract containing the exact data
+vector, covariance, priors, and objective that produced 0.307546469.
+
+Therefore the canonical provenance statement is:
+
+  Historical anchor provenance.  ΩR10.2m0  = 0.307546469 is a recovered 23-Aug-2026 post-batch
+  IHD recalibration, associated in later auditing with DESI DR2 background anchoring. The exact
+   historical likelihood composition is unrecovered. It is an archival calibration anchor, not a reproducible
+  theory-vs-data closure posterior.
+
+
+Consequently the old numerical Matter-Fraction Closure Pair remains retired. A future physical pair is
+licensed only after:
+
+ 1. ϵI is independently obtained from the Norm Energy Trace Product / microscopic spectral model with
+    uncertainty;
+
+ 2. the theory-side Ωblindm0 (H0) is frozen before consulting the comparison likelihood;
+
+ 3. the observational inference uses one explicitly frozen, reproducible likelihood contract;
+
+ 4. covariance between theory-side and observation-side inputs is propagated where applicable.
+
+
+10 Reproducibility package for the DESI profile
+
+
+The bridge-corrected observational profile now has a deterministic reproducer with explicit solver tolerances,
+source hashes, rank definitions, machine-readable output, and code hash.
+
+
+   Item                               Frozen value / rule
+
+   Script SHA-256                      24910be5beafa63dec146767512ffb3a30ed78a292
+
+                                            0006d80916ebadd8758050
+   DESI DR2 mean blob SHA       8aff444fdb42c0946342aa0011ab287eda097c4c
+   DESI DR2 covariance blob SHA  fd8e5697ab61379b07b52efb781ea6713417a4d9
+    Implicit background solve         Brent bracketing, tolerance 10−13
+   Distance quadrature                 absolute/relative tolerance 10−10
+    Profile minimization             x tolerance 10−12
+   Jacobian step              ∆Ωm = 10−5
+   Randomness                        none; deterministic launch
+
+
+This closes the Revision 14.8 reproducibility-manifest requirement for the DESI matter-fraction profile only.
+It does not close the separate horizon-waveform numerical-instrument gate, which still requires residues,
+excitation, branch-cut/tail treatment, source coupling, and detector-ready waveform output.
+
+
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 8 of 12
+
+=== PDF PAGE 9 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+11 PSD gate freeze: the sole matter-fraction physics gate
+
+
+11.1 What the PSD must determine
+
+The microscopic spectral model must determine bNI and thereby the Norm Energy Trace Product
+
+                                                     ϵI = Tr(bEA bNI).                                        (40)
+
+When evaluated spectrally,
+                                       1 Z
+                                             ϵI =     dω Tr[ bEA SI(ω)].c                                      (41)                                    2π
+
+The target is not to tune this integral to the old registry value. The microscopic object must be specified
+first, propagated through Eq. (19), and only then compared with the observational posterior.
+
+
+11.2 Stationarity and transport
+
+The Gamma Energy Floor is stationary on the active branch, so an admissible spectral model must satisfy
+
+                                                  dϵI
+                              = 0.                                            (42)
+                                dN
+
+In the log-spectral transport representation this is enforced by a zero-net-boundary-flux energy continuity
+law of the schematic form
+                        ∂N EA(u, N)nI(u, N) + ∂uJE(u, N) = 0,                           (43)
+
+with vanishing global boundary flux. A PSD that matches one desired normalization but violates this
+stationarity/transport condition is not admissible.
+
+
+11.3 Mismatch PSD is not the Energy-Floor PSD
+
+The joint internal/physical cross-spectrum and mismatch projection
+
+                            Suu  Sus !                   Sus =                     ,    SΦ = d†Susd,    d = (1, −1)T ,                    (44)
+                              Ssu  Sss
+
+control the relative mismatch channel. They are not, by definition, the full unprojected spectral object
+required by the Norm Energy Trace Product. The two may be linked only by a future microscopic
+derivation.
+
+
+11.4 Precision requirement
+
+Revision 15.3 reduced the de-ancestry requirement to one upstream quantity and found that the floor must
+be known to better than approximately
+
+                                                 σϵI                                    ≲3.3 × 10−3                                        (45)
+                                                     ϵI
+
+for the intended closure discrimination target. This precision requirement applies to the fully propagated
+floor uncertainty, including spectral normalization, shape, discretization, transport, and any model
+hyperparameters.
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                        Page 9 of 12
+
+=== PDF PAGE 10 ===
+    INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+    12 Append-only compliance matrix
+
+
+      Per D15.3-7, rows may be added and dispositions may change, but no standing row may disappear.
+
+       Rule              Requirement          15.4 status       Disposition / location
+
+         D14.3-3                 Full variance for closure  N/A / preserved   No ZΩis quoted. Historical naive value
+                                    significance                                 remains retired.
+         D14.4-1                 Llog externally derived  COMPLIED        Carried unchanged.
+                            and used once
+         D14.4-5            T-B / P-B namespace  COMPLIED       P-B0/P-B1 and T-B microscopic nomen-
+                                  wall                                             clature retained.
+        D14.6-2/4            Report rC, rJ, rR, ν sep- CLOSED          Sec. 6: (13, 2, 13, 11); singular spectra
+                                    arately; rank robustness                   and threshold sweep reported.
+         D14.6-7             AIC/BIC gated until val- COMPLIED      No AIC/BIC claim used as a falsification
+                                 idated likelihood/rank                          threshold.
+         D14.8-7                  “Falsifier” reserved  for  CLOSED          Sec.    7:  Roman  objects  use CS-
+                        H3                                         /consistency/meta labels.
+        Rev. 14.2 R9         P-B0 below Stage-IV dis- CLOSED         Restored on CS-ROMAN-GG.
+                                 crimination
+        Rev. 14.8 Sec. 11      Computational manifest  CLOSED    for   Sec. 10; horizon waveform package re-
+                                       DESI             mains separately open.
+         D15.1-1                 Circularity measured    COMPLIED        Strengthened by 15.3 one-input collapse.
+        D15.1-2/3               Full  theory  error  re-  N/A / preserved   No physical ZΩquoted.
+                                quired before ZΩ
+         D15.1-4               Publish    theory    as  COMPLIED con-  Blind output remains explicitly H0 de-
+                          CΩ(H0) / declare H0      ceptually           pendent.
+         D15.1-5              Anchor provenance and  PARTIAL          Historical source recovered; exact like-
+                            matched likelihood                           lihood unrecovered.  Old CΩremains
+                                                                                        retired; new comparison contract re-
+                                                                                   quired.
+         D15.1-6            Roman           card  CLOSED           Sec. 7.
+                                  merge/reclassification
+         D15.1-8               Adiabatic / nonequilib- CLOSED           Sec. 8: coefficient vectors differ.
+                            rium  must   differ  or
+                            merge
+      G6     /      state-  Resolve SL          CLOSED by  en-  SL = H2 on present branch; inherited
+        background bridge                                tailment           from 15.3.
+         D15.3-5               Label  E∗  in   ϵI  =  CLOSED / su-  Source-level object is NETP; factorized
+                           E∗nIM1/2             perseded          shorthand allowed only with explicit
+                                                                                       scale label.
+      PSD gate             Independent   physical OPEN             Sec.  11:  sole matter-fraction physics
+                                amplitude/floor                                 gate.
+
+
+    13 Formal Revision 15.4 decisions
+
+
+D15.4-1. The source-level Gamma Energy Floor is the Norm Energy Trace Product
+
+                                    TNE = Tr(bEA bNI),      ϵI ≡TNE.
+
+D15.4-2. The Energy Floor Integral is the PSD representation/evaluation of the Norm Energy Trace Product; it
+              is not the primitive definition of ϵI.
+
+D15.4-3. The factorized shorthand ϵI = E∗nIM1/2 is noncanonical unless the relevant bare/dressed/running
+           scale is explicitly labeled and derived from the same bEA used in the trace product.
+
+
+       Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                       Page 10 of 12
+
+=== PDF PAGE 11 ===
+     INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+ D15.4-4. The Revision 15.3 bridge theorem is enforced at every trial point in observational inference: ∆2 =
+           αI/(αI + E2) and x0 = 1/αI.
+ D15.4-5. The bridge-corrected DESI profile is ΩDESI|IHDm0    = 0.30138452 with 0.29379376 < Ωm0 < 0.30920739 at
+            profile-∆χ2 = 1.
+
+ D15.4-6. D14.6-2/4 closes for this likelihood with rC = 13, rJ = 2, rR = 13, ν = 11 and a stable rank-two
+           whitened Jacobian across the declared threshold sweep.
+
+ D15.4-7. The Roman register is repaired: geometry and P-B0 growth merge into CS-ROMAN-GG; no-slip is a
+            branch-consistency requirement; CS-ROMAN-MASS is the sole independent active Roman candidate
+            signature; “falsifier” remains reserved for H3.
+
+ D15.4-8. D15.1-8 closes: the adiabatic and nonequilibrium coefficient vectors differ; equality of one endpoint
+            eigenvalue is not closure degeneracy.
+
+ D15.4-9. The historical ΩR10.2m0  = 0.307546469 provenance is a recovered post-batch recalibration with incomplete
+             historical likelihood specification. The old closure pair remains retired.
+D15.4-10. The H0-free relation E∗0 = 2ℏ p8πGϵI/(3c2) is a reparameterization of ϵI, not an independent second
+            constraint unless a future microscopic theory predicts E∗0 independently.
+
+D15.4-11. The DESI matter-fraction reproducer and manifest satisfy the computational-manifest gate for that
+              profile only; the horizon-waveform numerical instrument remains a separate open package.
+
+D15.4-12. The sole remaining physical gate for the present matter-fraction program is an independently normalized
+           microscopic determination of the Norm Energy Trace Product / ϵI with combined uncertainty better
+           than approximately 0.33%, together with its stationarity/transport check.
+
+D15.4-13. The compliance matrix remains append-only. A future revision may change a disposition or add a row
+           but may not silently remove a standing row.
+
+
+     14 Execution order after Revision 15.4
+
+
+     #     Action                                     Exit condition
+
+         1      Freeze the microscopic accessibility channel  Channel, measure, normalization, support,
+                    defining bEA and bNI.                     and boundary conditions are explicit.
+         2      Derive   or  measure   the   microscopic  Positive semidefinite spectral object with
+                SI(ω,c    q; N) and construct bNI.               provenance and uncertainty.
+         3      Evaluate the Norm Energy Trace Product   ϵI obtained without cosmological matter-
+               TNE = Tr(bEA bNI).                              fraction input.
+         4      Verify stationarity / spectral transport.      dϵI/dN =  0 within propagated numeri-
+                                                          cal/model uncertainty and zero declared
+                                                       boundary flux.
+         5      Propagate ϵI →Ωblindm0 (H0) on a declared H0  Frozen theory-side posterior/function with
+                    prior/grid.                              no DESI/CMB/SN matter-fraction input.
+         6      Freeze one reproducible observational likeli-  Data vector, covariance, nuisances, priors,
+                hood contract and infer Ωobs|IHDm0      .             hashes, rank, and manifest complete.
+         7     Only then activate CΩ= (CΩ, ZΩ) using the  Physical closure pair licensed.
+                        full theory+observation covariance.
+
+
+
+
+
+        Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                       Page 11 of 12
+
+=== PDF PAGE 12 ===
+INFORMATION HORIZON DYNAMICS - REVISION 15.4                         31 August 2026
+
+
+15 Source basis and status ledger
+
+
+ Internal source            Role in Revision 15.4
+ IHD Revision 9.1, Theo-  Unified Accessibility norm energy, bEA = E∗A1/2, source trace product
+ retical Derivation Adden-  ϵI = Tr( bEA bNI), PSD representation and Energy Floor Integral.
+ dum
+ IHD Revision 9 / Revi- Gamma Energy Floor nomenclature, energy-vector registry, spectral-
+ sion 10                         inertia and mismatch structures.
+ IHD Revision 13.1         Active repropagated background, P-B0 growth/lensing baseline and exact
+                                  implicit E(z) spine.
+ IHD Revision 13.2         Restored canonical lensing integral hierarchy.
+ IHD Revision 14.8         Candidate-signature maturity ladder and computational-instrument gov-
+                               ernance.
+ IHD Revision 14.9         Microscopic PSD as open physical-input gate; channel and prospective-
+                                wall discipline.
+ IHD Revision 14.11       Running E∗(z) correction and active Gate-4 structural baseline.
+ IHD Revision 15.1         Closure-pair circularity audit, full-variance rule, Roman card repair and
+                                standing-decision matrix.
+ IHD Revision 15.3       SL = H2 fork resolution, one-input matter-fraction collapse, PSD preci-
+                                sion target and append-only matrix rule.
+ IHD Revision 10.2 Cali-  Provenance of the active post-batch calibration values.
+ bration Update
+ Bridge-corrected DESI  New deterministic 15.4 numerical artifact; closes the DESI rank/manifest
+ reproducer                 items and enforces the 15.3 bridge at every trial point.
+
+
+
+
+
+  Revision 15.4 endpoint. The matter-fraction program is no longer blocked by an ambiguous second
+  extraction leg, a frozen-∆0 inference mismatch, missing numerical-rank accounting, or an undefined
+  source-level floor. The current branch has one admissible upstream physical quantity, ϵI, defined
+  by the Norm Energy Trace Product. The next scientific advance must come from the microscopic
+  accessibility spectrum itself. Everything downstream is now a frozen propagation and comparison
+  problem.
+
+
+
+Open-item closure, bridge-corrected DESI inference, and PSD gate freeze                       Page 12 of 12

@@ -1,0 +1,72 @@
+{
+  "study": "IHD-WEB-034",
+  "date_pacific": "2026-12-13",
+  "repository": "johnkylegregory-001ax/IHD",
+  "base_commit": "d658aa55e19ac3b0d7609387791af76f23dc3205",
+  "base_tree": "f73cffbae7f40e5c8fc8d4dd090fac25901659e9",
+  "status": "Conditional finite-band derivation and numerical controls; no new observational fit",
+  "inputs": [
+    {
+      "path": "corpus/CURRENT_STATUS.md",
+      "git_blob_sha": "8be22c37e626cc4d9c5d6c9178f62a787e99fe63",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/d658aa55e19ac3b0d7609387791af76f23dc3205/corpus/CURRENT_STATUS.md"
+    },
+    {
+      "path": "analysis/revision/IHD_Revision_16_1_Microscopic_Spectrum_Open_Item_Closure_and_Energy_Floor_Closure.tex",
+      "git_blob_sha": "1bd029fa410deb5bd47f297f25c1df5cdd74a5b6",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/d658aa55e19ac3b0d7609387791af76f23dc3205/analysis/revision/IHD_Revision_16_1_Microscopic_Spectrum_Open_Item_Closure_and_Energy_Floor_Closure.tex"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md",
+      "git_blob_sha": "805d9629f13833ccb0fb65ae8bdd36a1aaa148d2",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/d658aa55e19ac3b0d7609387791af76f23dc3205/analysis/web/studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-031/IHD-WEB-031_Spectral_Normalization.md",
+      "git_blob_sha": "a75e11cdfc4b47cc80a0f4304971d0811b5ad34b",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/d658aa55e19ac3b0d7609387791af76f23dc3205/analysis/web/studies/IHD-WEB-031/IHD-WEB-031_Spectral_Normalization.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-032/IHD-WEB-032_Horizon_Normalization.md",
+      "git_blob_sha": "51f809e920995f13e3aa4b03ab680a20504326da",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/d658aa55e19ac3b0d7609387791af76f23dc3205/analysis/web/studies/IHD-WEB-032/IHD-WEB-032_Horizon_Normalization.md"
+    },
+    {
+      "path": "analysis/web/studies/IHD-WEB-033/IHD-WEB-033_Coarse_State_and_Metric_Energy.md",
+      "git_blob_sha": "7fcb615a2e74bc8e0d9b4152783d2a19357b660f",
+      "url": "https://github.com/johnkylegregory-001ax/IHD/blob/d658aa55e19ac3b0d7609387791af76f23dc3205/analysis/web/studies/IHD-WEB-033/IHD-WEB-033_Coarse_State_and_Metric_Energy.md"
+    }
+  ],
+  "primary_context": [
+    {
+      "title": "States of Low Energy on Robertson-Walker Spacetimes",
+      "authors": "H. Olbermann",
+      "url": "https://arxiv.org/abs/0704.2986",
+      "use": "Equation (28): geometric scalar operator; not an IHD state identification"
+    },
+    {
+      "title": "Fluctuation-dissipation dynamics of cosmological scalar fields",
+      "authors": "S. Bartrum, A. Berera and J. G. Rosa",
+      "url": "https://arxiv.org/abs/1412.5489",
+      "use": "Equations (1)-(3): geometric expansion and bath dissipation are separate terms"
+    }
+  ],
+  "assumptions": [
+    "Frozen stationary linear Gaussian bath with the inherited hard finite Ohmic band",
+    "Unit canonical inertia and hbar=1 in numerical controls",
+    "Counterterm convention inherited from WEB-033; reference variations must be retained",
+    "Global KMS is a conditional preparation assumption, not a selected cosmological state",
+    "The coupling-curvature family assumes a local adiabatic pressure term and fixed proper mode density solely to demonstrate non-uniqueness",
+    "The geometric oscillator is a diagnostic and does not replace the native MEM action"
+  ],
+  "open_inputs": [
+    "Bound-sector state and full covariance",
+    "Physical mode measure",
+    "Metric dependence of bath parameters and counterterms",
+    "Contact-complete causal compression response",
+    "Independent physical band-strength normalization",
+    "Full IHD continuum PSD-8"
+  ],
+  "preservation": "Accepted revisions and frozen WEB-001–030 files and archive are not modified",
+  "ai_assistance": "OpenAI Codex assisted derivation, implementation, numerical checks, and documentation"
+}

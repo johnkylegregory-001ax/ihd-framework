@@ -1,0 +1,26 @@
+{
+  "id": "JWL-LIT-EXS-007",
+  "title": "Probabilities and Path-Integral Realization of Exclusion Statistics",
+  "authors": [
+    "Alexios P. Polychronakos"
+  ],
+  "date": "1995-03-11",
+  "updated": "1995-03-11T17:46:37Z",
+  "arxiv_id": "hep-th/9503077",
+  "doi": "10.1016/0370-2693(95)01302-4",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/hep-th/9503077v1",
+  "pdf_location": "01_EXCLUSION_STATISTICS/1995_Polychronakos_Probabilities_and_Path_Integral_Realization_of_Exclusion_Statistics_arxivhepth9503077v1.pdf",
+  "pdf_sha256": "0c11c598dc92ee15c48de8f655b63db1ebcf8cfbb41632c2bddded877df9aa8c",
+  "pdf_pages": 10,
+  "pdf_bytes": 88744,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/hep-th/9503077",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-007"
+}

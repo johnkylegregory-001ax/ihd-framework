@@ -1,0 +1,4 @@
+total_excitation_number,basis_dimension,energy_commutator_norm,momentum_commutator_norm,number_commutator_norm,metric_vertex_commutator_norm,fourth_moment_current_identity_error,positive_interaction_min_eigenvalue,bilinear_momentum_commutator_norm,detuned_free_energy_commutator_norm
+2,10,0.0,0.0,0.0,8.004105899761267,0.0,0.0,5.245432522238874,0.19202451068910323
+3,20,0.0,2.220446049250313e-16,0.0,22.639030236225782,0.0,0.0,9.813305671829673,0.5431273346491723
+4,35,0.0,2.175583928816829e-15,0.0,48.02463539856761,4.440892098500626e-16,-9.64180991991359e-16,16.02506105729518,1.1521470641346188

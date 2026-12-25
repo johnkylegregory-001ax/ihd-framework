@@ -1,0 +1,206 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,longtable,array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr,lastpage}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\revno}{16.4 (draft)}
+\newcommand{\revdate}{25 October 2026}
+\newcommand{\shorttitle}{Acceptance of Revisions 15.5 and 15.6; matrix restoration}
+
+\definecolor{ihdblue}{HTML}{1F4E79}
+\definecolor{ihdgrey}{HTML}{F3F4F6}
+\definecolor{ihdline}{HTML}{9AA5B1}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textsc{Information Horizon Dynamics --- Revision \revno}}
+\rhead{\small \revdate}
+\lfoot{\small \shorttitle}
+\rfoot{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}{\large\bfseries\color{ihdblue}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=1pt,topsep=3pt,leftmargin=1.4em}
+\renewcommand{\arraystretch}{1.18}
+
+\newtcolorbox{statusbox}{colback=ihdgrey,colframe=ihdline,boxrule=0.5pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt}
+\newtcolorbox{keybox}[1]{colback=white,colframe=ihdblue,boxrule=0.7pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt,title={#1},fonttitle=\bfseries\small,coltitle=white,colbacktitle=ihdblue}
+
+\newcommand{\lab}[1]{\textsc{\small [#1]}}
+\newcommand{\der}{\lab{derived}}
+\newcommand{\std}{\lab{standard}}
+\newcommand{\aut}{\lab{author}}
+\newcommand{\num}{\lab{experiment}}
+\newcommand{\dat}{\lab{data}}
+\newcommand{\run}[1]{\textbf{#1.}}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\newcommand{\Heps}{H_\epsilon}
+
+\begin{document}
+
+\thispagestyle{fancy}
+\vspace*{0.3cm}
+\begin{center}
+{\LARGE\bfseries\color{ihdblue} Information Horizon Dynamics}\\[6pt]
+{\Large Revision \revno}\\[10pt]
+{\large\bfseries Acceptance of Revisions 15.5 and 15.6,\\[2pt] and Restoration of the Compliance Matrix}\\[12pt]
+{\large John Kyle Gregory}\\[3pt]
+\revdate\\[3pt]
+{\small\itshape Draft. Not part of the corpus until accepted.}
+\end{center}
+\vspace{2pt}
+
+\begin{statusbox}
+\textbf{Document class.} Governance revision. It changes no number and closes no physics gate.
+
+\textbf{Why it is needed.} Revisions 15.5 (31 August) and 15.6 (2 September) were held only on the author's drive and entered the repository on 24 October. Revisions 16 to 16.3 were written against a corpus that ended at 15.4. They accept 15.4 and copy its compliance matrix, which 15.5 had already ruled in breach of the append-only rule (D15.3-7, D15.4-13). The chain is 15.4 $\to$ 15.5 $\to$ 15.6 $\to$ 16. The gap was inadvertent; under D16-18 and D16.1-13 it must still be repaired.
+
+\textbf{Accepts.} Revisions 15.5 and 15.6 in full, with the amendments of Section~\ref{sec:amend}; Revisions 16, 16.1, 16.2 and 16.3 and their matrices.
+
+\textbf{Restores.} The 19 rows of the 15.6 matrix that Revisions 16 to 16.3 do not carry, and the three statuses 15.5 set that Revision 16 reverted.
+
+\textbf{Amends.} Three citations and one ground in Revision 15.6; two closures it made too early; one cross-reference in Revision 16.1.
+
+\textbf{Does not claim.} Any new value, bound or closure. Two items stay with the author: whether distinct IHD channels mutually exclude (D15.6-5), and how $H_0$ is declared (D15.5-7).
+\end{statusbox}
+
+%=====================================================================
+\section{What 15.5 and 15.6 add that the October revisions did not carry}
+
+\begin{itemize}
+\item \textbf{The theory output (D15.5-1).} The canonical theory-side variable is $r=\Heps/H_0$, with $\Heps=\sqrt{8\pi G\epsilon_I/3c^2}=56.971069$~km\,s$^{-1}$\,Mpc$^{-1}$ on the registry. The framework predicts $\Heps$; a matter fraction follows only once $H_0$ is declared. Revision 16.1 already writes the energy floor in $\Heps$ (``nothing is free but $\Heps$''), so it complies in substance.
+\item \textbf{The precision requirement (D15.5-2, D15.5-3).} $\sigma(\Heps)<0.0946$~km\,s$^{-1}$\,Mpc$^{-1}$, equivalently $\sigma_\epsilon/\epsilon<0.33\%$. The uncertainty of $H_0$ alone exceeds the whole budget by 2.2 to 8.9 times, so the 0.33\% target is necessary and not sufficient, and $C_\Omega$ is not quoted as a point.
+\item \textbf{The $H_0$-valued closure (D15.5-4).} $\Delta H_0\equiv H_0^{\rm closure}-H_0^{\rm adopted}$ is a reported closure statistic. Its present value is circular. Across the range of measured $H_0$ the theory branch spans $\Omega_{m0}=0.291$ to $0.402$, so a derived $\epsilon_I$ whose crossing lands far from every measured $H_0$ is a clean falsification.
+\item \textbf{Step 5 (15.5 \S8).} Freeze the channel, derive $\hat S_I(\omega,q)$, and evaluate ${\rm Tr}(\hat E_A\hat N_I)$ to 0.33\%. It remains the only science on the board. The 18 October PSD normalisation note does the conditional amplitude part of it; it does not freeze the channel, derive $\hat S_I$, evaluate the trace, or compute the amplification ratio of D15.5-8.
+\item \textbf{The literature closure (15.6).} Corrected sourcing for five citation slots (X-1 to X-5); the gate FES-A reduced to one statement; the Bisognano--Wichmann limitation of the horizon sector (D15.6-2); priority language for the statistics sector narrowed (D15.6-7).
+\end{itemize}
+
+%=====================================================================
+\section{Amendments to Revisions 15.5, 15.6 and 16.1}\label{sec:amend}
+
+These come from reading 15.5 and 15.6 against the held literature on 24 October.
+\begin{enumerate}
+\item \textbf{D15.6-5, citation.} The quoted closing sentence of Anghel's Comment (PRL 104, 198901) is not in the published Comment, which has only its eqs.~(1a), (1b) and (2). The diagonal equivalence D15.6-5 relies on is true, and its source is Anghel, J.~Phys.~A 40, F1013 (2007), eqs.~(20)--(21): when the mutual parameters vanish, Wu's result and Anghel's coincide. The conclusion of D15.6-5 stands with that citation.
+\item \textbf{D15.6-7, ground.} The conclusion stands: priority claims $g_I=1-e^{-D_I}$ and $B=\lambda g_0(1-g_0)$, not state-dependence of $g$ as such. The stated ground does not: Anghel 2007 and 2009 make the \emph{mutual} parameters extensive and leave the diagonal parameter constant. The precedents for an occupation-dependent diagonal parameter are Anghel, PLA 372, 5745 (2008), eq.~(10), and the density-dependent effective exclusion of the Calogero--Sutherland model.
+\item \textbf{15.6 \S4.4.} The statement that Unified Framework Revision 13's Fork~A/B flag was found ``without knowledge of the Comment'' is withdrawn: Revision 13 \S15 cites the Comment (arXiv:0909.0022) and instructs ``read Anghel first''.
+\item \textbf{D15.6-4, partly reopened.} The Ashtekar--Krishnan and Hayward half of Revision 14.3 item 4 is held and stays closed. Petz--Hasegawa (LMP 38, 221, 1996) has not been acquired, so the monotone-metric half is OPEN. BKM positivity is sourced (Petz--Toth 1993, D15.6-1).
+\item \textbf{15.6 \S2.2, Andersson--Mars--Simon.} ``Not previously flagged'' is withdrawn: the horizon-sector memos of 15--17 August cite and use it.
+\item \textbf{D15.6-6, closed.} The 1995 Erratum (PRL 74, 3906) corrects only the signs of the mutual parameters in Wu's quantum Hall example (his eq.~33). The distribution and the $\lambda\to0$ benchmark are unaffected, so the benchmark is no longer provisional.
+\item \textbf{D15.6-9, X-5.} The re-sourcing to Hinterbichler--Hui--Khoury and Creminelli--Zaldarriaga stands, but ``which prove it'' overstates: they give a consistency relation and defer the Ward identity. The hard constraint is recorded as supported, not proved.
+\item \textbf{15.5, the $\pm0.3784$ on $H_0^{\rm closure}$.} It does not follow from 15.4's printed interval, which maps to $-0.366/+0.384$. The value is circular in any case (D15.5-4); the interval is recorded as unreproduced.
+\item \textbf{Revision 16.1, cross-reference.} 16.1 accepts ``$E_*^0=2\hbar\Heps$ of Revision 15.3''. $\Heps$ is defined in Revision 15.4 eq.~(16); 15.3 writes $E_*^0=2\hbar\sqrt{8\pi G\epsilon_I/3c^2}$. Same quantity; the reference is corrected.
+\end{enumerate}
+
+\run{The horizon-sector limitation} D15.6-2 and D16.2-9 are recorded together: Bisognano--Wichmann, Sewell and Kay--Wald license the thermal modular reading only on a bifurcate Killing horizon in its regular stationary state. A MOTS leaf is not one, and on Kerr no such state exists. Wherever the horizon sector uses the modular flow or the local temperature beyond those hypotheses, it is an IHD assumption \aut, stated as such.
+
+%=====================================================================
+\section{The compliance matrix, carried in full}
+
+Every row of the 15.6 matrix is carried, followed by the rows of Revisions 16 to 16.3 (unchanged, not repeated here) and the rows added by this revision.
+
+\begin{longtable}{L{3.1cm} L{2.4cm} L{2.6cm} L{6.1cm}}
+\toprule
+Rule & 15.6 status & 16.4 status & Disposition \\
+\midrule
+\endhead
+\multicolumn{4}{l}{\textit{Carried by Revisions 16--16.3 and unchanged}} \\
+D14.3-3, D14.4-1, D14.4-5, D14.6-7, D14.8-7, Rev.~14.2 R9, D15.1-1, D15.1-4, D15.1-5, D15.1-6, G6, D15.3-5, PSD gate & as in 15.6 & as in 16.1 & Complied or carried. D14.4-1 as amended by 16.1; PSD gate OPEN. \\
+\midrule
+\multicolumn{4}{l}{\textit{Statuses 15.5 set and Revision 16 reverted}} \\
+D14.6-2/4 & CLOSED (DESI) / OPEN (surrogate) & CLOSED (DESI) / OPEN (surrogate) & 15.5's ruling restored (D15.5-5). The Rev.~12 \S6 surrogate fit is unaudited. \\
+Rev.~14.8 \S11 manifest & PARTIAL & CLOSED & The version lock 15.5 asked for exists: \texttt{uv.lock} in commit \texttt{9fbd785}, cited by Revision 16. \\
+D15.1-2/3 & blocked & blocked & Blocker is $H_0$ provenance (D15.5-7). \\
+D15.1-8 & CLOSED, qualified & CLOSED, qualified & $v_A$, $v_N$ distinct but 99.99\% aligned (D15.5-6). \\
+\midrule
+\multicolumn{4}{l}{\textit{Rows of the 15.6 matrix missing from Revisions 16--16.3, restored}} \\
+D14.8-4 & n/a & n/a & Horizon sector; restored a second time. \\
+D15.3-1, D15.3-2 & complied & complied & \\
+D15.3-3, D15.3-4 & n/a & n/a & \\
+D15.3-6 & not applied & OPEN & The amplification ratio is required for every route to $\epsilon_I$ (D15.5-8), including 16.1's CL-$\epsilon$, whose $K$ is fitted. \\
+D15.3-7 / D15.4-13 & COMPLIED & COMPLIED & Complied from this revision; violated in 16--16.3 and repaired here. \\
+D15.5-1 & COMPLIED & COMPLIED & 16.1 writes the floor in $\Heps$. \\
+D15.5-2 & OPEN & OPEN & \\
+D15.5-3 & COMPLIED & COMPLIED & No $C_\Omega$ is quoted as a point in 16--16.3. \\
+D15.5-4 & n/a & OPEN & $\Delta H_0$ is to be reported with every closure attempt; none since 15.5. \\
+D15.5-5 & OPEN & OPEN & Surrogate rank audit not done. \\
+D15.5-6 & OPEN & OPEN & DP-F10 has not declared $v$. \\
+D15.5-7 & OPEN & OPEN & With the author. Recommended route (15.6): re-declare $H_0$ as an external anchor with a stated prior. \\
+D15.5-8 & OPEN & OPEN & Not computed for any route. \\
+Rev.~14.3 \S10 item 4 & CLOSED & PARTIAL & Petz--Hasegawa not held (Section~\ref{sec:amend}, item 4). \\
+D14.3-5 (FES-A) & ADVANCED & ADVANCED & Closes on the diagonal limit once the author states whether channels mutually exclude. \\
+C-22a & CLOSED & CLOSED & Closed in 14.3. \\
+C-22b & Live & Live & Gate route reduced, gate not closed. \\
+\midrule
+\multicolumn{4}{l}{\textit{Rows added by this revision}} \\
+D15.6-1, -3, -8, -9, -10 & --- & COMPLIED & X-5 recorded as supported, not proved. \\
+D15.6-2 & --- & COMPLIED & Recorded with D16.2-9 (Section~\ref{sec:amend}). \\
+D15.6-4 & --- & AMENDED & Petz--Hasegawa half reopened. \\
+D15.6-5 & --- & OPEN & Citation corrected to Anghel 2007; statement on mutual exclusion with the author. \\
+D15.6-6 & --- & CLOSED & Erratum read; benchmark unaffected. \\
+D15.6-7 & --- & AMENDED & Conclusion kept; ground changed. \\
+15.6 execution item 3 & --- & OPEN & The dedicated bibliography (v1.1) does not yet carry X-1 to X-5. \\
+\bottomrule
+\end{longtable}
+
+%=====================================================================
+\section{Draft decisions}
+
+\begin{description}[leftmargin=2.2cm,style=nextline,font=\normalfont\bfseries]
+\item[D16.4-1] Revisions 15.5 and 15.6 are accepted in full, with the amendments of Section~\ref{sec:amend}. Revisions 16 to 16.3 are read as following 15.6.
+\item[D16.4-2] The compliance matrix carries every row of the 15.6 matrix. The 19 missing rows are restored and the three reverted statuses are answered as tabulated.
+\item[D16.4-3] D15.6-5 is cited to Anghel 2007 eqs.~(20)--(21); D15.6-7 rests on Anghel 2008 eq.~(10) and the Calogero--Sutherland model.
+\item[D16.4-4] D15.6-6 is closed. D15.6-4 is closed for Ashtekar--Krishnan and Hayward and open for Petz--Hasegawa.
+\item[D16.4-5] The horizon sector carries one stated limitation covering D15.6-2 and D16.2-9.
+\item[D16.4-6] Every future closure attempt reports $\Delta H_0$ (D15.5-4) and the amplification ratio of its route (D15.5-8).
+\item[D16.4-7] This revision changes no number and closes no physics gate. D16-18 and D16.1-13 stand.
+\end{description}
+
+%=====================================================================
+\section{Execution order after Revision 16.4}
+
+15.5's order is unchanged; Step 5 remains the only science on the board.
+
+\begin{tabularx}{\textwidth}{L{0.6cm} Y Y}
+\toprule
+\# & Action & Exit condition \\
+\midrule
+1 & The author states whether distinct IHD channels mutually exclude & FES-A closes on the diagonal limit, or the full dictionary is scoped \\
+2 & The author declares $H_0$: external anchor with a prior, or the recovered 23 August contract & D15.1-2/3 unblocked; $\sigma_{\rm theory}$ computable \\
+3 & Audit the Rev.~12 \S6 surrogate fit for rank & The $\chi^2=0$ degeneracy quantified \\
+4 & Step 5, then the amplification ratio for its route & $\Heps$ to 0.095 km\,s$^{-1}$\,Mpc$^{-1}$; ratio $\approx1$ \\
+5 & Acquire Petz--Hasegawa; issue the dedicated bibliography v1.2 with X-1 to X-5 & Rev.~14.3 item 4 closed; 15.6 item 3 done \\
+\bottomrule
+\end{tabularx}
+
+%=====================================================================
+\section{Source basis}
+
+\begin{tabularx}{\textwidth}{L{6cm} Y}
+\toprule
+Source & What it supplies \\
+\midrule
+\nolinkurl{analysis/framework/corpus_notes/K5b_rev15_5_15_6.md} & The reading of 15.5 and 15.6, the row-by-row comparison, Parts 4--6 \\
+\nolinkurl{Literature/Foundational_Docs/notes/E1_exclusion_quantum_statistics.md} & The Anghel Comment, Anghel 2007/2008/2009 and the Wu Erratum, read from the held PDFs \\
+\nolinkurl{analysis/framework/corpus_notes/K5d_unified_framework_rev12_13.md} & Revision 13 \S15 (Fork~A/B) and its citation of the Comment \\
+Commit \texttt{9fbd785} & The dependency lock \texttt{uv.lock} \\
+\bottomrule
+\end{tabularx}
+
+\end{document}

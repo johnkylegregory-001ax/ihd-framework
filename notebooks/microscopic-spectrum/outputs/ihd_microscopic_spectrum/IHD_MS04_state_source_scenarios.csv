@@ -1,0 +1,7 @@
+scenario,alignment,variance_over_target,closure_residual,state_source,status,note
+microcanonical_equal_shell,0.0,2.25,1.25,uniform two-branch shell,FAIL_FOR_THIS_DELTA,Passes only at Delta_E/E_star=2.
+max_entropy_second_law_conditional,0.7453559924999299,1.0,0.0,rho=exp(eta n.sigma)/Z,CONDITIONAL_PASS,eta=0.962423650; physical only if second-law/MaxEnt principle is accepted.
+continuous_holographic_projection,0.7453559924999299,1.0,0.0,g_plus/g_minus=exp(Delta_S),CONDITIONAL_PASS,Delta_S=1.924847300; degeneracy ratio=6.854101966.
+integer_holographic_projection_N64,0.75,0.984375,-0.015625,integer branch counts in finite shell,APPROX_PASS,"g_plus=56, g_minus=8."
+accessibility_gram_channel,0.7453559924999299,1.0,0.0,rho_A=A A^dagger/Tr(A A^dagger),BEST_CONDITIONAL_PASS,singular ratio s_plus/s_minus=2.618033989.
+thermal_kms_conditional,0.7453559924999299,1.0,0.0,rho proportional to exp(-beta H_branch),CONDITIONAL_PASS,requires beta*Delta_E=-2*atanh(a)=-1.924847300; beta source not derived.

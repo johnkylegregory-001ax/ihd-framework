@@ -1,0 +1,270 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,longtable,array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr,lastpage}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\revno}{16.2}
+\newcommand{\revdate}{12 October 2026, amended 24 October 2026}
+\newcommand{\shorttitle}{Returned light and literature corrections}
+
+\definecolor{ihdblue}{HTML}{1F4E79}
+\definecolor{ihdgrey}{HTML}{F3F4F6}
+\definecolor{ihdline}{HTML}{9AA5B1}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textsc{Information Horizon Dynamics --- Revision \revno}}
+\rhead{\small \revdate}
+\lfoot{\small \shorttitle}
+\rfoot{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}{\large\bfseries\color{ihdblue}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=1pt,topsep=3pt,leftmargin=1.4em}
+\renewcommand{\arraystretch}{1.18}
+
+\newtcolorbox{statusbox}{colback=ihdgrey,colframe=ihdline,boxrule=0.5pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt}
+\newtcolorbox{keybox}[1]{colback=white,colframe=ihdblue,boxrule=0.7pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt,title={#1},fonttitle=\bfseries\small,coltitle=white,colbacktitle=ihdblue}
+
+\newcommand{\lab}[1]{\textsc{\small [#1]}}
+\newcommand{\der}{\lab{derived}}
+\newcommand{\std}{\lab{standard}}
+\newcommand{\aut}{\lab{author}}
+\newcommand{\num}{\lab{experiment}}
+\newcommand{\dat}{\lab{data}}
+\newcommand{\run}[1]{\textbf{#1.}}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\lP}{\ell_{\mathrm P}}
+\newcommand{\TP}{T_{\mathrm P}}
+\newcommand{\EP}{E_{\mathrm P}}
+\newcommand{\MP}{M_{\mathrm P}}
+\newcommand{\THw}{T_{\mathrm H}}
+\newcommand{\OH}{\Omega_{\mathrm H}}
+\newcommand{\kB}{k_{\mathrm B}}
+\newcommand{\Llog}{L_{\log}}
+\newcommand{\rs}{r_*}
+\newcommand{\Rbh}{R_{\mathrm{bh}}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+
+\thispagestyle{fancy}
+\vspace*{0.3cm}
+\begin{center}
+{\LARGE\bfseries\color{ihdblue} Information Horizon Dynamics}\\[6pt]
+{\Large Revision \revno}\\[10pt]
+{\large\bfseries The Direction of Returned Light, and Three Literature\\[2pt] Corrections to Revisions 16 and 16.1}\\[12pt]
+{\large John Kyle Gregory}\\[3pt]
+\revdate\\[3pt]
+{\small\itshape Accepted by the author on 24 October 2026.}
+\end{center}
+\vspace{2pt}
+
+\begin{statusbox}
+\textbf{Document class.} Corrective revision. The author accepted the returned-light correction on 12 October 2026, and this revision, including the three literature corrections, on 24 October 2026.
+
+\textbf{Accepts.} Revisions 16 and 16.1 and their compliance matrices.
+
+\textbf{Corrects.} Revision 16 \S11 (Light: ``the hole is a retro-reflector'') and \S13.2 (Reading: the light limit on $y_0$). Revision 16.1 \S9, last paragraph (the cells law and light). The row N11. From the literature audit of 24 October 2026: the attribution of the area per bit and the status of Landauer's bound in Revision 16 \S9, and the label of the local temperature in Revision 16.1 \S6.1.
+
+\textbf{Adds.} The law for where returned light goes. The change of a returned ray's polar momentum at a film of fixed height on a spinning hole. The turn of the returned light about the spin axis, film by film.
+
+\textbf{Does not claim.} Any change to a measured limit; a model of Cyg~X-1 with its spin; a detection of any kind.
+\end{statusbox}
+
+%=====================================================================
+\section{Entries for ``Corrections to earlier statements''}
+
+\begin{itemize}
+\item Revision 16 \S11 said that light returned by the films retraces its path, so that the hole is a retro-reflector. That is withdrawn. A film is a uniform sheet (D16-2, D16-8), so a returned ray keeps its energy and its angular momentum; only its motion across the sheet reverses. The ray goes on round the hole in the same sense (Section~\ref{sec:law}).
+\item Revision 16 \S13.2 read the Cyg~X-1 limit as $y_0<0.16$ for a compact source seen through the capture cone. The reading is $y_0<0.31$ at best (Section~\ref{sec:reading}). The measured limit, a copy below $0.72\%$ of the direct light, is unchanged.
+\item Revision 16.1 \S9 said the Cyg~X-1 result excludes the cells law for a compact X-ray source. It does not: the expected copy is $0.37\%$ or less. The cells law remains excluded for three of four sources by the fourth test alone.
+\end{itemize}
+
+\run{From the literature audit (24 October 2026)} These three were found when the foundational papers were read against the corpus. None changes a number.
+\begin{itemize}
+\item Revision 16 \S9 credits ``one bit of area, $4\ln2\,\lP^2$'' to Bekenstein. It follows from Hawking's $\tfrac14$ (1975), counted per bit by 't~Hooft (1993). Bekenstein's own coefficient (1973) gives $8\pi\lP^2$ per bit. The attribution is corrected; the value is unchanged.
+\item Revision 16 \S9 says that erasing one bit at $\THw$ \emph{releases} $\kB\THw\ln2$. Landauer (1961) proves only a minimum. That the heat of erasure sits exactly at the minimum is part of the author's postulate of the same section, and is labelled \aut, not \std. Eq.~(15) of Revision 16 and the lifetime in steps are conditional on it.
+\item Revision 16.1 \S6.1 labels the local temperature $\hbar\kappa/2\pi\kB\alpha$ \std\ on every sheet, and checks the quarter at spins 0.68 and 0.95. It is standard without spin, where the Hartle--Hawking state exists. On a spinning hole there is no stationary state regular on the horizon (Kay and Wald 1991, \S6.4), so with spin the temperature of a film is an assumption for the co-rotating region just outside the horizon, labelled \aut. The temperature of radiation from collapse and the numerical check of its eq.~(4) are unaffected.
+\end{itemize}
+
+%=====================================================================
+\section{The law}\label{sec:law}
+
+\run{Starting point} \aut\ Each film is a uniform sheet turning with the horizon, with the same strength for light as for gravitational waves (D16-2, D16-8).
+
+\run{Step} \der\ A uniform sheet has no preferred point along itself, so it cannot change the momentum of a wave along itself. For a ray this means that its energy $E$ and its angular momentum $L$ about the hole are the same after the return as before. For the observer at rest at the film the ray arrives at an angle $\psi\simeq\alpha L/rE$ from the normal, with $\alpha\sim10^{-40}$ the lapse, and leaves at the same angle on the other side. To retrace its path it would have to leave with $L$ reversed. The two outcomes differ by $2\psi$ at the film and by $2L$ far away.
+
+\run{Result, no spin} \der\ In units $GM/c^2=1$, a ray of impact parameter $b$ sweeps the azimuth
+\begin{equation}
+\varphi(b;u_1,u_2)=\int_{u_1}^{u_2}\frac{b\,\dd u}{\sqrt{1-b^2u^2(1-2u)}},\qquad u=1/r ,
+\end{equation}
+so light from a source at radius $r_s$ leaves, after its return, at the azimuth
+\begin{equation}\label{eq:turn}
+\Phi(b)=\varphi\!\left(b;\tfrac1{r_s},\tfrac12\right)+\varphi\!\left(b;0,\tfrac12\right)
+\end{equation}
+from the source's own direction. A retro-reflector would give $\Phi=0$. For small $b$, $\Phi\simeq b\,(1-1/r_s)$.
+
+\begin{center}
+\begin{tabular}{lcccccccc}
+\toprule
+$b$ (source far away) & 0.25 & 0.5 & 1 & 2 & 3 & 4 & 4.5 & 5\\
+\midrule
+$\Phi$ & $14^\circ$ & $29^\circ$ & $58^\circ$ & $120^\circ$ & $192^\circ$ & $291^\circ$ & $360^\circ+8^\circ$ & $360^\circ+170^\circ$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\run{Check} \num\ Rays traced through the geometry and returned at $r=2+10^{-4}$ leave within $0.02^\circ$ of eq.~\eqref{eq:turn} at all eight values. Averaged over all directions the returned copy equals the captured fraction, $0.203$ at $r_s=5$ against $0.203$ from the capture cone.
+
+\run{What an observer receives} \der\ Let $\chi$ be the angle, seen from the hole, between the observer and a compact source at rest. The copy, as a fraction of the returned share $R(y_0)$:
+
+\begin{center}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccccc}
+\toprule
+$\chi$ & $0$--$5^\circ$ & $5$--$10^\circ$ & $10$--$20^\circ$ & $20$--$35^\circ$ & $35$--$60^\circ$ & $60$--$90^\circ$ & $90$--$120^\circ$ & $120$--$150^\circ$ & $150$--$180^\circ$\\
+\midrule
+$r_s=5$ & 1.76 & 0.85 & 0.50 & 0.32 & 0.24 & 0.21 & 0.22 & 0.25 & 0.29\\
+$r_s=10$ & 0.53 & 0.21 & 0.12 & 0.073 & 0.052 & 0.045 & 0.049 & 0.063 & 0.08\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item Rays with $\Phi=2\pi$ (near $b=4.5$) all cross the line through hole and source, whatever their orientation round it. Near that line the copy grows as $1/\sin\chi$: a glory. Exactly on the line the nearly radial rays alone give $R/(r_s-1)^2$.
+\item A compact source outside the capture cone, as seen by the observer, does not give nothing.
+\item For a source spread evenly round the hole the copy is $R$ times the captured fraction, as Revision 16 has it.
+\end{itemize}
+
+%=====================================================================
+\section{The reading of the light test}\label{sec:reading}
+
+\dat\ The test of Revision 16 \S13 stands as run: no delayed copy in Cyg~X-1, smaller than $0.72\%$ of the direct light for delays of 0.11 to 2.6~s. Cyg~X-1 is seen $27^\circ$ from its axis.
+
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+If the X-ray source is & Copy & Limit on $R$ & Limit on $y_0$ & Revision 16\\
+\midrule
+compact, on the axis at $5\,GM/c^2$ & $0.33\,R$ & $2.2\%$ & 0.31 & 0.16\\
+compact, on the axis at $10\,GM/c^2$ & $0.074\,R$ & $9.7\%$ & 0.84 & 0.16\\
+spread round the hole at $5\,GM/c^2$ & $0.20\,R$ & $3.5\%$ & 0.42 & 0.42\\
+spread round the hole at $10\,GM/c^2$ & $0.057\,R$ & $12.6\%$ & about 1 & about 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item The light limit on $y_0$ is 0.31 at best. It is not stronger than the gravitational-wave limits (0.13 to 0.54) in any geometry.
+\item The cells law returns $1.14\%$. Its copy would be $0.37\%$ for a compact source at $5\,GM/c^2$ and $0.08\%$ at 10, under the limit.
+\item The table is for a hole without spin and a source at rest, as in Revision 16. Cyg~X-1 spins near its maximum, where Section~\ref{sec:spin} applies. The table gives the size of the effect and is not a model of Cyg~X-1.
+\end{itemize}
+
+%=====================================================================
+\section{With spin}\label{sec:spin}
+
+\run{The film is not a surface of fixed radius} \der\ A film at fixed height above the horizon (D16-5) is the surface $r=r_++c/\Sigma_+(\theta)$, with $\Sigma_+=r_+^2+a^2\cos^2\theta$ and $c$ fixed by the height. Mirror reflection off it reverses $p_r$ and changes the polar momentum by
+\begin{equation}\label{eq:kick}
+\Delta p_\theta=-\frac{1-\OH L}{\kappa}\,\frac{a^2\sin2\theta}{\Sigma_+(\theta)} ,
+\end{equation}
+whatever the height. $E$ and $L$ are kept; Carter's constant is not. The same follows from the round-trip time below the film, which varies over it as $\kappa^{-1}\ln\Sigma_+(\theta)$: the returned wave is tilted by the gradient of that delay.
+
+\run{Check} \num\ The reflection formula with the full metric, evaluated at $c=10^{-6}$, $10^{-9}$ and $10^{-12}$, tends to eq.~\eqref{eq:kick} and agrees with it to 13 digits at the last.
+
+\run{The turn about the axis} \der\ While the light is below, the horizon carries it round at $\OH$. Each film further down adds $2\ln2/\kappa$ to the round trip, so its copy of the sky is turned by a further
+\begin{equation}
+2\ln2\;\frac{\OH}{\kappa}=73.7^\circ\qquad(\text{spin }0.68).
+\end{equation}
+
+\run{Status} Eq.~\eqref{eq:kick} is the film condition with spin for rays. It advances step 4 of the execution order of Revision 16.1. It does not close N12, which concerns the phase of waves.
+
+%=====================================================================
+\section{An observation recorded and not followed up}
+
+\dat\ In the fourth test's statistic for GW250114, drawn from 44 to 894~ms after the peak, the largest value is 4.23 at 103~ms. The registered window is the 10.8~ms either side of 293.6~ms. The value is present in both detectors (3.44 and 3.05) and is unchanged when the fitted merger is removed (4.14). Noise alone gives as much in one stretch of this length in 19. No version of the stack puts an echo there.
+
+\aut\ It is recorded as an observation made after the fact. It has no standing as a result and is not followed up (12 October 2026).
+
+%=====================================================================
+\section{Rows for the append-only compliance matrix}
+
+\begin{longtable}{L{2.5cm} L{3.9cm} L{2.6cm} L{5.6cm}}
+\toprule
+Rule & Requirement & Status & Disposition / location \\
+\midrule
+\endhead
+Rev.~16 \S11 & Direction of returned light & CORRECTED & $E$ and $L$ kept, eq.~\eqref{eq:turn}. The retro-reflector statement is withdrawn. \\
+CS-LIGHT & Reading of the Cyg~X-1 limit & AMENDED & $y_0<0.31$ at best. Measured limit of $0.72\%$ unchanged. Maturity H2 unchanged. \\
+CS-CELLS & Cells law & TESTED & Unchanged by the fourth test. Light does not exclude it at the present limit. \\
+N11 & Geometry of X-ray sources & OPEN & Enters through the angle $\chi$ and the radius of the source, not through the capture cone alone. \\
+N12, step 4 & Film condition with spin & ADVANCED & For rays: eq.~\eqref{eq:kick}. The phase for waves stays open. \\
+Rev.~16 \S9 & Area per bit & CORRECTED & Hawking's $\tfrac14$ via 't~Hooft 1993; not Bekenstein. Value unchanged. \\
+Rev.~16 \S9 & Heat of erasure & RELABELLED & Landauer at equality is \aut, part of the \S9 postulate. \\
+Rev.~16.1 \S6.1 & Film temperature with spin & RELABELLED & \std\ without spin; \aut\ on Kerr (Kay--Wald). Quarter check unchanged. \\
+D16-17 & Rules frozen before data & COMPLIED & The light contract is left as frozen. Its sentence on geometry is superseded here; no rule of the search depended on it. \\
+\bottomrule
+\end{longtable}
+
+%=====================================================================
+\section{Formal Revision 16.2 decisions}
+
+\begin{description}[leftmargin=2.2cm,style=nextline,font=\normalfont\bfseries]
+\item[D16.2-1] The films return light with its energy and its angular momentum unchanged. The statement of Revision 16 \S11 that the hole is a retro-reflector is withdrawn.
+\item[D16.2-2] The light test of Revision 16 stands as run. Its reading for $y_0$ is the table of Section~\ref{sec:reading}: 0.31 at best.
+\item[D16.2-3] Light does not exclude the cells law at the present limit. D16.1-6 stands.
+\item[D16.2-4] On a spinning hole a film of fixed height changes a returned ray's polar momentum by eq.~\eqref{eq:kick}. Recorded as derived.
+\item[D16.2-5] The value at 103~ms in the record of GW250114 is recorded as an observation made after the fact and is not followed up.
+\item[D16.2-6] D16-17 and D16-18 stand.
+\item[D16.2-7] The area of one bit, $4\ln2\,\lP^2$, is credited to Hawking's $\tfrac14$ as counted by 't~Hooft, not to Bekenstein.
+\item[D16.2-8] That the heat of erasure equals Landauer's minimum is an IHD postulate, part of the postulate of Revision 16 \S9.
+\item[D16.2-9] On a spinning hole the local temperature of a film is an IHD assumption, not a standard result.
+\end{description}
+
+%=====================================================================
+\section{Amendments to the execution order of Revision 16.1}
+
+\begin{tabularx}{\textwidth}{L{0.6cm} Y Y}
+\toprule
+\# & Action & Exit condition \\
+\midrule
+4 & Write the film condition for the metric with spin & Done for rays, eq.~\eqref{eq:kick}. Still to do for waves: N12 and K-HR \\
+6 & Repeat the light test on a second source, with a model of the source's position \emph{and the copy's strength against angle, with spin} & A limit that does not rest on one geometry; N11 \\
+\bottomrule
+\end{tabularx}
+
+%=====================================================================
+\section{Source basis}
+
+\begin{tabularx}{\textwidth}{L{5.6cm} Y}
+\toprule
+Source & What it supplies \\
+\midrule
+\nolinkurl{analysis/ringdown/returned_light_direction.py} & Eq.~\eqref{eq:turn}, the tables of Sections~\ref{sec:law} and \ref{sec:reading} \\
+\nolinkurl{visuals/kerr_shadow/trace.py} (with \texttt{--check}) & The ray-traced check of eq.~\eqref{eq:turn}; the tracer with spin, checked against the closed-form edge of the shadow and an independent integration \\
+\nolinkurl{visuals/kerr_shadow/check_kick.wls} & The check of eq.~\eqref{eq:kick} \\
+\nolinkurl{analysis/RETURNED_LIGHT_CYGX1.md} & The working note, with its dated correction \\
+\nolinkurl{visuals/echo_data/prepare.py} & The value at 103~ms and its comparison with noise \\
+\nolinkurl{Literature/Foundational_Docs/notes/} (groups A, B, D) & The three corrections of the literature audit: Landauer 1961; Kay and Wald 1991; Bekenstein 1973, Hawking 1975, 't~Hooft 1993 \\
+\bottomrule
+\end{tabularx}
+
+\end{document}

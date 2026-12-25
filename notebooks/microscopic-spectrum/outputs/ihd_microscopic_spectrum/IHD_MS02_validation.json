@@ -1,0 +1,92 @@
+[
+  {
+    "expected_expression": "Projectors complete exactly and are idempotent when n1^2+n2^2+n3^2=1.",
+    "measured_or_derived_expression": "P_plus+P_minus residual=[['0', '0'], ['0', '0']]; P_plus^2-P_plus factor=n1**2/4 + n2**2/4 + n3**2/4 - 1/4",
+    "name": "MS02-G14A spectral_projectors",
+    "note": "The eigenprojector protocol is algebraically valid for a unit Pauli direction.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic conditional"
+  },
+  {
+    "expected_expression": "w_plus=(1+p dot n)/2, w_minus=(1-p dot n)/2, w_plus+w_minus=1",
+    "measured_or_derived_expression": "w_plus=n1*p1/2 + n2*p2/2 + n3*p3/2 + 1/2; w_minus=-n1*p1/2 - n2*p2/2 - n3*p3/2 + 1/2",
+    "name": "MS02-G14B density_weight_rule",
+    "note": "If a density matrix rho is independently supplied, weights follow from Tr(rho P_i).",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "-w*(E_minus - E_plus)**2*(w - 1)",
+    "measured_or_derived_expression": "-w*(E_minus - E_plus)**2*(w - 1)",
+    "name": "MS02-G14C two_branch_variance_identity",
+    "note": "The two-branch variance identity is exact and gives the closure equation.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "(E_plus - E_minus)^2 >= 4*E_star^2",
+    "measured_or_derived_expression": "w solutions=(E_minus - E_plus - sqrt(E_minus**2 - 2*E_minus*E_plus + E_plus**2 - 4*E_star**2))/(2*(E_minus - E_plus)), (E_minus - E_plus + sqrt(E_minus**2 - 2*E_minus*E_plus + E_plus**2 - 4*E_star**2))/(2*(E_minus - E_plus))",
+    "name": "MS02-G14D variance_feasibility_diagnostic",
+    "note": "Real two-branch closure weights require the feasibility inequality; this does not derive the weights.",
+    "residual": null,
+    "status": "PASS",
+    "tolerance": "symbolic diagnostic"
+  },
+  {
+    "expected_expression": "Independent microscopic/coarse-graining state rule.",
+    "measured_or_derived_expression": "rho or equivalent ensemble rule not derived from the MS01 operator alone.",
+    "name": "MS02-G14E ensemble_source",
+    "note": "MS02 narrows G14 to a state-source problem; it does not fit or invent rho.",
+    "residual": null,
+    "status": "OPEN",
+    "tolerance": null
+  },
+  {
+    "expected_expression": "A0**2 - 2*A0*K_t0*x - A1**2 + 2*A1*K_t1*x - A2**2 + 2*A2*K_t2*x - A3**2 + 2*A3*K_t3*x + K_t0**2*x**2 - K_t1**2*x**2 - K_t2**2*x**2 - K_t3**2*x**2",
+    "measured_or_derived_expression": "A0**2 - 2*A0*K_t0*x - A1**2 + 2*A1*K_t1*x - A2**2 + 2*A2*K_t2*x - A3**2 + 2*A3*K_t3*x + K_t0**2*x**2 - K_t1**2*x**2 - K_t2**2*x**2 - K_t3**2*x**2",
+    "name": "MS02-G15A generalized_det_polynomial",
+    "note": "det(A-xK_t) reduces to a quadratic in x=omega^2 using Pauli invariants.",
+    "residual": "0",
+    "status": "PASS",
+    "tolerance": "symbolic exact"
+  },
+  {
+    "expected_expression": "Roots of Delta_t*x^2 - 2*C*x + Delta_A = 0",
+    "measured_or_derived_expression": "x_minus=(-A0*K_t0 + A1*K_t1 + A2*K_t2 + A3*K_t3 + sqrt(A0**2*K_t1**2 + A0**2*K_t2**2 + A0**2*K_t3**2 - 2*A0*A1*K_t0*K_t1 - 2*A0*A2*K_t0*K_t2 - 2*A0*A3*K_t0*K_t3 + A1**2*K_t0**2 - A1**2*K_t2**2 - A1**2*K_t3**2 + 2*A1*A2*K_t1*K_t2 + 2*A1*A3*K_t1*K_t3 + A2**2*K_t0**2 - A2**2*K_t1**2 - A2**2*K_t3**2 + 2*A2*A3*K_t2*K_t3 + A3**2*K_t0**2 - A3**2*K_t1**2 - A3**2*K_t2**2))/(-K_t0**2 + K_t1**2 + K_t2**2 + K_t3**2); x_plus=(-A0*K_t0 + A1*K_t1 + A2*K_t2 + A3*K_t3 - sqrt(A0**2*K_t1**2 + A0**2*K_t2**2 + A0**2*K_t3**2 - 2*A0*A1*K_t0*K_t1 - 2*A0*A2*K_t0*K_t2 - 2*A0*A3*K_t0*K_t3 + A1**2*K_t0**2 - A1**2*K_t2**2 - A1**2*K_t3**2 + 2*A1*A2*K_t1*K_t2 + 2*A1*A3*K_t1*K_t3 + A2**2*K_t0**2 - A2**2*K_t1**2 - A2**2*K_t3**2 + 2*A2*A3*K_t2*K_t3 + A3**2*K_t0**2 - A3**2*K_t1**2 - A3**2*K_t2**2))/(-K_t0**2 + K_t1**2 + K_t2**2 + K_t3**2)",
+    "name": "MS02-G15B generalized_omega_squared_roots",
+    "note": "The dispersion roots are formally derived but remain conditional on supplied coefficients.",
+    "residual": "0 by quadratic formula",
+    "status": "PASS",
+    "tolerance": "symbolic exact when Delta_t != 0"
+  },
+  {
+    "expected_expression": "This implies Delta_t > 0 and a well-posed generalized eigenvalue metric.",
+    "measured_or_derived_expression": "K_t positive definite requires K_t0 > sqrt(K_t1^2+K_t2^2+K_t3^2).",
+    "name": "MS02-G15C kinetic_positive_definite_condition",
+    "note": "This is the stability precondition for treating x=omega^2 as a generalized eigenvalue.",
+    "residual": null,
+    "status": "PASS",
+    "tolerance": "symbolic condition"
+  },
+  {
+    "expected_expression": "Justified K_t, K_x, M^2 from microscopic construction.",
+    "measured_or_derived_expression": "A(k)=k^2*K_x+M^2 kept symbolic.",
+    "name": "MS02-G15D coefficient_functions",
+    "note": "No dispersion is claimed until the kinetic/mass coefficient functions are derived.",
+    "residual": null,
+    "status": "OPEN",
+    "tolerance": null
+  },
+  {
+    "expected_expression": "k-domain, branch energies E_i(k), and nonnegative x_i(k).",
+    "measured_or_derived_expression": "rho_0(E) disabled.",
+    "name": "MS02-G15E spectral_density",
+    "note": "DOS generation remains unavailable without coefficient functions and a k-domain.",
+    "residual": null,
+    "status": "OPEN",
+    "tolerance": null
+  }
+]

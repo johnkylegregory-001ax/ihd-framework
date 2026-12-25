@@ -1,0 +1,141 @@
+{
+  "study": "IHD-WEB-024",
+  "date": "2026-12-11",
+  "vendor_preservation": {
+    "ihd_observation_extensions.py": true,
+    "ihd_core_integrals.py": true
+  },
+  "notebook_code_cells_executed": 6,
+  "files": [
+    {
+      "path": "01_energy_partition_nonuniqueness.png",
+      "sha256": "6d597841c7f6d1fd6b2d598b92e7561163e94df19ec3355ca6e3df142a0012cc",
+      "bytes": 135571
+    },
+    {
+      "path": "02_complement_and_cosmic_fractions.png",
+      "sha256": "a01adcba1c7c2a39b5c7761b54a912356d9701b22e4ea02769a0987d5bfa2575",
+      "bytes": 128961
+    },
+    {
+      "path": "Continuation_Record.md",
+      "sha256": "b4d118dd5465edc334fe44bb0a0e95bb51f1f5f2f3d2d25ac4bfebe18b701b63",
+      "bytes": 3582
+    },
+    {
+      "path": "IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md",
+      "sha256": "48539723aa390ac92adc64ae00abe858f552e966184575a75f6e4b16fc033d7b",
+      "bytes": 20594
+    },
+    {
+      "path": "IHD-WEB-024_Executed.ipynb",
+      "sha256": "d27152442bf355533d3ff093fb35a2d8281f7077083f5df2bfec63d4bb6b4825",
+      "bytes": 374841
+    },
+    {
+      "path": "README.md",
+      "sha256": "0d08d0c0b8b2953423bd2c6bff9f30f7d3e196267fb08eece0bf1276fecf7ff7",
+      "bytes": 1759
+    },
+    {
+      "path": "accessibility_fraction_test.py",
+      "sha256": "5406a87f922d3ae8ddfe9bf79fac874d23c21248648fbe57a3b549514a2542a9",
+      "bytes": 16027
+    },
+    {
+      "path": "background_fraction_checks.csv",
+      "sha256": "0be13cbe1cb38c57ce16c7f483c5dfae30883037f523435e0e40af71bed4768a",
+      "bytes": 76714
+    },
+    {
+      "path": "build_package.py",
+      "sha256": "588217e552d27b726d5c5f4e94670d975f80b1989ff02799b0ecdf173615481d",
+      "bytes": 6287
+    },
+    {
+      "path": "environment.json",
+      "sha256": "9f432bf83512f7a28436f01eabd4ca9de277e5eb080a55304d8208c0610a6b80",
+      "bytes": 167
+    },
+    {
+      "path": "input_provenance.json",
+      "sha256": "879e9176728cd0b207bca43a323bedfb53634af81b6aaff24f006e33ac2c9a2a",
+      "bytes": 2440
+    },
+    {
+      "path": "inputs/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e",
+      "bytes": 22113
+    },
+    {
+      "path": "inputs/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684",
+      "bytes": 22375
+    },
+    {
+      "path": "inputs/IHD-WEB-023_Mode_Measure_and_Interaction_Stress.md",
+      "sha256": "8a0a8c74ea76b0fd6b039d299e595a06eff06d6ffdc61179d81f175b4130d668",
+      "bytes": 21438
+    },
+    {
+      "path": "inputs/IHD_Closure_Ledger_Supplement_2026-12-09.md",
+      "sha256": "17f615f9dbf6ad7842e73645866e04133f34344ff874659d16aba141d386934b",
+      "bytes": 6666
+    },
+    {
+      "path": "inputs/IHD_Revision_14_11_Running_Estar_and_Gate4_Recomputation.txt",
+      "sha256": "7d5728680ed29985725fbd20fce106b78c5f069a559ebe291a49cebf80b97232",
+      "bytes": 9984
+    },
+    {
+      "path": "inputs/IHD_Revision_15_3_Fork_Resolution.txt",
+      "sha256": "eeee36c98ecddfd26866c19239782feb6dcae9ef89c560ac903ea6fef305d58d",
+      "bytes": 16643
+    },
+    {
+      "path": "inputs/IHD_Revision_15_4_Open_Item_Closure_and_PSD_Gate_Freeze.txt",
+      "sha256": "c213fecba7ea64a4e121c90ebae8a13617064eb631c3cbdda829f6f4523fd049",
+      "bytes": 35578
+    },
+    {
+      "path": "inputs/IHD_Revision_9_1_Theoretical_Derivation_Addendum_2026-08-23.txt",
+      "sha256": "0532daf9b4be98daeb1cf684ca689d849e82b5db7fb21cb8453e50ffdcafb6d5",
+      "bytes": 73581
+    },
+    {
+      "path": "moving_gate_checks.csv",
+      "sha256": "c7b3e2f7558b266d185a2b77ff1056abf2d3bd7a9ae7c05693110276424b6de4",
+      "bytes": 1163
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "9797d6289cfb50894cc4792e6171ce7565c79bd06cc2ccc5e33afae571b1785a",
+      "bytes": 37
+    },
+    {
+      "path": "results.json",
+      "sha256": "8e497fe569b85f38003541bcd9b68ffbac374df7f29b82fe7558e444d9e338c7",
+      "bytes": 11951
+    },
+    {
+      "path": "spectral_partition_controls.csv",
+      "sha256": "543d2fa7ecbee81084a115c21fd5193d2e3f10fa36118d7235c58283eff229c1",
+      "bytes": 86619
+    },
+    {
+      "path": "vendor/ihd_core_integrals.py",
+      "sha256": "b96b71a14f8db32beab5c499960bccf76405a7953a7fedf4ca527be40316a13d",
+      "bytes": 16147
+    },
+    {
+      "path": "vendor/ihd_observation_extensions.py",
+      "sha256": "10f4151ff33816e57a5a85ba7d9b3cb59c57aa29454f94fbaec1dda7fd2e6582",
+      "bytes": 13073
+    },
+    {
+      "path": "vendor_provenance.json",
+      "sha256": "bde05187548854b6b929407e0d2691ef5f02c94909a409a5067b2da8c8a6e2c6",
+      "bytes": 592
+    }
+  ]
+}

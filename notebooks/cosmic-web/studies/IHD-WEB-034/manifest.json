@@ -1,0 +1,68 @@
+{
+  "study": "IHD-WEB-034",
+  "date_pacific": "2026-12-13",
+  "algorithm": "SHA-256",
+  "scope": "Every regular study file except manifest.json; generated __pycache__ is excluded",
+  "files": [
+    {
+      "path": "01_bound_mode_spectral_weight.png",
+      "bytes": 65144,
+      "sha256": "b83b0890e2747a3ca65081e12b52c02defe66965b87cfab5e6ac34ce2e635002"
+    },
+    {
+      "path": "02_shift_and_inertia.png",
+      "bytes": 93979,
+      "sha256": "5730b5f19e2b1642419abf2cfeb1fdc1e4f6f3caa82e6d67dbe842537e96205c"
+    },
+    {
+      "path": "Continuation_Record.md",
+      "bytes": 2209,
+      "sha256": "f43cf57dfc2560522020b1a52de3f33338715e27609bbd944112e8b283256c5d"
+    },
+    {
+      "path": "IHD-WEB-034_Gapped_Bath_and_Metric_Coupling.ipynb",
+      "bytes": 226864,
+      "sha256": "5156c3873f397630d19f5bfbcf0367d66bec9d8d5e7a53205ea4b17bd4ae0623"
+    },
+    {
+      "path": "IHD-WEB-034_Gapped_Bath_and_Metric_Coupling.md",
+      "bytes": 20952,
+      "sha256": "91c756f9ffa953eb06ae5d2cdfb201bea560d3e3f3a0e415f2f651aaff8e4a80"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2144,
+      "sha256": "a6028af16d7a55ef290d76f62b7279e241607110a2a3605b0b06e56154682fdb"
+    },
+    {
+      "path": "build_notebook.py",
+      "bytes": 7483,
+      "sha256": "5e13099d3a90f4eef603bb8aee9b9dd2fd52b10057f290db67266a5a76678ac7"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 146,
+      "sha256": "b6dfe4e22f8b199bacc4cb8b63b9b3e5393f2af7105286a2e9863905792e5acf"
+    },
+    {
+      "path": "gapped_bath_metric.py",
+      "bytes": 14819,
+      "sha256": "024552aac8ddf2ba802d880e10f6bdc304079355fdf532d20e7007cd098452e4"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 4065,
+      "sha256": "7efc828bb4040323107771cf9bf72f17dd357f745cb4d45e960c4068f0ed6739"
+    },
+    {
+      "path": "results.json",
+      "bytes": 32091,
+      "sha256": "40c089479b90a7d6fcc3ee5f7e4355de37b1f61ce0cbd9b04edd48a7be541b16"
+    },
+    {
+      "path": "spectral_weights.csv",
+      "bytes": 885,
+      "sha256": "4c32cd9d518424c0ef9e3a33ca8cca5766ccae5d3b10af1bdf38d3ac0c54d2f5"
+    }
+  ]
+}

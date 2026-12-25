@@ -1,0 +1,28 @@
+{
+  "id": "SNI-002",
+  "arxiv_id": "2607.24443",
+  "research_category": "06_SUPERNOVAE_DISTANCE_LADDER",
+  "secondary_categories": [],
+  "ihd_relevance": "Supernova distances constrain the IHD expansion history jointly with BAO and calibration priors.",
+  "verification_status": "VERIFIED",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/SNI-002",
+  "associated_datasets": [],
+  "associated_code": [],
+  "canonical_source_url": "https://arxiv.org/abs/2607.24443",
+  "title": "Updated 1.1% Precision Values of the Hubble Constant with Corrected Pantheon+ and Dark Energy Survey (DES)-DOVEKIE Type Ia Supernovae",
+  "authors": [
+    "Shouvik Roy Choudhury"
+  ],
+  "date": "2026-07-27",
+  "updated": "2026-09-15T18:15:17Z",
+  "arxiv_version": "v2",
+  "doi": "10.3847/2041-8213/ae9d80",
+  "pdf_source_url": "https://arxiv.org/pdf/2607.24443v2",
+  "associated_dataset_ids": [],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "product_availability_note": "Pantheon+ and DES-Dovekie distance likelihood inputs are local; paper-specific correction workflow needs review.",
+  "pdf_location": "06_SUPERNOVAE_DISTANCE_LADDER/2026_Choudhury_Corrected_Pantheon_DES_Dovekie_Hubble_Constant_arxiv260724443v2.pdf",
+  "pdf_sha256": "9f6956e7663dc16b4ae4a820f1107fdda43700afd7e4c6bb58f3962111b6d28d",
+  "pdf_pages": 9,
+  "pdf_bytes": 502170
+}

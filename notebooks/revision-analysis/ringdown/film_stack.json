@@ -1,0 +1,172 @@
+{
+ "checks": {
+  "single_film": 3.925231146709438e-17,
+  "coincident_films_add": 0.0,
+  "odd_is_minus_even": 0.0,
+  "bragg_peak": 1.5163396095302793e-16,
+  "born_limit_relative": 0.000246635274785256,
+  "largest_abs_rho_random_passive": 0.8403718036835234
+ },
+ "debye_limit": {
+  "tau": 6.0,
+  "rows": [
+   {
+    "spacing": 4.0,
+    "closed_form_error": 4.441359385248622e-16,
+    "difference_from_kernel": 5.016870436514524
+   },
+   {
+    "spacing": 1.0,
+    "closed_form_error": 1.6295001254645568e-15,
+    "difference_from_kernel": 0.6719504054817497
+   },
+   {
+    "spacing": 0.25,
+    "closed_form_error": 1.776531297221626e-15,
+    "difference_from_kernel": 0.15804348686185216
+   },
+   {
+    "spacing": 0.05,
+    "closed_form_error": 2.914713492422412e-15,
+    "difference_from_kernel": 0.031223959195333145
+   }
+  ]
+ },
+ "pole_ladder_example": {
+  "spacing": 4.0,
+  "ratio": 0.7,
+  "real_step": 0.7853981633974483,
+  "imag": -0.04458436799234155
+ },
+ "examples": {
+  "one film": {
+   "films": [
+    [
+     40.0,
+     0.3,
+     0.0
+    ]
+   ],
+   "at_modes": {
+    "220": 0.13043478260869568,
+    "330": 0.13043478260869568,
+    "440": 0.13043478260869565
+   },
+   "max": 0.1304347826086957,
+   "k_of_max": 0.012976240100041683,
+   "total_viscosity": 0.3
+  },
+  "six equal films, spacing 8": {
+   "films": [
+    [
+     40.0,
+     0.05,
+     0.0
+    ],
+    [
+     48.0,
+     0.05,
+     0.0
+    ],
+    [
+     56.0,
+     0.05,
+     0.0
+    ],
+    [
+     64.0,
+     0.05,
+     0.0
+    ],
+    [
+     72.0,
+     0.05,
+     0.0
+    ],
+    [
+     80.0,
+     0.05,
+     0.0
+    ]
+   ],
+   "at_modes": {
+    "220": 0.11327228387708088,
+    "330": 0.010823255647295955,
+    "440": 0.10426089053075366
+   },
+   "max": 0.13043448935316662,
+   "k_of_max": 1.178174239266361,
+   "total_viscosity": 0.30000000000000004
+  },
+  "eight films fading with depth, spacing 4": {
+   "films": [
+    [
+     40.0,
+     0.12,
+     0.0
+    ],
+    [
+     44.0,
+     0.08399999999999999,
+     0.0
+    ],
+    [
+     48.0,
+     0.05879999999999999,
+     0.0
+    ],
+    [
+     52.0,
+     0.04115999999999999,
+     0.0
+    ],
+    [
+     56.0,
+     0.028811999999999994,
+     0.0
+    ],
+    [
+     60.0,
+     0.020168399999999993,
+     0.0
+    ],
+    [
+     64.0,
+     0.014117879999999994,
+     0.0
+    ],
+    [
+     68.0,
+     0.009882515999999996,
+     0.0
+    ]
+   ],
+   "at_modes": {
+    "220": 0.034467839676956484,
+    "330": 0.0477152932045278,
+    "440": 0.1489855598670768
+   },
+   "max": 0.1585821888507481,
+   "k_of_max": 0.7853105460608587,
+   "total_viscosity": 0.37694079599999997
+  }
+ },
+ "time_domain_check": 0.009974593625757897,
+ "echoes": {
+  "one film": {
+   "onset_after_direct": 76.875,
+   "largest_over_primary": 0.3036152600870169,
+   "max_change_before_light_return": 2.784358281915887e-13
+  },
+  "six equal films, spacing 8": {
+   "onset_after_direct": 76.875,
+   "largest_over_primary": 0.05677632646814671,
+   "max_change_before_light_return": 5.009173720322223e-14
+  },
+  "eight films fading with depth, spacing 4": {
+   "onset_after_direct": 76.92500000000001,
+   "largest_over_primary": 0.1532952406291409,
+   "max_change_before_light_return": 1.1916736940987112e-13
+  }
+ }
+}

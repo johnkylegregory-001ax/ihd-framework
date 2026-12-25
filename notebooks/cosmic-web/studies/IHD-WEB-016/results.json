@@ -1,0 +1,9 @@
+{
+  "frozen_compression_derivative": "2/9",
+  "fully_relaxed_compression_derivative": "0",
+  "relaxed_energy_density": "E0*n",
+  "growing_mode_compression_derivative": "2*growth*tau/(9*(growth*tau + 1))",
+  "general_modulus": "K(omega)=K_frozen - DeltaK/(1-i omega tau)",
+  "energy_accounting": "n T sigma_dot + energy_xi xi_dot = 0",
+  "scope": "Fixed-geometry shell-state relaxation diagnostic; no microscopic generator, physical IHD charge, NETP normalization, or metric-source prediction supplied."
+}

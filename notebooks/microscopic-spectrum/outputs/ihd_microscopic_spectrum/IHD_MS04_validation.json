@@ -1,0 +1,66 @@
+[
+  {
+    "expected_expression": "Var/E_star^2=1 for Delta_E/E_star=3",
+    "measured_or_derived_expression": "a=0.745355992500; Var/E_star^2=1.000000000000",
+    "name": "MS04-G14A required_alignment_numeric",
+    "note": "The selected branch split gives a concrete nonzero alignment target.",
+    "residual": 0.0,
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "rho_A=A A^dagger/Tr(A A^dagger) has p dot n=a",
+    "measured_or_derived_expression": "s_plus/s_minus=2.618033988750",
+    "name": "MS04-G14B accessibility_gram_mapping",
+    "note": "The accessibility Gram map can generate the required two-branch state continuously.",
+    "residual": 0.0,
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "finite branch-count residual decreases as the shell count grows",
+    "measured_or_derived_expression": "|residual| N=16: 0.015625; N=4096: 0.000800848",
+    "name": "MS04-G14C holographic_projection_convergence",
+    "note": "The holographic shell projection is compatible as an integer approximation to the continuous accessibility state.",
+    "residual": 0.0008008480072021484,
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "source-backed accessibility construct",
+    "measured_or_derived_expression": "A is parameterized, not derived from a prior IHD horizon operator.",
+    "name": "MS04-G14D physical_accessibility_source",
+    "note": "The mapping works; the physical origin of A is still the next source gate.",
+    "residual": null,
+    "status": "OPEN"
+  },
+  {
+    "expected_expression": "K_t positive definite",
+    "measured_or_derived_expression": "best kt_positive=True",
+    "name": "MS04-G15A best_K_operators_positive",
+    "note": "The best accessibility scenario uses positive kinetic operators.",
+    "residual": 0.0,
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "all sampled omega^2 roots nonnegative",
+    "measured_or_derived_expression": "energy_min=1.000000000; energy_max=32.925323432",
+    "name": "MS04-G15B best_roots_nonnegative",
+    "note": "The best accessibility K scenario gives admissible sampled branches over all tested domains.",
+    "residual": 0.0,
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "valid finite k domains",
+    "measured_or_derived_expression": "horizon-bounded and information-cutoff domains both sampled",
+    "name": "MS04-G15C horizon_and_information_domains",
+    "note": "The two proposed k-domain families are both numerically usable.",
+    "residual": 0.0,
+    "status": "PASS"
+  },
+  {
+    "expected_expression": "coefficient operators derived from IHD accessibility/horizon dynamics",
+    "measured_or_derived_expression": "K_t, K_x, and M2 are scenario operators.",
+    "name": "MS04-G15D physical_coefficient_source",
+    "note": "The numerical answer identifies the best scenario, not a canonical coefficient derivation.",
+    "residual": null,
+    "status": "OPEN"
+  }
+]

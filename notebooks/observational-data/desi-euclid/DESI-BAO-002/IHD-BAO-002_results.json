@@ -1,0 +1,119 @@
+{
+  "notebook_id": "IHD-BAO-002",
+  "paper_id": "DESI-BAO-002",
+  "paper_arxiv_id": "2610.10215",
+  "paper_url": "https://arxiv.org/abs/2610.10215",
+  "source": {
+    "status": "PASS",
+    "sha256": "f189bfe1c3ee3e819afa807934f09aa8b552d841a73d9535ff1f8e0756ab3e18",
+    "expected_sha256": "f189bfe1c3ee3e819afa807934f09aa8b552d841a73d9535ff1f8e0756ab3e18",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/01_DESI_BAO/2026_Paopiamsap_Angular_BAO_DESI_DR1_arxiv261010215v1.pdf",
+    "bytes": 2122540
+  },
+  "sample_overlap": "DESI DR2 galaxy/quasar and Ly-alpha BAO; DR1 angular BAO overlaps tracers with DR1 3D BAO",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "PASS",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "bao_angular",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {},
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "geometry": {
+      "rows": [
+        {
+          "z": 0.4,
+          "E_IHD": 1.2360764902064534,
+          "E_LCDM": 1.235261248029328,
+          "H_ratio_IHD_to_LCDM": 1.0006599755140269,
+          "dimensionless_DM_IHD": 0.3619905296175381,
+          "dimensionless_DH_IHD": 0.8090114227744731,
+          "dimensionless_DM_LCDM": 0.36212148231657926,
+          "F_AP_IHD": 0.4474479833376217,
+          "F_AP_LCDM": 0.4473146341846079,
+          "AP_ratio_IHD_to_LCDM": 1.0002981104189825
+        },
+        {
+          "z": 0.7,
+          "E_IHD": 1.477687024449342,
+          "E_LCDM": 1.476475304480722,
+          "H_ratio_IHD_to_LCDM": 1.0008206842098495,
+          "dimensionless_DM_IHD": 0.584359550237399,
+          "dimensionless_DH_IHD": 0.6767332888861554,
+          "dimensionless_DM_LCDM": 0.584659096908125,
+          "F_AP_IHD": 0.863500524998858,
+          "F_AP_LCDM": 0.8632347181248478,
+          "AP_ratio_IHD_to_LCDM": 1.0003079195825066
+        },
+        {
+          "z": 1.0,
+          "E_IHD": 1.7652299170245993,
+          "E_LCDM": 1.763814518612141,
+          "H_ratio_IHD_to_LCDM": 1.0008024644300877,
+          "dimensionless_DM_IHD": 0.770267776291421,
+          "dimensionless_DH_IHD": 0.5664984432654302,
+          "dimensionless_DM_LCDM": 0.7707200885633582,
+          "F_AP_IHD": 1.3596997228296277,
+          "F_AP_LCDM": 1.3594072819940863,
+          "AP_ratio_IHD_to_LCDM": 1.0002151237818238
+        },
+        {
+          "z": 1.49,
+          "E_IHD": 2.3155331069564724,
+          "E_LCDM": 2.3140515312426047,
+          "H_ratio_IHD_to_LCDM": 1.000640251824069,
+          "dimensionless_DM_IHD": 1.0127984088191573,
+          "dimensionless_DH_IHD": 0.431865991030634,
+          "dimensionless_DM_LCDM": 1.0134278522581937,
+          "F_AP_IHD": 2.345168246293595,
+          "F_AP_LCDM": 2.3451242733219773,
+          "AP_ratio_IHD_to_LCDM": 1.000018750806564
+        },
+        {
+          "z": 2.1,
+          "E_IHD": 3.1134992865871296,
+          "E_LCDM": 3.112134873427481,
+          "H_ratio_IHD_to_LCDM": 1.00043841710438,
+          "dimensionless_DM_IHD": 1.2399479940472689,
+          "dimensionless_DH_IHD": 0.3211820231685849,
+          "dimensionless_DM_LCDM": 1.2407000385071778,
+          "F_AP_IHD": 3.860577194871314,
+          "F_AP_LCDM": 3.8612258573010068,
+          "AP_ratio_IHD_to_LCDM": 0.9998320060898623
+        }
+      ],
+      "units": "E and F_AP dimensionless; DM and DH in c/H0",
+      "status": "PASS",
+      "interpretation": "Kinematic diagnostic at the existing Rev 15.4 observational IHD fit; not a new fit or perturbation prediction"
+    },
+    "angular_bao": {
+      "theta_deg": [
+        5.338742792177211,
+        3.307166503990436,
+        2.508964272316746,
+        1.9081530085392526,
+        1.5585930539909159
+      ],
+      "units": "degrees",
+      "assumption": "Uses the existing fitted ruler A, not an independent DR1 angular fit"
+    }
+  }
+}

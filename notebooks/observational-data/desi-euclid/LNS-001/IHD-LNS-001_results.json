@@ -1,0 +1,50 @@
+{
+  "notebook_id": "IHD-LNS-001",
+  "paper_id": "LNS-001",
+  "paper_arxiv_id": "2610.14781",
+  "paper_url": "https://arxiv.org/abs/2610.14781",
+  "source": {
+    "status": "PASS",
+    "sha256": "b2e44c042e349fa3d659e2df8a0fa2e5179107d7b0b0956754cf60b66d90d6ec",
+    "expected_sha256": "b2e44c042e349fa3d659e2df8a0fa2e5179107d7b0b0956754cf60b66d90d6ec",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/07_GRAVITATIONAL_LENSING/2026_Birrer_TDCOSMO_Strong_Lensing_Hubble_Constant_arxiv261014781v1.pdf",
+    "bytes": 9462553
+  },
+  "sample_overlap": "TDCOSMO lenses; paper's combined fit additionally reuses DESI/SN",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "UNRESOLVED",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "lens",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {
+      "H0": 71.1,
+      "H0_minus": 2.3,
+      "H0_plus": 2.4
+    },
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "published_precision": {
+      "fractional_lower": 0.03234880450070324,
+      "fractional_upper": 0.03375527426160338,
+      "note": "Published flat-LCDM-conditioned H0; lens likelihood and kinematics are absent"
+    }
+  }
+}

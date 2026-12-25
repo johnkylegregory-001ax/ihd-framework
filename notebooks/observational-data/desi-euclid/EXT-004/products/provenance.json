@@ -1,0 +1,1425 @@
+{
+  "repository": "rpaviot/unions-desi-ia-paper",
+  "commit": "3d8295f4528c0bb9daf49fb5df6cd3171460db8e",
+  "source_url": "https://codeload.github.com/rpaviot/unions-desi-ia-paper/tar.gz/3d8295f4528c0bb9daf49fb5df6cd3171460db8e",
+  "download_bytes": 1460446,
+  "download_sha256": "93450292460da60c0f2af9f27e6cc2af441e6cc5323a3640882ae3ba6f4d1102",
+  "download_path": "products/unions-desi-ia-paper-source.tar.gz",
+  "extracted_scope": "data/ only; no downloaded scripts or notebooks executed",
+  "files": [
+    {
+      "path": "products/data/README.md",
+      "source_path": "data/README.md",
+      "bytes": 5989,
+      "sha256": "b504acbeec1caf21ef9ec8c79779393e2d66fcba3dbbc2d935fde7f649329670",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/README.md"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_ANY_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_ANY_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "90d384a64f2a63b6a392a83c4207ab7e0d105a42a70417f6c07360926b3bafdf",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_ANY_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_CPU_projected.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_CPU_projected.npz",
+      "bytes": 46072,
+      "sha256": "662e86aec236fa766c1ba0e525bf2b412912fa804c198ab4e298b9f5d5600804",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "eccc00c747f16da71d515ff959ee482696d19b8cde0730f6a7aba8275048eec8",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_CPU_projected.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_CPU_projected.npz",
+      "bytes": 46072,
+      "sha256": "d8e3bc36cddec9aac9472e0e30c854156a74b459447948f3214c7b07742c9d55",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "206a2322240e1fe3bef3d4b92ca9aebc1619032522f7afd9f89c5e45944bfeee",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_CPU_projected.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_CPU_projected.npz",
+      "bytes": 46072,
+      "sha256": "40e4e41d92ed6d9018d13ae90ac3d7b4d80cf042b2f5e6fda0bd3c53ce30fc09",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "fd0b070d46da61325abf6fe6370f99db931e27d2b32182884379bd13761e09fb",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "045c2e401e360d753e7cd446310057d8d8009a07c0f5d1a133f77f507a54bda3",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "b5b6d0505c50b35d59dd1195ba67d92940b4b3aec620a09f50524edec463df39",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "3b17c8cab57c4ea194c9819c06ba25e812df6b8eb297bcb16560c0859af1910e",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "7097e042777387950f6f0edd17425757e9a52372ea992842875f93421df4ddd9",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "51b11b083b10dd203fffcfadf51250ee93084a3522554f5b43a1c956526c784c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "77b6d3c49bdebd1f9a04d9e767c34255f1e9655643a7b3043777c3360919c1d4",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "40768c5e95518fa4ea7fd1fcf159570d1a52a2c1deda1106cb47a4ef3f9d2c62",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "15472484a517884e39c0d0c9710631485c72d4d75e20ee469e86d2d5d4783242",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "56ae4324a128dc04122ce47117c6e5093a6600ebd1595a91123160cf81c1f4e0",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "85c4f4073a89a1d932c61c6e1730fb48db91042d7c4c46037afcda742f9a3b83",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "d0e1574bad124eaf50d1e99c2e95821e63f1f26af85561e671feb5a60a8c3f5f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "87591a5f13e7810ccccda485bca89444d29a4c5d33ed4a2bb9e8fabaa69318a0",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "b5cfedd4fc0c14ba04dbfa8a1a2ff6ea2eebcb8466c971bd4edf9301b8545842",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "e1ac415bb803987964c5a9f6c332960fff534096c623a7966434d645fc129156",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "4aee2df160e9aea7e4453641acf36d924d473882b8ee117889c37ba28f893f51",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "ab9b07861b93d6b4b9917955a24f22d9d3299c779cd73e651ac3bda277d5436e",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/BGS/BGS_RED_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/BGS/BGS_RED_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 46074,
+      "sha256": "4b3983d4567eb4a0fc245ab2f3ba5e9302bdba827937b0d6217e7320cbbdb12e",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/BGS/BGS_RED_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_CPU_projected.npz",
+      "source_path": "data/correlations_highscales/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_CPU_projected.npz",
+      "bytes": 47579,
+      "sha256": "9c4b983fab29c48eea13ea93ec51432de0f5d10be15e9fb3531afc0145ba27a8",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_GPU_multipoles.npz",
+      "bytes": 47581,
+      "sha256": "6ed03fc405ab9bb2572462aa98572f2ad7c1beeb5a6dcf60864173ea0c22144a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_CPU_projected.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_CPU_projected.npz",
+      "bytes": 44699,
+      "sha256": "b196db7949baaedb8a5c8047b138e6fc24de27ea3cf6aac413510251204a30ac",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "71ee76fe46f9f45943668b81e64d0342586552eba5e7bfdeef9e9dd21baa3fba",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin0_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "4d3213ceb773c79aa89ed617d17bc1b80e0adaf897e6b83c93af1dea72742e14",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin1_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "cd4c07a8e53a45bc7e9b36db083dff4a004ff59c4ba367e0af06c375d6ecdda2",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin2_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin2_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "956baf6b8c3f84c3b6613281bc81cc9d4b3c640b26494a76b88a941c4712f4a8",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin2_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin3_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin3_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "8b57515d50f9a960fd83cc595682cf1e992974ec229495a6bf443069b633a709",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin3_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin4_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin4_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "ec41ff4db9fd2902e1de5e2ffec77f8a3b8124d15bf385646cfe43dcc058a581",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.40_zmax_0.75_massbin4_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "f1514654bcb7e1bb080af516d07f41499d4a3c36114e31834a6698bc0b45cebf",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin0_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "da9bcd3f7902ef76f246868076db91069b056bb4eb36e14c526b0c62ceac367f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin1_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "fe1d745536bc61b690fd5be7fb8e26be81bdfd3fe1cb620a68eeaf9772e25f68",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin2_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin2_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "317a54c76c858ab238e1b4f2390b568a8e5a95e18b01e75b95971da4a745f358",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin2_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin3_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin3_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "b568be38bcf72ee121025ba03427c077de3590832798be1f0af9a3e6250cd59b",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin3_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin4_GPU_multipoles.npz",
+      "source_path": "data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin4_GPU_multipoles.npz",
+      "bytes": 44701,
+      "sha256": "5db728aa863cbf4fc15759a64135131010a0a28dea2437ca0005c510354a26ac",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_highscales/LRG/LRG_zmin_0.75_zmax_1.10_massbin4_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_ANY_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_ANY_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "5cca698df6ce0978713ebfeb44d6f82b59864615edd8b352c6501e07b4351091",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_ANY_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_CPU_projected.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_CPU_projected.npz",
+      "bytes": 20728,
+      "sha256": "d3a9a262d05f91e4a646f0093b430ecb59fa4fda152d6b58d5d5acdac5c5f17b",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "8fd9e2f29695ddbef644f9f77fa41d7212dc8497b3c179f75632c5d2621dd2a5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_CPU_projected.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_CPU_projected.npz",
+      "bytes": 20728,
+      "sha256": "6ec0e24e671f891c45d6dbe056983399a8f679bfaf06350a306eb86de4ec5d03",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "03080f1279ab4bf876ca8ff297e9d00100401a1add7abfcb458538c76bc06148",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_CPU_projected.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_CPU_projected.npz",
+      "bytes": 20728,
+      "sha256": "35aadaaa1e5d84d700bc14b279632cdc20e3eed77899c47735f70996451888a0",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "85081f38ff01a3563c77616b39ea85ab7132c50008cedebaaebe01ddcb5eb1a4",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "38ea17820e7e8496de18cd015223688d6f89889160f2522deafb159ca2a2712c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "2c144cd666e052feb6663c050e2fa7a0c3b4213410cfb4d1f1b5994d458c224a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "66fbd1f8805b365f24cd9043ffa0407ea50ea914df9277338453c35aaddb687d",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "42454a016841d6df00c5d3bdfedda1b16fd8615b4aafb3448707b299c0b9543d",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "b07f32a4f45450aa30518f74f6e815c94d499f7040cd925f01c3a32bdc5e3bfe",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "18e55968f09775a43fcc7f0dc7b9257f355d6fb19187455b1e3b377d90c82fec",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "d9db4f283a33ba56ce19bac3a6cb717e95611c16440f75f2eecf9f5610115189",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "8c05861b46dac506dcd906447cffc151954bf54469d1abaefebded3f37ed5cb5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "1762920210de1efe7523a2b1f5c28a5b880128ef4f5b368f5eb2ed5786dfe8a1",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "cd2f527854c2fbc32b598d21efd2e00cc85a186e6cf0d3ff016058727db3ebcb",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "c1c5d9ac39de085dd7eda6f06c0e8ddc6f7ac51df870dbd9002eb5544116ea88",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "db0fe0bd7c48a660df747cc8164cac33fcf69d97926bf9896c995f67e07ed0a8",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "9cf7e14c5d14ea29fd612c21ad6c06324edf95ca9fbec55eebd701ba4a682753",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "fa74925f477bc2695f03181236aa9a0ec4e6aa4c2859c1bae1e701b6dd95f279",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "48ea15ce73a3fd372acd90b637bd32e25a52a513dff9dc63d7f75e6e5d0798b0",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "c8f0c8d29abc6472d81be74e2f8a9c7e288fad6ca7badd7aca531b57e6f59438",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/BGS/BGS_RED_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/BGS/BGS_RED_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz",
+      "bytes": 11368,
+      "sha256": "494e8442bd33804e02fdefac4dacd86ba32f0d09d4f6a5371890d71a0ebd6d4b",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/BGS/BGS_RED_SFR_zmin_0.10_zmax_0.50_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_CPU_projected.npz",
+      "source_path": "data/correlations_xi2coarse/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_CPU_projected.npz",
+      "bytes": 23288,
+      "sha256": "d99531869bad54d03ac14d8adca81470e69afd1d231275b75ee698bcb554dee3",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_GPU_multipoles.npz",
+      "bytes": 13928,
+      "sha256": "78fa07ecd29d4d990cb9cab2639058660032bb1b2d166786978001475e8e5323",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/ELG/ELG_LOPnotqso_zmin_0.80_zmax_1.60_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_CPU_projected.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_CPU_projected.npz",
+      "bytes": 20408,
+      "sha256": "a72a4f8c867264f5d910540921182f09b1d29c66758bb16d28273166d7d98e2e",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_CPU_projected.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "b77214fb01a75c0e6fd3c656eddf695e36b34157d0d3d9a5c35878226f00ed9f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin0_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "f46d414a82ac3a3d709662fa1be17fa62bbd3a3a928ce0b70482ca0f6815211a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin1_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "15189cbccef40903a2d695c8d96f5fdd0a279f5ae6feec422995ebb16fa03e2c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin2_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin2_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "e75d3003136fe5f2337af62c9995550a80b96bd74df78ddd051c73f28359c92a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin2_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin3_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin3_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "5102d0a97468822212acab36c1885da0d048d4b56dd19a7044808a29271f0471",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin3_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin4_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin4_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "dcb91126223eb7d63cb135c0cc96b4a7bc139799a40d67f6f29f8dd843588df5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.40_zmax_0.75_massbin4_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "5366f9c9fe88cdd80c8562b29240a6631abb7452a505dc86a790d61a2955120b",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin0_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin0_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "43e540ff1012d95a4298c7028047dca33194feed7a0417c1a3b29ce74132a9e5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin0_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin1_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin1_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "89dc828eae31f5976be3fdf0814e1a0ad0230734372d1b63f9e9b0443feb9163",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin1_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin2_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin2_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "a15229034167c8ed38c523fa36faa7a7e878ee937d1ab17ffd4ca4b0b10f074e",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin2_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin3_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin3_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "d24d032930446e94eed3a07f2d11c8d474af9e88e305b29645fcd88bde1a281d",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin3_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin4_GPU_multipoles.npz",
+      "source_path": "data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin4_GPU_multipoles.npz",
+      "bytes": 11048,
+      "sha256": "c8258edd604fc27cea41060235fae36f18e6bbd4c6f6d3b22fbd95d1547b76ee",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/correlations_xi2coarse/LRG/LRG_zmin_0.75_zmax_1.10_massbin4_GPU_multipoles.npz"
+    },
+    {
+      "path": "products/data/desi_download_manifest.json",
+      "source_path": "data/desi_download_manifest.json",
+      "bytes": 42623,
+      "sha256": "103ecc7bfc694e93ae607ecd423ac76403301d2f32c3623db81cd3bf67267c0c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/desi_download_manifest.json"
+    },
+    {
+      "path": "products/data/ggl/completeness/BGS_RED_GMM_mstar_completeness.npz",
+      "source_path": "data/ggl/completeness/BGS_RED_GMM_mstar_completeness.npz",
+      "bytes": 7702,
+      "sha256": "9e74cb39e79b95ea76e39cc4f454cefc4577155c18200f9f6e72788b8689f107",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/completeness/BGS_RED_GMM_mstar_completeness.npz"
+    },
+    {
+      "path": "products/data/ggl/completeness/LRG_mstar_completeness.npz",
+      "source_path": "data/ggl/completeness/LRG_mstar_completeness.npz",
+      "bytes": 7298,
+      "sha256": "2aae04d2ab2b1aaed0974ea08f2c3e4db4e7b2faf77cf694c274dbf71c767279",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/completeness/LRG_mstar_completeness.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_fit_seed/csmf_fit_bgs_snr_dr6_rmin05_fhcap_g1prior_z5_m200m_minuit.npz",
+      "source_path": "data/ggl/csmf_fit_seed/csmf_fit_bgs_snr_dr6_rmin05_fhcap_g1prior_z5_m200m_minuit.npz",
+      "bytes": 4375,
+      "sha256": "11fd605c3432bb56018645f01297c5a9313808dc10b5872b549821f42d4c425c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_fit_seed/csmf_fit_bgs_snr_dr6_rmin05_fhcap_g1prior_z5_m200m_minuit.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz",
+      "bytes": 7699,
+      "sha256": "361d749e01e873c046114d5437188ab4c46687d68fe5cd20abcaa4b6c8ece307",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz",
+      "bytes": 7699,
+      "sha256": "40061529fe17acc6360aa73940aff50661b8a9029e79500a64aca2e0242467e6",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz",
+      "bytes": 7699,
+      "sha256": "b14efec50d67ac5583c9a7be97da12a4234e79ae4c96217b56eb1ef0ee33af32",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz",
+      "bytes": 7699,
+      "sha256": "8fd20ac675c4fc3adf77df4d51e9d0478ff2b6821504aeca3affdc3e0db9d563",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz",
+      "bytes": 7699,
+      "sha256": "6b48bfa3d5b63cc6ad20d77cfc3f83033aae2961fb54661f8b1dfa3b97a74749",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz",
+      "bytes": 7699,
+      "sha256": "ecd41f1d807a4eca959971429f5c90190438fe40332f1c9cf00b79de05d0739a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz",
+      "bytes": 7699,
+      "sha256": "9a54557bfdacf05efb129c064545b4ae94fd1c5ff328fca0a44dd7320f125ea5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz",
+      "bytes": 7699,
+      "sha256": "e1a4e1ebba7e5472e342f4eb62199fb7013ab0ce1a2db09d9a5fe6ad34d68195",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz",
+      "bytes": 7699,
+      "sha256": "e7d115db0ac053ddcfd790d13313a030dfdf2de226a03361fa396cb2edff4349",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz",
+      "bytes": 7699,
+      "sha256": "92e440e3de4f2df689e5b6cf7ae16cc9ea253d912bfef05c3dcd743cb907ba53",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_full_geometric/ngal_BGS_RED_GMM_VLIM_SNR.npz",
+      "source_path": "data/ggl/csmf_input_full_geometric/ngal_BGS_RED_GMM_VLIM_SNR.npz",
+      "bytes": 7481,
+      "sha256": "480cf8d379ff135635757a94a6392c185ad79d02af3d3e38820358a094c8c007",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_full_geometric/ngal_BGS_RED_GMM_VLIM_SNR.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz",
+      "bytes": 7699,
+      "sha256": "4fd4612913b7c3f2464f757a647ab6bf0addcab84911df4a7bb0098dd1812347",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz",
+      "bytes": 7699,
+      "sha256": "02ab724da8f94649504fc33d7a6acb48546f70bd0d078f935dd10eb39ea75e00",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz",
+      "bytes": 7699,
+      "sha256": "677eb171256d0a31d7c0648fada2aa6e18a47b1ad80effc679a5d57485f85feb",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz",
+      "bytes": 7699,
+      "sha256": "66ec16436f6cb78b00c94b65af3e9730958436c3ec3f2860489d1ba857e224f0",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz",
+      "bytes": 7699,
+      "sha256": "e3b4a61d1eea215b6fe41357d8cd9fc89eecbe1159c98d7e0bb61224c983c8c1",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz",
+      "bytes": 7699,
+      "sha256": "850c9e5e9e4faa974e0adeeaf1022a4c1ab0124057e32fb08e150909f024d854",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz",
+      "bytes": 7699,
+      "sha256": "66c96dc8a9069308ffa707e8026d56998a17c63ec2524639876ea1adcd4572ce",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz",
+      "bytes": 7699,
+      "sha256": "560e728bce482e5ad4dbad360961706b21acfeb0b925ec0ad687ca38eb2cc38f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz",
+      "bytes": 7699,
+      "sha256": "735c4882c6a32e286858a09dd1f0e78065b46541b92a38f8400afd202f0d5a5c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz",
+      "bytes": 7699,
+      "sha256": "a5f6afa1c9e516bff04d425b2aa8c503e596dfae3425559d95076796d1dfdab3",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_effective/ngal_BGS_RED_GMM_VLIM_SNR.npz",
+      "source_path": "data/ggl/csmf_input_z5_effective/ngal_BGS_RED_GMM_VLIM_SNR.npz",
+      "bytes": 7481,
+      "sha256": "76567c286ab15faf6c3ac2e60a2e0e12c480b3dc406f2acaf0d2b889a2d79505",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_effective/ngal_BGS_RED_GMM_VLIM_SNR.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz",
+      "bytes": 7699,
+      "sha256": "6976ca8484aadccee9425c3c13e502e031f0f223ea35023ee468c05318eff3d3",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin0.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz",
+      "bytes": 7699,
+      "sha256": "6a993641007fe8bd02a9720f6c8ad1cc1c95c6177c31cdcff301dd4841dfecfb",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin1.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz",
+      "bytes": 7699,
+      "sha256": "16a5e9cbfa1ff99d1fac531d13d9222e7fa8f3bddcebdf3b100f2acc17aff800",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin2.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz",
+      "bytes": 7699,
+      "sha256": "88596f6f169dc9af7ff6f1094e00c66396a093d5f5aa8d05fc0050eae7016f38",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin3.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz",
+      "bytes": 7699,
+      "sha256": "cc53c3bb18dd51eb42be664ecaae25509392482c6322b4e6c40ea7ac283c2047",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin4.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz",
+      "bytes": 7699,
+      "sha256": "57cee3577de4396f15269089770a0b0ae75ce13da76e0f7c6179fecd0751b31f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin5.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz",
+      "bytes": 7699,
+      "sha256": "db3123df6ce91c0baa6551f0188eb55c15441c7979685eb57b896eed9aac778c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin6.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz",
+      "bytes": 7699,
+      "sha256": "2e2c22026303ee31e540dca9fc3ca736dba94b08942668b59ab5f32061933985",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin7.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz",
+      "bytes": 7699,
+      "sha256": "b87eadbbf3f30d8792007151aa58b3b6066977c6c930c10898d1f512b2e1049b",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin8.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz",
+      "bytes": 7699,
+      "sha256": "a42ab77d62b6910122d2086264006c9e0d45600878c45928aaf457e822d7ef0b",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/csmf_BGS_RED_GMM_VLIM_SNR_massbin9.npz"
+    },
+    {
+      "path": "products/data/ggl/csmf_input_z5_geometric/ngal_BGS_RED_GMM_VLIM_SNR.npz",
+      "source_path": "data/ggl/csmf_input_z5_geometric/ngal_BGS_RED_GMM_VLIM_SNR.npz",
+      "bytes": 7481,
+      "sha256": "fc2a3f6875bc99ad9e4e4c6d88deb22296b049de97ead9d4c74d672aa22bc805",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/csmf_input_z5_geometric/ngal_BGS_RED_GMM_VLIM_SNR.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin0_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin0_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "4ad881295064745b903e332b48a393009448eab9549170586123a1d01061540f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin0_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin1_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin1_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "d700fbbc98e15b239330eaab79d7a7b738ee2ffafc4c4ac5411f249569bdcae0",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin1_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin2_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin2_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "2d856949e41acebe3964b0b49156af1745798720340c0391d1a7b9e17883c31e",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin2_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin3_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin3_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "183bd6c914777acd36f66d2c0119a9e2f32d105ee01dfb85893a46536c37a62b",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin3_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin4_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin4_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "bd90517b8ac67c562acd90069a4ec5824749e6c22486748be5ad4f787c17f2e8",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin4_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin5_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin5_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "497e7a21c2c6f513fdae47fb5777d43499b6a16a4f4aec5c9f117f605c2f8fe7",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin5_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin6_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin6_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "7fdec9d3509b261033af39becead31f1bd38b241c2bea44cc1ea2ea23ffd6a4c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin6_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin7_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin7_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "f3d86bb9e8a9672738c75cf618fbf81bb683161843e6c968a8b5639a980a9e71",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin7_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin8_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin8_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "da42b29ee847ef88110f2e2aba555a9e668f787b7388f3c099fbcfdba7eea06c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin8_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin9_deltasigma.npz",
+      "source_path": "data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin9_deltasigma.npz",
+      "bytes": 10374,
+      "sha256": "41add42238e295715cecc1fab11a78618cee0cd65d4f7e0cfbff1f11643c8d06",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/deltasigma_dr6/BGS_RED_GMM_VLIM_SNR_zmin_0.10_zmax_0.50_shapes_massbin9_deltasigma.npz"
+    },
+    {
+      "path": "products/data/ggl/magnification_alphas.csv",
+      "source_path": "data/ggl/magnification_alphas.csv",
+      "bytes": 3955,
+      "sha256": "917911029f1f7ccf28036ccfb22612fd07b0448f265f3c9e300eb5fb647b1847",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/magnification_alphas.csv"
+    },
+    {
+      "path": "products/data/ggl/magnification_alphas.json",
+      "source_path": "data/ggl/magnification_alphas.json",
+      "bytes": 48916,
+      "sha256": "554393337aa4243a7ab48e4e5936fa49ebc71d69ddccdf94ca54365d434e5a31",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/magnification_alphas.json"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs.npz",
+      "source_path": "data/ggl/nz/nz_bgs.npz",
+      "bytes": 16889,
+      "sha256": "f4d82af5435d57be8788441a685e868a64d073bedd8d72014a805817e124eab5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_rp.npz",
+      "source_path": "data/ggl/nz/nz_bgs_rp.npz",
+      "bytes": 11127,
+      "sha256": "d49a598df59bccef03640ad6ebf45a95192bf51fefe8f63e092424386c9521a6",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_rp.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_rp_dz0.05.npz",
+      "source_path": "data/ggl/nz/nz_bgs_rp_dz0.05.npz",
+      "bytes": 16839,
+      "sha256": "655d0540a8e3d11313a855ccf47fb1655aa7ef5b41e62aa3b5afb8b6352041fd",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_rp_dz0.05.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_rp_dz0.1.npz",
+      "source_path": "data/ggl/nz/nz_bgs_rp_dz0.1.npz",
+      "bytes": 11127,
+      "sha256": "d49a598df59bccef03640ad6ebf45a95192bf51fefe8f63e092424386c9521a6",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_rp_dz0.1.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_rp_odds0.5.npz",
+      "source_path": "data/ggl/nz/nz_bgs_rp_odds0.5.npz",
+      "bytes": 16839,
+      "sha256": "1ff490548ee57dbf2a0fae807e52eb3287365e41f55722efcad2eb293aedd153",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_rp_odds0.5.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_theta.npz",
+      "source_path": "data/ggl/nz/nz_bgs_theta.npz",
+      "bytes": 16851,
+      "sha256": "6244f7c7027ba77a36a807348fd2c3ed6dca878a58593fda641fc88f63fd61cb",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_theta.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_theta_ivbaseline.npz",
+      "source_path": "data/ggl/nz/nz_bgs_theta_ivbaseline.npz",
+      "bytes": 17161,
+      "sha256": "81c3c5986a766eef2cb7698b51fc60a0a88140220b044dc6456561b2246db5f0",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_theta_ivbaseline.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_theta_odds0.5.npz",
+      "source_path": "data/ggl/nz/nz_bgs_theta_odds0.5.npz",
+      "bytes": 16851,
+      "sha256": "6557faa186e56a8730e4cfbfc15bcd3f3b510a4fdb9f0bd675c43a11319813db",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_theta_odds0.5.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_theta_w0.3.npz",
+      "source_path": "data/ggl/nz/nz_bgs_theta_w0.3.npz",
+      "bytes": 17161,
+      "sha256": "d6d753932add727d28cc7462200f1606a70a9b02dfd8e839f3cf80468d6453fb",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_theta_w0.3.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_theta_w0.5.npz",
+      "source_path": "data/ggl/nz/nz_bgs_theta_w0.5.npz",
+      "bytes": 17161,
+      "sha256": "53ce069f4d960474235c9504021a29af41f181c9aa39eaf71819fa4ea0256f3a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_theta_w0.5.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_bgs_theta_w0.7.npz",
+      "source_path": "data/ggl/nz/nz_bgs_theta_w0.7.npz",
+      "bytes": 17161,
+      "sha256": "d8aa0b2c79c5634b410e6ebb917406ea0f8455a88bcdb3e6e010122847597b61",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_bgs_theta_w0.7.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_lrg.npz",
+      "source_path": "data/ggl/nz/nz_lrg.npz",
+      "bytes": 16889,
+      "sha256": "dd2a540fadedfbf0d0968d7bf841d4eb10115de3830e193a4e9c3e08f01ea202",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_lrg.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_lrg_rp.npz",
+      "source_path": "data/ggl/nz/nz_lrg_rp.npz",
+      "bytes": 16839,
+      "sha256": "d677efeafebef6054f0a5e00715f7a4936c1f77de8963924d0c7efe75d17e409",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_lrg_rp.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_lrg_theta.npz",
+      "source_path": "data/ggl/nz/nz_lrg_theta.npz",
+      "bytes": 16851,
+      "sha256": "b45c0828e3ab3aee2dc3c911f0db42a1afbc75c8c1596c56167fcb66f154e21f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_lrg_theta.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_lrg_theta_ivbaseline.npz",
+      "source_path": "data/ggl/nz/nz_lrg_theta_ivbaseline.npz",
+      "bytes": 17161,
+      "sha256": "f5d8b7c31fcafe76ac8ef745da3d7d91d76292ba97e0e41786dc0e66542639c7",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_lrg_theta_ivbaseline.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_lrg_theta_w0.3.npz",
+      "source_path": "data/ggl/nz/nz_lrg_theta_w0.3.npz",
+      "bytes": 17161,
+      "sha256": "c10b3ef4edcac8361f519087277d35a3f62606ebcdb8279d24c4c94a6acf589a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_lrg_theta_w0.3.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_lrg_theta_w0.5.npz",
+      "source_path": "data/ggl/nz/nz_lrg_theta_w0.5.npz",
+      "bytes": 17161,
+      "sha256": "4994584988d8b135eeb20dad6125afd65b77a37e2cbe24804943be6156e85a3c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_lrg_theta_w0.5.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_lrg_theta_w0.7.npz",
+      "source_path": "data/ggl/nz/nz_lrg_theta_w0.7.npz",
+      "bytes": 17161,
+      "sha256": "cfc9c0bcf729d54e316a604bf4cadcf4f58ededec830cc1171b00cbaa5d924f5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_lrg_theta_w0.7.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_nzcheck_rp.npz",
+      "source_path": "data/ggl/nz/nz_nzcheck_rp.npz",
+      "bytes": 16839,
+      "sha256": "a6f45d3ec2e41abfeb3397420aca966f9d8d4e42460991a855246a8616ac1053",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_nzcheck_rp.npz"
+    },
+    {
+      "path": "products/data/ggl/nz/nz_nzcheck_theta.npz",
+      "source_path": "data/ggl/nz/nz_nzcheck_theta.npz",
+      "bytes": 16851,
+      "sha256": "f75e16e906fb4a2a696e9a6c99ba9b618d0c5235315a07f2b7f549fe382c0a20",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ggl/nz/nz_nzcheck_theta.npz"
+    },
+    {
+      "path": "products/data/ia/patch_centers/BGS_zmin_0.10_zmax_0.50_np70_random_patch_centers.txt",
+      "source_path": "data/ia/patch_centers/BGS_zmin_0.10_zmax_0.50_np70_random_patch_centers.txt",
+      "bytes": 5350,
+      "sha256": "b4a1177bb526e45c5d7ce615d80932d1629ec0e727165916b2e30ee5b747411f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/patch_centers/BGS_zmin_0.10_zmax_0.50_np70_random_patch_centers.txt"
+    },
+    {
+      "path": "products/data/ia/patch_centers/BGS_zmin_0.10_zmax_0.50_patch_centers.txt",
+      "source_path": "data/ia/patch_centers/BGS_zmin_0.10_zmax_0.50_patch_centers.txt",
+      "bytes": 5343,
+      "sha256": "2784298cde50e8fb6272e5538c94b9c81e63c80e3e5516d17e1eb2eebea49c8c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/patch_centers/BGS_zmin_0.10_zmax_0.50_patch_centers.txt"
+    },
+    {
+      "path": "products/data/ia/patch_centers/ELG_zmin_0.80_zmax_1.60_np70_random_patch_centers.txt",
+      "source_path": "data/ia/patch_centers/ELG_zmin_0.80_zmax_1.60_np70_random_patch_centers.txt",
+      "bytes": 5351,
+      "sha256": "ba01f7dab4caa8ee7ea320c402ee50e8b9cb7d7f85eb6f11a4a4c299e6a9b6a5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/patch_centers/ELG_zmin_0.80_zmax_1.60_np70_random_patch_centers.txt"
+    },
+    {
+      "path": "products/data/ia/patch_centers/ELG_zmin_0.80_zmax_1.60_patch_centers.txt",
+      "source_path": "data/ia/patch_centers/ELG_zmin_0.80_zmax_1.60_patch_centers.txt",
+      "bytes": 5349,
+      "sha256": "cb611f23e3667b41deba320aa29a207b37d87726c2d30c4f72519be236bedac1",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/patch_centers/ELG_zmin_0.80_zmax_1.60_patch_centers.txt"
+    },
+    {
+      "path": "products/data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_np70_random_patch_centers.txt",
+      "source_path": "data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_np70_random_patch_centers.txt",
+      "bytes": 5350,
+      "sha256": "9c389be77cc1ca9aa4fe2258bf1826180d9c761ce87c2d6480691e8731925e01",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_np70_random_patch_centers.txt"
+    },
+    {
+      "path": "products/data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_np70_tree_patch_centers.txt",
+      "source_path": "data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_np70_tree_patch_centers.txt",
+      "bytes": 5353,
+      "sha256": "ac0d95b067f4573892185b18d24f1bb1eeada00b4fde2aca88e97de218b37d1f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_np70_tree_patch_centers.txt"
+    },
+    {
+      "path": "products/data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_patch_centers.txt",
+      "source_path": "data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_patch_centers.txt",
+      "bytes": 5349,
+      "sha256": "229e6d1690ea192b295ef4f63efea8e1cbf0e8f27e586d2f8cd29de472277dca",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/patch_centers/LRG_zmin_0.40_zmax_0.75_patch_centers.txt"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_ANY_zmin_0.10_zmax_0.50.json",
+      "source_path": "data/ia/sample_properties/BGS_ANY_zmin_0.10_zmax_0.50.json",
+      "bytes": 413,
+      "sha256": "ad91dad717f95e9868d0eda7a515eff710803fe4642cbb458536fb353bb5caf1",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_ANY_zmin_0.10_zmax_0.50.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50.json",
+      "source_path": "data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50.json",
+      "bytes": 422,
+      "sha256": "4c8531b89d8c2281b2e400ee36b74024d71cd7bcb5a03e294432523212d7c6b2",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0.json",
+      "source_path": "data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0.json",
+      "bytes": 442,
+      "sha256": "4efef374dc4006c7d4c047091fd546b17f0ca37d8f11c112330ff1da9495c6d3",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin0.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1.json",
+      "source_path": "data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1.json",
+      "bytes": 441,
+      "sha256": "6dae2f1caf5af0a96fb2356450defe7a0c0cd3382a55da2a76f773b35484c779",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_BLUE_GMM_zmin_0.10_zmax_0.50_massbin1.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50.json",
+      "source_path": "data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50.json",
+      "bytes": 425,
+      "sha256": "79790c899a00a9f4a140bac7a18eca15f701409825ec4f68562ffa8c05a77cc2",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0.json",
+      "source_path": "data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0.json",
+      "bytes": 440,
+      "sha256": "f6361f5f67c93d999546cad34c68e8bedd0c10543d747dbdcdcc0305080781d3",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin0.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1.json",
+      "source_path": "data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1.json",
+      "bytes": 440,
+      "sha256": "6e6a9035cbc46a106d53bee30ce63988a38854492bee9c9f65a1b87251ebef08",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_BLUE_SFR_zmin_0.10_zmax_0.50_massbin1.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50.json",
+      "bytes": 421,
+      "sha256": "9a64f22704654ea3becc4f3e44e3b6f98586ea2d0e8f62b56dbd6d8276ee8082",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0.json",
+      "bytes": 438,
+      "sha256": "b016c131fd88899be99ed36d99effddee084767cc821aad085f64ce965c99774",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin0.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1.json",
+      "bytes": 439,
+      "sha256": "0dcbe3d0bdf2ea3455ee7743c88eef923af4ed199ed2d6ca3cb7b177d718a15a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin1.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10.json",
+      "bytes": 444,
+      "sha256": "1be2545c39e8cc32a017005f46c663b3c90a401fe1f91702a52ce7216053aa4f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin10.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11.json",
+      "bytes": 440,
+      "sha256": "7d52174802f48c89a6c48fb7deefc5614a04ea520dfd43a65876e2db5b6f0ca7",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin11.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2.json",
+      "bytes": 442,
+      "sha256": "e0090b3059649e939e9083fbc966e3812a74bbe8fd790f9548f6532b0d7a4b92",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin2.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3.json",
+      "bytes": 441,
+      "sha256": "794869bd83b2f577efd407deeb6dcfba1695f452c1efa15656fb083e8a651d9d",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin3.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4.json",
+      "bytes": 438,
+      "sha256": "dec375838daa1ade639054e7674265453bcf1540da25d3d360054c72338332bb",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin4.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5.json",
+      "bytes": 441,
+      "sha256": "08b3309d375ae63eed16c1e25692435f73cb2fad9f84d39aab31aa33e60d3bd5",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin5.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6.json",
+      "bytes": 441,
+      "sha256": "b5431bdedb50bff493cb439bc12735f2be49793e1578f4883ecad1747bf391c2",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin6.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7.json",
+      "bytes": 442,
+      "sha256": "19f74cdd0104975db3d8b6480fa60bf1479adf9bf2e93207d9712b9e015dc0fa",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin7.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8.json",
+      "bytes": 441,
+      "sha256": "1d5c07201a49fac060675d5b028f4ae340d336107f4c3caf4cd004c8eedb1eb1",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin8.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9.json",
+      "bytes": 437,
+      "sha256": "412976c51c468fe29430a4981463cfb7b8040441f88e62820153aff00fc2cb28",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_GMM_zmin_0.10_zmax_0.50_massbin9.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50.json",
+      "bytes": 425,
+      "sha256": "78a28b53f106e6c1eb34a4f5262005e67925997fc67203474f54663e825f3223",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin0.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin0.json",
+      "bytes": 435,
+      "sha256": "f3f0a183ae9ef137d4c13b4d84634d177d1e1c87408c5255c502c1bcea38c1ba",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin0.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin1.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin1.json",
+      "bytes": 439,
+      "sha256": "ea9d2cd3cc88ab96f229d457834d86c2ca2e5854fd570d2060a5748cbaf38172",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin1.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin2.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin2.json",
+      "bytes": 438,
+      "sha256": "14885e427684aa56503797720b15b10560930aaf93cb332fff2bd298c3a48e4f",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin2.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin3.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin3.json",
+      "bytes": 436,
+      "sha256": "fac7b06f9ce3ea1c390cebcfc7a16064c9f27fd6a6c79e33f885eb7417355ea4",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin3.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin4.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin4.json",
+      "bytes": 435,
+      "sha256": "ccdc0d44c79339ebad80e5e06a16740ec286bbf233da63b999e9b4674dec59cc",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin4.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin5.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin5.json",
+      "bytes": 435,
+      "sha256": "4040501d14942152f97ae9685ac5daf12c461fb938b2f12fee92cf9492c79289",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin5.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin6.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin6.json",
+      "bytes": 438,
+      "sha256": "cbd9795f980b930abb65fbf19444e254817ca00b7d58662d407b3f4ac37a52d2",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin6.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin7.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin7.json",
+      "bytes": 437,
+      "sha256": "b2b2d709563ef773337eada3ed92d0da45049d7353efb277225d4579ddcf92d4",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin7.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin8.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin8.json",
+      "bytes": 439,
+      "sha256": "0eec71b56a28702fa7bcadd0b333beaae3443c4f64028cd07ac75a31d9ee37d0",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin8.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin9.json",
+      "source_path": "data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin9.json",
+      "bytes": 436,
+      "sha256": "4d3157d76c2eb2aa2ec1b5462ed339a71c786aa21caf806e903a8ebfed32c37c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/BGS_RED_SFR_zmin_0.10_zmax_0.50_massbin9.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/ELG_LOPnotqso_zmin_0.80_zmax_1.60.json",
+      "source_path": "data/ia/sample_properties/ELG_LOPnotqso_zmin_0.80_zmax_1.60.json",
+      "bytes": 422,
+      "sha256": "9755244144009070c5637897dfe05860145463f1003f3f0279d786222f2cd48c",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/ELG_LOPnotqso_zmin_0.80_zmax_1.60.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75.json",
+      "bytes": 404,
+      "sha256": "6e41159762d1a218c57c2060d4ef1b2bfacdc090b118af35e41444ba7fea8573",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin0.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin0.json",
+      "bytes": 421,
+      "sha256": "689ef1dc0897d975af3255b98cd437ba06510416660bcde26269a16efa6895bd",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin0.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin1.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin1.json",
+      "bytes": 423,
+      "sha256": "c3b82c885246a98e3205452c4abc66c7c5942943eaae6f4d6d85a08baff74cfa",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin1.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin2.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin2.json",
+      "bytes": 423,
+      "sha256": "7db64e20ff01d722648ff519e7c363a7f332ca59992f52e969750b4b7b581bc3",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin2.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin3.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin3.json",
+      "bytes": 422,
+      "sha256": "f4fd5a140bc03f7b6d576ed3afc12bc8a40570e3d7105b0d74ff0c4cab721053",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin3.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin4.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin4.json",
+      "bytes": 423,
+      "sha256": "ff80d8d6af4d0d9b2e3440d656681d70dfe9c994dec57bf61f25187cca4c7382",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.40_zmax_0.75_massbin4.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10.json",
+      "bytes": 405,
+      "sha256": "0159a7fdee1f3b41d2ec929a2fe7c440313e9c3eb85b98aaea04abd182fe7c1e",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin0.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin0.json",
+      "bytes": 420,
+      "sha256": "fd490dd57f0b95ea0a7546bd2488caf4cc59a9cc0471932f47ddaed0a371158d",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin0.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin1.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin1.json",
+      "bytes": 424,
+      "sha256": "10c4c6cc24df8cb65b4c96c4c0e40f923b151d7cc4bf2778095e2e13a6964bb4",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin1.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin2.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin2.json",
+      "bytes": 422,
+      "sha256": "60c12b6ede4752719ef215489b87c6490d6c59cd823152d4d35dd7846fc23dec",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin2.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin3.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin3.json",
+      "bytes": 423,
+      "sha256": "41e56bb1f54f7feb8fc74a6f2f2e9cecf0b5250eab87218ad013adb93de3662a",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin3.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin4.json",
+      "source_path": "data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin4.json",
+      "bytes": 420,
+      "sha256": "e0c9728ff42a07ad99b372108316372fbfe0e5c14912600aa6721374651d7d82",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/LRG_zmin_0.75_zmax_1.10_massbin4.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/footprint_area_BGS.json",
+      "source_path": "data/ia/sample_properties/footprint_area_BGS.json",
+      "bytes": 817,
+      "sha256": "55793e332c752cbc0c85484f9c0c542d51f87070f5fe4f8ad940c0147d36dbdf",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/footprint_area_BGS.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/footprint_area_ELG.json",
+      "source_path": "data/ia/sample_properties/footprint_area_ELG.json",
+      "bytes": 821,
+      "sha256": "ac6fc11b12d8c85d5434d423f43bf22a91b571a8db52566572069d8fd9dcb115",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/footprint_area_ELG.json"
+    },
+    {
+      "path": "products/data/ia/sample_properties/footprint_area_LRG.json",
+      "source_path": "data/ia/sample_properties/footprint_area_LRG.json",
+      "bytes": 814,
+      "sha256": "730397e54c5209abca9ef9dad8efccf95a6951dc4880ad3ea20b6084d0de16da",
+      "source_url": "https://github.com/rpaviot/unions-desi-ia-paper/blob/3d8295f4528c0bb9daf49fb5df6cd3171460db8e/data/ia/sample_properties/footprint_area_LRG.json"
+    }
+  ]
+}

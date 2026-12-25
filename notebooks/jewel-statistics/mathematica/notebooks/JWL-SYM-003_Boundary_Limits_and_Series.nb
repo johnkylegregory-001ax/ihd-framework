@@ -1,0 +1,393 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     13867,        383]
+NotebookOptionsPosition[     10332,        313]
+NotebookOutlinePosition[     10778,        330]
+CellTagsIndexPosition[     10735,        327]
+WindowTitle->JWL M03 - Boundary Limits and Series
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["JWL M03 - Boundary Limits and Series", "Title",ExpressionUUID->"c692e94a-e4be-4b2b-adf0-c8477bb8cc71"],
+
+Cell["\<\
+Symbolic sensitivity and boundary-expansion scaffold for the Jewel corridor.\
+\>", "Subtitle",ExpressionUUID->"48258aed-3e5b-4cc2-8fbd-f8ba695a890e"],
+
+Cell["\<\
+Status: runnable symbolic scaffold. This notebook studies what happens near \
+the corridor boundaries before data fitting.\
+\>", "Text",ExpressionUUID->"cb8bcd89-00e6-47b4-9e77-be9a4e09ec6d"],
+
+Cell[CellGroupData[{
+
+Cell["1. Load Kernel", "Section",ExpressionUUID->"4f51a3f5-8640-4ac7-ac8a-012087c39ce5"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+projectRoot = Quiet@Check[ExpandFileName[FileNameJoin[{NotebookDirectory[], \
+\"..\", \"..\"}]], Directory[]];
+If[!StringQ[projectRoot] || !FileExistsQ[FileNameJoin[{projectRoot, \"data\", \
+\"metadata\", \"JWL_SEQUENCE_LOCK.json\"}]], projectRoot = Directory[]];
+kernelDir = FileNameJoin[{projectRoot, \"mathematica\", \"Kernel\"}];
+Get[FileNameJoin[{kernelDir, \"JewelStatistics.wl\"}]];
+Get[FileNameJoin[{kernelDir, \"JewelThermodynamics.wl\"}]];
+<|\"ProjectRoot\" -> projectRoot, \"KernelDirectory\" -> kernelDir|>\
+\>", "Input",
+ CellLabel->
+  "In[102]:=",ExpressionUUID->"d33fa569-bb3d-47ba-8ab3-b8664befe8e6"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"\<\"ProjectRoot\"\>", 
+    "\[Rule]", "\<\"/path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics\"\>"}], ",", 
+   RowBox[{"\<\"KernelDirectory\"\>", 
+    "\[Rule]", "\<\"/path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics/mathematica/Kernel\"\>"}]}], 
+  "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{3.997495291748145*^9, 3.997495854925873*^9},
+ CellLabel->
+  "Out[107]=",ExpressionUUID->"2e7ba4bd-d92e-445b-96bc-8f16822e6782"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["2. Implicit Sensitivity", "Section",ExpressionUUID->"f929e009-d194-45b1-8935-1843c9ed0805"],
+
+Cell["\<\
+Differentiate the implicit Haldane-Wu relation to see how the auxiliary \
+variable w responds to g inside the corridor.\
+\>", "Text",ExpressionUUID->"6f71a455-ad2e-465a-8960-42ba9804a8b1"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+ClearAll[x, w, g];
+dwdg = ImplicitDWdg[x, w, g];
+dwdg\
+\>", "Input",
+ CellLabel->
+  "In[108]:=",ExpressionUUID->"ba5e36f2-9e7e-4840-a7a9-1c8bbd02e2db"],
+
+Cell[BoxData[
+ RowBox[{"-", 
+  FractionBox[
+   RowBox[{"w", " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "+", "w"}], ")"}], " ", 
+    RowBox[{"Log", "[", 
+     FractionBox["w", 
+      RowBox[{"1", "+", "w"}]], "]"}]}], 
+   RowBox[{"g", "+", "w"}]]}]], "Output",
+ CellChangeTimes->{3.997495291784314*^9, 3.9974958549594107`*^9},
+ CellLabel->
+  "Out[110]=",ExpressionUUID->"161566c9-1597-4766-a003-c90976463d2a"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["3. Occupation Sensitivity", "Section",ExpressionUUID->"5adffc06-a38f-45e7-8320-001e958e0ca1"],
+
+Cell["\<\
+Use the chain rule to inspect dn/dg. This is the Mathematica boundary \
+companion to the PyCharm numerical corridor.\
+\>", "Text",ExpressionUUID->"f8701791-1e6b-4287-a5d5-5ed78d477768"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+ClearAll[n, dndgImplicit];
+n[w_, g_] := HaldaneWuOccupationFromW[w, g];
+dndgImplicit = FullSimplify[D[n[w, g], g] + D[n[w, g], w]*dwdg, Assumptions \
+-> {w > 0, 0 < g < 1}];
+dndgImplicit\
+\>", "Input",
+ CellLabel->
+  "In[111]:=",ExpressionUUID->"d6af2301-67a3-435f-bee3-8a340e989d99"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"-", 
+   FractionBox["1", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{"g", "+", "w"}], ")"}], "2"]]}], "+", 
+  FractionBox[
+   RowBox[{"w", " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "+", "w"}], ")"}], " ", 
+    RowBox[{"Log", "[", 
+     FractionBox["w", 
+      RowBox[{"1", "+", "w"}]], "]"}]}], 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"g", "+", "w"}], ")"}], "3"]]}]], "Output",
+ CellChangeTimes->{3.997495291785934*^9, 3.997495854963099*^9},
+ CellLabel->
+  "Out[114]=",ExpressionUUID->"09176c50-a552-430f-a658-f7ec24e8eab7"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["4. Endpoint Recovery Reminder", "Section",ExpressionUUID->"1547b18b-0e04-46f8-85aa-1d257090cb4b"],
+
+Cell["\<\
+Endpoint recovery comes from M01. Series work here must respect the fact that \
+w is implicit in g.\
+\>", "Text",ExpressionUUID->"0b11d17a-05ee-4ee5-a652-944ad6ca1e86"],
+
+Cell[CellGroupData[{
+
+Cell["EndpointProofs[]", "Input",
+ CellLabel->
+  "In[115]:=",ExpressionUUID->"5d2be388-aeac-4659-9c84-3d94026980c9"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"\<\"BEAuxiliaryW\"\>", "\[Rule]", 
+    RowBox[{
+     RowBox[{"-", "1"}], "+", 
+     SuperscriptBox["\[ExponentialE]", "JewelStatistics`Private`x$46119"]}]}],
+    ",", 
+   RowBox[{"\<\"BEProof\"\>", "\[Rule]", "True"}], ",", 
+   RowBox[{"\<\"FDAuxiliaryW\"\>", "\[Rule]", 
+    SuperscriptBox["\[ExponentialE]", "JewelStatistics`Private`x$46119"]}], ",", 
+   RowBox[{"\<\"FDProof\"\>", "\[Rule]", "True"}]}], 
+  "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{3.9974952917874813`*^9, 3.997495854965027*^9},
+ CellLabel->
+  "Out[115]=",ExpressionUUID->"0ff92f79-b8f5-4690-96a3-5ab266c4e442"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["5. Gate", "Section",ExpressionUUID->"7f99cb2b-1161-4413-8b74-7ecdb8128737"],
+
+Cell["\<\
+Gate: M03 records sensitivity structure near the boundaries. It does not \
+authorize a dynamic Jewel law or experimental claim.\
+\>", "Text",ExpressionUUID->"a16e43ab-108d-43c5-a953-9509324e52ac"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["6. Emit Record", "Section",ExpressionUUID->"5c77a5df-13fe-461d-9235-11eb80efdb92"],
+
+Cell["\<\
+Running the cells above proves the result on screen but writes nothing to \
+disk. This cell emits the auditable record under outputs/mathematica/, so the \
+notebook and a headless run leave the same artifact. The emitter re-runs the \
+work above through the same Kernel package.\
+\>", "Text",ExpressionUUID->"0db41402-b62f-456f-be4b-0635509e1c36"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+Get[FileNameJoin[{projectRoot, \"mathematica\", \"scripts\", \
+\"JWL_M03_emit_record.wl\"}]]\
+\>", "Input",
+ CellLabel->
+  "In[116]:=",ExpressionUUID->"f3baa4dc-6539-4299-9377-75b8fa1cfd00"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"JWL_M03\"\>", "\[InvisibleSpace]", "\<\" emitter\"\>"}],
+  SequenceForm["JWL_M03", " emitter"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974952917893257`*^9, 3.9974958549669437`*^9},
+ CellLabel->
+  "During evaluation of \
+In[116]:=",ExpressionUUID->"382c1736-bbe2-40c3-a882-7513983d8a8f"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "0", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"root: /path/to/ihd-workspace/Documents/IHD \
+Programs and Builds/Jewel_Statistics\"\>"}],
+  SequenceForm[
+  "  ", 0, ". ", 
+   "root: /path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974952917893257`*^9, 3.997495854968926*^9},
+ CellLabel->
+  "During evaluation of \
+In[116]:=",ExpressionUUID->"52957979-47c5-4a17-8083-df07c92b44d1"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "1", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"kernel packages loaded\"\>"}],
+  SequenceForm["  ", 1, ". ", "kernel packages loaded"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974952917893257`*^9, 3.997495854970449*^9},
+ CellLabel->
+  "During evaluation of \
+In[116]:=",ExpressionUUID->"b4440822-c5b4-4a1a-a005-5151b660f2be"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "2", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"dw/dg and dn/dg obtained\"\>"}],
+  SequenceForm["  ", 2, ". ", "dw/dg and dn/dg obtained"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974952917893257`*^9, 3.997495854970832*^9},
+ CellLabel->
+  "During evaluation of \
+In[116]:=",ExpressionUUID->"344f32a6-8a56-4498-9e06-63cac370b582"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "3", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"sign structure: dw/dg > 0 = True, dn/dg < 0 = \
+True\"\>"}],
+  SequenceForm[
+  "  ", 3, ". ", "sign structure: dw/dg > 0 = True, dn/dg < 0 = True"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974952917893257`*^9, 3.997495854971106*^9},
+ CellLabel->
+  "During evaluation of \
+In[116]:=",ExpressionUUID->"41743e56-f1a4-4ff7-ae03-39bf34a82670"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "4", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"wrote /path/to/ihd-workspace/Documents/IHD \
+Programs and \
+Builds/Jewel_Statistics/outputs/mathematica/JWL_M03/JWL_M03_boundary_\
+sensitivity.json\"\>"}],
+  SequenceForm[
+  "  ", 4, ". ", 
+   "wrote /path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics/outputs/mathematica/JWL_M03/JWL_M03_boundary_\
+sensitivity.json"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974952917893257`*^9, 3.997495854972508*^9},
+ CellLabel->
+  "During evaluation of \
+In[116]:=",ExpressionUUID->"9be53cd3-6383-44e3-98eb-d450ad6e75a5"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"JWL_M03\"\>", 
+   "\[InvisibleSpace]", "\<\" finished. validation_passed = \"\>", "\[InvisibleSpace]",
+    "True"}],
+  SequenceForm["JWL_M03", " finished. validation_passed = ", True],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974952917893257`*^9, 3.997495854972892*^9},
+ CellLabel->
+  "During evaluation of \
+In[116]:=",ExpressionUUID->"b4ba0066-225c-44d9-8a8e-a1a96e88e6e8"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{1268, 794},
+WindowMargins->{{88, Automatic}, {Automatic, 31}},
+WindowTitle->"JWL M03 - Boundary Limits and Series",
+FrontEndVersion->"15.0 for Mac OS X ARM (64-bit) (July 2, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"fbc7399b-d8ea-4db7-8fad-765e7994fa03"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[626, 23, 108, 0, 96, "Title",ExpressionUUID->"c692e94a-e4be-4b2b-adf0-c8477bb8cc71"],
+Cell[737, 25, 159, 2, 52, "Subtitle",ExpressionUUID->"48258aed-3e5b-4cc2-8fbd-f8ba695a890e"],
+Cell[899, 29, 201, 3, 33, "Text",ExpressionUUID->"cb8bcd89-00e6-47b4-9e77-be9a4e09ec6d"],
+Cell[CellGroupData[{
+Cell[1125, 36, 88, 0, 66, "Section",ExpressionUUID->"4f51a3f5-8640-4ac7-ac8a-012087c39ce5"],
+Cell[CellGroupData[{
+Cell[1238, 40, 626, 11, 116, "Input",ExpressionUUID->"d33fa569-bb3d-47ba-8ab3-b8664befe8e6"],
+Cell[1867, 53, 551, 12, 53, "Output",ExpressionUUID->"2e7ba4bd-d92e-445b-96bc-8f16822e6782"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2467, 71, 97, 0, 66, "Section",ExpressionUUID->"f929e009-d194-45b1-8935-1843c9ed0805"],
+Cell[2567, 73, 198, 3, 33, "Text",ExpressionUUID->"6f71a455-ad2e-465a-8960-42ba9804a8b1"],
+Cell[CellGroupData[{
+Cell[2790, 80, 161, 6, 64, "Input",ExpressionUUID->"ba5e36f2-9e7e-4840-a7a9-1c8bbd02e2db"],
+Cell[2954, 88, 407, 12, 56, "Output",ExpressionUUID->"161566c9-1597-4766-a003-c90976463d2a"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3410, 106, 99, 0, 66, "Section",ExpressionUUID->"5adffc06-a38f-45e7-8320-001e958e0ca1"],
+Cell[3512, 108, 195, 3, 33, "Text",ExpressionUUID->"f8701791-1e6b-4287-a5d5-5ed78d477768"],
+Cell[CellGroupData[{
+Cell[3732, 115, 294, 8, 81, "Input",ExpressionUUID->"d6af2301-67a3-435f-bee3-8a340e989d99"],
+Cell[4029, 125, 581, 19, 57, "Output",ExpressionUUID->"09176c50-a552-430f-a658-f7ec24e8eab7"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4659, 150, 103, 0, 66, "Section",ExpressionUUID->"1547b18b-0e04-46f8-85aa-1d257090cb4b"],
+Cell[4765, 152, 178, 3, 33, "Text",ExpressionUUID->"0b11d17a-05ee-4ee5-a652-944ad6ca1e86"],
+Cell[CellGroupData[{
+Cell[4968, 159, 116, 2, 29, "Input",ExpressionUUID->"5d2be388-aeac-4659-9c84-3d94026980c9"],
+Cell[5087, 163, 663, 15, 36, "Output",ExpressionUUID->"0ff92f79-b8f5-4690-96a3-5ab266c4e442"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5799, 184, 81, 0, 66, "Section",ExpressionUUID->"7f99cb2b-1161-4413-8b74-7ecdb8128737"],
+Cell[5883, 186, 206, 3, 33, "Text",ExpressionUUID->"a16e43ab-108d-43c5-a953-9509324e52ac"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6126, 194, 88, 0, 66, "Section",ExpressionUUID->"5c77a5df-13fe-461d-9235-11eb80efdb92"],
+Cell[6217, 196, 357, 5, 55, "Text",ExpressionUUID->"0db41402-b62f-456f-be4b-0635509e1c36"],
+Cell[CellGroupData[{
+Cell[6599, 205, 200, 5, 29, "Input",ExpressionUUID->"f3baa4dc-6539-4299-9377-75b8fa1cfd00"],
+Cell[CellGroupData[{
+Cell[6824, 214, 348, 8, 23, "Print",ExpressionUUID->"382c1736-bbe2-40c3-a882-7513983d8a8f"],
+Cell[7175, 224, 567, 14, 23, "Print",ExpressionUUID->"52957979-47c5-4a17-8083-df07c92b44d1"],
+Cell[7745, 240, 442, 10, 23, "Print",ExpressionUUID->"b4440822-c5b4-4a1a-a005-5151b660f2be"],
+Cell[8190, 252, 446, 10, 23, "Print",ExpressionUUID->"344f32a6-8a56-4498-9e06-63cac370b582"],
+Cell[8639, 264, 503, 12, 23, "Print",ExpressionUUID->"41743e56-f1a4-4ff7-ae03-39bf34a82670"],
+Cell[9145, 278, 697, 17, 23, "Print",ExpressionUUID->"9be53cd3-6383-44e3-98eb-d450ad6e75a5"],
+Cell[9845, 297, 435, 10, 23, "Print",ExpressionUUID->"b4ba0066-225c-44d9-8a8e-a1a96e88e6e8"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

@@ -1,0 +1,47 @@
+{
+  "scope": "Analytic and numerical controlled ODE tests; no new IHD-background or observational integration.",
+  "checks_passed": 21,
+  "checks": [
+    "constant-compressibility constitutive solution",
+    "constant floor pressure relation",
+    "dust plus constant limit",
+    "zero-pressure fixes additive constant",
+    "variable-compressibility quadrature versus ODE",
+    "particular solution for exponent 3/10",
+    "particular solution for exponent 1",
+    "particular solution for exponent -3/2",
+    "double-root resonant particular solution",
+    "Abel identity for variable-coefficient basis",
+    "retarded quadrature versus forced ODE",
+    "Green function vanishes at source event",
+    "two-fluid zero-seed exact solution",
+    "persistent total-source amplitude deficit",
+    "tracking solution recovers full reference",
+    "relative density solves free decaying-velocity equation",
+    "collective dispersion versus four-dimensional evolution",
+    "cold growing eigenvector tracks baryons",
+    "high-pressure growth tends to baryon-only rate",
+    "inverse missing-source identity",
+    "inverse occupation solution keeps comoving trace fixed"
+  ],
+  "baryon_fraction_of_pressureless_target": 0.15700862054039766,
+  "clustered_fraction_of_pressureless_target": 0.8429913794596023,
+  "zero_seed_total_Weyl_ratio_EdS": 0.15700862054039766,
+  "prior_WEB005_zero_seed_ratio": 0.15692,
+  "zero_seed_baryon_growth_EdS": 3.5659057823868583,
+  "zero_seed_channel_growth_EdS": 1.1983613144205345,
+  "retarded_green_error": 2.375877272697835e-12,
+  "two_fluid_solution_error": 1.91402449445377e-12,
+  "constitutive_ODE_error": 4.870770453635487e-12,
+  "collective_eigenvalue_error": 7.993605777301127e-15,
+  "frozen_example_K300_native_q2over9": {
+    "u": 0.23552782172948578,
+    "growth_exponent": 0.2959192446960317,
+    "channel_to_baryon": 1.1776252404720438e-05
+  },
+  "frozen_example_K300_q4p82865em7": {
+    "u": 1.4635354001400889,
+    "growth_exponent": 0.9853280536521822,
+    "channel_to_baryon": 0.9711625363766776
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "study": "IHD-WEB-031",
+  "scope": "Exact conditional spectral normalization; physical IHD amplitude not selected",
+  "symbolic_checks": {
+    "static_weight": true,
+    "pair_weight": true,
+    "full_variance": true,
+    "regular_FDT": true,
+    "missed_fraction": true
+  },
+  "lehmann_controls": [
+    {
+      "beta_hbar_omega": 0.5,
+      "dimension": 100,
+      "nu": 2.0414940825367984,
+      "total_variance": 8.335396178065528,
+      "stationary_weight": 3.917698089032763,
+      "regular_weight": 4.417698089032762,
+      "missed_fraction_if_static_omitted": 0.4700074244031889,
+      "chi_R_zero": 2.0414940825367975,
+      "chi_isothermal": 4.0003431270531795,
+      "errors": {
+        "zeroth_moment_vs_direct_variance": 1.7763568394002505e-15,
+        "static_weight": 8.881784197001252e-16,
+        "regular_weight": 1.7763568394002505e-15,
+        "FDT_on_nonzero_lines": 8.881784197001252e-16,
+        "retarded_static": 8.881784197001252e-16,
+        "isothermal_finite_difference": 6.383599426840192e-09,
+        "double_commutator_sum_rule": 0.0,
+        "analytic_sum_rule": 1.7763568394002505e-15
+      },
+      "lines": [
+        {
+          "omega_over_mode_frequency": -2.0,
+          "symmetrized_integrated_weight": 2.2088490445163815,
+          "ordered_integrated_weight": 1.1881020032479825,
+          "chi_imag_delta_coefficient": -6.413542812044639
+        },
+        {
+          "omega_over_mode_frequency": 0.0,
+          "symmetrized_integrated_weight": 3.917698089032763,
+          "ordered_integrated_weight": 3.917698089032763,
+          "chi_imag_delta_coefficient": 0.0
+        },
+        {
+          "omega_over_mode_frequency": 2.0,
+          "symmetrized_integrated_weight": 2.2088490445163815,
+          "ordered_integrated_weight": 3.22959608578478,
+          "chi_imag_delta_coefficient": 6.413542812044639
+        }
+      ]
+    },
+    {
+      "beta_hbar_omega": 1.0,
+      "dimension": 100,
+      "nu": 1.0819767068693265,
+      "total_variance": 2.3413471884155843,
+      "stationary_weight": 0.9206735942077919,
+      "regular_weight": 1.420673594207792,
+      "missed_fraction_if_static_omitted": 0.3932238664829636,
+      "chi_R_zero": 1.0819767068693262,
+      "chi_isothermal": 2.002650301077118,
+      "errors": {
+        "zeroth_moment_vs_direct_variance": 4.440892098500626e-16,
+        "static_weight": 4.440892098500626e-16,
+        "regular_weight": 4.440892098500626e-16,
+        "FDT_on_nonzero_lines": 0.0,
+        "retarded_static": 2.220446049250313e-16,
+        "isothermal_finite_difference": 3.1676172795869206e-09,
+        "double_commutator_sum_rule": 8.881784197001252e-16,
+        "analytic_sum_rule": 8.881784197001252e-16
+      },
+      "lines": [
+        {
+          "omega_over_mode_frequency": -2.0,
+          "symmetrized_integrated_weight": 0.7103367971038961,
+          "ordered_integrated_weight": 0.16934844366923293,
+          "chi_imag_delta_coefficient": -3.3991300736559515
+        },
+        {
+          "omega_over_mode_frequency": 0.0,
+          "symmetrized_integrated_weight": 0.9206735942077919,
+          "ordered_integrated_weight": 0.9206735942077919,
+          "chi_imag_delta_coefficient": 0.0
+        },
+        {
+          "omega_over_mode_frequency": 2.0,
+          "symmetrized_integrated_weight": 0.7103367971038961,
+          "ordered_integrated_weight": 1.251325150538559,
+          "chi_imag_delta_coefficient": 3.3991300736559515
+        }
+      ]
+    },
+    {
+      "beta_hbar_omega": 2.0,
+      "dimension": 100,
+      "nu": 0.6565176427496657,
+      "total_variance": 0.862030830483155,
+      "stationary_weight": 0.1810154152415776,
+      "regular_weight": 0.6810154152415775,
+      "missed_fraction_if_static_omitted": 0.20998717080701307,
+      "chi_R_zero": 0.6565176427496655,
+      "chi_isothermal": 1.0185484732328207,
+      "errors": {
+        "zeroth_moment_vs_direct_variance": 1.1102230246251565e-16,
+        "static_weight": 1.1102230246251565e-16,
+        "regular_weight": 2.220446049250313e-16,
+        "FDT_on_nonzero_lines": 0.0,
+        "retarded_static": 2.220446049250313e-16,
+        "isothermal_finite_difference": 1.5798209407336117e-09,
+        "double_commutator_sum_rule": 0.0,
+        "analytic_sum_rule": 8.881784197001252e-16
+      },
+      "lines": [
+        {
+          "omega_over_mode_frequency": -2.0,
+          "symmetrized_integrated_weight": 0.34050770762078875,
+          "ordered_integrated_weight": 0.012248886245955978,
+          "chi_imag_delta_coefficient": -2.0625110034144374
+        },
+        {
+          "omega_over_mode_frequency": 0.0,
+          "symmetrized_integrated_weight": 0.1810154152415776,
+          "ordered_integrated_weight": 0.1810154152415776,
+          "chi_imag_delta_coefficient": 0.0
+        },
+        {
+          "omega_over_mode_frequency": 2.0,
+          "symmetrized_integrated_weight": 0.34050770762078875,
+          "ordered_integrated_weight": 0.6687665289956214,
+          "chi_imag_delta_coefficient": 2.0625110034144374
+        }
+      ]
+    },
+    {
+      "beta_hbar_omega": 4.0,
+      "dimension": 100,
+      "nu": 0.5186573603637741,
+      "total_variance": 0.5380109149190355,
+      "stationary_weight": 0.019005457459517774,
+      "regular_weight": 0.5190054574595175,
+      "missed_fraction_if_static_omitted": 0.035325412426582235,
+      "chi_R_zero": 0.5186573603637739,
+      "chi_isothermal": 0.5946791902018449,
+      "errors": {
+        "zeroth_moment_vs_direct_variance": 2.220446049250313e-16,
+        "static_weight": 4.163336342344337e-17,
+        "regular_weight": 2.220446049250313e-16,
+        "FDT_on_nonzero_lines": 0.0,
+        "retarded_static": 2.220446049250313e-16,
+        "isothermal_finite_difference": 8.109031224279306e-10,
+        "double_commutator_sum_rule": 0.0,
+        "analytic_sum_rule": 8.881784197001252e-16
+      },
+      "lines": [
+        {
+          "omega_over_mode_frequency": -2.0,
+          "symmetrized_integrated_weight": 0.25950272872975877,
+          "ordered_integrated_weight": 0.00017404854787186343,
+          "chi_imag_delta_coefficient": -1.6294101530491059
+        },
+        {
+          "omega_over_mode_frequency": 0.0,
+          "symmetrized_integrated_weight": 0.019005457459517774,
+          "ordered_integrated_weight": 0.019005457459517774,
+          "chi_imag_delta_coefficient": 0.0
+        },
+        {
+          "omega_over_mode_frequency": 2.0,
+          "symmetrized_integrated_weight": 0.25950272872975877,
+          "ordered_integrated_weight": 0.5188314089116458,
+          "chi_imag_delta_coefficient": 1.6294101530491059
+        }
+      ]
+    }
+  ],
+  "fock_truncation_convergence": {
+    "dimensions": [
+      80,
+      100
+    ],
+    "maximum_absolute_change": 6.750155989720952e-14
+  },
+  "matrix_covariance_checks": {
+    "trials": 40,
+    "seed": 31,
+    "maximum_errors": {
+      "N_block_identity": 4.57128860597435e-16,
+      "energy_trace": 2.6645352591003757e-15,
+      "canonical_invariance": 4.443328871913871e-16,
+      "quantum_Wick_variance": 7.105427357601002e-15,
+      "symplectic_defect": 4.440892098500626e-16
+    },
+    "minimum_uncertainty_eigenvalue": 0.12863463365747874,
+    "largest_pair_entry": 1.0125365196675038,
+    "stationary_FDT_assumed": false
+  },
+  "inherited_WEB028_reference": {
+    "units": "hbar=H0=Vc=a=1; inherited historical reference, no band migration",
+    "normal_covariance_trace_per_volume": 3.0138757586479366,
+    "canonical_energy_density": 7.638230837960187,
+    "conserved_energy_variance": 14.562881937894456,
+    "energy_channel_retarded_response": 0.0,
+    "covariance_time_domain_max_error": 2.085442939045606e-12,
+    "beta_effective_per_mode": [
+      0.43073235505252494,
+      0.4317313801721382,
+      0.43269834859015793
+    ],
+    "relative_beta_range": 0.004553855217508249,
+    "common_temperature_KMS_for_this_Hamiltonian": false,
+    "scope": "Same stationary WEB-028 state. Its nonzero static noise was already reported there; this study normalizes and classifies it explicitly. It remains a failed background-source candidate."
+  },
+  "ultraviolet_audit": {
+    "lorentzian_absorptive_tail": "chi0*gamma/omega",
+    "symmetrized_variance_log_coefficient": "hbar*chi0*gamma/pi",
+    "finite_frequency_control_is_continuum_UV_completion": false,
+    "PSD8": "OPEN; a stationary delta contribution does not repair the high-frequency tail or the spatial integral"
+  },
+  "cosmological_parameters_fitted": false
+}

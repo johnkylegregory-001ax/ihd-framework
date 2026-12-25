@@ -1,0 +1,717 @@
+{
+  "date": "2026-12-13",
+  "source_package": {
+    "name": "IHD_Revision_17_Research_Package.zip",
+    "bytes": 17468085,
+    "sha256": "6f61734222c3eb7f645154d60f14e67c919bcab77a81e4bb94b09d8b239b7f6a"
+  },
+  "report_count": 30,
+  "notebook_count": 28,
+  "unlocated": [
+    "IHD-WEB-000"
+  ],
+  "studies": [
+    {
+      "study": "IHD-WEB-001",
+      "title": "IHD-WEB-001: Linear matter–field feedback and cosmic-web scale test",
+      "report": "studies/IHD-WEB-001/IHD-WEB-001_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-001/IHD-WEB-001.ipynb",
+          "code_cells": 8,
+          "cells_with_execution_count": 8,
+          "stored_error_outputs": 0,
+          "bytes": 535017,
+          "sha256": "fef47ebb286ac761e2057d08a6b99692cfe08a6b5ed713564a036d56754b4b1f"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-001",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-001.ipynb",
+        "kind": "executed notebook",
+        "sha256": "fef47ebb286ac761e2057d08a6b99692cfe08a6b5ed713564a036d56754b4b1f",
+        "bytes": 535017
+      },
+      "files": 2
+    },
+    {
+      "study": "IHD-WEB-002",
+      "title": "IHD-WEB-002 — ODE solutions and a reconstructed background source",
+      "report": "studies/IHD-WEB-002/IHD-WEB-002_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-002/IHD-WEB-002.ipynb",
+          "code_cells": 9,
+          "cells_with_execution_count": 9,
+          "stored_error_outputs": 0,
+          "bytes": 586725,
+          "sha256": "a8cfd08f853a1a4b94bf496a2d0c8f04d2b5bb0c0a8bbe4944c741555ba4f6f9"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-002",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-002.ipynb",
+        "kind": "executed notebook",
+        "sha256": "a8cfd08f853a1a4b94bf496a2d0c8f04d2b5bb0c0a8bbe4944c741555ba4f6f9",
+        "bytes": 586725
+      },
+      "files": 2
+    },
+    {
+      "study": "IHD-WEB-003",
+      "title": "IHD-WEB-003 — Coupled growth, metric response, and large-scale lensing",
+      "report": "studies/IHD-WEB-003/IHD-WEB-003_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-003/IHD-WEB-003.ipynb",
+          "code_cells": 8,
+          "cells_with_execution_count": 8,
+          "stored_error_outputs": 0,
+          "bytes": 604698,
+          "sha256": "de8f1c7682e95590b6bc2ef63d62e9583dd23265611e22ae817a0cf6a7e7be95"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-003",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-003.ipynb",
+        "kind": "executed notebook",
+        "sha256": "de8f1c7682e95590b6bc2ef63d62e9583dd23265611e22ae817a0cf6a7e7be95",
+        "bytes": 604698
+      },
+      "files": 2
+    },
+    {
+      "study": "IHD-WEB-004",
+      "title": "IHD-WEB-004 — Can the retained response replace an inferred matter excess?",
+      "report": "studies/IHD-WEB-004/IHD-WEB-004_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-004/IHD-WEB-004.ipynb",
+          "code_cells": 8,
+          "cells_with_execution_count": 8,
+          "stored_error_outputs": 0,
+          "bytes": 401628,
+          "sha256": "d7bd8fad44a0a8aeef3cd890436c5f6429511a82ce9b45adf72ee72a7dd6dd52"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-004",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-004.ipynb",
+        "kind": "executed notebook",
+        "sha256": "d7bd8fad44a0a8aeef3cd890436c5f6429511a82ce9b45adf72ee72a7dd6dd52",
+        "bytes": 401628
+      },
+      "files": 2
+    },
+    {
+      "study": "IHD-WEB-005",
+      "title": "IHD-WEB-005 — Developing the clustered information response",
+      "report": "studies/IHD-WEB-005/IHD-WEB-005_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-005/IHD-WEB-005.ipynb",
+          "code_cells": 6,
+          "cells_with_execution_count": 6,
+          "stored_error_outputs": 0,
+          "bytes": 372636,
+          "sha256": "ad512484c5866ed29147868a03f39e90afd3802e5154d338b854332b63f33e6d"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-005",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-005.ipynb",
+        "kind": "executed notebook",
+        "sha256": "ad512484c5866ed29147868a03f39e90afd3802e5154d338b854332b63f33e6d",
+        "bytes": 372636
+      },
+      "files": 2
+    },
+    {
+      "study": "IHD-WEB-006",
+      "title": "IHD-WEB-006 — Covariant clustered response and spectral compressibility",
+      "report": "studies/IHD-WEB-006/IHD-WEB-006_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-006/IHD-WEB-006.ipynb",
+          "code_cells": 7,
+          "cells_with_execution_count": 7,
+          "stored_error_outputs": 0,
+          "bytes": 199080,
+          "sha256": "e07124114bb3c62404678e7570089d26164b92cd4204c3364eb3f5fd9b3c6ac6"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-006",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-006.ipynb",
+        "kind": "executed notebook",
+        "sha256": "e07124114bb3c62404678e7570089d26164b92cd4204c3364eb3f5fd9b3c6ac6",
+        "bytes": 199080
+      },
+      "files": 2
+    },
+    {
+      "study": "IHD-WEB-007",
+      "title": "IHD-WEB-007 — Spectral channel audit for clustered response",
+      "report": "studies/IHD-WEB-007/IHD-WEB-007_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-007/IHD-WEB-007.ipynb",
+          "code_cells": 4,
+          "cells_with_execution_count": 4,
+          "stored_error_outputs": 0,
+          "bytes": 588672,
+          "sha256": "fb285b82c7394d35b08a09119d6239feaf791cb2541492558b96442d5e4a437f"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-007",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-007.zip",
+        "kind": "research archive",
+        "sha256": "5201c26d17dc4332bb62145b2549b2a03a6dd0c41e645edfbf96d86c310d205b",
+        "bytes": 847289
+      },
+      "files": 10
+    },
+    {
+      "study": "IHD-WEB-008",
+      "title": "IHD-WEB-008 — Particular solutions and the clustered-source target",
+      "report": "studies/IHD-WEB-008/IHD-WEB-008_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-008/IHD-WEB-008.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 286182,
+          "sha256": "e9a303856d0f98a91ef92ce6adc38694ec9d0afd0e68971fea634d0820689318"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-008",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-008.zip",
+        "kind": "research archive",
+        "sha256": "c78a19c80dfd3094d2b0180025481db0131057dc4102a2bfe82126870c2fdca4",
+        "bytes": 416715
+      },
+      "files": 9
+    },
+    {
+      "study": "IHD-WEB-009",
+      "title": "IHD-WEB-009 — Testing a vacuum/Higgs origin of the clustered response",
+      "report": "studies/IHD-WEB-009/IHD-WEB-009_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-009/IHD-WEB-009.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 280080,
+          "sha256": "e7a315502a9c8bf68411276f20bbf0a881ff5483fafa458d055bb3cb2409ba07"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-009",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-009.zip",
+        "kind": "research archive",
+        "sha256": "1ba86d8d10a6c15d785ac942c436a1950d6b6c6bd810dfcd8915ce4f2bd420c7",
+        "bytes": 387616
+      },
+      "files": 8
+    },
+    {
+      "study": "IHD-WEB-010",
+      "title": "IHD-WEB-010 — Conserved anomaly stress and state modes",
+      "report": "studies/IHD-WEB-010/IHD-WEB-010_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-010/IHD-WEB-010.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 343149,
+          "sha256": "fa4bd514130062cd76aed645052e190dcbc9be5b2768e2c82e634b877765c6db"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-010",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-010.zip",
+        "kind": "research archive",
+        "sha256": "dff31c83c09417e1860dc960a727fd006d1e5c55a0f7b3ec0f8547e29b069f7c",
+        "bytes": 480023
+      },
+      "files": 8
+    },
+    {
+      "study": "IHD-WEB-011",
+      "title": "IHD-WEB-011 — State normalization and energy-exchange audit",
+      "report": "studies/IHD-WEB-011/IHD-WEB-011_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-011/IHD-WEB-011.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 304796,
+          "sha256": "759018543f65c72de69b9ab22624f503d7f36dcfdbb0d7345f74a7d923739fcf"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-011",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-011.zip",
+        "kind": "research archive",
+        "sha256": "db308b37809a81efd93246cc12d6a6541dc663697197bf337ac6f0f1c5be744b",
+        "bytes": 439546
+      },
+      "files": 10
+    },
+    {
+      "study": "IHD-WEB-012",
+      "title": "IHD-WEB-012 — Geometric work, exchange, and the driven state",
+      "report": "studies/IHD-WEB-012/IHD-WEB-012_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-012/IHD-WEB-012.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 382914,
+          "sha256": "58cc78be2b5cebc1704ec3da10f788badb3f4b997a2f165eaffbd6a8975d2377"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-012",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-012.zip",
+        "kind": "research archive",
+        "sha256": "018b2259593c3b71fb0e1d550aa87135b48e7a7b47d63b263895e4128cb66d08",
+        "bytes": 542273
+      },
+      "files": 9
+    },
+    {
+      "study": "IHD-WEB-013",
+      "title": "IHD-WEB-013 — From exchange to a spatially normalized state",
+      "report": "studies/IHD-WEB-013/IHD-WEB-013_Derivation.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-013/IHD-WEB-013.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 283500,
+          "sha256": "ffac8c52a03c5c559901099bb80845c7c785063e9fcbd7b7db9c0c1bd66e19fb"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-013",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-013.zip",
+        "kind": "research archive",
+        "sha256": "3debbab7102f64bc6e39c6b633334594274b191a69efafe3805285f550cf8dfe",
+        "bytes": 395393
+      },
+      "files": 9
+    },
+    {
+      "study": "IHD-WEB-014",
+      "title": "IHD-WEB-014 — Recovering the spatial map and separating its physical scales",
+      "report": "studies/IHD-WEB-014/IHD-WEB-014_Spatial_Map.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-014/IHD-WEB-014.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 288152,
+          "sha256": "403f477ed31d73d1536ad87f1f6502fdcc0d381b883303722ab41e34f3816ef9"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-014",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-014.zip",
+        "kind": "research archive",
+        "sha256": "5a0f294eead549a36f19ee0c6641227a1560c83ebbddbab558cdfed236945b67",
+        "bytes": 416998
+      },
+      "files": 9
+    },
+    {
+      "study": "IHD-WEB-015",
+      "title": "IHD-WEB-015 — Spatial stiffness, metric mixing, and the joint lensing test",
+      "report": "studies/IHD-WEB-015/IHD-WEB-015_Metric_Mixing.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-015/IHD-WEB-015.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 244179,
+          "sha256": "401a8a1f030491c2f8d1fec80693baff06d38aef352b1b01deb8d3ee0125f334"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-015",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-015.zip",
+        "kind": "research archive",
+        "sha256": "9c9a8e62bb035135dc6a3b7f465446ef6bd30aef23f1d53ad078a53709e9e2e1",
+        "bytes": 347161
+      },
+      "files": 9
+    },
+    {
+      "study": "IHD-WEB-016",
+      "title": "IHD-WEB-016 — Change the state dynamics before changing gravity",
+      "report": "studies/IHD-WEB-016/IHD-WEB-016_State_Dynamics.md",
+      "notebooks": [],
+      "package_kind": "report and script package",
+      "original_source": {
+        "study": "IHD-WEB-016",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-016.zip",
+        "kind": "research archive",
+        "sha256": "2da81f51f92d7764983d025ad19c017ad01850cb101d577f5213433fea9478f3",
+        "bytes": 8296
+      },
+      "files": 5
+    },
+    {
+      "study": "IHD-WEB-017",
+      "title": "IHD-WEB-017 — Coarse-grained covariance, memory, and gravitational response",
+      "report": "studies/IHD-WEB-017/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-017/IHD-WEB-017.ipynb",
+          "code_cells": 2,
+          "cells_with_execution_count": 2,
+          "stored_error_outputs": 0,
+          "bytes": 422560,
+          "sha256": "58f0bca80c4dec502509ccd4cb8ad27f9cd7d1ae64bed7620be4f102a1e2043d"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-017",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-017.zip",
+        "kind": "research archive",
+        "sha256": "22a7cdcd46357c7763efd7cee2e642eda76265d0cf85c1bb2fa2ebfa93cd6659",
+        "bytes": 590392
+      },
+      "files": 8
+    },
+    {
+      "study": "IHD-WEB-018",
+      "title": "IHD-WEB-018 — Physical measure, wave energy, and weighted spatial metric response",
+      "report": "studies/IHD-WEB-018/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-018/IHD-WEB-018.ipynb",
+          "code_cells": 2,
+          "cells_with_execution_count": 2,
+          "stored_error_outputs": 0,
+          "bytes": 285297,
+          "sha256": "4ac953aeb313203190dd137054d77033d09c08f7a582c6fe900902bfa7411649"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-018",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-018.zip",
+        "kind": "research archive",
+        "sha256": "e27968bfe3a34ce78ae7abc756220dd08e6e68d543e8dd9b68de27ea6f4fe3b1",
+        "bytes": 376894
+      },
+      "files": 8
+    },
+    {
+      "study": "IHD-WEB-019",
+      "title": "IHD-WEB-019 — Tensor coupling → spectral covariance → scalar curvature",
+      "report": "studies/IHD-WEB-019/IHD-WEB-019_Tensor_State_Scalar.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-019/IHD-WEB-019.ipynb",
+          "code_cells": 2,
+          "cells_with_execution_count": 2,
+          "stored_error_outputs": 0,
+          "bytes": 312532,
+          "sha256": "167345f8967870806f302eecac86d5e9a5da8798aaaf40046b3df334418b7707"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-019",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-019.zip",
+        "kind": "research archive",
+        "sha256": "d9b411596552f65c64ab572091a954b7ef7d18d2d44a35bbef63939c144e0eb7",
+        "bytes": 424753
+      },
+      "files": 8
+    },
+    {
+      "study": "IHD-WEB-020",
+      "title": "IHD-WEB-020 — Retarded tensor response, assumption audit, scalar transfer",
+      "report": "studies/IHD-WEB-020/IHD-WEB-020_Response_Closure.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-020/IHD-WEB-020_Executed.ipynb",
+          "code_cells": 3,
+          "cells_with_execution_count": 3,
+          "stored_error_outputs": 0,
+          "bytes": 520383,
+          "sha256": "0b3b3496d9ebc270c6fb2241981e399cf88522cdfdd6d839342432290f266ac8"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-020",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-020_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "33bca558e25bb248b38d0c6886f8d53523b0482500efe46fe8741c797b9b266a",
+        "bytes": 711745
+      },
+      "files": 8
+    },
+    {
+      "study": "IHD-WEB-021",
+      "title": "IHD-WEB-021 — Restore expansion and decoherence before shear",
+      "report": "studies/IHD-WEB-021/IHD-WEB-021_Expansion_First.md",
+      "notebooks": [],
+      "package_kind": "report and script package",
+      "original_source": {
+        "study": "IHD-WEB-021",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-021_Expansion_First.zip",
+        "kind": "research archive",
+        "sha256": "4ee2de6d84720baa007e5e4ebe104bcb6e60928bb1b671e9c3425831d117fd27",
+        "bytes": 8324
+      },
+      "files": 4
+    },
+    {
+      "study": "IHD-WEB-022",
+      "title": "IHD-WEB-022 — Expansion, decoherence and the source balance",
+      "report": "studies/IHD-WEB-022/IHD-WEB-022_State_Source_Balance.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-022/IHD-WEB-022_Executed.ipynb",
+          "code_cells": 6,
+          "cells_with_execution_count": 6,
+          "stored_error_outputs": 0,
+          "bytes": 175594,
+          "sha256": "12f13bb71a6f06fc98ee1fe07eed27bbc97b5d964d93f73bc3973bdb52809807"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-022",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-022_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "848ff5a4debdac8d31322014122c97af356e3282f2c753eee874c6b8988e0dc5",
+        "bytes": 413214
+      },
+      "files": 25
+    },
+    {
+      "study": "IHD-WEB-023",
+      "title": "IHD-WEB-023 — Physical mode measure and interaction stress in expansion",
+      "report": "studies/IHD-WEB-023/IHD-WEB-023_Mode_Measure_and_Interaction_Stress.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-023/IHD-WEB-023_Executed.ipynb",
+          "code_cells": 5,
+          "cells_with_execution_count": 5,
+          "stored_error_outputs": 0,
+          "bytes": 335105,
+          "sha256": "a54f66a01d8ec828d917e66ad54d61f341c2e6821461be534af9c08d5ae79643"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-023",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-023_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "763ff81817940f752900717cf3558a67f5f539f2a2c6251a7634b87c9790f994",
+        "bytes": 552358
+      },
+      "files": 24
+    },
+    {
+      "study": "IHD-WEB-024",
+      "title": "IHD-WEB-024 — Does accessibility predict a two-thirds / one-third density split?",
+      "report": "studies/IHD-WEB-024/IHD-WEB-024_Accessibility_and_Density_Fraction_Test.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-024/IHD-WEB-024_Executed.ipynb",
+          "code_cells": 6,
+          "cells_with_execution_count": 6,
+          "stored_error_outputs": 0,
+          "bytes": 374841,
+          "sha256": "d27152442bf355533d3ff093fb35a2d8281f7077083f5df2bfec63d4bb6b4825"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-024",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-024_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "1d1cfb5cceccfc54c481e0f6e5adcb75265246390789557646b5d3548297c205",
+        "bytes": 659428
+      },
+      "files": 27
+    },
+    {
+      "study": "IHD-WEB-025",
+      "title": "IHD-WEB-025 — Covariance transport and moving accessibility",
+      "report": "studies/IHD-WEB-025/IHD-WEB-025_Covariance_Transport_and_Moving_Accessibility.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-025/IHD-WEB-025_Executed.ipynb",
+          "code_cells": 6,
+          "cells_with_execution_count": 6,
+          "stored_error_outputs": 0,
+          "bytes": 493395,
+          "sha256": "9542b60e680e3b246d3d2f3a2d8a12546f5a9d42a892640a326aed5ab9fe5729"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-025",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-025_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "f8430a5647d7d879129dea43cb843ee3fe142962c78d9d54aa13d880044957ae",
+        "bytes": 823978
+      },
+      "files": 26
+    },
+    {
+      "study": "IHD-WEB-026",
+      "title": "IHD-WEB-026 — A coarse physical state and its source test",
+      "report": "studies/IHD-WEB-026/IHD-WEB-026_Coarse_Physical_State_and_Source_Test.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-026/IHD-WEB-026_Executed.ipynb",
+          "code_cells": 7,
+          "cells_with_execution_count": 7,
+          "stored_error_outputs": 0,
+          "bytes": 275804,
+          "sha256": "6aea00d172d3b6310485d0a87e0e6563e0d6e9daba930b321d7d1f706969045d"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-026",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-026_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "83aa9fd6c29f038d020ea5c1360299f9aaece423ddb1959b868cefca31208738",
+        "bytes": 492451
+      },
+      "files": 27
+    },
+    {
+      "study": "IHD-WEB-027",
+      "title": "IHD-WEB-027 — Coarse action for the cosmological stress and its spatial response",
+      "report": "studies/IHD-WEB-027/IHD-WEB-027_Coarse_Action_and_Metric_Response.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-027/IHD-WEB-027_Executed.ipynb",
+          "code_cells": 5,
+          "cells_with_execution_count": 5,
+          "stored_error_outputs": 0,
+          "bytes": 325353,
+          "sha256": "3a36df01f17608d2d6b68ea7d4ba15e5d7668e4fdb76a8f77b5179e58a2c578b"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-027",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-027_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "154fb4dd76a33cd40be0174f9aa8aa53d7869c97711156f61f55f7711dcafafa",
+        "bytes": 515943
+      },
+      "files": 18
+    },
+    {
+      "study": "IHD-WEB-028",
+      "title": "IHD-WEB-028 — Joint metric-response matching and the expansion channel",
+      "report": "studies/IHD-WEB-028/IHD-WEB-028_Joint_Metric_Response_Matching.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-028/IHD-WEB-028_Executed.ipynb",
+          "code_cells": 6,
+          "cells_with_execution_count": 6,
+          "stored_error_outputs": 0,
+          "bytes": 432580,
+          "sha256": "4e23e9221c2b6c2300e42fdfdf14b37cc89d06482a8a645589334b491cfc3984"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-028",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-028_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "a4c5d2acb3a209c824c291166e2b31bd8d4ac03d56d31f382d85e7f871e43983",
+        "bytes": 658387
+      },
+      "files": 21
+    },
+    {
+      "study": "IHD-WEB-029",
+      "title": "IHD-WEB-029 — Constraint reduction and the causal expansion response",
+      "report": "studies/IHD-WEB-029/IHD-WEB-029_Constraint_Reduction_and_Causal_Response.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-029/IHD-WEB-029_Executed.ipynb",
+          "code_cells": 6,
+          "cells_with_execution_count": 6,
+          "stored_error_outputs": 0,
+          "bytes": 467426,
+          "sha256": "46b89b450339b0706d9f2e8881ca1c17b7080d050847e0e500b6cce744115244"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-029",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-029_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "31c09017ca06b8acbbea55e707149cf4e5ee708ee88f2bf070af885365fe3e65",
+        "bytes": 745419
+      },
+      "files": 20
+    },
+    {
+      "study": "IHD-WEB-030",
+      "title": "IHD-WEB-030 — Isolating compression at fixed expansion",
+      "report": "studies/IHD-WEB-030/IHD-WEB-030_Compression_Response.md",
+      "notebooks": [
+        {
+          "path": "studies/IHD-WEB-030/IHD-WEB-030_Executed.ipynb",
+          "code_cells": 4,
+          "cells_with_execution_count": 4,
+          "stored_error_outputs": 0,
+          "bytes": 232123,
+          "sha256": "a5534db36583608f9e8948e59582c9afd79ff1e87325df0bfddbfd0d8a2c192d"
+        }
+      ],
+      "package_kind": "notebook and research files",
+      "original_source": {
+        "study": "IHD-WEB-030",
+        "path": "Revision_17_original_package/sources/computation_archives/IHD-WEB-030_Research_Package.zip",
+        "kind": "research archive",
+        "sha256": "a9c0fd4c2e4de691b6f9216f12e4a947f49738ab21db56d2a30d6a565e379aa6",
+        "bytes": 335325
+      },
+      "files": 18
+    }
+  ]
+}

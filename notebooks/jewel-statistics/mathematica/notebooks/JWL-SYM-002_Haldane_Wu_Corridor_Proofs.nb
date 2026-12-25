@@ -1,0 +1,414 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     14849,        404]
+NotebookOptionsPosition[     11223,        333]
+NotebookOutlinePosition[     11667,        350]
+CellTagsIndexPosition[     11624,        347]
+WindowTitle->JWL M02 - Haldane-Wu Corridor Proofs
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["JWL M02 - Haldane-Wu Corridor Proofs", "Title",ExpressionUUID->"99625dfe-cd93-4e36-abf5-6cb9be610688"],
+
+Cell["Symbolic checks for the interior 0 < g < 1 corridor.", "Subtitle",ExpressionUUID->"80373878-647c-4d27-8e79-895270c80dab"],
+
+Cell["\<\
+Status: runnable symbolic scaffold. This notebook checks the implicit \
+corridor before experimental fitting.\
+\>", "Text",ExpressionUUID->"edaec509-3a3a-4e49-b894-c3d43a5d8ff1"],
+
+Cell[CellGroupData[{
+
+Cell["1. Load Kernel", "Section",ExpressionUUID->"33183827-02a0-4ad0-9dcb-32da611281d6"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+projectRoot = Quiet@Check[ExpandFileName[FileNameJoin[{NotebookDirectory[], \
+\"..\", \"..\"}]], Directory[]];
+If[!StringQ[projectRoot] || !FileExistsQ[FileNameJoin[{projectRoot, \"data\", \
+\"metadata\", \"JWL_SEQUENCE_LOCK.json\"}]], projectRoot = Directory[]];
+kernelDir = FileNameJoin[{projectRoot, \"mathematica\", \"Kernel\"}];
+Get[FileNameJoin[{kernelDir, \"JewelStatistics.wl\"}]];
+<|\"ProjectRoot\" -> projectRoot, \"KernelDirectory\" -> kernelDir|>\
+\>", "Input",
+ CellLabel->"In[88]:=",ExpressionUUID->"df6bfd4c-2901-4dbe-b1f8-8f9a82668c6a"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"\<\"ProjectRoot\"\>", 
+    "\[Rule]", "\<\"/path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics\"\>"}], ",", 
+   RowBox[{"\<\"KernelDirectory\"\>", 
+    "\[Rule]", "\<\"/path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics/mathematica/Kernel\"\>"}]}], 
+  "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{3.997495822027474*^9},
+ CellLabel->"Out[92]=",ExpressionUUID->"09c6cae0-d91a-4cd2-8fcd-21a6034b1af1"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["2. Positive Root Monotonicity", "Section",ExpressionUUID->"000fa2a0-ce16-45ca-816b-fbcb54ba4a89"],
+
+Cell["\<\
+The log-form residual F = g Log[w] + (1-g) Log[1+w] - x is strictly \
+increasing in w for w > 0 and 0 < g < 1. That gives a unique positive \
+auxiliary solution when the bracket exists.\
+\>", "Text",ExpressionUUID->"6fa91ec7-1255-422f-913d-0a5f614fc2ba"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+ClearAll[x, w, g, residual, monotoneCheck];
+residual = g*Log[w] + (1 - g)*Log[1 + w] - x;
+monotoneCheck = FullSimplify[D[residual, w] > 0, Assumptions -> {w > 0, 0 < g \
+< 1, Element[x, Reals]}];
+monotoneCheck\
+\>", "Input",
+ CellLabel->"In[93]:=",ExpressionUUID->"ba1887b2-fff1-4593-ad52-667b8c14fddf"],
+
+Cell[BoxData["True"], "Output",
+ CellChangeTimes->{3.997495822055513*^9},
+ CellLabel->"Out[96]=",ExpressionUUID->"1bde92c8-d236-468c-a8ea-d385ce131243"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["3. Occupation Bound", "Section",ExpressionUUID->"c9425b91-ef80-4193-a8d7-af9c3c4d6fe8"],
+
+Cell["\<\
+For the interior corridor, n = 1/(w+g) is positive and below the exclusion \
+bound 1/g.\
+\>", "Text",ExpressionUUID->"f041077f-e9db-4b96-b4b3-5cc91dcca5a3"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+boundCheck = FullSimplify[0 < HaldaneWuOccupationFromW[w, g] < 1/g, \
+Assumptions -> {w > 0, 0 < g < 1}];
+boundCheck\
+\>", "Input",
+ CellLabel->"In[97]:=",ExpressionUUID->"53dc15cc-2db7-4896-b6d3-9c513cf37c07"],
+
+Cell[BoxData["True"], "Output",
+ CellChangeTimes->{3.997495822065875*^9},
+ CellLabel->"Out[98]=",ExpressionUUID->"f50b2278-e46a-42c2-8b55-76f1fd50f7d6"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["4. Numeric Corridor Smoke Grid", "Section",ExpressionUUID->"8b6d1289-8f39-4f7f-89ea-51266a8d17a5"],
+
+Cell["\<\
+This is a small Mathematica-side smoke grid, complementary to the \
+PyCharm/Jupyter numerical corridor in JWL_03.\
+\>", "Text",ExpressionUUID->"66515586-0e66-4b7f-b72e-3b4f8b749ab7"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+grid = Table[{xx, gg, HaldaneWuNumericOccupation[xx, gg]}, {xx, {0.25, 1, 2, \
+5}}, {gg, {0, 0.25, 0.5, 0.75, 1}}];
+Flatten[grid, 1] // TableForm\
+\>", "Input",
+ CellLabel->"In[99]:=",ExpressionUUID->"a1f831b4-fcd2-44a5-86db-1da4ab7775e0"],
+
+Cell[BoxData[
+ TagBox[GridBox[{
+    {"0.25`", "0", "3.5208116641877996`"},
+    {"0.25`", "0.25`", "1.1377601438315967`"},
+    {"0.25`", "0.5`", "0.725720501757714`"},
+    {"0.25`", "0.75`", "0.5430849398286544`"},
+    {"0.25`", "1", "0.43782349911420193`"},
+    {"1", "0", 
+     FractionBox["1", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", "\[ExponentialE]"}]]},
+    {"1", "0.25`", "0.44299644357259926`"},
+    {"1", "0.5`", "0.36180965363232703`"},
+    {"1", "0.75`", "0.30779651928936924`"},
+    {"1", "1", 
+     FractionBox["1", 
+      RowBox[{"1", "+", "\[ExponentialE]"}]]},
+    {"2", "0", 
+     FractionBox["1", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["\[ExponentialE]", "2"]}]]},
+    {"2", "0.25`", "0.14487852440796595`"},
+    {"2", "0.5`", "0.135026499231385`"},
+    {"2", "0.75`", "0.1265632215218502`"},
+    {"2", "1", 
+     FractionBox["1", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", "2"]}]]},
+    {"5", "0", 
+     FractionBox["1", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["\[ExponentialE]", "5"]}]]},
+    {"5", "0.25`", "0.0067606947606795665`"},
+    {"5", "0.5`", "0.0067379087616209025`"},
+    {"5", "0.75`", "0.0067152948309222`"},
+    {"5", "1", 
+     FractionBox["1", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["\[ExponentialE]", "5"]}]]}
+   },
+   GridBoxAlignment->{"Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+   GridBoxSpacings->{"Columns" -> {
+       Offset[0.27999999999999997`], {
+        Offset[2.0999999999999996`]}, 
+       Offset[0.27999999999999997`]}, "Rows" -> {
+       Offset[0.2], {
+        Offset[0.4]}, 
+       Offset[0.2]}}],
+  Function[BoxForm`e$, 
+   TableForm[BoxForm`e$]]]], "Output",
+ CellChangeTimes->{3.997495822085444*^9},
+ CellLabel->
+  "Out[100]//TableForm=",ExpressionUUID->"d6c39502-0fad-4f55-b554-\
+92f0ab5ce657"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["5. Gate", "Section",ExpressionUUID->"5a481687-a728-4950-b491-05fd361885d4"],
+
+Cell["\<\
+Gate: M02 passes only when monotoneCheck and boundCheck return True and the \
+smoke grid evaluates without nonnumeric values.\
+\>", "Text",ExpressionUUID->"263d4d01-1931-4b8d-84c5-f1bf7da81de8"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["6. Emit Record", "Section",ExpressionUUID->"32ee6f3c-52bb-4ea6-b3a8-75702e5c4baa"],
+
+Cell["\<\
+Running the cells above proves the result on screen but writes nothing to \
+disk. This cell emits the auditable record under outputs/mathematica/, so the \
+notebook and a headless run leave the same artifact. The emitter re-runs the \
+work above through the same Kernel package.\
+\>", "Text",ExpressionUUID->"81b6f6b3-ad59-439d-8b5b-86bf75e650a7"],
+
+Cell[CellGroupData[{
+
+Cell["\<\
+Get[FileNameJoin[{projectRoot, \"mathematica\", \"scripts\", \
+\"JWL_M02_emit_record.wl\"}]]\
+\>", "Input",
+ CellLabel->
+  "In[101]:=",ExpressionUUID->"59daed93-b0bd-4f67-a669-3150cfed16ef"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"JWL_M02\"\>", "\[InvisibleSpace]", "\<\" emitter\"\>"}],
+  SequenceForm["JWL_M02", " emitter"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997495822094695*^9},
+ CellLabel->
+  "During evaluation of \
+In[101]:=",ExpressionUUID->"fe52cdbf-3aaa-4293-9a32-d674e2cd937d"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "0", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"root: /path/to/ihd-workspace/Documents/IHD \
+Programs and Builds/Jewel_Statistics\"\>"}],
+  SequenceForm[
+  "  ", 0, ". ", 
+   "root: /path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997495822105857*^9},
+ CellLabel->
+  "During evaluation of \
+In[101]:=",ExpressionUUID->"2f428ace-28c3-4c12-b465-3037e0d13806"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "1", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"kernel packages loaded\"\>"}],
+  SequenceForm["  ", 1, ". ", "kernel packages loaded"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974958221098022`*^9},
+ CellLabel->
+  "During evaluation of \
+In[101]:=",ExpressionUUID->"3f478c05-15eb-41eb-b426-621ad7af4eea"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "2", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"monotone = True, bound = True\"\>"}],
+  SequenceForm["  ", 2, ". ", "monotone = True, bound = True"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997495822110196*^9},
+ CellLabel->
+  "During evaluation of \
+In[101]:=",ExpressionUUID->"a14fbd97-cbf6-4b90-ba4a-e56d302cd178"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "3", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"smoke grid: 20 rows, all numeric\"\>"}],
+  SequenceForm["  ", 3, ". ", "smoke grid: 20 rows, all numeric"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974958221105003`*^9},
+ CellLabel->
+  "During evaluation of \
+In[101]:=",ExpressionUUID->"bf22d583-c568-444c-b712-3c35413cf9d1"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "4", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"wrote JWL_M02_corridor_smoke_grid.csv\"\>"}],
+  SequenceForm["  ", 4, ". ", "wrote JWL_M02_corridor_smoke_grid.csv"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.997495822900114*^9},
+ CellLabel->
+  "During evaluation of \
+In[101]:=",ExpressionUUID->"bc940dfb-9657-4fc4-b5dd-29a71695089d"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"  \"\>", "\[InvisibleSpace]", "5", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"wrote /path/to/ihd-workspace/Documents/IHD \
+Programs and \
+Builds/Jewel_Statistics/outputs/mathematica/JWL_M02/JWL_M02_corridor_\
+validation.json\"\>"}],
+  SequenceForm[
+  "  ", 5, ". ", 
+   "wrote /path/to/ihd-workspace/Documents/IHD Programs and \
+Builds/Jewel_Statistics/outputs/mathematica/JWL_M02/JWL_M02_corridor_\
+validation.json"],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.99749582290234*^9},
+ CellLabel->
+  "During evaluation of \
+In[101]:=",ExpressionUUID->"d6fec68a-6906-469f-a609-7658828e45d8"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"JWL_M02\"\>", 
+   "\[InvisibleSpace]", "\<\" finished. validation_passed = \"\>", "\[InvisibleSpace]",
+    "True"}],
+  SequenceForm["JWL_M02", " finished. validation_passed = ", True],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9974958229027643`*^9},
+ CellLabel->
+  "During evaluation of \
+In[101]:=",ExpressionUUID->"56ac88a3-bfc8-4295-8a0e-0913ea2ffd70"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{1394, 890},
+WindowMargins->{{4, Automatic}, {0, Automatic}},
+WindowTitle->"JWL M02 - Haldane-Wu Corridor Proofs",
+FrontEndVersion->"15.0 for Mac OS X ARM (64-bit) (July 2, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"d8fc04c6-6eb6-42e1-8224-dcd013a264ac"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[626, 23, 108, 0, 96, "Title",ExpressionUUID->"99625dfe-cd93-4e36-abf5-6cb9be610688"],
+Cell[737, 25, 127, 0, 52, "Subtitle",ExpressionUUID->"80373878-647c-4d27-8e79-895270c80dab"],
+Cell[867, 27, 188, 3, 33, "Text",ExpressionUUID->"edaec509-3a3a-4e49-b894-c3d43a5d8ff1"],
+Cell[CellGroupData[{
+Cell[1080, 34, 88, 0, 66, "Section",ExpressionUUID->"33183827-02a0-4ad0-9dcb-32da611281d6"],
+Cell[CellGroupData[{
+Cell[1193, 38, 562, 9, 98, "Input",ExpressionUUID->"df6bfd4c-2901-4dbe-b1f8-8f9a82668c6a"],
+Cell[1758, 49, 525, 11, 53, "Output",ExpressionUUID->"09c6cae0-d91a-4cd2-8fcd-21a6034b1af1"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2332, 66, 103, 0, 66, "Section",ExpressionUUID->"000fa2a0-ce16-45ca-816b-fbcb54ba4a89"],
+Cell[2438, 68, 264, 4, 33, "Text",ExpressionUUID->"6fa91ec7-1255-422f-913d-0a5f614fc2ba"],
+Cell[CellGroupData[{
+Cell[2727, 76, 313, 7, 81, "Input",ExpressionUUID->"ba1887b2-fff1-4593-ad52-667b8c14fddf"],
+Cell[3043, 85, 152, 2, 33, "Output",ExpressionUUID->"1bde92c8-d236-468c-a8ea-d385ce131243"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3244, 93, 93, 0, 66, "Section",ExpressionUUID->"c9425b91-ef80-4193-a8d7-af9c3c4d6fe8"],
+Cell[3340, 95, 166, 3, 33, "Text",ExpressionUUID->"f041077f-e9db-4b96-b4b3-5cc91dcca5a3"],
+Cell[CellGroupData[{
+Cell[3531, 102, 220, 5, 46, "Input",ExpressionUUID->"53dc15cc-2db7-4896-b6d3-9c513cf37c07"],
+Cell[3754, 109, 152, 2, 33, "Output",ExpressionUUID->"f50b2278-e46a-42c2-8b55-76f1fd50f7d6"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3955, 117, 104, 0, 66, "Section",ExpressionUUID->"8b6d1289-8f39-4f7f-89ea-51266a8d17a5"],
+Cell[4062, 119, 192, 3, 33, "Text",ExpressionUUID->"66515586-0e66-4b7f-b72e-3b4f8b749ab7"],
+Cell[CellGroupData[{
+Cell[4279, 126, 249, 5, 46, "Input",ExpressionUUID->"a1f831b4-fcd2-44a5-86db-1da4ab7775e0"],
+Cell[4531, 133, 1859, 55, 415, "Output",ExpressionUUID->"d6c39502-0fad-4f55-b554-92f0ab5ce657"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6439, 194, 81, 0, 66, "Section",ExpressionUUID->"5a481687-a728-4950-b491-05fd361885d4"],
+Cell[6523, 196, 204, 3, 33, "Text",ExpressionUUID->"263d4d01-1931-4b8d-84c5-f1bf7da81de8"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6764, 204, 88, 0, 66, "Section",ExpressionUUID->"32ee6f3c-52bb-4ea6-b3a8-75702e5c4baa"],
+Cell[6855, 206, 357, 5, 55, "Text",ExpressionUUID->"81b6f6b3-ad59-439d-8b5b-86bf75e650a7"],
+Cell[CellGroupData[{
+Cell[7237, 215, 200, 5, 29, "Input",ExpressionUUID->"59daed93-b0bd-4f67-a669-3150cfed16ef"],
+Cell[CellGroupData[{
+Cell[7462, 224, 322, 8, 23, "Print",ExpressionUUID->"fe52cdbf-3aaa-4293-9a32-d674e2cd937d"],
+Cell[7787, 234, 543, 14, 23, "Print",ExpressionUUID->"2f428ace-28c3-4c12-b465-3037e0d13806"],
+Cell[8333, 250, 420, 10, 23, "Print",ExpressionUUID->"3f478c05-15eb-41eb-b426-621ad7af4eea"],
+Cell[8756, 262, 432, 10, 23, "Print",ExpressionUUID->"a14fbd97-cbf6-4b90-ba4a-e56d302cd178"],
+Cell[9191, 274, 440, 10, 23, "Print",ExpressionUUID->"bf22d583-c568-444c-b712-3c35413cf9d1"],
+Cell[9634, 286, 448, 10, 23, "Print",ExpressionUUID->"bc940dfb-9657-4fc4-b5dd-29a71695089d"],
+Cell[10085, 298, 670, 17, 23, "Print",ExpressionUUID->"d6fec68a-6906-469f-a609-7658828e45d8"],
+Cell[10758, 317, 413, 10, 23, "Print",ExpressionUUID->"56ac88a3-bfc8-4295-8a0e-0913ea2ffd70"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

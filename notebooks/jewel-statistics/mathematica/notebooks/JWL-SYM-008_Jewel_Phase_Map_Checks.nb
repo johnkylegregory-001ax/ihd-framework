@@ -1,0 +1,11 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+Notebook[{
+Cell["JWL M08 - Jewel Phase Map Checks", "Title"],
+Cell["Mathematica bridge for checking the reduced g_eff(T,gamma) landscape before the richer M12 surface.", "Subtitle"],
+Cell["Status: stage-gated scaffold.", "Text"],
+Cell["Gate", "Section"],
+Cell["A phase map visualizes structure; it does not by itself prove a dynamic accessibility law.", "Text"]
+}, WindowTitle -> "JWL M08 - Jewel Phase Map Checks", StyleDefinitions -> "Default.nb"]

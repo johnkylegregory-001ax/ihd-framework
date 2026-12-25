@@ -1,0 +1,137 @@
+{
+  "study": "IHD-WEB-017",
+  "checks": [
+    {
+      "name": "canonical covariance energy trace",
+      "passed": true,
+      "error": 0.0
+    },
+    {
+      "name": "variance normalization positive",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "test covariance quantum admissible",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "finite volume normalization",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "single-mode variance susceptibility",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "state energy first-order cancellation",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "canonical work contact",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "instantaneous action weight has zero first-order production",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "exact projected memory transform",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "projected response equals full response",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "memory equation with unresolved initial condition",
+      "passed": true,
+      "error": 6.331740687315346e-15
+    },
+    {
+      "name": "vacuum analytic/matrix retarded response",
+      "passed": true,
+      "error": 7.636669074884139e-13
+    },
+    {
+      "name": "flat_weight analytic/matrix retarded response",
+      "passed": true,
+      "error": 1.5273338149768279e-12
+    },
+    {
+      "name": "shaped_weight analytic/matrix retarded response",
+      "passed": true,
+      "error": 1.5476508963274682e-12
+    },
+    {
+      "name": "equal action weights eliminate difference channel",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "shaped zero-mean covariance has difference channel",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "equal-energy covariance states",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "equal-energy states have different slow residues",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "smooth spectral-weight static degeneracy limit",
+      "passed": true,
+      "error": 7.1548877933480526e-12
+    },
+    {
+      "name": "generalized stiffness source susceptibility",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "second variation contact is required",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "normalization_energy": 2.0389352292181284,
+  "pair_response_max_errors": {
+    "vacuum": 7.636669074884139e-13,
+    "flat_weight": 1.5273338149768279e-12,
+    "shaped_weight": 1.5476508963274682e-12
+  },
+  "synthetic_pair": {
+    "omega1": 1.05,
+    "omega2": 0.95,
+    "nu1": 0.8,
+    "nu2": 1.2,
+    "slow_static_fraction": 0.8
+  },
+  "equal_energy_control": {
+    "flat_weights": [
+      1.0,
+      1.0
+    ],
+    "shaped_weights": [
+      0.8,
+      1.2210526315789474
+    ],
+    "energy_each": 2.0
+  },
+  "status": "Exact finite quadratic identities and synthetic controls; no IHD abundance, relaxation rate, or lensing fit inferred."
+}

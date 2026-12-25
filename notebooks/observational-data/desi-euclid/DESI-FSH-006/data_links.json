@@ -1,0 +1,8 @@
+{
+  "paper_id": "DESI-FSH-006",
+  "dataset_ids": [],
+  "dataset_groups": [],
+  "paper_specific_likelihood_status": "PARTIAL",
+  "review_status": "REVIEWED",
+  "availability_note": "Power-spectrum and DR2 BAO inputs are local; bispectrum-level likelihood is not."
+}

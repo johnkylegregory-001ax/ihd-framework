@@ -1,0 +1,130 @@
+{
+  "artifact": "IHD_MS01_symbolic_invariants",
+  "branch_metric": {
+    "E0": "(E_plus+E_minus)/sqrt(2)",
+    "E1": "(E_plus-E_minus)/sqrt(2)",
+    "H2_consistency": "lambda_plus*lambda_minus = E_plus^2*E_minus^2 = E_GSP^4 if the branch-product condition holds.",
+    "derived_identity": "2*E_minus*E_plus",
+    "ihd_consistency_condition": "E_plus*E_minus = E_GSP^2"
+  },
+  "commutator_Cug_note": {
+    "C_ug": "(1/(2i))*<[E_u,E_g]>",
+    "d2_candidate": "d2 = alpha_C*C_ug",
+    "dimension_note": "Under H2, d2 and C_ug both carry E^2 if E_u,E_g are energy operators; alpha_C is dimensionless but normalization remains unresolved.",
+    "status": "OPEN"
+  },
+  "commutator_channel": {
+    "commutation_condition": "d_vec cross s_vec = 0",
+    "cross_product_identity_residual": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "symbolic_commutator": [
+      [
+        "-2*I*(-d1*s2 + d2*s1)",
+        "2*(-d1*s3 + I*d2*s3 + d3*s1 - I*d3*s2)"
+      ],
+      [
+        "-2*(-d1*s3 - I*d2*s3 + d3*s1 + I*d3*s2)",
+        "2*I*(-d1*s2 + d2*s1)"
+      ]
+    ]
+  },
+  "created_for_date": "2026-10-10",
+  "fourier_operator_precursor": {
+    "dos_status": "OPEN; no coefficient functions chosen.",
+    "lambda_minus_omega_k": "-K_t0*omega**2 + K_x0*k**2 + M2_0 - sqrt(K_t1**2*omega**4 - 2*K_t1*K_x1*k**2*omega**2 - 2*K_t1*M2_1*omega**2 + K_t2**2*omega**4 - 2*K_t2*K_x2*k**2*omega**2 - 2*K_t2*M2_2*omega**2 + K_t3**2*omega**4 - 2*K_t3*K_x3*k**2*omega**2 - 2*K_t3*M2_3*omega**2 + K_x1**2*k**4 + 2*K_x1*M2_1*k**2 + K_x2**2*k**4 + 2*K_x2*M2_2*k**2 + K_x3**2*k**4 + 2*K_x3*M2_3*k**2 + M2_1**2 + M2_2**2 + M2_3**2)",
+    "lambda_plus_omega_k": "-K_t0*omega**2 + K_x0*k**2 + M2_0 + sqrt(K_t1**2*omega**4 - 2*K_t1*K_x1*k**2*omega**2 - 2*K_t1*M2_1*omega**2 + K_t2**2*omega**4 - 2*K_t2*K_x2*k**2*omega**2 - 2*K_t2*M2_2*omega**2 + K_t3**2*omega**4 - 2*K_t3*K_x3*k**2*omega**2 - 2*K_t3*M2_3*omega**2 + K_x1**2*k**4 + 2*K_x1*M2_1*k**2 + K_x2**2*k**4 + 2*K_x2*M2_2*k**2 + K_x3**2*k**4 + 2*K_x3*M2_3*k**2 + M2_1**2 + M2_2**2 + M2_3**2)",
+    "operator": "O(omega,k) = -omega^2*K_t + k^2*K_x + M^2",
+    "pauli_coefficients": [
+      "-K_t0*omega**2 + K_x0*k**2 + M2_0",
+      "-K_t1*omega**2 + K_x1*k**2 + M2_1",
+      "-K_t2*omega**2 + K_x2*k**2 + M2_2",
+      "-K_t3*omega**2 + K_x3*k**2 + M2_3"
+    ]
+  },
+  "frozen_ihd_inputs": {
+    "E_GSP": "sqrt(hbar*H*E_star)",
+    "E_GSP_squared": "hbar*H*E_star",
+    "E_star_squared": "<(Delta Ehat)^2>",
+    "Eg_coordinate_map": "E_GSP*exp(chi)*exp(eta)",
+    "Eu_coordinate_map": "E_GSP*exp(chi)*exp(-eta)",
+    "M_E_balance": "[E_GSP, E_GSP]^T",
+    "balanced_residual": [
+      "0",
+      "0"
+    ],
+    "energy_scaling_metric": "E0^2 - E1^2 = 2*E_GSP^2 = 2*hbar*H*E_star"
+  },
+  "hypothesis_test": {
+    "H1_reason": "The explicit quadratic kinetic operator has eigenvalues with dimension E^2, not E.",
+    "H1_supported": false,
+    "H2_reason": "The second-order fluctuation operator -omega^2 K_t + k^2 K_x + M^2 naturally has eigenvalues with dimension E^2.",
+    "H2_supported": true,
+    "candidate_H2_determinant_closure": "Delta_I = d0^2-d1^2-d2^2-d3^2 = (hbar*H*E_star)^2",
+    "closure_status": "OPEN until microscopic coefficients or independent normalization fix Delta_I."
+  },
+  "invariants": {
+    "coefficient_signature": "d0^2 - |d|^2",
+    "determinant_Delta_I": "d0**2 - d1**2 - d2**2 - d3**2",
+    "geometric_determinant_Delta_geom": "(d0**2 - d1**2 - d2**2 - d3**2)**2",
+    "trace": "2*d0"
+  },
+  "mixing_geometry": {
+    "P_g_to_minus": "(1+d3/r_d)/2",
+    "P_g_to_plus": "(1-d3/r_d)/2",
+    "P_u_to_minus": "(1-d3/r_d)/2",
+    "P_u_to_plus": "(1+d3/r_d)/2",
+    "mixing_angle": "cos(theta_d)=d3/r_d, phi_d=atan2(d2,d1)",
+    "note": "d1 and d2 set the transverse mixing magnitude and azimuthal phase; d3 controls basis imbalance through d3/r_d."
+  },
+  "pauli_operator": {
+    "hermitian_residual": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "interpretation_status": "provisional channels only; no physical derivation claimed for d_i labels.",
+    "matrix": [
+      [
+        "d0 + d3",
+        "d1 - I*d2"
+      ],
+      [
+        "d1 + I*d2",
+        "d0 - d3"
+      ]
+    ]
+  },
+  "provenance": {
+    "pasted_request": "/path/to/ihd-workspace/.codex/attachments/a2788a15-ba01-4677-86a9-6efda57058ae/pasted-text.txt",
+    "python": "/path/to/ihd-workspace/miniforge3/envs/physics-core/bin/python",
+    "skill_context": "ihd-black-hole-clock-semantic-layer used as source-selection guidance; this MS01 notebook is exploratory and not promoted to canonical IHD theory."
+  },
+  "singular_geometry": {
+    "OdagO_characteristic": "d0**4 - 2*d0**2*d1**2 - 2*d0**2*d2**2 - 2*d0**2*d3**2 - 2*d0**2*g + d1**4 + 2*d1**2*d2**2 + 2*d1**2*d3**2 - 2*d1**2*g + d2**4 + 2*d2**2*d3**2 - 2*d2**2*g + d3**4 - 2*d3**2*g + g**2",
+    "g_minus": "(d0 - sqrt(d1**2 + d2**2 + d3**2))**2",
+    "g_plus": "(d0 + sqrt(d1**2 + d2**2 + d3**2))**2",
+    "phase_note": "For Hermitian O, lambda_i are real; phi_i is 0 for positive lambda_i and pi for negative lambda_i, with zero mode phase undefined.",
+    "s_minus": "Abs(d0 - sqrt(d1**2 + d2**2 + d3**2))",
+    "s_plus": "Abs(d0 + sqrt(d1**2 + d2**2 + d3**2))"
+  },
+  "spectrum": {
+    "characteristic_determinant": "d0**2 - 2*d0*lambda - d1**2 - d2**2 - d3**2 + lambda**2",
+    "derivation_method": "characteristic polynomial det(O-lambda I)=0",
+    "lambda_minus": "d0 - sqrt(d1**2 + d2**2 + d3**2)",
+    "lambda_plus": "d0 + sqrt(d1**2 + d2**2 + d3**2)",
+    "r_d": "sqrt(d1**2 + d2**2 + d3**2)"
+  }
+}

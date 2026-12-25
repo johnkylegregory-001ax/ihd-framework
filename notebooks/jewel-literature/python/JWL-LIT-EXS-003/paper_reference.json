@@ -1,0 +1,32 @@
+{
+  "id": "JWL-LIT-EXS-003",
+  "title": "Observation of anyonic thermodynamics and generalized Pauli principle",
+  "authors": [
+    "Fansu Wei",
+    "Chi Zhang",
+    "Zimeng Ye",
+    "Dengbo Wang",
+    "Botao Wang",
+    "Xiaoji Zhou",
+    "Hepeng Yao"
+  ],
+  "date": "2026-06-17",
+  "updated": "2026-06-17T12:35:09Z",
+  "arxiv_id": "2606.19009",
+  "doi": "",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/2606.19009v1",
+  "pdf_location": "01_EXCLUSION_STATISTICS/2026_Wei_Observation_of_anyonic_thermodynamics_and_generalized_Pauli_principle_arxiv260619009v1.pdf",
+  "pdf_sha256": "d10a153e8d085c875d4e011c21ca60b02a34e48f11463824e51057228f70b712",
+  "pdf_pages": 16,
+  "pdf_bytes": 12352179,
+  "research_category": "01_EXCLUSION_STATISTICS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Exclusion/fractional statistics: Jewel generalises Haldane-Wu counting (Rev9 sections 6, 10; Supplement A).",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2606.19009",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-EXS-003"
+}

@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+(* CreatedBy='Codex scaffold for Wolfram 14.x' *)
+
+Notebook[{
+Cell["JWL M14 - Dynamic Jewel Accessibility", "Title"],
+Cell["Mathematica companion for symbolic consequences of a dynamic Jewel accessibility law.", "Subtitle"],
+Cell["Status: scaffold only. This notebook must not be treated as executed evidence until it is run in Mathematica and the outputs are reviewed.", "Text"],
+
+Cell["1. Scope And Inputs", "Section"],
+Cell["Now, and only now, introduce the fuller Jewel hypothesis g_J = g_J(T, rho, gamma, E, ...), after JWL_M13 justifies it.", "Text"],
+Cell["projectRoot = ExpandFileName[FileNameJoin[{NotebookDirectory[], \"..\", \"..\"}]];\nmathOutDir = FileNameJoin[{projectRoot, \"outputs\", \"mathematica\", \"JWL_M14\"}];\nIf[!DirectoryQ[mathOutDir], CreateDirectory[mathOutDir, CreateIntermediateDirectories -> True]];\n<|\"ProjectRoot\" -> projectRoot, \"OutputDirectory\" -> mathOutDir|>", "Input"],
+
+Cell["2. Symbolic Accessibility Law", "Section"],
+Cell["Derive consequences symbolically while keeping the extension minimal and tied to residual evidence.", "Text"],
+Cell["ClearAll[gJ, T, rho, gamma, E, mu, beta, w, nJ];\ngJ[T_, rho_, gamma_, E_] := Missing[\"InsertMinimalResidualSupportedLaw\"];\nnJ[T_, rho_, gamma_, E_, mu_] := 1/(w + gJ[T, rho, gamma, E]);\nheldEquation = w^gJ[T, rho, gamma, E]*(1 + w)^(1 - gJ[T, rho, gamma, E]) == Exp[beta*(E - mu)];\nheldEquation", "Input"],
+
+Cell["3. Consequences", "Section"],
+Cell["Derive monotonicity, endpoint, and thermodynamic consequences before making numerical claims.", "Text"],
+Cell["ClearAll[endpointChecks, sensitivityChecks];\nendpointChecks = Missing[\"DeriveBEAndFDEndpointConsistency\"];\nsensitivityChecks = Missing[\"DeriveSensitivityOfOccupationToDynamicAccessibility\"];\n<|\"EndpointChecks\" -> endpointChecks, \"SensitivityChecks\" -> sensitivityChecks|>", "Input"],
+
+Cell["4. Statistical Comparison Contract", "Section"],
+Cell["The dynamic law must beat constant-g Haldane-Wu under penalized comparisons and independent observables, not just produce nicer plots.", "Text"],
+Cell["ClearAll[comparisonContract];\ncomparisonContract = <|\n  \"baseline\" -> \"constant-g Haldane-Wu\",\n  \"candidate\" -> \"minimal residual-supported Jewel accessibility law\",\n  \"required_scores\" -> {\"log_likelihood\", \"chi_square\", \"AIC\", \"BIC\", \"cross_validation_error\"},\n  \"parameter_rule\" -> \"one added dependence at a time\"\n|>;\ncomparisonContract", "Input"],
+
+Cell["5. Gate", "Section"],
+Cell["Gate: this notebook determines whether Jewel is more than Haldane-Wu recovery. It cannot claim that result without the JWL_M15 closure test.", "Text"]
+},
+WindowTitle -> "JWL M14 - Dynamic Jewel Accessibility",
+StyleDefinitions -> "Default.nb"
+]

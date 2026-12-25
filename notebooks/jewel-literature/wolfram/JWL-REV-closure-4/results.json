@@ -1,0 +1,815 @@
+{
+	"metadata":{
+		"Supplement":"JWL-REV-closure-4",
+		"Owner":"Claude (Mathematica)",
+		"Jewel revision":"Closing the Jewel Amplitude, Revision 4 (12 Aug 2026): current-to-interaction and accessibility-sector closure",
+		"Corpus PDF":"corpus\/jewel-statistics\/notes\/IHD_Jewel_Current_to_Interaction_Closure_Rev4.pdf",
+		"Corpus PDF sha256":"465e03befb78e40708119c45384f4cb7ffa14e5b89077df058b063d32a4b822b",
+		"Related supplements":"JWL-REV-foundations-9 (Rev9 Sec. 13 restatement), JWL-REF-000 (core)",
+		"Test-state seed":"SeedRandom[20261026] (test inputs, not corpus values)",
+		"Analysis status":"EXECUTED"
+	},
+	"benchmark":{
+		"U_meV":4.453199538089393,
+		"kT_meV":6.635346611851786,
+		"x":0.671132918683595,
+		"J_I0":0.3355664593417975,
+		"lambda":0.44742194578906336,
+		"kappa_prime":8.389161483544938e-2,
+		"y1_exact":0.2088185505800571,
+		"y1_quadratic":0.2080541925822753,
+		"estimator_G":[
+			10,
+			100,
+			1000
+		],
+		"estimator_eq46":[
+			0.45492752724854973,
+			0.4481726433710964,
+			0.4474970156867446
+		],
+		"estimator_eq47":[
+			0.4472540817962505,
+			0.44742026640061155,
+			0.4474219289951039
+		]
+	},
+	"calibration":{
+		"g0":0.75,
+		"lambda_max":1.1666666666666667,
+		"Dprime_max":0.875,
+		"kappa_prime_max":0.21875,
+		"minus_fprime_max":0.21875
+	},
+	"test_state_errors":{
+		"spectral_vs_quadrature":0.0,
+		"spectral_vs_finite_difference":1.8515326343224637e-39,
+		"centering":0.0,
+		"gibbs_eq78":2.0482394671814334e-51
+	},
+	"six_mode":{
+		"J":[
+			-0.35,
+			0.89,
+			1.23,
+			0.3,
+			-0.47,
+			0.79
+		],
+		"admissible_p":[
+			1.0e-2,
+			1.0e-2,
+			0.2038885557820682,
+			0.12466163009153776,
+			0.641449814126394,
+			1.0e-2
+		],
+		"J_P_admissible":0.875,
+		"violating_p":[
+			1.0e-2,
+			1.0e-2,
+			0.2558235294117647,
+			1.0e-2,
+			0.7041764705882353,
+			1.0e-2
+		],
+		"J_P_violating":1.1701728750771763
+	},
+	"figures":[
+		"figures\/benchmark_available_fraction.png",
+		"figures\/benchmark_current.png",
+		"figures\/estimator_convergence.png"
+	],
+	"verification":[
+		{
+			"check":"Eq. 3: g = 1 - e^-D gives g' = (1 - g) D'",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 8: with e^-D0 = 1 - g0, g(n) = g0 + (1 - g0) D1 n + [(1 - g0)\/2](D2 - D1^2) n^2 + O(n^3)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 9 \/ Sec. 1.1: y' = -g gives y = 1 - g0 n - [(1 - g0) D1\/2] n^2 + O(n^3); D2 first enters at n^3",
+			"status":"PASS",
+			"detail":"n^2 coefficient (d1s*(-1 + g0s))\/2; n^3 coefficient -1\/6*((d1s^2 - d2s)*(-1 + g0s))"
+		},
+		{
+			"check":"Eqs. 6, 10: matching the n^2 term of eq. 10 gives lambda = D'(0)\/g0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 4-6: g'(0) = g0 beta_occ gives beta_occ = [(1 - g0)\/g0] D'(0), and lambda = beta_occ\/(1 - g0) = D'(0)\/g0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"JewelCore: the shared self-consistent law y = 1 - g n - (lam\/2) g (1 - g) n^2 is eq. 10 with lam = D'(0)\/g0 (dilute terms agree)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 20, 22: Gamma_eff = (Phi_b + L)\/Q has d_n Gamma_eff = R_n\/Q - R Q_n\/Q^2 (three-cell region)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eqs. 23-24: boundary-inclusive slope = Phi_b,n\/Q + (1\/Q) sum (Gamma_n q + Gamma q_n) - Gamma_eff Q_n\/Q",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eq. 25: Gamma_eff = phi_b + <Gamma_I>_p with p = q\/Q, phi_b = Phi_b\/Q",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eqs. 26, 96-97: d_n Gamma_eff = d_n phi_b + <d_n Gamma_I>_p + sum Gamma_I d_n p (boundary + local rate + redistribution)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Sec. 3.2 box: for a spatially uniform Gamma_I the redistribution term vanishes (sum p = 1)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eqs. 11-13, 98-99 (test rate Gamma = 1 + n(2 + t^2) + n^2 t on [0, 3]): d_t A = -Gamma A gives D = -ln(A_f\/A_i) = int Gamma dt and D'(0) = int [d_n Gamma]_0 dt",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 31, 50: E_acc = M^dag M = I - (2 kappa - kappa^2) Pi for M = I - kappa Pi",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) entries -> {0}"
+		},
+		{
+			"check":"Sec. 5 clarification: M^2 - M = (kappa^2 - kappa) Pi, so M is a projector only at kappa = 0 or 1",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) entries -> {0}"
+		},
+		{
+			"check":"Eqs. 32-33, 51-52: 1 - g = (1 - kappa)^2 and D = -ln(1 - g) = -2 ln(1 - kappa)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 53: kappa = 1 - e^(-D\/2) inverts eq. 52",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 10: M = exp(-D Pi\/2) on the rank-1 sector (from Pi^2 = Pi)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) entries -> {0}"
+		},
+		{
+			"check":"Eqs. 34-35, 54-55: D'(0) = 2 kappa'(0)\/(1 - kappa0), lambda = 2 kappa'(0)\/[g0 (1 - kappa0)] and kappa'(0) = [g0 (1 - kappa0)\/2] lambda",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 37-38 and Sec. 10.1: at kappa0 = 1\/2, D'(0) = 4 kappa'(0), lambda = (16\/3) kappa'(0), kappa'(0) = 3 lambda\/16",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 43: -f'(0) = f0 D'(0) with f0 = 1 - g0 maps lambda <= (1 + g0)\/(2 g0) onto -f'(0) <= (1 - g0^2)\/2 for every g0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 6: 'the same number [7\/32] appears in eq. (42), as it must' - the kappa'(0) and -f'(0) bounds coincide only at kappa0 = 1\/2",
+			"status":"PASS",
+			"detail":"Reduce over 0 < kappa0 < 1 -> kk1 == 1\/2; in general kappa'_max = (1 - kappa0)(1 + g0)\/4 and -f'_max = (1 - kappa0)^2 (1 + g0)\/2, so the equality is a property of the calibration, not a general identity"
+		},
+		{
+			"check":"Eq. 142: int_0^inf ds\/[(a + s)(b + s)] = (ln a - ln b)\/(a - b)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 141: L(a, b) -> 1\/a as b -> a",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 56-61: D = D0 + k_phi(n) - k_phi(0) gives D'(0) = k_phi'(0); at kappa0 = 1\/2: kappa'(0) = k'\/4, lambda = 4k'\/3, and lambda <= 7\/6 <=> k' <= 7\/8",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 63, 140: spectral divided-difference K'_0 equals the s-integral (5-level test state, 40-digit quadrature)",
+			"status":"PASS",
+			"detail":"max |difference| = 0 (below working accuracy 1e-39) (spec tolerance 1e-8; the corpus review quotes 8.8e-10 for its own model)"
+		},
+		{
+			"check":"Eqs. 62, 140: spectral K'_0 equals the central difference of -ln rho(n) (h = 1e-20, 90 digits)",
+			"status":"PASS",
+			"detail":"max |difference| = 1.9e-39"
+		},
+		{
+			"check":"Eqs. 103, 154: Tr[rho0 K'_0] = 0 (test state)",
+			"status":"PASS",
+			"detail":"Tr = 0 (below working accuracy 1e-58) (corpus review: 3e-11 in its model)"
+		},
+		{
+			"check":"Eqs. 64, 155: J_i = <i|K'_0|i> = -p'_i\/p_i, with p'_i the eigenvalue derivative (noncommuting test response)",
+			"status":"PASS",
+			"detail":"J_i = -2.535, 1.666, -0.2016, 0.1563, -0.06109; max |difference| = 1.0e-38"
+		},
+		{
+			"check":"Eq. 156: sum_i p_i J_i = 0, and the modal signs are mixed (test state)",
+			"status":"PASS",
+			"detail":"sum = 0 (below working accuracy 1e-58); 3 negative of 5"
+		},
+		{
+			"check":"Eq. 68: commuting response gives K'_0 = -rho0^-1 rho'_0",
+			"status":"PASS",
+			"detail":"max |difference| = 0 (below working accuracy 1e-59)"
+		},
+		{
+			"check":"Sec. 29 box \/ eq. 141 L(a, a) = 1\/a: maximally mixed rho0 = I\/5 (fully degenerate) gives K'_0 = -5 rho'_0",
+			"status":"PASS",
+			"detail":"max |difference| = 0 (below working accuracy 1e-59)"
+		},
+		{
+			"check":"Eq. 74: C'_0 = B'MNRPi + BM'NRPi + BMN'RPi + BMNR'Pi + BMNRPi' (five test stages, exact)",
+			"status":"PASS",
+			"detail":"exact equality"
+		},
+		{
+			"check":"Eq. 75: the amplitude is additive over first-order channel contributions (k_phi' of the summed rho'_0 = sum of six parts)",
+			"status":"PASS",
+			"detail":"|difference| = 0 (below working accuracy 1e-56)"
+		},
+		{
+			"check":"Eqs. 78, 100: Gibbs K'_0 = beta_T (V - <V>_0 I) for noncommuting H0, V (4 levels; eq. 101 V_c = k_B T K'_0 reconstructs V - <V>)",
+			"status":"PASS",
+			"detail":"||[H0, V]|| = 4.53; max |difference| = 2.0e-51"
+		},
+		{
+			"check":"Eq. 77: K(n) = beta_T H(n) + ln Z(n) I (n = 1\/3)",
+			"status":"PASS",
+			"detail":"max |difference| = 0 (below working accuracy 1e-98)"
+		},
+		{
+			"check":"Sec. 14: d ln Z\/dn = -beta_T <V>_0",
+			"status":"PASS",
+			"detail":"|difference| = -4.8e-52"
+		},
+		{
+			"check":"Sec. 14 null control: V = 3 I leaves rho(n) unchanged, so K'_0 = 0 and lambda = 0",
+			"status":"PASS",
+			"detail":"max |rho(1) - rho(0)| = 0 (below working accuracy 1e-99)"
+		},
+		{
+			"check":"Eqs. 105-107: V_J^min = eps (Pi_phi - p_phi I) has <V_J>_0 = 0 and <phi|V_J|phi> = eps (1 - p_phi) (eps = 1, test state)",
+			"status":"PASS",
+			"detail":"p_phi = 0.25678"
+		},
+		{
+			"check":"Eqs. 104, 108, 114-115: matching eps (1 - p) = k_B T J_I gives eps = k_B T J_I\/(1 - p), and beta_T DeltaV = J_I, lambda = J_I\/g0",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 118-120: 0 < J_I <= 7\/8 <=> 0 < DeltaV <= (7\/8) k_B T <=> 0 < eps_J <= [7\/(8(1 - p))] k_B T (k_B T > 0, 0 < p < 1)",
+			"status":"PASS",
+			"detail":"Resolve -> True"
+		},
+		{
+			"check":"Eqs. 121-123: at rho0 = I\/G, p_phi = 1\/G and eps_J = k_B T J_I\/(1 - 1\/G) -> k_B T J_I as G -> infinity",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 146: the Gibbs state of H(n) = n U |phi><phi| (beta_T U = x) is [1\/(1 + e^-xn)] diag(1, e^-xn)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) entries -> {0}"
+		},
+		{
+			"check":"Eq. 147: rho'_0 = (x\/4) diag(1, -1) and K'_0 = (x\/2) diag(-1, 1)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) entries -> {0}"
+		},
+		{
+			"check":"Eq. 148: V_c = k_B T K'_0 = (U\/2) diag(-1, 1) = diag(0, U) - <V>_0 I",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) entries -> {0}"
+		},
+		{
+			"check":"Eq. 149: J_I(n) = d k_phi\/dn = x\/(1 + e^-xn), J_I(0) = x\/2",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 150: D(n) = D0 + k_phi(n) - k_phi(0) = D0 + ln[(1 + e^xn)\/2]",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 151: g(n) = 1 - e^-D = 1 - 1\/[2(1 + e^xn)] (g0 = 3\/4 is imported: e^-D0 = 1\/4)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 152: y = 1 - n\/2 - [1\/(2x)] ln[(1 + e^xn)\/2] solves y' = -g, y(0) = 1",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 153: y = 1 - (3\/4) n - (x\/16) n^2 + (x^3\/384) n^4 + O(n^6) (no n^3 or n^5 term)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 30: the n^2 coefficient is the Jewel curvature -(lambda\/2) g0 (1 - g0) with lambda = J_I\/g0 = (x\/2)\/(3\/4)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Sec. 30 + eq. 109: at p_phi = 1\/2 the minimal rank-1 interaction is the full V_c: eps_J = k_B T (x\/2)\/(1\/2) = U and eps_J (Pi - I\/2) = (U\/2) diag(-1, 1)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) entries -> {0}"
+		},
+		{
+			"check":"Sec. 30: the benchmark is admissible at the calibration: 0 < J_I = x\/2 <= 7\/8 and 0 < lambda <= 7\/6",
+			"status":"PASS",
+			"detail":"J_I = 0.335566, lambda = 0.447422"
+		},
+		{
+			"check":"Eqs. 45-46 in the benchmark: -(G\/g0) ln[f(1\/G)\/f(0)] = 2x\/3 + x^2\/(6G) + O(1\/G^3), i.e. lambda + D''(0)\/(2 g0 G)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 47 in the benchmark: G [f(0) - f(1\/G)]\/(g0 f(0)) = (G\/g0) tanh(x\/2G) = 2x\/3 - x^3\/(18 G^2) + ..., so the small-loss form is O(1\/G^2) here",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eqs. 46-47 at G = 10, 100, 1000: both estimators converge to lambda = 0.44742; at G = 1000 the eq. 46 error is x^2\/(6G) to 1e-3 and the eq. 47 error is below 1e-6",
+			"status":"PASS",
+			"detail":"eq. 46: 0.4549275, 0.4481726, 0.4474970; eq. 47: 0.4472541, 0.4474203, 0.4474219; lambda = 0.4474219"
+		},
+		{
+			"check":"Eq. 159: J_I = -d ln Tr[rho E_acc]\/dn at 0 = -[Tr(rho'_0 E0) + Tr(rho0 E'_0)]\/Tr(rho0 E0) (4-level test state and effect, exact)",
+			"status":"PASS",
+			"detail":"J_I = 0.0252143 (exact rational)"
+		},
+		{
+			"check":"Eqs. 161-162: under eq. 156, J_I[P_acc] = sum p w J\/sum p w = Cov_p(w, J)\/<w>_p (5 modes, symbolic)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eq. 164: J_I[I] = 0 (w = 1)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eq. 165: f0 J_P + (1 - f0) J_Q = 0 (sharp partition, 2 + 3 modes)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eq. 166: J_Q = -[f0\/(1 - f0)] J_P",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eq. 171: under eq. 156, sum_(J>0) p J = (1\/2) sum p |J| (modes 1, 2 positive, 3-5 negative)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Eqs. 167-168: a rank-1 gate on a reference eigenmode (P' = 0) gives J_I = J_phi (eq. 159 = eq. 155, all 5 modes)",
+			"status":"PASS",
+			"detail":"max |difference| = 0 (below working accuracy 1e-57)"
+		},
+		{
+			"check":"Eq. 168 condition: for |phi> not an eigenmode of rho0 the trace current and <phi|K'_0|phi> differ, so 'reference modular eigenmode' is required",
+			"status":"PASS",
+			"detail":"phi = (|1> + |2>)\/sqrt 2: -<phi|rho'|phi>\/<phi|rho|phi> = -2.9321, <phi|K'|phi> = -4.1490"
+		},
+		{
+			"check":"Sec. 31 box: of J_i = {-0.35, 0.89, 1.23, 0.30, -0.47, 0.79}, two are negative, two lie in (0, 7\/8] and two exceed 7\/8 (0.89 stays above 0.875 over its rounding interval)",
+			"status":"PASS",
+			"detail":"negative 2, inside 2, above 2"
+		},
+		{
+			"check":"Sec. 31 box: equal p_i would give sum p_i J_i = 2.39\/6 != 0, so the baseline p_i cannot all be equal",
+			"status":"PASS",
+			"detail":"sum J_i = 2.39"
+		},
+		{
+			"check":"Eqs. 188-189: J_P <= 7\/8 times sum p over the four positive modes is 0.015 p2 + 0.355 p3 <= 0.575 p4 + 0.085 p6 (exact)",
+			"status":"PASS",
+			"detail":"FullSimplify -> True"
+		},
+		{
+			"check":"Eq. 189: (J_P <= 0.875) and the linear condition agree on 2000 random positive weight vectors (exact rationals)",
+			"status":"PASS",
+			"detail":"1516 of 2000 admissible"
+		},
+		{
+			"check":"Secs. 34, 39.1: centred weights (eq. 156) exist that keep the four-mode subspace admissible while argmax J_i = 1.23 > 7\/8, and others that violate it",
+			"status":"PASS",
+			"detail":"admissible: p = 0.0100, 0.0100, 0.204, 0.125, 0.641, 0.0100 gives J_P = 0.8750; violating: p = 0.0100, 0.0100, 0.256, 0.0100, 0.704, 0.0100 gives J_P = 1.170. Admissibility depends on the unprinted p_i"
+		},
+		{
+			"check":"Eqs. 169-171 on the six modes: the four-positive-mode gate of eq. 188 is P_down; J_down > 0 and sum_(J>0) p J = (1\/2) sum p |J| at the centred weights",
+			"status":"PASS",
+			"detail":"exact equality at the admissible instance"
+		},
+		{
+			"check":"Sec. 31 box: the J_I of the review scan's gates (needs the six p_i, not printed)",
+			"status":"UNRESOLVED",
+			"detail":"eq. 189 is a condition on the p_i; with eq. 156 imposed both outcomes occur (row above), so the scan's admissibility cannot be decided from the note"
+		},
+		{
+			"check":"Eqs. 172-174: the spectrum of R_acc = -E0^(-1\/2) E'_0 E0^(-1\/2) is the generalized spectrum of -E'_0 v = j E0 v, and j_E at each mode equals its eigenvalue (4-level test effect)",
+			"status":"PASS",
+			"detail":"j^E = -1.001, 0.1911, 1.091, 5.266; max |difference| = 0 (below working accuracy 1e-57)"
+		},
+		{
+			"check":"Eq. 175 is not an identity: a fixed gate (E'_0 = 0, the Sec. 33 setting) has R_acc = 0, while in the benchmark P K'_0 P = x\/2 on the occupied mode",
+			"status":"PASS",
+			"detail":"P K'_0 P = 0.33557 vs 0; consistent with the note's 'compatibility target, not an established identity' - it can hold only if the effect's own response mirrors the state response"
+		},
+		{
+			"check":"Eq. 175 in a physical model (needs a stated E_acc(n) together with rho(n))",
+			"status":"UNRESOLVED",
+			"detail":"the note gives no model with both; listed as conditional\/open in Sec. 41"
+		},
+		{
+			"check":"Eqs. 178-180: J_ij = d k_i\/d n_j = beta_T [U_ij - sum_a p_a U_aj] (5 modes x 5 sectors, test couplings)",
+			"status":"PASS",
+			"detail":"max |difference| = 0 (below working accuracy 1e-59)"
+		},
+		{
+			"check":"Eq. 181: every column is centred, sum_i p_i J_ij = 0",
+			"status":"PASS",
+			"detail":"max |p.J| = 0 (below working accuracy 1e-60)"
+		},
+		{
+			"check":"Eqs. 182-184: for G = 2..8, eq. 180 with U_ii = U, U_ij = W at p_i = 1\/G is beta_T (U - W)[I - (1\/G) 1 1^T], with spectrum {0, beta_T (U - W) x (G - 1)}",
+			"status":"PASS",
+			"detail":"symbolic U, W, beta_T; the projector I - 11^T\/G has eigenvalues {0, 1 x (G - 1)}"
+		},
+		{
+			"check":"Eq. 185 with eq. 180: for symmetric U at p_i = 1\/G, A_ij = (beta_T\/2)(c_i - c_j) with c_j = sum_a p_a U_aj (G = 3)",
+			"status":"PASS",
+			"detail":"FullSimplify(lhs - rhs) -> 0"
+		},
+		{
+			"check":"Sec. 38: 'in reciprocal commuting models the centered response is symmetric and A = 0'",
+			"status":"DISCREPANCY",
+			"detail":"printed: reciprocal commuting => A = 0, so A != 0 signals nonreciprocity; recomputed: eq. 180 gives A_ij = (beta_T\/2)(c_i - c_j), c_j = sum_a p_a U_aj. The symmetric (reciprocal) U = [[1,2,0],[2,1,0],[0,0,1]] at p_i = 1\/3 has A_13 = 0.3333 beta_T != 0; the eq. 182 model has A = 0 at p_i = 1\/G (max |A| = 0) but A_12 = 0.1250 beta_T at p = (1\/2, 1\/3, 1\/6) (U = 2, W = 1\/2). Reason: column centring alone makes J non-symmetric unless the p-weighted column means are equal, so A != 0 does not by itself indicate nonreciprocity"
+		},
+		{
+			"check":"Sec. 38 \/ eq. 186: A as an oriented accessibility circulation (BCH\/Duhamel commutator calculation)",
+			"status":"UNRESOLVED",
+			"detail":"HYPOTHESIS in the note's own ledger (Sec. 40); not derived there"
+		},
+		{
+			"check":"Eqs. 30, 84: current-trace and current-modular consistency (needs one system modelled both as a projector trace and as a leakage current)",
+			"status":"UNRESOLVED",
+			"detail":"no such joint model is given; Sec. 17 makes it a precondition for inserting lambda into the occupation curve"
+		},
+		{
+			"check":"Sec. 29 box: the review's 8.8e-10 (V_c) and 3e-11 (eq. 103) agreements",
+			"status":"UNRESOLVED",
+			"detail":"its test model is not printed; on the test states here the spectral form agrees with quadrature to 0 (below working accuracy 1e-39) and eq. 103 holds to 0 (below working accuracy 1e-58)"
+		},
+		{
+			"check":"Eq. 39 lower bound lambda > 0 and Sec. 14.1 'DeltaV < 0 conflicts with admissibility' (inherited from Rev8 \/ Foundations Rev9 Sec. 11.3)",
+			"status":"UNRESOLVED",
+			"detail":"JWL-REV-foundations-9 records a DISCREPANCY for the parent claim (a stable band lambda_crit(g) < lambda < 0); this note only quotes it, so it is not re-listed here and follows the author's decision on that item"
+		}
+	],
+	"cross_validation":[
+		{
+			"quantity":"Eq. 36: g0 = 2 kappa0 - kappa0^2 at kappa0 = 1\/2",
+			"reference":"corpus note",
+			"reference_value":0.75,
+			"mathematica":0.75,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 40: lambda bound (1 + g0)\/(2 g0) at g0 = 3\/4",
+			"reference":"corpus note",
+			"reference_value":1.1666666666666667,
+			"mathematica":1.1666666666666667,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 41: D'(0) bound g0 lambda_max",
+			"reference":"corpus note",
+			"reference_value":0.875,
+			"mathematica":0.875,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 42: kappa'(0) bound (1 - kappa0) D'_max\/2 = 7\/32",
+			"reference":"corpus note",
+			"reference_value":0.21875,
+			"mathematica":0.21875,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 42: kappa'(0) bound printed as 0.21875",
+			"reference":"corpus note",
+			"reference_value":0.21875,
+			"mathematica":0.21875,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eqs. 43-44: -f'(0) bound f0 D'_max = (1 - g0^2)\/2",
+			"reference":"corpus note",
+			"reference_value":0.21875,
+			"mathematica":0.21875,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"JewelCore: marginal slope a at y = 0 for g = 3\/4, lambda = 7\/6 (the eq. 40 bound is a_max = 1)",
+			"reference":"eq. 39 bound",
+			"reference_value":1.0,
+			"mathematica":1.0,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Python solver: max marginal slope at g = 1\/2, lambda = (1 + g)\/(2g) = 3\/2 (eq. 39 bound attained)",
+			"reference":"python",
+			"reference_value":1.0,
+			"mathematica":1.0,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Python solver: saturation occupation at g = 1\/2, lambda = 3\/2",
+			"reference":"python",
+			"reference_value":1.33333,
+			"mathematica":1.3333333333333333,
+			"difference":3.3333333333333333e-6,
+			"relative":2.500006250015625e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30 table: Coulomb cost U (meV), eq. 145",
+			"reference":"corpus note",
+			"reference_value":4.453,
+			"mathematica":4.453199538089393,
+			"difference":1.9953808939276538e-4,
+			"relative":4.48098112267607e-5,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30 table: k_B T (meV) at 77 K",
+			"reference":"corpus note",
+			"reference_value":6.635,
+			"mathematica":6.635346611851786,
+			"difference":3.466118517866239e-4,
+			"relative":5.223991737552734e-5,
+			"tolerance":"abs 0.000505",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30 table: x = beta_T U",
+			"reference":"corpus note",
+			"reference_value":0.67113,
+			"mathematica":0.671132918683595,
+			"difference":2.918683595008716e-6,
+			"relative":4.34890944378692e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30 table: J_I(0) = x\/2",
+			"reference":"corpus note",
+			"reference_value":0.33557,
+			"mathematica":0.3355664593417975,
+			"difference":-3.540658202495642e-6,
+			"relative":1.0551176215083714e-5,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30 table: lambda = J_I\/g0 at g0 = 3\/4",
+			"reference":"corpus note",
+			"reference_value":0.44742,
+			"mathematica":0.44742194578906336,
+			"difference":1.945789063339144e-6,
+			"relative":4.34890944378692e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30 table: kappa'(0) = J_I\/4",
+			"reference":"corpus note",
+			"reference_value":8.389e-2,
+			"mathematica":8.389161483544938e-2,
+			"difference":1.6148354493760895e-6,
+			"relative":1.9249439139064127e-5,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30: exact y(1), eq. 152",
+			"reference":"corpus note",
+			"reference_value":0.20882,
+			"mathematica":0.20881855058005705,
+			"difference":-1.4494199429621608e-6,
+			"relative":6.941001546605501e-6,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30: quadratic Jewel y(1) = 1 - 3\/4 - x\/16",
+			"reference":"corpus note",
+			"reference_value":0.20805,
+			"mathematica":0.2080541925822753,
+			"difference":4.192582275311955e-6,
+			"relative":2.0151801371362438e-5,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30: Haldane-Wu y(1) = 1 - g0",
+			"reference":"corpus note",
+			"reference_value":0.25,
+			"mathematica":0.25,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30: quadratic y(1) through JewelCore JY (self-consistent, g = 3\/4, lambda = J_I\/g0)",
+			"reference":"corpus note",
+			"reference_value":0.20805,
+			"mathematica":0.2080541925822753,
+			"difference":4.192582275311955e-6,
+			"relative":2.0151801371362438e-5,
+			"tolerance":"abs 5.05e-6",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Sec. 30: D'(0) of eq. 150 by central difference (h = 1e-25) vs J_I = x\/2",
+			"reference":"eq. 149",
+			"reference_value":0.3355664593417975,
+			"mathematica":0.3355664593417975,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 9.999999999999999e-31",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Rev9 Sec. 13 restatement (JWL-REV-foundations-9): U (meV)",
+			"reference":"JWL-REV-foundations-9",
+			"reference_value":4.453199535071702,
+			"mathematica":4.453199538089393,
+			"difference":3.017690765388113e-9,
+			"relative":6.776455314031925e-10,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Rev9 Sec. 13 restatement (JWL-REV-foundations-9): k_B T (meV)",
+			"reference":"JWL-REV-foundations-9",
+			"reference_value":6.635346611851786,
+			"mathematica":6.635346611851786,
+			"difference":6.239210176872421e-16,
+			"relative":9.402990592425418e-17,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Rev9 Sec. 13 restatement (JWL-REV-foundations-9): x",
+			"reference":"JWL-REV-foundations-9",
+			"reference_value":0.6711329182288048,
+			"mathematica":0.671132918683595,
+			"difference":4.547902087160194e-10,
+			"relative":6.776455100969594e-10,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Rev9 Sec. 13 restatement (JWL-REV-foundations-9): J_I",
+			"reference":"JWL-REV-foundations-9",
+			"reference_value":0.3355664591144024,
+			"mathematica":0.3355664593417975,
+			"difference":2.273951043580097e-10,
+			"relative":6.776455100969594e-10,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Rev9 Sec. 13 restatement (JWL-REV-foundations-9): lambda",
+			"reference":"JWL-REV-foundations-9",
+			"reference_value":0.4474219454858699,
+			"mathematica":0.44742194578906336,
+			"difference":3.031934391440129e-10,
+			"relative":6.77645435596069e-10,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Rev9 Sec. 13 restatement (JWL-REV-foundations-9): exact y(1)",
+			"reference":"JWL-REV-foundations-9",
+			"reference_value":0.2088185506069575,
+			"mathematica":0.20881855058005705,
+			"difference":-2.690046216076276e-11,
+			"relative":1.288221859723342e-10,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Rev9 Sec. 13 restatement (JWL-REV-foundations-9): quadratic y(1)",
+			"reference":"JWL-REV-foundations-9",
+			"reference_value":0.20805419261069968,
+			"mathematica":0.2080541925822753,
+			"difference":-2.8424368044751213e-11,
+			"relative":1.3662002042870354e-10,
+			"tolerance":"rel 1.e-9",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 189 coefficient of p2 (0.89 - 7\/8)",
+			"reference":"corpus note",
+			"reference_value":1.5e-2,
+			"mathematica":1.5e-2,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 189 coefficient of p3 (1.23 - 7\/8)",
+			"reference":"corpus note",
+			"reference_value":0.355,
+			"mathematica":0.355,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 189 coefficient of p4 (7\/8 - 0.30)",
+			"reference":"corpus note",
+			"reference_value":0.575,
+			"mathematica":0.575,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		},
+		{
+			"quantity":"Eq. 189 coefficient of p6 (7\/8 - 0.79)",
+			"reference":"corpus note",
+			"reference_value":8.5e-2,
+			"mathematica":8.5e-2,
+			"difference":0.0,
+			"relative":0.0,
+			"tolerance":"abs 0.",
+			"status":"PASS"
+		}
+	],
+	"validation_status":"PASS",
+	"report":{
+		"A":"One discrepancy for the author (Sec. 38, wording and scope): eq. 180 gives A = (J - J^T)\/2 with A_ij = (beta_T\/2)(c_i - c_j), c_j = sum_a p_a U_aj. So a reciprocal (symmetric) commuting model has A = 0 only when the p-weighted column means are equal, e.g. the eq. 182 sector at p_i = 1\/G. Centring alone produces A != 0 otherwise, so 'A != 0 indicates nonreciprocity' needs that artefact removed first. The algebraic chain is exact. The running-depth closure (eqs. 2-10) gives lambda = D'(0)\/g0 with D2 entering first at n^3, and JewelCore's self-consistent law has the same dilute form. The current route (eqs. 20-26) splits exactly into boundary, local-rate and redistribution terms, and the last vanishes for uniform Gamma_I. The rank-1 algebra (eqs. 31-55) holds, including M = exp(-D Pi\/2), and M is not a projector for 0 < kappa < 1. The Frechet-log response agrees three ways on a noncommuting 5-level test state: spectral divided differences (eq. 140), s-quadrature (eq. 63) to 0 (below working accuracy 1e-39), and a central difference of -ln rho to 1.9e-39. Centering (eqs. 103, 154-156) holds to 0 (below working accuracy 1e-58). The Gibbs response K'_0 = beta_T (V - <V>) holds for noncommuting H0, V. The gate covariance law, J_I[I] = 0, the complement balance and eq. 171 are exact. Two refinements are new. (i) The coincidence of the kappa'(0) and -f'(0) bounds at 7\/32 ('as it must', Sec. 6) holds only at kappa0 = 1\/2. (ii) Eq. 168 needs |phi> to be a reference eigenmode: off an eigenmode the trace current and <phi|K'|phi> differ (-2.932 vs -4.149). In the benchmark the small-loss estimator eq. 47 equals (G\/g0) tanh(x\/2G), with O(1\/G^2) error, while eq. 46 carries the O(1\/G) term x^2\/(6G).",
+		"B":"Reproduced from printed inputs: g0 = 3\/4, the bounds 7\/6, 7\/8 and 7\/32 = 0.21875 (eqs. 40-44), the full Sec. 30 table (U = 4.453200 meV, k_B T = 6.635347 meV, x = 0.6711329, J_I = 0.3355665, lambda = 0.4474219, kappa' = 0.0838916), y(1) = 0.2088186 exact and 0.2080542 quadratic, eqs. 146-153 symbolically, and the eq. 189 coefficients 0.015, 0.355, 0.575 and 0.085 exactly. The six-mode counts in the Sec. 31 box hold: two negative, two inside (0, 7\/8] and two above it. Equal p_i are impossible because sum J_i = 2.39. Under centring, weights exist that keep the four-mode subspace admissible (J_P = 0.8750) and others that violate it (J_P = 1.170), so the scan's verdict needs its unprinted p_i. Cross-checks: the Rev9 Sec. 13 benchmark values in JWL-REV-foundations-9 agree to 1e-9 relative. The eq. 39 bound is where JewelCore's marginal slope reaches 1 (g = 3\/4) and where the Python solver's stored a_max = 1 (g = 1\/2, lambda = 3\/2). JWL-REF-000 has no closure quantities.",
+		"C":"The note's hierarchy stands: lambda is a derived readout, J_I = D'(0) comes from a stated accessibility map, and the benchmark closes U -> rho'_0 -> K'_0 -> J_I -> lambda without inserting lambda. Two limits are worth keeping in view. The benchmark imports g0 = 3\/4 through D0 (eq. 151). The model fixes only J_I = x\/2, so lambda = 0.44742 is conditional on the Rev8 calibration. Centring (eq. 156) makes a nonzero current necessarily sector-relative, and whether a gate is admissible depends on the baseline weights, not on the modal J_i alone (six-mode result). The Sec. 38 circulation reading needs a centring-free definition of A before any nonzero A can be attributed to nonreciprocity or noncommutation. The lower sign lambda > 0 is quoted from Rev8. Its standing follows the open Foundations Rev9 Sec. 11.3 discrepancy (stable band of small negative lambda).",
+		"D":"Open: a system modelled both as a projector trace and as a leakage current, to test eqs. 30\/84; a physical E_acc(n) with rho(n) to test eq. 175 (fixed gates fail it trivially, since R_acc = 0); the p_i of the six-mode review scan; and the review's own test model behind 8.8e-10 and 3e-11. Also open: the BCH\/Duhamel calculation for A (Sec. 38), using a centring-free antisymmetric part; and a universal construction of E_acc (the note's OPEN item).",
+		"E":"PASS: 31 cross-validation rows and 82 checks (1 DISCREPANCY, 6 UNRESOLVED, no FAIL). Tolerances: rounded3\/rounded5\/exact from Common.wl for printed values; relative 1e-9 against JWL-REV-foundations-9 (epsilon0 version); fixed thresholds 1e-40 (spectral identities at 60 digits), 1e-30 (central differences) and 1e-20 (40-digit quadrature) for test-state identities, all declared at the top of the script. Test states are seeded and labelled as test inputs."
+	}
+}

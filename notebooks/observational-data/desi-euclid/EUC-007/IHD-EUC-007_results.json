@@ -1,0 +1,109 @@
+{
+  "notebook_id": "IHD-EUC-007",
+  "paper_id": "EUC-007",
+  "paper_arxiv_id": "2605.23839",
+  "paper_url": "https://arxiv.org/abs/2605.23839",
+  "source": {
+    "status": "PASS",
+    "sha256": "028299ac0b1c890b1e123b41510198b52aabf4d05c084e0d42f58d40e6e31708",
+    "expected_sha256": "028299ac0b1c890b1e123b41510198b52aabf4d05c084e0d42f58d40e6e31708",
+    "path": "/path/to/ihd-wrk/Projects/IHD/Literature/DESI_Euclid_2026/05_EUCLID/2026_Bonici_Euclid_CLOELIB_Observables_arxiv260523839v1.pdf",
+    "bytes": 922137
+  },
+  "sample_overlap": "Euclid methods, simulations, or Q1 release; not independent cosmological likelihoods",
+  "gates": {
+    "source_integrity": "PASS",
+    "background_units": "PASS",
+    "covariance": "UNRESOLVED",
+    "observation_reuse_control": "PASS",
+    "paper_specific_IHD_likelihood": "UNRESOLVED",
+    "independent_IHD_theory_matter_fraction": "UNRESOLVED"
+  },
+  "blocked_items": [
+    "Paper-specific measurement vector and full covariance not archived locally",
+    "Full paper likelihood/catalogue, fiducial conventions, and where applicable perturbation or nuisance model not validated for IHD",
+    "Independent microscopic epsilon_I normalization required for theory matter-fraction closure"
+  ],
+  "diagnostic": {
+    "mode": "cloelib",
+    "observational_baseline": {
+      "source": "analysis/desi/results.json, Rev 15.4 low-z BAO + Ly-alpha full-shape fit",
+      "omega_m_obs_given_IHD": 0.3013845222952827,
+      "ruler_A": 29.6473872176572,
+      "A_units": "dimensionless c/(H0 r_d)"
+    },
+    "published_summary": {},
+    "theory_matter_fraction": {
+      "status": "UNRESOLVED",
+      "reason": "Independent microscopic epsilon_I normalization is absent; observational Omega_m is forbidden as its input"
+    },
+    "geometry": {
+      "rows": [
+        {
+          "z": 0.9,
+          "E_IHD": 1.664764243077351,
+          "E_LCDM": 1.6633985707364487,
+          "H_ratio_IHD_to_LCDM": 1.0008210132946656,
+          "dimensionless_DM_IHD": 0.7119294749140747,
+          "dimensionless_DH_IHD": 0.6006856551360567,
+          "dimensionless_DM_LCDM": 0.7123343808342748,
+          "F_AP_IHD": 1.1851947334297854,
+          "F_AP_LCDM": 1.1848959909661658,
+          "AP_ratio_IHD_to_LCDM": 1.0002521254742165
+        },
+        {
+          "z": 1.3,
+          "E_IHD": 2.0914568344121554,
+          "E_LCDM": 2.0899735714767833,
+          "H_ratio_IHD_to_LCDM": 1.0007097041587583,
+          "dimensionless_DM_IHD": 0.9264557252629038,
+          "dimensionless_DH_IHD": 0.4781356151111144,
+          "dimensionless_DM_LCDM": 0.9270268256313872,
+          "F_AP_IHD": 1.93764215838137,
+          "F_AP_LCDM": 1.9374615656196155,
+          "AP_ratio_IHD_to_LCDM": 1.0000932110163934
+        },
+        {
+          "z": 1.8,
+          "E_IHD": 2.7069949490742338,
+          "E_LCDM": 2.7055591686619533,
+          "H_ratio_IHD_to_LCDM": 1.0005306778831196,
+          "dimensionless_DM_IHD": 1.1366192620344948,
+          "dimensionless_DH_IHD": 0.3694133231914564,
+          "dimensionless_DM_LCDM": 1.1373212630747562,
+          "F_AP_IHD": 3.0768226013478603,
+          "F_AP_LCDM": 3.0770899710261004,
+          "AP_ratio_IHD_to_LCDM": 0.9999131095675597
+        }
+      ],
+      "units": "E and F_AP dimensionless; DM and DH in c/H0",
+      "status": "PASS",
+      "interpretation": "Kinematic diagnostic at the existing Rev 15.4 observational IHD fit; not a new fit or perturbation prediction"
+    },
+    "distance_quadrature_check": {
+      "status": "PASS",
+      "rows": [
+        {
+          "z": 0.9,
+          "gauss_64_DM": 0.7119294749140748,
+          "quad_DM": 0.7119294749140747,
+          "relative_error": 2.220446049250313e-16
+        },
+        {
+          "z": 1.3,
+          "gauss_64_DM": 0.9264557252629038,
+          "quad_DM": 0.9264557252629038,
+          "relative_error": 0.0
+        },
+        {
+          "z": 1.8,
+          "gauss_64_DM": 1.1366192620344948,
+          "quad_DM": 1.1366192620344948,
+          "relative_error": 0.0
+        }
+      ],
+      "units": "D_M/(c/H0), dimensionless",
+      "note": "64-point Gaussian quadrature vs adaptive quadrature on the same Rev 15.4 IHD law"
+    }
+  }
+}

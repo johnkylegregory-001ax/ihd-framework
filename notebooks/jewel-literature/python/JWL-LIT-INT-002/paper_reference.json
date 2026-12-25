@@ -1,0 +1,28 @@
+{
+  "id": "JWL-LIT-INT-002",
+  "title": "Quasi-solitons of the 1D Bose gas at arbitrary-strength contact repulsion",
+  "authors": [
+    "Anahita Sarvi",
+    "Cesare Vianello",
+    "Jean-Sébastien Caux"
+  ],
+  "date": "2026-10-03",
+  "updated": "2026-10-03T12:49:00Z",
+  "arxiv_id": "2610.04492",
+  "doi": "",
+  "arxiv_version": "v1",
+  "pdf_source_url": "https://arxiv.org/pdf/2610.04492v1",
+  "pdf_location": "05_INTEGRABLE_ANYONS/2026_Sarvi_Quasi_solitons_of_the_1D_Bose_gas_at_arxiv261004492v1.pdf",
+  "pdf_sha256": "dbb84e36da0b7daddf13e107c89e0c692ca5d170d95ebe98bae9f2abbd394449",
+  "pdf_pages": 62,
+  "pdf_bytes": 24994709,
+  "research_category": "05_INTEGRABLE_ANYONS",
+  "associated_datasets": [],
+  "associated_dataset_ids": [],
+  "associated_code": [],
+  "jewel_relevance": "Integrable models and anyons (Calogero-Sutherland, Lieb-Liniger, Yang-Yang): exact realisations of exclusion statistics.",
+  "verification_status": "VERIFIED",
+  "paper_specific_result_status": "NONE",
+  "canonical_source_url": "https://arxiv.org/abs/2610.04492",
+  "notebook_attachment_directory": "10_NOTEBOOK_ATTACHMENTS/JWL-LIT-INT-002"
+}

@@ -1,0 +1,13 @@
+[project]
+name = "files-pasted-by-the-user-research"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "ipykernel",
+  "matplotlib",
+  "nbclient",
+  "nbformat",
+  "numpy",
+  "pandas",
+  "sympy",
+]

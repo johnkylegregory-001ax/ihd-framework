@@ -1,0 +1,27 @@
+{
+  "paper_id": "EXT-003",
+  "dataset_ids": [
+    "DS-0174",
+    "DS-0175",
+    "DS-0176",
+    "DS-0177",
+    "DS-0178",
+    "DS-0179",
+    "DS-0180",
+    "DS-0181",
+    "DS-0182",
+    "DS-0183",
+    "DS-0184",
+    "DS-0185",
+    "DS-0186",
+    "DS-0187",
+    "DS-0188",
+    "DS-0189"
+  ],
+  "dataset_groups": [
+    "DESI_DR1_DR2_evalue_inputs"
+  ],
+  "paper_specific_likelihood_status": "AVAILABLE",
+  "review_status": "REVIEWED",
+  "availability_note": "Authors' pinned code and public DESI DR1/DR2 BAO products are local; test is a statistical reanalysis of overlapping releases."
+}

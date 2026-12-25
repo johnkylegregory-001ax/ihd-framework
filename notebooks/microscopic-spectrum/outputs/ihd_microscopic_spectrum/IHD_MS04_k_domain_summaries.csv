@@ -1,0 +1,17 @@
+scenario,domain,kt_positive,all_roots_nonnegative,valid_spectrum,ell_max,mode_count_without_branch,weighted_mode_count_without_branch,energy_min,energy_max
+accessibility_tilted_spatial,horizon_bounded_L8,True,True,True,8,9,81,0.9753048303966929,8.27501257404154
+accessibility_tilted_spatial,information_cutoff_I1024,True,True,True,32,33,1089,0.9753048303966929,29.258860457104475
+accessibility_tilted_spatial,information_cutoff_I256,True,True,True,16,17,289,0.9753048303966929,15.026057872839408
+accessibility_tilted_spatial,information_cutoff_I64,True,True,True,8,9,81,0.9753048303966929,8.27501257404154
+best_accessibility_aligned,horizon_bounded_L8,True,True,True,8,9,81,1.0,8.651367166301164
+best_accessibility_aligned,information_cutoff_I1024,True,True,True,32,33,1089,1.0,32.9253234316221
+best_accessibility_aligned,information_cutoff_I256,True,True,True,16,17,289,1.0,16.732434340954665
+best_accessibility_aligned,information_cutoff_I64,True,True,True,8,9,81,1.0,8.651367166301164
+failed_overpolarized_Kt,horizon_bounded_L8,False,False,False,8,9,81,3.0857659048463475,5.531285741237701
+failed_overpolarized_Kt,information_cutoff_I1024,False,False,False,32,33,1089,3.0857659048463475,17.849233091402542
+failed_overpolarized_Kt,information_cutoff_I256,False,False,False,16,17,289,3.0857659048463475,9.440959025283034
+failed_overpolarized_Kt,information_cutoff_I64,False,False,False,8,9,81,3.0857659048463475,5.531285741237701
+identity_baseline,horizon_bounded_L8,True,True,True,8,9,81,1.0,8.366600265340754
+identity_baseline,information_cutoff_I1024,True,True,True,32,33,1089,1.0,28.425340807103794
+identity_baseline,information_cutoff_I256,True,True,True,16,17,289,1.0,14.832396974191326
+identity_baseline,information_cutoff_I64,True,True,True,8,9,81,1.0,8.366600265340754

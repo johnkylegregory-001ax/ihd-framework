@@ -1,0 +1,44 @@
+{
+  "inputs": [
+    {
+      "filename": "IHD_Revision_9_1_Theoretical_Derivation_Addendum_2026-08-23.txt",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/text/IHD_Revision_9_1_Theoretical_Derivation_Addendum_2026-08-23.txt",
+      "sha256": "0532daf9b4be98daeb1cf684ca689d849e82b5db7fb21cb8453e50ffdcafb6d5"
+    },
+    {
+      "filename": "IHD_Revision_14_11_Running_Estar_and_Gate4_Recomputation.txt",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/text/IHD_Revision_14_11_Running_Estar_and_Gate4_Recomputation.txt",
+      "sha256": "7d5728680ed29985725fbd20fce106b78c5f069a559ebe291a49cebf80b97232"
+    },
+    {
+      "filename": "IHD_Revision_15_4_Open_Item_Closure_and_PSD_Gate_Freeze.txt",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/text/IHD_Revision_15_4_Open_Item_Closure_and_PSD_Gate_Freeze.txt",
+      "sha256": "c213fecba7ea64a4e121c90ebae8a13617064eb631c3cbdda829f6f4523fd049"
+    },
+    {
+      "filename": "IHD_Revision_15_3_Fork_Resolution.txt",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/text/IHD_Revision_15_3_Fork_Resolution.txt",
+      "sha256": "eeee36c98ecddfd26866c19239782feb6dcae9ef89c560ac903ea6fef305d58d"
+    },
+    {
+      "filename": "IHD-WEB-017_Coarse_Grained_Closure.md",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/source/IHD-WEB-017_Coarse_Grained_Closure.md",
+      "sha256": "1191d59df6e54f6465b4b58cd5bdfb0312995a8708e268b5f4be87702d50580e"
+    },
+    {
+      "filename": "IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/source/IHD-WEB-018_Weighted_Covariance_and_Metric.md",
+      "sha256": "7b4440c68e7e22b4a6550a289527b518b62efd8bc7495082325306f25b841684"
+    },
+    {
+      "filename": "IHD-WEB-023_Mode_Measure_and_Interaction_Stress.md",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-WEB-023/IHD-WEB-023_Mode_Measure_and_Interaction_Stress.md",
+      "sha256": "8a0a8c74ea76b0fd6b039d299e595a06eff06d6ffdc61179d81f175b4130d668"
+    },
+    {
+      "filename": "IHD_Closure_Ledger_Supplement_2026-12-09.md",
+      "source_workspace_path": "/workspace/scratch/adf9fb99e10b/IHD-REV-AUDIT/source/IHD_Closure_Ledger_Supplement_2026-12-09.md",
+      "sha256": "17f615f9dbf6ad7842e73645866e04133f34344ff874659d16aba141d386934b"
+    }
+  ]
+}

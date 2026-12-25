@@ -1,0 +1,14 @@
+{
+  "paper_id": "LNS-001",
+  "dataset_ids": [
+    "DS-0017",
+    "DS-0018",
+    "DS-0019"
+  ],
+  "dataset_groups": [
+    "DES_Dovekie"
+  ],
+  "paper_specific_likelihood_status": "UNAVAILABLE",
+  "review_status": "REVIEWED",
+  "availability_note": "No public TDCOSMO-2026 lens distance likelihood or covariance was verified; older TDCOSMO data are not substituted."
+}

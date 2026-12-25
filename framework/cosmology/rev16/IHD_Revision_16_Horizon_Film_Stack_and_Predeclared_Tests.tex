@@ -1,0 +1,704 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,longtable,array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr,lastpage}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\revno}{16}
+\newcommand{\revdate}{11 October 2026}
+\newcommand{\shorttitle}{Horizon film stack, erasure thermodynamics, P-B1 closure, predeclared tests}
+
+\definecolor{ihdblue}{HTML}{1F4E79}
+\definecolor{ihdgrey}{HTML}{F3F4F6}
+\definecolor{ihdline}{HTML}{9AA5B1}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textsc{Information Horizon Dynamics --- Revision \revno}}
+\rhead{\small \revdate}
+\lfoot{\small \shorttitle}
+\rfoot{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}{\large\bfseries\color{ihdblue}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=1pt,topsep=3pt,leftmargin=1.4em}
+\renewcommand{\arraystretch}{1.18}
+
+\newtcolorbox{statusbox}{colback=ihdgrey,colframe=ihdline,boxrule=0.5pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt}
+\newtcolorbox{keybox}[1]{colback=white,colframe=ihdblue,boxrule=0.7pt,arc=1.5pt,left=7pt,right=7pt,top=5pt,bottom=5pt,title={#1},fonttitle=\bfseries\small,coltitle=white,colbacktitle=ihdblue}
+
+\newcommand{\lab}[1]{\textsc{\small [#1]}}
+\newcommand{\der}{\lab{derived}}
+\newcommand{\std}{\lab{standard}}
+\newcommand{\aut}{\lab{author}}
+\newcommand{\num}{\lab{experiment}}
+\newcommand{\dat}{\lab{data}}
+\newcommand{\run}[1]{\textbf{#1.}}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\lP}{\ell_{\mathrm P}}
+\newcommand{\TP}{T_{\mathrm P}}
+\newcommand{\EP}{E_{\mathrm P}}
+\newcommand{\MP}{M_{\mathrm P}}
+\newcommand{\THw}{T_{\mathrm H}}
+\newcommand{\OH}{\Omega_{\mathrm H}}
+\newcommand{\kB}{k_{\mathrm B}}
+\newcommand{\Llog}{L_{\log}}
+\newcommand{\rs}{r_*}
+\newcommand{\Rbh}{R_{\mathrm{bh}}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+
+\thispagestyle{fancy}
+\vspace*{0.3cm}
+\begin{center}
+{\LARGE\bfseries\color{ihdblue} Information Horizon Dynamics}\\[6pt]
+{\Large Revision \revno}\\[10pt]
+{\large\bfseries The Horizon Leaf as a Binary Film Stack:\\[2pt]
+Echo Waveform Package, Erasure Thermodynamics,\\[2pt]
+Conserved P-B1 Closure, and Predeclared Tests}\\[12pt]
+{\large John Kyle Gregory}\\[3pt]
+\revdate
+\end{center}
+\vspace{2pt}
+
+\begin{statusbox}
+\textbf{Document class.} Development and consolidation revision. It gives the horizon sector a definite model, derives its consequences, delivers the horizon waveform package left open by Revisions 14.8 and 15.4, derives the conserved P-B1 response, and reports the first tests of the sector run under rules frozen before the data were used.
+
+\textbf{Accepts.} Revision 15.4 decisions D15.4-1 to D15.4-13 and its compliance matrix; the Revision 9.1 logarithmic band $\Llog=73.94740646$; the Revision 13.1 P-B0 background; the Revision 14.11 running-$E_*$ law; from Revisions 14.7--14.8 the affine boundary response, the response coefficient $D$, the maturity ladder H0--H3 and the rule that \emph{falsifier} is reserved for H3; Horizon Sector Rev2 postulates 4 and 5 and the Rev3 block response.
+
+\textbf{Retires.} As observables: the pole-shift, memory-index and kernel-mode signatures CS-11, CS-11a, CS-11b of Revision 14.8 and the three-mode relation of Horizon Sector Rev3 \S30--33. As physics: the curvature and shear terms of Revision 7.1 eq.~13, with the running tensor mass (eq.~179) and the tensor friction term (eq.~181).
+
+\textbf{Adds.} The leaf as a stack of absorbing films; the binary encoder; the Planck floor; a parameter-free echo delay; the erasure rate of a black hole on its own clock; a derivation of the thermal radiation from the films; the action of the films on light; the horizon ledger of mass, angular momentum and information; the conserved P-B1 closure with $\mu=\Sigma=1$; candidate signatures CS-ECHO and CS-LIGHT.
+
+\textbf{Does not claim.} A detection of echoes or of returned light; a predicted value or lower bound of the film strength $y_0$; a derivation of the factor $\tfrac14$ in the area law; a derivation of the film stack from the microscopic accessibility spectrum; that null results rule the model out; empirical confirmation of IHD. The PSD gate of Revision 15.4 stays open.
+\end{statusbox}
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+\newpage
+
+%=====================================================================
+\section{Revision position and principal findings}
+
+Revision 15.4 closed the bookkeeping of the matter-fraction programme and left three things open by name: the microscopic spectrum (the PSD gate), the horizon waveform numerical instrument (D15.4-11, from Revision 14.8 \S11), and a conserved causal P-B1 response (the inactive card CS-ROMAN-WEYL). It expected the next advance to come from the microscopic spectrum. This revision does not supply that spectrum. It advances the other two packages, and in doing so shows that the horizon sector now waits on the same microscopic input.
+
+The work was done as one loop: a derivation, a numerical experiment that tests it, and where possible a test against public data under rules frozen beforehand. The experiments and the data steered the theory at every step. Several statements below exist only because an experiment contradicted an earlier one, and those are marked.
+
+\begin{keybox}{Principal findings}
+\begin{enumerate}[leftmargin=1.2em]
+\item \textbf{A response on the horizon leaf itself is invisible outside.} The reflectivity of Revision 14.7 is tied to a reference depth inside the potential barrier. A response near the horizon produces echoes after twice its depth, not a shifted ringdown (Section~\ref{sec:where}).
+\item \textbf{The leaf is a stack of absorbing films, and the stack is a binary encoder.} Films sit at heights $2^j\lP$ above a floor at exactly one Planck length, each half as strong as the one above. Memory time, pole ladder and echo delay follow; one number, $y_0$, is free (Sections~\ref{sec:stack}--\ref{sec:floor}).
+\item \textbf{The echo delay has no free parameter:} $698.9\,GM/c^3$ at spin 0.68, which is 235~ms after the merger for GW250114 (Section~\ref{sec:depth}).
+\item \textbf{On its own clock a black hole erases at a constant rate}, exactly $1/24$ bit per depth step for each open channel, independent of mass (Section~\ref{sec:erasure}).
+\item \textbf{The thermal radiation follows from the films} as the noise any absorber must emit, with temperature $\hbar\kappa/8\pi\sigma\kB$ for $\sigma$ nats per floor cell. The area law, $\sigma=\tfrac14$, is the one input (Section~\ref{sec:radiation}).
+\item \textbf{A black hole is two counts}, its floor cells $N$ and its angular momentum $j$, and its mass follows from them (Section~\ref{sec:ledger}).
+\item \textbf{The conserved P-B1 closure gives $\mu=\Sigma=\gamma_{\rm slip}=1$ exactly}, and any slip-free conserved closure gives $|\mu-1|\le1.3\times10^{-3}$. The curvature coupling of Revision 7.1 is excluded by data (Section~\ref{sec:pb1}).
+\item \textbf{Three predeclared tests found nothing:} no echo in GW250114, none in seven mergers together ($p=0.40$), no returned light in Cyg~X-1. They limit $y_0$; they cannot rule the model out, because $y_0$ has no lower bound (Section~\ref{sec:tests}).
+\end{enumerate}
+\end{keybox}
+
+%=====================================================================
+\section{Change ledger: what closed and what opened}
+
+\subsection{Open items of the corpus closed or advanced here}
+
+\begin{tabularx}{\textwidth}{L{3.9cm} Y L{2.6cm}}
+\toprule
+Item and source & What was done & Disposition \\
+\midrule
+Horizon waveform instrument (Rev.~14.8 \S11; D15.4-11) & Solver, kernels for five spins, machine-readable outputs, time-domain verification, detector-frame template, frozen search code (Sections~\ref{sec:kerr}, \ref{sec:tests}) & Delivered; source excitation still open \\
+Maturity H1 and H2 (Rev.~14.8 \S8) & Conditional waveform built; discriminating statistic predeclared and run on data & H1, H2 reached for CS-ECHO \\
+Support projector $\Pi_H$ (Horizon Rev3) & Thin stack outside the leaf (D16-1) & Closed by author's decision \\
+Kerr gate K-HR (Rev.~14.8 \S6) & Channels, GR baseline $\rho_P=1$ at every spin, frequency argument $k$, depth factor, energy reflectivity & Closed except one common phase \\
+Passivity G3a (Rev.~14.8 \S5) & $\operatorname{Re}y\ge0$ for each film implies $|\rho|\le1$ for any stack & Closed for the film model \\
+E/B phase C-5$'$a & Fixed by the coupling: membrane gives opposite signs for the two parities & Closed; normalisation $n(a)$ open \\
+Kernel mode, C-36 & Not excited at an observable level in the evolved waveform & Closed for the prototype \\
+Memory time $\tau$ (Rev.~14.7) & Derived, not free: $\tau=2/\kappa$ for the binary stack & Closed \\
+Horizon encoder $V$ (Horizon Rev3, ``underived'') & Explicit form: $e_n=s_n+\tfrac12e_{n-1}$ & Closed in form \\
+Scrambling law (Rev3 \S21, retired there) & Returns in the stack's own sector with the surface-gravity clock: $t_{\rm scr}=\ln I_H/\kappa$ & Restored, scoped \\
+P-B1 gates G1, G3, G4, G5, G6, G6b, G7 (Rev.~13.1 \S4.1; Rev.~14 \S4) & Met by the conserved closure of Section~\ref{sec:pb1} & Closed; G2 in a weak sense \\
+CS-ROMAN-WEYL (D15.4-7) & Conserved response derived; it is null & Closed, null \\
+Magnified term $\tau\gg1$ (Rev.~13.1 App.~A) & Shown to be the physical slip of the curvature coupling & Explained; coupling retired \\
+\bottomrule
+\end{tabularx}
+
+\subsection{New open items uncovered}
+
+\begin{tabularx}{\textwidth}{L{0.6cm} Y}
+\toprule
+\# & Item \\
+\midrule
+N1 & \textbf{The strength $y_0$.} No value and no lower bound. Until one exists the echo and the returned light are candidate signatures, not falsifiers (H3). The microscopic theory must supply the structure factor $S(k)$ of Section~\ref{sec:stack}. \\
+N2 & \textbf{The wave that enters the horizon after a merger.} It sets the size of the echo. A public simulation fixes its late-time form but not its size (Section~\ref{sec:tests}). \\
+N3 & \textbf{The $\tfrac14$.} A quarter of a nat on each floor cell reproduces the Hawking temperature. It is taken from the area law, not derived. \\
+N4 & \textbf{The offset 3.98 in the film count}, $\log_2(2\pi)^{3/2}$: the product of the $\sqrt{2\pi}$ in the band's top energy and the $2\pi$ of the Hawking temperature. Whether the first factor is physical is not known. \\
+N5 & \textbf{Quanta more energetic than the background} pass the top of the band above the first film (13.7 bits above, for visible light). The author keeps one stack for all waves; what the band says about such a quantum on the way down is open. \\
+N6 & \textbf{A coincidence to explain or dismiss.} A quantum of frequency $\omega$ reaches the top of the band exactly at the floor when $\omega/\kappa=\sqrt{2\pi}=2.5066$. For the remnant of an equal-mass, non-spinning merger (spin 0.6864) the dominant mode has $\omega_{220}/\kappa=2.5018$. \\
+N7 & \textbf{The early uptake of a newly formed horizon.} In a simulation it is nine times what the dominant mode alone gives. What it is in the film picture is open. \\
+N8 & \textbf{Spreading across the horizon.} In the model, information is mixed in depth and frozen across the sphere. \\
+N9 & \textbf{What the films emit in a merger}, beyond thermal noise, and where on the stack the angular momentum sits. \\
+N10 & \textbf{The end of evaporation.} The well has no depth left at $M=\MP/4$. The model says nothing beyond. \\
+N11 & \textbf{The geometry of X-ray sources}, which decides how a limit on returned light translates to $y_0$. \\
+N12 & \textbf{The spin-dependent phase common to both parities} in the echo, and a numerical check of the parity factor at non-zero spin. \\
+\bottomrule
+\end{tabularx}
+
+\subsection{Corrections to earlier statements}
+
+\begin{itemize}
+\item Revision 14.7 (V5): ``a reflective horizon rings longer'' holds only at the reference depth and without spin. At spin near 0.7 a positive reflectivity shortens the ringing.
+\item The observed 220, 330 and 440 modes of non-precessing mergers are even parity. Revision 14.7 computed the odd-parity coefficient; the one to use is $D_{\rm even}$ (Section~\ref{sec:where}).
+\item With spin, Sasaki--Nakamura amplitude ratios are not energy reflectivities. At spin 0.68 and the 220 frequency the energy reflectivity is 1.28 times the amplitude ratio.
+\item An earlier working value of the remnant's erasure rate, 41 bits per second, counted rotational work as heat. The rate is 6.6 bits per second (Section~\ref{sec:erasure}).
+\item The first echo template understated the echo by a factor near 2 relative to the up-going-wave relation (Section~\ref{sec:tests}).
+\end{itemize}
+
+%=====================================================================
+\section{Where the horizon response acts}\label{sec:where}
+
+Units $G=c=M=1$; time dependence $\e^{-\ii\omega t}$; $\rs$ is the tortoise coordinate.
+
+\subsection{The reflectivity is tied to a depth}
+
+\run{Derivation} \der\ Revision 14.7 imposes $\psi\to\e^{-\ii\omega \rs}+R\,\e^{+\ii\omega \rs}$ at the horizon. Shifting the origin of $\rs$ by $c$ sends $R\to R\,\e^{-2\ii\omega c}$, so $R$ means something only with a reference point. The numbers of Revision 14.7 correspond to $\rs=0$, that is $r=2.557$, inside the potential barrier. A layer at depth $d$ (at $\rs=-d$) with local reflectivity $r(\omega)$ acts as
+\begin{equation}
+R(\omega)=r(\omega)\,\e^{2\ii\omega d},\qquad \delta\omega=D\,r(\omega_0)\,\e^{2\ii\omega_0 d}\quad\text{to first order.}\label{eq:depthmap}
+\end{equation}
+
+\run{Experiment} \num\ Exact roots for a layer against eq.~\eqref{eq:depthmap}: they differ by 7\% at $d=20$, 0.3\% at 30, 0.01\% at 40. The factor $|R/r|$ at the 220 frequency is 35, 208 and 1233 at those depths.
+
+\subsection{No signal from the leaf itself}
+
+\run{Derivation} \der\ For a stationary hole the leaf is the horizon, at $d\to\infty$. Nothing reflected there returns in finite time. In the frequency domain the numerator of the Rev3 \S20 formula, $\delta\omega=\langle\psi_L|\Pi|\psi_R\rangle/\langle\psi_L|\partial_\omega L|\psi_R\rangle$, grows as $\e^{2|\operatorname{Im}\omega|d}$ and has no limit, while the waveform at any finite time does not change. The response needs a support outside the horizon.
+
+\run{Experiment} \num\ Evolving the Regge--Wheeler equation with a reflecting layer: the signal is identical to that of an absorbing horizon, to $10^{-12}$, until a wave has gone down to the layer and back. Layers at depths 10, 20, 40, 80 give first echoes 16.9, 36.9, 76.8, 156.8 after the direct signal.
+
+\run{Decision} \aut\ The response is a thin structure just outside the leaf. The prediction of the sector is therefore echoes, with the prompt ringdown that of general relativity.
+
+\subsection{Memory is depth}
+
+\run{Derivation} \der\ For a weak self-energy $\delta V(\rs)$,
+\begin{equation}
+\delta\omega=D\,R_{\rm eff},\qquad R_{\rm eff}(\omega)=\frac{1}{2\ii\omega}\int\delta V(\rs)\,\e^{-2\ii\omega \rs}\,\dd \rs ,
+\end{equation}
+the Fourier--Laplace transform of the depth profile. An exponential profile $\delta V\propto\e^{2\rs/\tau}$ gives exactly $1/(1-\ii\omega\tau)$, the single-pole kernel of Revision 14.7. Seen from outside, a memory time and a depth profile cannot be told apart. Near the horizon $\e^{2\rs/\tau}=\alpha^{p}$ with $\alpha$ the lapse and $p=2/(\kappa\tau)$.
+
+\run{Experiment} \num\ Direct solution of the perturbed mode equation reproduces the factor to 0.06\% for $\tau$ from 3 to 10. No slow $\e^{-t/\tau}$ term appears in the evolved waveform: below $2\times10^{-6}$ of the peak for $\tau=20$. The kernel mode of Revision 14.7 is not excited at an observable level.
+
+\subsection{Parity}
+
+\run{Derivation} \der\ With the membrane boundary conditions (Maggio et al.\ 2020) and shear viscosity $\eta=\eta_H(1+y)$, the local reflectivities are $r_{\rm odd}=+y/(2+y)$ and $r_{\rm even}=-y/(2+y)$. Chandrasekhar's transformation relates the two response coefficients:
+\begin{equation}
+D_{\rm even}=D_{\rm odd}\,\frac{24-12\ii\omega}{24+12\ii\omega},\qquad\text{with spin:}\quad \frac{\mathcal D-12\ii\omega}{\mathcal D+12\ii\omega},\quad \mathcal D^2=|C|^2-144\omega^2 ,
+\end{equation}
+where $C$ is the Teukolsky--Starobinsky constant ($\mathcal D=24$ without spin, 14.73 at spin 0.68). For echoes, at real frequency, the factor is a pure phase.
+
+\run{Experiment} \num\ Computed independently, $D_{\rm odd}=0.092851+0.003453\ii$ (Revision 14.7: $0.092843+0.003449\ii$) and $D_{\rm even}=0.080576-0.027863\ii$; their ratio matches the formula to 8 digits. The parity factor at non-zero spin has not been checked numerically (N12).
+
+%=====================================================================
+\section{The leaf as a stack of films}\label{sec:stack}
+
+Depth $d=-\rs$; $k=\omega-m\OH$ is the frequency in the horizon's frame.
+
+\subsection{One film and the stack rule}
+
+\run{Definition} \aut\ A film is a thin sheet at rest in the horizon's frame with excess shear viscosity $y_j(k)$ in units of the black hole's own value $\eta_H=1/16\pi G$. Near the horizon $\psi=A\,\e^{-\ii k\rs}+B\,\e^{+\ii k\rs}$, and $\rho(\rs)=(B/A)\,\e^{2\ii k\rs}$ is the local reflection coefficient, with admittance $Y=(1-\rho)/(1+\rho)=1/Z$.
+
+\run{Derivation} \der\ The Israel junction condition for a viscous sheet gives, for even parity, $\psi$ continuous and $\psi'$ jumping by $-\ii k\,y_j\,\psi$. Hence
+\begin{equation}
+\text{even: } Y\to Y+y_j,\qquad \text{odd: } Z\to Z+y_j,\qquad \text{gap: } \rho\to\rho\,\e^{2\ii k\cdot{\rm gap}} ,\label{eq:stackrule}
+\end{equation}
+starting from $\rho=0$ below the deepest film. One film gives $\rho=\mp y/(2+y)$. In the time domain a film is a friction term,
+$\psi_{tt}-\psi_{\rs\rs}+V\psi+\sum_j\delta(\rs+d_j)\,y_j*\psi_t=0$.
+In the terms of Rev3 \S12, each film is one copy of the block response with $y_j(k)=\ii\,\Pi_j(k)/k$.
+
+\run{Passivity} \der\ $|\rho|\le1$ is the statement $\operatorname{Re}Y\ge0$. Adding a film with $\operatorname{Re}y\ge0$ keeps it, and a gap only turns the phase. So any stack of passive films is passive. \num\ On 200 random stacks of up to eight films the largest $|\rho|$ was 0.84.
+
+\subsection{Structure factor, and the fading stack as a memory}
+
+\run{Derivation} \der\ For weak films
+\begin{equation}
+R\approx\mp\tfrac12\,S(k)\,\e^{2\ii kd_1},\qquad S(k)=\sum_j y_j(k)\,\e^{2\ii k(d_j-d_1)} .
+\end{equation}
+$S(k)$ replaces the single function $R_H(\omega)$ of Revision 14.7; it is what a microscopic theory of the leaf must supply. For films a distance $a$ apart with strengths $y_0p^{\,j}$,
+\begin{equation}
+S(k)=\frac{y_0}{1-p\,\e^{2\ii ka}},\qquad k_n=\frac{n\pi}{a}-\frac{\ii}{\tau},\qquad \tau=\frac{2a}{\ln(1/p)} .\label{eq:fading}
+\end{equation}
+The $n=0$ pole is the memory pole of Revision 14.7; the others are modes trapped between films. A stack whose strength fades with depth \emph{is} a memory kernel, so the films need no memory of their own \aut. The master-clock theorem of Rev3 \S26 becomes: the moment ratios are equal if and only if the strength falls exponentially with depth.
+
+\subsection{The echo}
+
+\run{Derivation} \der\ If the black-hole solution sends a wave $Z_H(\omega)$ into the horizon, a stack of reflectivity $R$ adds at infinity
+\begin{equation}
+\text{echo}(\omega)=K(\omega)\,Z_H(\omega),\qquad K=\frac{R\,T}{1-\Rbh R} ,\label{eq:K}
+\end{equation}
+with $T$ the barrier's transmission from inside and $\Rbh$ what it sends back down. The first return comes after $2d_1$; each return is a train of pulses, one per film.
+
+\run{Experiment} \num\ $|T|^2+|\Rbh|^2=1$ to $7\times10^{-5}$. The transfer function applied to the black-hole run reproduces the directly evolved stack run to 2\% of the echo peak. Before light can return the signal equals the black-hole signal to $10^{-13}$.
+
+%=====================================================================
+\section{The spinning barrier and the waveform package}\label{sec:kerr}
+
+\run{Derivation} \der\ With spin, every horizon-side quantity is a function of $k=\omega-m\OH$, and a layer at depth $d$ contributes $\e^{2\ii kd}$. The escaping energy fraction follows from the Teukolsky fluxes,
+\begin{equation}
+\Gamma(\omega)=1-\frac{|C|^2\,|B_{\rm ref}|^2}{256\,\omega^8\,|B_{\rm inc}|^2},
+\end{equation}
+and changes sign at $\omega=m\OH$ (superradiance). The Kerr channel map (gate K-HR): the channel pair is the horizon amplitude of $(\ell,m,\omega)$ and the conjugate of that of $(\ell,-m,-\bar\omega)$; both obey the same radial problem, so the GR baseline is $\rho_P=1$ at every spin.
+
+\run{Experiment} \num
+
+\begin{tabularx}{\textwidth}{Y L{6.3cm}}
+\toprule
+Check & Result \\
+\midrule
+Mode frequencies against the \texttt{qnm} package, spins 0 to 0.95 & agree to 10 digits \\
+Zero-spin escaping fraction against Revision 14.7 \S2.3 & 0.46859007 against 0.46859405 \\
+Sign change at spin 0.68 & at $\omega=m\OH=0.3923$; largest gain 0.20\% \\
+Zero-spin amplitude reaching infinity against Regge--Wheeler & ratio $0.99999+0.00000\ii$ \\
+Response coefficient rebuilt from the kernel pieces, spin 0.68 & $0.026026-0.047019\ii$, identical \\
+Escaping fraction at the 220 frequency & 0.469 without spin, 0.475 at spin 0.68 \\
+\bottomrule
+\end{tabularx}
+
+The response coefficient of the 220 mode falls from $|D|=0.0929$ without spin to 0.0537 at spin 0.68 and its phase turns from $+2^\circ$ to $-61^\circ$.
+
+\run{Package} Kernels are stored for spins 0.64 to 0.72 (\texttt{kerr\_kernel.py}); the detector-frame template and the frozen search codes are listed in Section~\ref{sec:sources}. This delivers the instrument of Revision 14.8 \S11 in real-frequency transfer form, which carries pole and branch-cut contributions together. The source excitation remains open (N2).
+
+%=====================================================================
+\section{Depth of the stack from the logarithmic band}\label{sec:depth}
+
+\run{Derivation} \der, confirmed \aut\ Revision 9.1 fixes the band from two energies, $\Llog=\ln(\sqrt{2\pi}\,\TP/T_\gamma)=73.94740646$. Near a horizon the energy of an infalling quantum, measured by an observer at rest, grows as $1/\alpha$, and $\ln(1/\alpha)=\kappa d+{\rm const}$. Depth in units of $1/\kappa$ is a logarithmic energy coordinate. The band is used up, its lowest energy blueshifted to its highest, where
+\begin{equation}
+\alpha=\e^{-\Llog}(1+z),\qquad d_1=\frac{\Llog-\ln(1+z)+c}{\kappa},\label{eq:d1}
+\end{equation}
+with $c=\lim(\ln\alpha-\kappa\rs)$ a number fixed by the tortoise convention ($-0.50$ without spin; $-0.47$ at spin 0.68) and $z$ the source redshift, since the background was hotter there.
+
+\run{Consequences} The delay $2d_1$ is proportional to the mass at fixed spin and has no free parameter. It is insensitive to detail: pole to equator moves $d_1$ by 0.3, a redshift of 0.1 by 0.5, dropping the $\sqrt{2\pi}$ by 4.3, each about 1\% or less.
+
+%=====================================================================
+\section{The binary encoder}\label{sec:encoder}
+
+\run{Postulates} \aut\ (i) The film spacing is one bit of blueshift: $a=\ln2/\kappa$. (ii) Each film is half as strong as the one above it, which is a strength proportional to the lapse. (iii) The films carry no memory of their own.
+
+\run{Derivation} \der\ From eq.~\eqref{eq:fading} with $p=\tfrac12$:
+\begin{equation}
+S(k)=\frac{y_0}{1-2^{\,2\ii k/\kappa-1}},\qquad k_n=\Big(\frac{n\pi}{\ln2}-\frac{\ii}{2}\Big)\kappa,\qquad \tau=\frac{2}{\kappa}.
+\end{equation}
+The memory time is derived, and $S$ depends on $k/\kappa$ only. With $z=\e^{2\ii ka}$, $S=y_0/(1-z/2)$ is a one-pole recursive filter. Sampled once per film round trip,
+\begin{equation}
+e_n=s_n+\tfrac12\,e_{n-1}\quad\Longrightarrow\quad e_n=\sum_{j\ge0}2^{-j}s_{n-j},\qquad s_n=e_n-\tfrac12\,e_{n-1}.\label{eq:encoder}
+\end{equation}
+The echo is the binary number whose digits are the signal's past samples, newest first. The filter has no zeros, so the code inverts exactly. Older information is not destroyed; it moves one binary place per step. Including reflections between films, the first pulse ratio is exactly $4/[(4+y_0)(2+y_0)]$.
+
+\run{Experiment} \num\ Sixty-four random bits sent as pulses: the sampled echo equals the binary number to 0.01 of one bit, and the two-tap decoder recovers all 64. For $y_0=1$ the reflectivity stays between 0.27 and 0.50 at every frequency, so no frequency is lost. Late pulse ratios: 0.500, 0.502, 0.523, 0.560 for $y_0=0.01, 0.1, 0.5, 1$.
+
+\run{Energy budget} \num\ (first comb trough / tooth)
+
+\begin{tabularx}{\textwidth}{L{1.4cm} Y Y Y}
+\toprule
+$y_0$ & Reflected & Absorbed in the films & On to the floor \\
+\midrule
+0.1 & 0.1\% / 0.8\% & 18\% / 17\% & 82\% / 83\% \\
+0.5 & 2\% / 11\% & 60\% / 44\% & 38\% / 44\% \\
+1.0 & 7\% / 25\% & 77\% / 50\% & 15\% / 25\% \\
+\bottomrule
+\end{tabularx}
+
+%=====================================================================
+\section{The floor and the well in bits}\label{sec:floor}
+
+\run{Postulates} \aut\ (iv) The well ends exactly one Planck length above the horizon; nothing sits lower. (v) Films sit at heights $h_j=2^j\lP$, $j=0$ at the floor, up to the end of the band. (vi) The floor absorbs everything. (vii) A film's cell is as wide as the film is high.
+
+\run{Derivation} \der\ At height $h$ the lapse is $\alpha=\kappa h$ and an observer at rest sees the temperature $\hbar c/2\pi\kB h$ \std. So
+\begin{equation}
+n_{\rm floor}=\log_2\frac{1}{\kappa\lP},\qquad T_j=\frac{\TP}{2\pi\,2^{\,j}},\qquad \THw=\frac{\TP}{2\pi}\,2^{-n_{\rm floor}}.
+\end{equation}
+The floor is at $\TP/2\pi$ on every black hole. Holes share one ladder and differ only in its length. The band ends where a background quantum reaches $\sqrt{2\pi}\,\kB\TP$; the floor is where a quantum at the hole's own temperature reaches $\kB\TP/2\pi$. The stack lies between:
+\begin{equation}
+\text{number of films}=\Big\lceil\log_2\frac{T_{\rm sky}}{\THw}-\tfrac32\log_2 2\pi\Big\rceil=\Big\lceil\log_2\frac{T_{\rm sky}}{\THw}-3.98\Big\rceil .\label{eq:films}
+\end{equation}
+
+\begin{tabularx}{\textwidth}{Y L{3.2cm} L{2.2cm}}
+\toprule
+Hole (no spin, today) & Depth of the floor & Films \\
+\midrule
+10 solar masses & 131.4 bits & 25 \\
+62.7 solar masses & 134.1 bits & 28 \\
+$10^6$ solar masses & 148.0 bits & 42 \\
+$10^9$ solar masses & 158.0 bits & 52 \\
+Below $3.6\times10^{-7}$ solar masses (about the mass of Mars) & under 106.7 bits & none \\
+\bottomrule
+\end{tabularx}
+
+\run{GW250114 remnant} (62.7 solar masses, spin 0.68, $z=0.09$): floor at 134.31 bits, band end at 106.56, 28 films, outermost at 107.31 bits, depth $349.43$, echo delay $698.86\,GM/c^3$, first echo 235.3~ms after the merger in the detector frame.
+
+\run{The tree} \der\ A film at height $h$ has $A/h^2$ cells, four times as many as the one above. The floor has $A/\lP^2=4I_H$ cells; the first film above it has exactly $I_H$.
+
+\run{Scrambling} \der\ In the weak-film limit returning information falls as $4^{-j}$ at delay $2ja$:
+\begin{equation}
+I(t)\propto\e^{-\kappa t},\qquad t_{\rm scr}=\frac{\ln I_H}{\kappa},\qquad 2d_{\rm floor}-t_{\rm scr}=\frac{2c-\ln(A\kappa^2/4)}{\kappa}.
+\end{equation}
+The stack supplies the clock missing from Rev2 eq.~122, and the rate $\kappa=2\pi\THw$ is the largest allowed by the bound of Maldacena, Shenker and Stanford. The scrambling time is the round trip to the floor up to a term of order $1/\kappa$: 875.8 against 876.9 for the remnant. This holds in the stack's own sector, as Rev3 \S21 anticipated; the exterior signal still ends in the power-law tail.
+
+\run{Transport} \aut\ Sideways transport mirrors heat transport. With diffusivity $1/4\pi T_{\rm loc}$ a cell is crossed in $2/\kappa$ on every film, while the whole sphere takes $10^{61}$~s on the outermost film: mixed in depth, frozen across the sphere (N8).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../ringdown/figures/log_space.png}
+\caption{Left: the stack spans the bits between the sky's temperature and the hole's. Right: thermal emission of $\ell=2$ gravitons without spin; the films add a comb at the echo spacing and leave the total.}
+\end{figure}
+
+%=====================================================================
+\section{Erasure, evaporation and the clock of the horizon}\label{sec:erasure}
+
+\run{Postulate} \aut\ The heat of erasure is the Hawking radiation; this is why a black hole radiates.
+
+\run{Derivation} \der\ Erasing one bit at $\THw$ releases $\kB\THw\ln2$ (Landauer), which absorbed by a horizon is exactly one bit of area, $4\ln2\,\lP^2$ (Bekenstein). Count time in depth steps, $\eta=\kappa t/\ln2$. The bits lost per step are
+\begin{equation}
+r=\sum_{\rm channels}\int_0^\infty\frac{x\,\Gamma(x)}{\e^{2\pi x}-1}\,\dd x,\qquad x=\frac{\omega}{\kappa};\qquad \int_0^\infty\frac{x\,\dd x}{\e^{2\pi x}-1}=\frac1{24}.\label{eq:r}
+\end{equation}
+Mass does not appear. An open channel loses exactly $1/24$ bit per step, the flux $\kappa^2/48\pi$ of a one-dimensional field leaving a horizon \std. The lifetime in steps is the entropy in bits divided by $r$. Each halving of the mass removes one level of the well, erases three quarters of the remaining bits and divides the remaining lifetime by 8. The well has no depth left at $\kappa\lP=1$, $M=\MP/4$ (N10).
+
+With spin, a quantum of energy $\hbar\omega$ and angular momentum $m\hbar$ changes the horizon entropy by $-2\pi k/\kappa$. Only the fraction $k/\omega$ of its energy is heat; the rest is rotational work, and a quantum below $\omega=m\OH$ adds entropy. A channel fed by a bath at $T_{\rm sky}$ writes $(1/24)(T_{\rm sky}/\THw)^2$ bits per step.
+
+\run{Experiment} \num
+
+\begin{tabularx}{\textwidth}{Y L{2.5cm} L{2.2cm} L{2.2cm} L{2.2cm}}
+\toprule
+No spin & Power, $\hbar c^6/G^2M^2$ & Page (1976) & Entropy ratio & Page (1983) \\
+\midrule
+Gravitons, $\ell=2$ to 4 & $3.8367\times10^{-6}$ & $3.84\times10^{-6}$ & 1.3482 & 1.3481 \\
+Photons, $\ell=1$ to 4 & $3.3639\times10^{-5}$ & $3.37\times10^{-5}$ & 1.5002 & 1.5003 \\
+\bottomrule
+\end{tabularx}
+
+The integral in eq.~\eqref{eq:r} evaluates to 0.0416666667. Photons and gravitons together give $r=3.77\times10^{-3}$: one bit every 265 steps at any mass. For the spinning remnant's $\ell=m=2$ gravitons the energy per step is 0.0411 in units of $\kB\THw\ln2$, of which 16.2\% is heat: 6.6 bits per second.
+
+\run{The sky} \std\ The remnant absorbs $1.3\times10^7$~W of cosmic background through $3\times10^{18}$ open channels, while radiating $3\times10^{-31}$~W. Each absorbed photon adds $2.7\times10^9$ times the entropy it carried. The last film leaves the band after 27.6 halvings of the sky's temperature, about 335 billion years; after that there are no echoes.
+
+%=====================================================================
+\section{Thermal radiation as the noise of absorbers}\label{sec:radiation}
+
+\run{Derivation} \der\ Whatever absorbs must radiate in proportion, with the thermal factor of its own temperature; otherwise heat would flow between bodies at one temperature \std. With heat able to pass between films, equilibrium in a gravitational field means temperature times lapse is constant (Tolman), so each film is twice as hot as the one above. The whole object then radiates as one body:
+\begin{equation}
+\Gamma_{\rm total}=\frac{\Gamma\,(1-|\rho|^2)}{|1-\Rbh\rho|^2},\qquad \overline{\Gamma}_{\rm total}=\frac{\Gamma\,(1-|\rho|^2)}{1-(1-\Gamma)|\rho|^2},\label{eq:Gtot}
+\end{equation}
+the second averaged over the fine fringes. Where the barrier is nearly closed the films drop out: a cavity with a small opening is black whatever its walls are made of. With the floor one Planck length up, the temperature seen from infinity is the floor's temperature times $\kappa\lP$; with $\sigma$ nats on each floor cell the entropy is $\sigma A/\lP^2$ and the first law gives
+\begin{equation}
+T_\infty=\frac{\hbar\kappa}{8\pi\sigma\,\kB}.\label{eq:T}
+\end{equation}
+Hawking's temperature needs $\sigma=\tfrac14$ exactly. \aut\ The $\tfrac14$ is taken from the entropy--area relation (N3). With that input the chain is complete: thermal form, the barrier factor, the horizon-frame frequency, the rate $1/24$ per open channel.
+
+\run{Experiment} \num\ A noise source on one film of the 28-film stack: the wave it sends upward, over what that film absorbs from above, is 1 to ten digits for every film and frequency tried. For $\ell=2$ gravitons without spin:
+
+\begin{tabularx}{\textwidth}{L{1.4cm} Y Y Y}
+\toprule
+$y_0$ & Power with films / bare hole & Share starting in the films & Comb, peak / trough \\
+\midrule
+0.1 & 0.9995 & 18\% & 1.11 \\
+0.5 & 0.989 & 61\% & 1.58 \\
+1.0 & 0.966 & 83\% & 2.24 \\
+\bottomrule
+\end{tabularx}
+
+The fringe-averaged form of eq.~\eqref{eq:Gtot} reproduces the first column to four digits. The spectrum becomes a comb with lines $\pi/d_1$ apart, the inverse of the echo delay.
+
+\run{Observation} \der\ The halving rule makes $y_j T_j$ the same on every film: in the low-frequency limit every film is equally noisy in its own units.
+
+\run{Scope} Steps one to four of this chain are the membrane picture of Hawking radiation (Thorne, Price and Macdonald 1986), and a surface one Planck length out at $\TP/2\pi$ is the stretched horizon of Susskind, Thorlacius and Uglum (1993). What is IHD's own is the binary ladder above the floor, eq.~\eqref{eq:films}, the comb, and the echoes.
+
+%=====================================================================
+\section{Light on the films, and the ledger of the horizon}\label{sec:ledger}
+
+\run{Postulates} \aut\ (viii) The films act on light with the same strengths as on gravitational waves, and there is one stack for all waves. (ix) The interior past the horizon edge is an accessibility denial gate. (x) The films carry the hole's mass, angular momentum and information; the waveform of a merger is that of general relativity.
+
+\run{Light} \der\ A sheet of surface conductance $\sigma_s$ met head-on has $y=\sigma_s\times377\,\Omega$ and transmits $2/(2+y)$, reflects $-y/(2+y)$, absorbs $4y/(2+y)^2$: the rule of eq.~\eqref{eq:stackrule}. The floor is 377~$\Omega$ with nothing behind it. Near the films every infalling ray is radial for an observer at rest, so it is turned straight back and retraces its path. The hole is a retro-reflector: light returns to its source and carries on outward. A compact source seen through the capture cone is followed, one echo delay later, by a copy of strength $R(y_0)$; a source spread round the hole at radius $r$ by $R\,g$, with $g=(1-\cos\theta_c)/2$ and $\sin\theta_c=(3\sqrt3\,M/r)\sqrt{1-2M/r}$.
+
+\run{Experiment} \num\ Averaged over the comb:
+
+\begin{tabularx}{\textwidth}{L{1.4cm} Y Y Y Y}
+\toprule
+$y_0$ & Returned, $R$ & Absorbed in films & Reaches the floor & Outermost film \\
+\midrule
+0.1 & 0.3\% & 18\% & 82\% & 9\% \\
+0.3 & 2.1\% & 42\% & 56\% & 23\% \\
+0.5 & 4.6\% & 56\% & 40\% & 32\% \\
+0.7 & 7.6\% & 64\% & 28\% & 39\% \\
+\bottomrule
+\end{tabularx}
+
+The delay is 29 to 48~ms for 10 solar masses, 3.5 to 5.7 hours for Sgr~A*, 7 to 12 months for M87*. Two bits carried by one photon end in one place with those odds; carried by a strong pulse they are copied into every layer and return as one four-level number that halves each round trip (eq.~\ref{eq:encoder}).
+
+\run{The ledger} \std, rewritten. The mass of a black hole is a surface quantity, $M=2\THw S+2\OH J$ with $2\THw S/M=\sqrt{1-a^2}$. In the model's terms, with $N=A/\lP^2$ floor cells, $j=J/\hbar$ and rim speed $v=2M\OH c$:
+\begin{equation}
+J=\frac{\hbar S}{2\pi}\,\frac{v}{c},\qquad \Big(\frac{M}{\MP}\Big)^2=\frac{N}{16\pi}+\frac{4\pi j^2}{N},\qquad j\le\frac{N}{8\pi},\qquad Mc^2=N\,\frac{\EP}{4\pi}\,2^{-n_{\rm floor}}\ \ (a=0).\label{eq:ledger}
+\end{equation}
+Every black hole is identical at the floor: $\tfrac14$ nat per cell, temperature $\TP/2\pi$, heat energy $\EP/4\pi$ per cell. Mass is the same Planck-scale energy on every cell seen from the top of the well, so it grows only as $\sqrt N$. The statement holds per unit area and per cell, not per unit volume.
+
+\run{Experiment} \num\ From $N=1.43\times10^{81}$ and $j=2.23\times10^{79}$ eq.~\eqref{eq:ledger} returns 62.70 solar masses. The surface integral of the horizon's angular momentum density gives $aM$ to six digits, half of it within $19^\circ$ of the equator. Information per unit area is $1.38\times10^{69}$ bits per square metre for every mass and spin, while mass per unit area differs by nine powers of ten between a 10-solar-mass hole and M87*.
+
+\run{The merger on the ledger} (GW250114): $3.28\times10^{80}$ bits before, $5.16\times10^{80}$ after, so $1.9\times10^{80}$ written; 3.1 solar masses radiated against 19.3 allowed by the area law; two stacks of 27 films become one of 28. If each film emits in proportion to its strength, an outside observer receives pulses that halve every depth step, an amplitude falling as $\e^{-\kappa t}$, the rate of the horizon modes of general relativity (N9).
+
+%=====================================================================
+\section{The conserved P-B1 closure}\label{sec:pb1}
+
+\run{Assumption} \aut\ The response variable $u=x_0E^2$ of Revision 14 (R1) is built from the local expansion $\theta$ of the slices that define the coarse-graining: $u=x_0\theta^2/9H_0^2$.
+
+\run{Derivation} \der\ A sector whose Lagrangian depends on the slicing only through $\theta$, $L_I=-U(\theta)$, has $\rho=U-\theta U'$. Requiring $\rho=\rho_I(\theta)$ fixes
+\begin{equation}
+U(\theta)=-\theta\int\frac{\rho_I(\theta)}{\theta^2}\,\dd\theta ,
+\end{equation}
+with no free function. Equivalently it is a cuscuton, $L=\mu^2\sqrt X-V(\varphi)$, whose field equation $\theta=-V'(\varphi)/\mu^2$ makes the slices surfaces of uniform expansion. At linear order, with $\chi$ the time displacement of the slices and $v_m$ the matter velocity potential,
+\begin{equation}
+\Big(\frac{k^2}{a^2}+12\pi G\rho_m\Big)\chi=-12\pi G\rho_m v_m ,\qquad -\frac{k^2}{a^2}\Phi=4\pi G\rho_m\Delta_m\ \text{ exactly},\qquad \Phi=\Psi .
+\end{equation}
+The response is a constraint, not a propagating mode. Hence $\mu=\Sigma=\gamma_{\rm slip}=1$ at every scale, and the only change is in the growth equation,
+\begin{equation}
+\Delta_m''+\Big(2-\epsilon_H-\frac{g'}{1+g}\Big)\Delta_m'=\tfrac32\,\Omega_m(1+g)\Delta_m,\qquad g=\frac{\varepsilon_I}{1+\kappa_k^2},\quad \kappa_k^2=\frac{2k^2}{9\Omega_ma^2H^2},
+\end{equation}
+with $\varepsilon_I=(\rho_I+p_I)/\rho_m=G'/(1-G')$ and $G'=\alpha_I\Delta(2-\Delta^2)/2\Llog E^2$. The analytic target of Revision 14 is $B_I(k)=B_I/(1+\kappa_k^2)$, so $B_I^{(2)}=-2B_I/9\Omega_m=-0.00508$ today. For the whole class of conserved completions without anisotropic stress and with non-negative sound speed, $|\mu-1|\le1.3\times10^{-3}$.
+
+\run{Experiment} \num\ Background against Revision 13.1: $w_I(0)=-0.99782563$, $\epsilon_H(0)=0.46375788$, $B_I(0)=0.0070328809$ (published 0.0070328816). The 00 Einstein equation, never imposed after the initial time, holds to $2$--$4\times10^{-10}$. $\varepsilon_I$ is 0.0049 today; growth changes by 0.09\% at the Hubble scale and $3\times10^{-6}$ at $k=0.01\,h$/Mpc.
+
+\subsection{The curvature and shear terms of Revision 7.1}
+
+\run{Derivation} \der\ Revision 7.1 eq.~13 uses $\Xi_R=\Theta^2/9+{}^3\!R/6+\sigma_{\mu\nu}\sigma^{\mu\nu}/6$. With either scalar the Legendre relation has the closed solution
+\begin{equation}
+U(\Xi)=\epsilon_I\Big[1-\frac{\operatorname{artanh}\Delta}{\Llog}\Big],\qquad \frac{M_T^2}{M^2}=1-U'=1-\frac{\kappa_IC_{\rm eff}}{2},\quad \kappa_I=\frac{\Delta^2}{1-\Delta^2},
+\end{equation}
+which is Revision 7.1 eq.~179 obtained from the dressed background alone. Evaluated locally, the curvature term makes the effective Planck mass follow the density and gives a slip
+\begin{equation}
+\frac{\Psi}{\Phi}-1=\frac{\rho_I'+U'}{3}\Big(\frac{k}{aH}\Big)^2 .
+\end{equation}
+
+\run{Experiment and data} \num\ \dat\ The slip is 194.2834 at $K=0.1\,h$/Mpc, against the corpus's own $\tau=194.2833831$ (Revision 13.1 App.~A): the magnified term was the physics of the coupling, not an artefact. A factor of 200 between the two potentials on clustering scales is excluded. Coarse-grained over a Hubble-scale region, the coupling instead makes Newton's constant drift by $+2.6\times10^{-13}$ per year, 6.4 times the limit from ranging to Mercury. No averaging length escapes both, and either term alone changes the speed of gravitational waves by 0.15\%. \aut\ The terms are retired; the analysis stays on record as a prediction that was tested and failed.
+
+%=====================================================================
+\section{Predeclared tests}\label{sec:tests}
+
+Each test followed the corpus's gate order: the method was validated on simulated data, the rules were committed to the repository, and only then were the data downloaded or searched. All data are public and were published before the model was written, so none is a holdout (Revision 14.9 \S7).
+
+\subsection{The source of the echo}
+
+\run{Derivation} \der\ The same up-going wave that sends $Z(\omega)$ to infinity sends $\Rbh/T\times Z$ back toward the horizon (Ma et al.\ 2022). With eq.~\eqref{eq:K},
+\begin{equation}
+E(\omega)=\frac{\rho\,\Rbh}{1-\rho\,\Rbh}\,Z(\omega).\label{eq:hybrid}
+\end{equation}
+The first echo is the stack's reflectivity times the barrier's inner reflectivity times the signal itself.
+
+\run{Experiment} \num\ With the post-merger waveform of the simulation SXS:BBH:0389 (equal masses, no spin, remnant spin 0.686), eq.~\eqref{eq:hybrid} predicts an echo 2.3 to 2.5 times larger than the single-mode stand-in of the first test, 1.47 times larger again if the source starts when the common horizon forms and 0.49 times if it starts 10 remnant masses after the peak. The simulation's own horizon shows:
+\begin{itemize}
+\item its late growth decays at 0.169 to 0.175 per unit mass, against 0.171 for twice the damping rate of the dominant mode: late on, the wave entering the horizon \emph{is} that mode;
+\item its early growth is 8.7 times that mode extrapolated back; the heat absorbed after formation is 4.1\% of the mass, against 0.5\% for the mode alone (N7);
+\item eq.~\eqref{eq:hybrid} cannot hold below the horizon's rotation frequency, where it would require 38\% of the mass to be absorbed as heat; 30\% of the template's power lies there;
+\item the absolute size of the wave entering the horizon could not be fixed from the public data (N2).
+\end{itemize}
+
+\subsection{Results}
+
+\begin{tabularx}{\textwidth}{L{2.9cm} L{3.7cm} Y L{3.2cm}}
+\toprule
+Test (contract commit) & Data & Outcome & Limit (90\%) \\
+\midrule
+Echo in GW250114, single-mode source (\texttt{abd0283}) & H1, L1 public strain, 1285~s & Largest coherent SNR 2.95 against a background median of 2.40; $p=0.18$ & $y_0<0.54$ \\
+Echo in seven mergers, simulated source (\texttt{8a4f22b}) & GW250114, GW230814, GW240920, GW231226, GW240615, GW150914, GW190521\_074359 & Per-event $p$ from 0.22 to 0.94; combined $p=0.40$ & $y_0<0.13$ (source from the peak); 0.09 to 0.29 across start times \\
+Returned light in Cyg~X-1 (\texttt{802ba95}) & RXTE, 38.7~ks at 2~ms & Largest ripple $p=0.042$, at the edge of the range, explained by broad spectral features & Delayed copy below 0.72\% of the direct light \\
+\bottomrule
+\end{tabularx}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../ringdown/figures/echo_search_v2.png}
+\caption{Second echo search. Left: each event's value at the predicted time against its own background. Right: limits on $y_0$ for four choices of the source.}
+\end{figure}
+
+\run{Reading} Nothing is seen, and that does not depend on the source. How strong a limit it sets does: 0.13 to 0.15 if eq.~\eqref{eq:hybrid} holds from the peak of the strain, 0.29 if only from 10 masses later, 0.54 for the single mode alone, and weaker still if the wave entering the horizon is smaller than any of these assume. The light limit gives $y_0<0.16$ only if the X-ray source is compact and seen through the capture cone; 0.42 if it is spread at $5\,GM/c^2$ (N11). No limit rules the model out.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../ringdown/figures/light_echo.png}
+\caption{Returned-light test. Left: averaged power spectrum of Cyg~X-1 and its smooth model. Right: size of a ripple against the delay of the copy that would cause it.}
+\end{figure}
+
+%=====================================================================
+\section{Candidate-signature register and maturity}\label{sec:register}
+
+\begin{tabularx}{\textwidth}{L{2.6cm} Y L{2.4cm} L{3.4cm}}
+\toprule
+ID & Statement & Baseline & Status \\
+\midrule
+CS-1 & $\rho_P$ divergence marks rank collapse & $\rho_P=1$ at every spin (derived) & Conditional; parity factor now fixed \\
+CS-11, 11a, 11b & Pole shift, memory index, kernel mode & GR & Retired as observables (D16-12) \\
+CS-ECHO & Echo after $2d_1$ from eq.~\eqref{eq:d1}; pulses $2\ln2/\kappa$ apart; comb; even and odd of opposite sign & No echo & H0, H1, H2 reached; H3 open \\
+CS-LIGHT & Light returned after the same delay, fraction $R(y_0)$ times geometry & No return & H0 to H2 reached; H3 open \\
+CS-ROMAN-WEYL & P-B1 Weyl response & $\mu=\Sigma=1$ & Closed, null (Section~\ref{sec:pb1}) \\
+\bottomrule
+\end{tabularx}
+
+Per Revision 14.8, \emph{falsifier} stays reserved for H3. For CS-ECHO and CS-LIGHT that needs a value or lower bound of $y_0$, which only the microscopic theory can give. The rule of Revision 14.8 applies unchanged: until then, absence constrains parameter space and does not falsify IHD.
+
+%=====================================================================
+\section{Verification record carried into this revision}
+
+Independent recomputation of corpus results, done before the work above and kept in the repository's \texttt{analysis/README.md}.
+
+\begin{tabularx}{\textwidth}{L{4.2cm} Y}
+\toprule
+Item & Result \\
+\midrule
+Revision 15.4 DESI profile & Reproduced exactly: $\Omega_{m0}=0.30138452$, interval $[0.29379376,\,0.30920739]$, $\chi^2=12.65699332$ \\
+IHD against flat $\Lambda$CDM, DESI DR2 BAO & $\chi^2$ differs by under 0.1; $H(z)$ differs by at most 0.083\% \\
+Evolving dark energy (DESI + CMB + supernovae) & Preferred over IHD exactly as over $\Lambda$CDM, 2.3 to 3.8$\sigma$ by supernova sample \\
+Revision 14.11 response vectors & Reproduced to 8 digits \\
+T-B1 diagnostic fit (contract frozen first) & No preference for the response; $\varphi_i<0.53$ to 0.79; it lowers $H_0$ \\
+T-B1 regularity & With the running scale no frozen early mode exists; the result depends on the starting epoch (open) \\
+Jewel statistics, Foundations Rev9 & Tables reproduced; self-consistent kernel stable; the minimal kernel jumps to saturation under global maximisation (new) \\
+Revision 14.7 response coefficient & Reproduced; extended to spinning remnants \\
+\bottomrule
+\end{tabularx}
+
+%=====================================================================
+\section{Append-only compliance matrix}
+
+Per D15.3-7 and D15.4-13, every standing row is carried. Rows below the rule are new.
+
+\begin{longtable}{L{2.5cm} L{4.0cm} L{2.4cm} L{5.7cm}}
+\toprule
+Rule & Requirement & \revno\ status & Disposition / location \\
+\midrule
+\endhead
+D14.3-3 & Full variance for closure significance & N/A / preserved & No $Z_\Omega$ quoted. Unchanged. \\
+D14.4-1 & $\Llog$ externally derived and used once & COMPLIED & Used again only as the same number, in eq.~\eqref{eq:d1}; not refitted. \\
+D14.4-5 & T-B / P-B namespace wall & COMPLIED & Unchanged. \\
+D14.6-2/4 & Report ranks separately & CLOSED & Unchanged from 15.4. \\
+D14.6-7 & AIC/BIC gated & COMPLIED & None used. \\
+D14.8-7 & ``Falsifier'' reserved for H3 & COMPLIED & CS-ECHO and CS-LIGHT are candidate signatures (Section~\ref{sec:register}). \\
+Rev.~14.2 R9 & P-B0 below Stage-IV discrimination & CLOSED & Strengthened: the conserved P-B1 closure is below it too. \\
+Rev.~14.8 Sec.~11 & Computational manifest & CLOSED for DESI and for the echo instrument & Section~\ref{sec:kerr}; source excitation open (N2). \\
+D15.1-1 & Circularity measured & COMPLIED & Unchanged. \\
+D15.1-2/3 & Full theory error before $Z_\Omega$ & N/A / preserved & Unchanged. \\
+D15.1-4 & Theory as $C_\Omega(H_0)$ & COMPLIED & Unchanged. \\
+D15.1-5 & Anchor provenance and matched likelihood & PARTIAL & Unchanged. \\
+D15.1-6 & Roman card merge & CLOSED & CS-ROMAN-WEYL now closed as null. \\
+D15.1-8 & Adiabatic / nonequilibrium differ & CLOSED & Unchanged. \\
+G6 / bridge & Resolve $S_L$ & CLOSED & Unchanged. \\
+D15.3-5 & Label $E_*$ & CLOSED / superseded & Unchanged. \\
+PSD gate & Independent physical amplitude / floor & OPEN & Unchanged, and now also the gate for $y_0$ (N1). \\
+\midrule
+K-HR (14.8 \S6) & Kerr channel map & PARTIAL & Section~\ref{sec:kerr}; common phase open (N12). \\
+G3a (14.8 \S5) & Passivity & CLOSED for films & Section~\ref{sec:stack}. \\
+C-5$'$a & E/B phase & CLOSED & Fixed by the membrane coupling; $n(a)$ open. \\
+CS-11, 11a, 11b & Pole-shift signatures & RETIRED & D16-12. \\
+Rev3 \S30--33 & Three-mode relation & RETIRED & With the pole shifts. \\
+P-B1 gates & G1, G3, G4, G5, G6, G6b, G7 & MET & Section~\ref{sec:pb1}; G2 in a weak sense. \\
+Rev.~7.1 eq.~13, 179, 181 & Curvature and shear coupling & RETIRED & Tested and failed. \\
+H3, horizon sector & Lower bound on $y_0$ & OPEN & N1. \\
+Source excitation & Wave entering the horizon & OPEN & N2. \\
+T-B1 start epoch & Where regularity is imposed & OPEN & Verification record. \\
+\bottomrule
+\end{longtable}
+
+%=====================================================================
+\section{Formal Revision \revno\ decisions}
+
+\begin{description}[leftmargin=1.9cm,style=nextline,font=\normalfont\bfseries]
+\item[D16-1] The horizon response has its support in a thin structure just outside the leaf. A response on the leaf itself is unobservable.
+\item[D16-2] The coupling is that of a membrane: each film is a sheet of excess shear viscosity $y\ge0$ in units of $\eta_H$.
+\item[D16-3] The leaf is a stack of films obeying eq.~\eqref{eq:stackrule}. Any such stack is passive.
+\item[D16-4] The stack is a binary encoder: spacing $\ln2/\kappa$, strengths halving with depth, no memory per film. The memory time $2/\kappa$ is derived.
+\item[D16-5] The well ends exactly one Planck length above the horizon. Films sit at heights $2^j\lP$ up to the end of the band of eq.~\eqref{eq:d1}.
+\item[D16-6] The floor absorbs everything and holds $\tfrac14$ nat per cell. The $\tfrac14$ is taken from the entropy--area relation; it is an input.
+\item[D16-7] A film's cell is as wide as the film is high; sideways transport is diffusive; the films are held at the hole's temperature.
+\item[D16-8] The films act on light with the same strengths as on gravitational waves. There is one stack for all waves.
+\item[D16-9] The heat of erasure is the Hawking radiation. Given D16-6 the thermal radiation follows from the films (Section~\ref{sec:radiation}).
+\item[D16-10] The interior is an accessibility denial gate. The films carry the hole's mass, angular momentum and information. The waveform of a merger is that of general relativity; the films add the echoes and change the small part of the waves that enters the horizons.
+\item[D16-11] A black hole is primarily information density: identical per unit area and per floor cell for every hole; mass follows from eq.~\eqref{eq:ledger}.
+\item[D16-12] CS-11, CS-11a and CS-11b and the three-mode relation are retired as observables under D16-1. Their mathematics is retained.
+\item[D16-13] The P-B1 response variable is built from the local expansion of the coarse-graining slices. The conserved closure gives $\mu=\Sigma=\gamma_{\rm slip}=1$.
+\item[D16-14] The curvature and shear terms of Revision 7.1 eq.~13, the running tensor mass and the tensor friction term are retired. The tensor speed is 1.
+\item[D16-15] CS-ECHO and CS-LIGHT enter the register at maturity H2. \emph{Falsifier} remains reserved for H3.
+\item[D16-16] The three tests of Section~\ref{sec:tests} are recorded as null, with their limits and with the dependence of those limits on the source stated.
+\item[D16-17] Any future test of the sector freezes its rules in the repository before its data are used.
+\item[D16-18] The compliance matrix remains append-only.
+\end{description}
+
+%=====================================================================
+\section{Execution order after Revision \revno}
+
+\begin{tabularx}{\textwidth}{L{0.5cm} Y Y}
+\toprule
+\# & Action & Exit condition \\
+\midrule
+1 & Derive the structure factor $S(k)$, or at least $y_0$ or a lower bound on it, from the microscopic accessibility channel ($y_j=\ii\,\Pi_j/k$) & H3 definable for CS-ECHO and CS-LIGHT \\
+2 & Obtain the horizon-going wave from inside a simulation & The factor between the limits 0.13 and 0.54 closes \\
+3 & Derive or dismiss N3 to N6: the $\tfrac14$, the $\sqrt{2\pi}$, quanta above the band, the $\omega_{220}/\kappa$ coincidence & Each item closed or recorded as input \\
+4 & Check the parity factor at non-zero spin and derive the common phase & K-HR closes \\
+5 & Say what the films emit in a merger and where the angular momentum sits & Source term defined or shown absent \\
+6 & Repeat the light test on a second source, with a model of the source's position & A limit on $y_0$ that does not rest on one geometry \\
+7 & Settle where the T-B1 regular mode is started & T-B1 start epoch row closes \\
+8 & Steps 1 to 7 of Revision 15.4 (the microscopic spectrum and the matter-fraction closure) & PSD gate closes \\
+\bottomrule
+\end{tabularx}
+
+%=====================================================================
+\section{Source basis and status ledger}\label{sec:sources}
+
+\begin{tabularx}{\textwidth}{L{5.6cm} Y}
+\toprule
+Source & Role in Revision \revno \\
+\midrule
+Revision 9.1 & The logarithmic band $\Llog$ and its two energies \\
+Revisions 14.7, 14.8 & Boundary response, $D$, candidate signatures, maturity ladder, instrument gate \\
+Horizon Sector Rev2, Rev3 & Leaf, quadratic information, block response, master clocks, scrambling law \\
+Revisions 7.1, 13.1, 14 & Field-equation scalar, P-B0 background, P-B1 gates \\
+Revision 15.4 & Compliance matrix, open packages, governance \\
+\midrule
+\multicolumn{2}{l}{\emph{Working notes, under} \texttt{analysis/}} \\
+{\small\ttfamily HORIZON\_DEFINITION.md} & Sections~\ref{sec:where}, \ref{sec:kerr} \\
+{\small\ttfamily LEAF\_FILM\_STACK.md} & Sections~\ref{sec:stack} to \ref{sec:encoder} \\
+{\small\ttfamily ENCODER\_SCRAMBLING.md} & Sections~\ref{sec:encoder}, \ref{sec:floor} \\
+{\small\ttfamily EVAPORATION\_LOG\_SPACE.md} & Sections~\ref{sec:floor} to \ref{sec:radiation} \\
+{\small\ttfamily LIGHT\_AND\_SOURCES.md} & Section~\ref{sec:ledger} \\
+{\small\ttfamily PB1\_CLOSURE.md} & Section~\ref{sec:pb1} \\
+{\small\ttfamily ECHO\_SEARCH\_GW250114.md} & Section~\ref{sec:tests}, first test \\
+{\small\ttfamily ECHO\_SEARCH\_V2.md} & Section~\ref{sec:tests}, second test and the simulation's horizon \\
+{\small\ttfamily RETURNED\_LIGHT\_CYGX1.md} & Section~\ref{sec:tests}, third test \\
+\midrule
+\multicolumn{2}{l}{\emph{Frozen rules, under} \texttt{analysis/ringdown/}} \\
+{\small\ttfamily ECHO\_SEARCH\_CONTRACT.md} & First echo search \\
+{\small\ttfamily ECHO\_SEARCH\_CONTRACT\_V2.md} & Second echo search \\
+{\small\ttfamily LIGHT\_ECHO\_CONTRACT.md} & Returned-light search \\
+\midrule
+Public data & LIGO strain from gwosc.org; SXS:BBH:0389 from the SXS catalogue; RXTE proposal 40099 from HEASARC \\
+\bottomrule
+\end{tabularx}
+
+\run{Reproducibility} Every number in this revision is produced by a script under \texttt{analysis/} in the repository at commit \texttt{9fbd785}, run with \texttt{uv run python <script>.py}; outputs are stored beside the scripts as JSON. Search codes use fixed random seeds.
+
+\run{How this revision was prepared} The author set the postulates and made each decision marked \aut. The derivations, numerical experiments and data tests were carried out with Claude (Anthropic) and are recorded, with the corrections made along the way, in the repository's history.
+
+\run{External results used} Hawking (1975); Bekenstein (1973); Landauer (1961); Smarr (1973); Christodoulou (1970); Page (1976, 1983); Teukolsky and Press (1974); Chandrasekhar (1983); Thorne, Price and Macdonald (1986); 't~Hooft (1985); Susskind, Thorlacius and Uglum (1993); Christensen and Fulling (1977); Pendry (1983); Afshordi, Chung, Doran and Geshnizjani (2007); Maldacena, Shenker and Stanford (2016); Dain and Reiris (2011); Maggio, Buoninfante, Mazumdar and Pani (2020); Ma et al.\ (2022); Genova et al.\ (2018); LIGO--Virgo--KAGRA, GW250114 (2025).
+
+\begin{keybox}{Revision \revno\ endpoint}
+The horizon sector is no longer an open response function. It is a definite object, a binary stack of absorbing films above a Planck floor, with one free number. Its echo delay, memory time, scrambling time, erasure rate and thermal radiation are derived, and its first three tests are run and null. The conserved perturbation response is derived and is null. What the corpus needs next is the same in both sectors: the microscopic accessibility spectrum, which must now fix not only the energy floor $\epsilon_I$ but the strength $y_0$ of the leaf.
+\end{keybox}
+
+\end{document}

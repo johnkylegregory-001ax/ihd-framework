@@ -1,0 +1,92 @@
+{
+  "study": "IHD-WEB-028",
+  "scope": "Coarse joint lapse and expansion response in a finite stationary reference of the inherited canonical dispersion. No cosmological fit.",
+  "conventions": {
+    "source": "delta H=-f_A O_A",
+    "channels": [
+      "eta=delta lapse",
+      "xi=delta coordinate expansion / H"
+    ],
+    "units": "hbar=H0=Vc=a=1",
+    "state": "Frozen adiabatic reference with the original invariant mode weights; not the actual evolved squeezed state."
+  },
+  "reference": {
+    "q": [
+      1.0470396591563293,
+      1.6108302448558913,
+      2.416245367283837
+    ],
+    "mu": [
+      0.9530747764697557,
+      1.0943037597295118,
+      0.9664972224486691
+    ],
+    "omega": [
+      2.7055779087611684,
+      2.28568476208696,
+      2.647063322288842
+    ],
+    "alpha": 0.7057919938836978,
+    "energy": 7.638230837960187,
+    "volume": 1.0
+  },
+  "symbolic_checks": {
+    "joint_metric_hessian": true,
+    "joint_null_direction": true,
+    "positive_native_curvature": true,
+    "Kubo_plus_contact_equals_energy_curvature": true,
+    "clock_only_lapse_hessian": true,
+    "clock_only_expansion_hessian": true,
+    "constant_vacuum_lapse_curvature": true
+  },
+  "independent_errors": {
+    "symplectic_basis": 1.1102230246251565e-16,
+    "matrix_resolvent": 3.5529576159146815e-15,
+    "basis_invariance": 2.389199948993337e-13,
+    "wick_vs_covariance": 1.3724132941206335e-11,
+    "response_null_direction": 1.7764110486817194e-15,
+    "energy_noise": 5.81579229219642e-12,
+    "action_finite_hessian": 3.3855589620657156e-07
+  },
+  "matching": {
+    "covariance_static": 6.463813828405068,
+    "contact_static": -15.245551482196332,
+    "net_static": -8.781737653791264,
+    "B_H": 8.781737653791264,
+    "B_H_H2_over_epsilon_can": 1.1497083343106262,
+    "locality": {
+      "first_pair_pole": 4.57136952417392,
+      "one_percent_frequency": 0.5971713702774484,
+      "fractional_error_at_frequency_H": 0.02876499874811511,
+      "status": "Frozen reference only; no stationary-spectrum claim for the evolving squeezed state."
+    }
+  },
+  "joint_static_matrix": [
+    [
+      -8.781737653791264,
+      8.781737653791264
+    ],
+    [
+      8.781737653791264,
+      -8.781737653791264
+    ]
+  ],
+  "conserved_energy_noise": 14.562881937894456,
+  "evolving_lapse_pulse": {
+    "errors": {
+      "covariance_tangent": 1.1114036135850824e-08,
+      "density_tangent": 2.1076764653571445e-06,
+      "pressure_tangent": 1.22911216067223e-05
+    },
+    "probe_amplitude_for_finite_check": 5e-05,
+    "pulse_N_support": [
+      -0.85,
+      -0.45
+    ],
+    "final_pulse": 0.0,
+    "final_density_response_over_canonical_density": -0.11264162681671976,
+    "final_pressure_response_over_canonical_density": -0.9060658080456087,
+    "interpretation": "Response per infinitesimal lapse amplitude. Nonzero after the pulse establishes retained state memory; no thermal reset or fitted damping."
+  },
+  "disposition": "The inherited response is an expansion channel with a rank-one joint metric block. It cannot be represented by C2 alone. A local expansion-trace operator is identified conditionally, while native C2, physical normalization and coupled perturbations remain open."
+}

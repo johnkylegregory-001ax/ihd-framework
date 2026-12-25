@@ -1,0 +1,987 @@
+{
+  "study": "IHD-WEB-034",
+  "date_pacific": "2026-12-13",
+  "scope": "Frozen linear finite-band kernel and conditional metric vertices; no cosmological fit",
+  "conventions": {
+    "hbar": 1,
+    "canonical_inertia": 1,
+    "laplace": "Re(s)>0",
+    "retarded": "s=0+ - i omega",
+    "spectral_density": "J_B=gamma_B*omega inside the hard band"
+  },
+  "symbolic_residuals": {
+    "zero_low_frequency_friction": "0",
+    "inertial_coefficient": "0",
+    "quartic_inverse_kernel": "0",
+    "lower_edge_derivative": "0",
+    "upper_edge_derivative": "0",
+    "band_strength_derivative": "0",
+    "geometric_damping_rescaling": "0"
+  },
+  "spectral_controls": [
+    {
+      "omega": 1.0,
+      "gamma_B": 2.0,
+      "omega_1": 2.0,
+      "omega_2": 8.0,
+      "low_pole": 0.8122181434588179,
+      "upper_pole": 8.000040739284664,
+      "low_pole_weight": 0.6415640045929266,
+      "continuum_weight": 0.358308016813128,
+      "upper_pole_weight": 0.0001279785931382179,
+      "sum_rule_residual": 8.072431612049513e-13,
+      "continuum_quad_error_estimate": 7.873590668339148e-12,
+      "continuum_only_missing_weight": 0.6416919831860648,
+      "analytic_continuation_controls": [
+        {
+          "frequency": 3.2,
+          "eta_1e_7_error": 5.275695321369288e-07,
+          "eta_1e_8_error": 5.275695238279918e-08
+        },
+        {
+          "frequency": 6.4,
+          "eta_1e_7_error": 8.773489584047201e-07,
+          "eta_1e_8_error": 8.773489581850461e-08
+        },
+        {
+          "frequency": 11.2,
+          "eta_1e_7_error": 2.3111113253869235e-06,
+          "eta_1e_8_error": 2.3111113253869237e-07
+        }
+      ]
+    },
+    {
+      "omega": 1.0,
+      "gamma_B": 4.0,
+      "omega_1": 2.0,
+      "omega_2": 8.0,
+      "low_pole": 0.7051386736406478,
+      "upper_pole": 8.01952029935602,
+      "low_pole_weight": 0.4825842586636678,
+      "continuum_weight": 0.4871485095426536,
+      "upper_pole_weight": 0.030267231793673247,
+      "sum_rule_residual": 5.329070518200751e-15,
+      "continuum_quad_error_estimate": 1.5973888878306752e-12,
+      "continuum_only_missing_weight": 0.512851490457341,
+      "analytic_continuation_controls": [
+        {
+          "frequency": 3.2,
+          "eta_1e_7_error": 5.226391619996378e-07,
+          "eta_1e_8_error": 5.226391287222625e-08
+        },
+        {
+          "frequency": 6.4,
+          "eta_1e_7_error": 5.861828747336424e-07,
+          "eta_1e_8_error": 5.861829034798533e-08
+        },
+        {
+          "frequency": 11.2,
+          "eta_1e_7_error": 2.382222650773847e-06,
+          "eta_1e_8_error": 2.3822226507738518e-07
+        }
+      ]
+    },
+    {
+      "omega": 1.0,
+      "gamma_B": 8.0,
+      "omega_1": 2.0,
+      "omega_2": 8.0,
+      "low_pole": 0.5789279015571794,
+      "upper_pole": 8.391491661446448,
+      "low_pole_weight": 0.3266340442953574,
+      "continuum_weight": 0.39597497300518225,
+      "upper_pole_weight": 0.27739098269948204,
+      "sum_rule_residual": 2.1760371282653068e-14,
+      "continuum_quad_error_estimate": 6.189715406890173e-12,
+      "continuum_only_missing_weight": 0.6040250269948395,
+      "analytic_continuation_controls": [
+        {
+          "frequency": 3.2,
+          "eta_1e_7_error": 8.006705132119624e-07,
+          "eta_1e_8_error": 8.006704629036675e-08
+        },
+        {
+          "frequency": 6.4,
+          "eta_1e_7_error": 9.049489743664925e-07,
+          "eta_1e_8_error": 9.049490523420543e-08
+        },
+        {
+          "frequency": 11.2,
+          "eta_1e_7_error": 2.5244453015476943e-06,
+          "eta_1e_8_error": 2.524445301547695e-07
+        }
+      ]
+    },
+    {
+      "omega": 1.5,
+      "gamma_B": 6.0,
+      "omega_1": 3.0,
+      "omega_2": 6.0,
+      "low_pole": 1.151354679015737,
+      "upper_pole": 6.1997201168724025,
+      "low_pole_weight": 0.5666470722280054,
+      "continuum_weight": 0.23484932438798087,
+      "upper_pole_weight": 0.19850360338402884,
+      "sum_rule_residual": 1.509903313490213e-14,
+      "continuum_quad_error_estimate": 3.9686864905519315e-12,
+      "continuum_only_missing_weight": 0.7651506756120342,
+      "analytic_continuation_controls": [
+        {
+          "frequency": 2.4000000000000004,
+          "eta_1e_7_error": 1.4047520113319522e-06,
+          "eta_1e_8_error": 1.4047520113319512e-07
+        },
+        {
+          "frequency": 4.800000000000001,
+          "eta_1e_7_error": 7.324974661057327e-07,
+          "eta_1e_8_error": 7.324974483471821e-08
+        },
+        {
+          "frequency": 8.399999999999999,
+          "eta_1e_7_error": 1.8811861368034594e-06,
+          "eta_1e_8_error": 1.8811861368034612e-07
+        }
+      ]
+    }
+  ],
+  "inherited_band_controls": [
+    {
+      "L": 5.0,
+      "shift": 2.3872167907888207,
+      "total_minus_leading_band_shift": 0.4998926444103904,
+      "printed_revision_16_1_control": 0.499893,
+      "quadrature_error_estimate": 1.3251871781692277e-12,
+      "delta_Z_B": 0.00018969907862483962,
+      "low_pole": 0.9999051639528892,
+      "low_pole_approximation": 0.9999051639532074,
+      "low_pole_weight": 0.999810336899018,
+      "floor_dissipative_rate": 0.0
+    },
+    {
+      "L": 20.0,
+      "shift": 9.549185645724963,
+      "total_minus_leading_band_shift": 0.4998890602112418,
+      "printed_revision_16_1_control": 0.499889,
+      "quadrature_error_estimate": 1.398391940753181e-12,
+      "delta_Z_B": 0.00019098593131662307,
+      "low_pole": 0.9999045207102066,
+      "low_pole_approximation": 0.9999045207105248,
+      "low_pole_weight": 0.9998090505360717,
+      "floor_dissipative_rate": 0.0
+    },
+    {
+      "L": 72.83,
+      "shift": 34.77365257635554,
+      "total_minus_leading_band_shift": 0.49988906020732315,
+      "printed_revision_16_1_control": 0.499889,
+      "quadrature_error_estimate": 1.667111770635682e-12,
+      "delta_Z_B": 0.0001909859317102744,
+      "low_pole": 0.9999045207100099,
+      "low_pole_approximation": 0.9999045207103281,
+      "low_pole_weight": 0.9998090505356785,
+      "floor_dissipative_rate": 0.0
+    }
+  ],
+  "lapse_controls": [
+    {
+      "lapse": 0.7,
+      "coordinate_energy_shift": 6.684429952007473,
+      "proper_time_scaling_error": 8.881784197001252e-16
+    },
+    {
+      "lapse": 0.9,
+      "coordinate_energy_shift": 8.594267081152466,
+      "proper_time_scaling_error": 0.0
+    },
+    {
+      "lapse": 1.0,
+      "coordinate_energy_shift": 9.549185645724963,
+      "proper_time_scaling_error": 0.0
+    },
+    {
+      "lapse": 1.2,
+      "coordinate_energy_shift": 11.459022774869958,
+      "proper_time_scaling_error": 1.7763568394002505e-15
+    },
+    {
+      "lapse": 1.4,
+      "coordinate_energy_shift": 13.368859904014949,
+      "proper_time_scaling_error": 1.7763568394002505e-15
+    }
+  ],
+  "kernel_vertex_controls": [
+    {
+      "control": 0,
+      "logdet_first_variation_error": 2.1604940059205546e-12,
+      "logdet_second_variation_error": 4.819028232017075e-10
+    },
+    {
+      "control": 1,
+      "logdet_first_variation_error": 1.2397860515989123e-12,
+      "logdet_second_variation_error": 8.013442132082105e-10
+    },
+    {
+      "control": 2,
+      "logdet_first_variation_error": 1.2860823517257813e-12,
+      "logdet_second_variation_error": 1.5502010786150322e-10
+    },
+    {
+      "control": 3,
+      "logdet_first_variation_error": 4.386213614537837e-13,
+      "logdet_second_variation_error": 2.547428934462914e-10
+    },
+    {
+      "control": 4,
+      "logdet_first_variation_error": 1.9657331318256865e-12,
+      "logdet_second_variation_error": 8.705317300350401e-10
+    },
+    {
+      "control": 5,
+      "logdet_first_variation_error": 2.0954904478287517e-12,
+      "logdet_second_variation_error": 1.0742512435157892e-09
+    },
+    {
+      "control": 6,
+      "logdet_first_variation_error": 2.802202914153895e-12,
+      "logdet_second_variation_error": 9.009877288690404e-10
+    },
+    {
+      "control": 7,
+      "logdet_first_variation_error": 4.811151477213116e-12,
+      "logdet_second_variation_error": 5.674855585446892e-10
+    },
+    {
+      "control": 8,
+      "logdet_first_variation_error": 1.3886669592011458e-12,
+      "logdet_second_variation_error": 6.039812261438016e-10
+    },
+    {
+      "control": 9,
+      "logdet_first_variation_error": 5.639932965095795e-13,
+      "logdet_second_variation_error": 1.8293845605033e-11
+    },
+    {
+      "control": 10,
+      "logdet_first_variation_error": 2.3455681841255682e-12,
+      "logdet_second_variation_error": 1.9314241872514515e-10
+    },
+    {
+      "control": 11,
+      "logdet_first_variation_error": 5.008798931172009e-12,
+      "logdet_second_variation_error": 7.431957757542129e-10
+    },
+    {
+      "control": 12,
+      "logdet_first_variation_error": 2.0730084315800923e-12,
+      "logdet_second_variation_error": 7.084917791333467e-10
+    },
+    {
+      "control": 13,
+      "logdet_first_variation_error": 7.095435350379375e-13,
+      "logdet_second_variation_error": 6.530497601020535e-10
+    },
+    {
+      "control": 14,
+      "logdet_first_variation_error": 3.088529432204723e-12,
+      "logdet_second_variation_error": 2.2320145731669072e-10
+    },
+    {
+      "control": 15,
+      "logdet_first_variation_error": 3.3860414472286493e-13,
+      "logdet_second_variation_error": 6.103745286978324e-11
+    },
+    {
+      "control": 16,
+      "logdet_first_variation_error": 1.1233930452547725e-12,
+      "logdet_second_variation_error": 8.36854197050485e-10
+    },
+    {
+      "control": 17,
+      "logdet_first_variation_error": 9.826861546713417e-14,
+      "logdet_second_variation_error": 5.740061204129177e-10
+    },
+    {
+      "control": 18,
+      "logdet_first_variation_error": 1.1649570197391768e-12,
+      "logdet_second_variation_error": 4.4180351044253996e-10
+    },
+    {
+      "control": 19,
+      "logdet_first_variation_error": 2.383648833870211e-13,
+      "logdet_second_variation_error": 5.142533066049282e-10
+    },
+    {
+      "control": 20,
+      "logdet_first_variation_error": 1.9942936191341687e-12,
+      "logdet_second_variation_error": 4.2131428901193146e-10
+    },
+    {
+      "control": 21,
+      "logdet_first_variation_error": 8.504308368628699e-13,
+      "logdet_second_variation_error": 3.8383432543476204e-10
+    },
+    {
+      "control": 22,
+      "logdet_first_variation_error": 1.7055246104291655e-12,
+      "logdet_second_variation_error": 4.3578903680119296e-10
+    },
+    {
+      "control": 23,
+      "logdet_first_variation_error": 7.783773625646973e-13,
+      "logdet_second_variation_error": 6.238620731124911e-12
+    }
+  ],
+  "energy_gamma_derivative": 3.183040818313154,
+  "energy_gamma_derivative_error": 3.4061642395499803e-13,
+  "metric_curvature_counterexamples": [
+    {
+      "b_X": -0.5,
+      "energy_second_X_derivative": -4.774561227487428,
+      "predicted_energy_second_X_derivative": -4.774561227469731,
+      "local_C2_shift_per_mode_density": 4.774561227469731
+    },
+    {
+      "b_X": 0.0,
+      "energy_second_X_derivative": 2.590520390792032e-12,
+      "predicted_energy_second_X_derivative": 0.0,
+      "local_C2_shift_per_mode_density": -0.0
+    },
+    {
+      "b_X": 0.5,
+      "energy_second_X_derivative": 4.774561227482618,
+      "predicted_energy_second_X_derivative": 4.774561227469731,
+      "local_C2_shift_per_mode_density": -4.774561227469731
+    }
+  ],
+  "closed_expansion_control": {
+    "H": 0.2,
+    "omega": 1.0,
+    "bath_coupling": 0.0,
+    "points": 101,
+    "max_symplectic_residual": 1.4105968925334242e-14,
+    "max_purity_weight_error": 2.220446049250313e-16,
+    "rows": [
+      {
+        "t": 0.0,
+        "coordinate_response": 1.0,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 0.0
+      },
+      {
+        "t": 0.1,
+        "coordinate_response": 0.9951025846177516,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 0.2,
+        "coordinate_response": 0.9808400407960061,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.329024893422755e-17
+      },
+      {
+        "t": 0.30000000000000004,
+        "coordinate_response": 0.9578960668256484,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 0.4,
+        "coordinate_response": 0.926998736507639,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 8.022375221454527e-18
+      },
+      {
+        "t": 0.5,
+        "coordinate_response": 0.8889108541914547,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 2.008529234028962e-17
+      },
+      {
+        "t": 0.6000000000000001,
+        "coordinate_response": 0.8444205346815523,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 0.7000000000000001,
+        "coordinate_response": 0.7943320862709834,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 0.8,
+        "coordinate_response": 0.7394572676641632,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 3.725800706099165e-17
+      },
+      {
+        "t": 0.9,
+        "coordinate_response": 0.6806069818040286,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 1.0,
+        "coordinate_response": 0.6185834617120716,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 3.303157906362423e-17
+      },
+      {
+        "t": 1.1,
+        "coordinate_response": 0.5541729954690104,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 1.2000000000000002,
+        "coordinate_response": 0.4881392294908693,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.9506016649272405e-17
+      },
+      {
+        "t": 1.3,
+        "coordinate_response": 0.4212170813668191,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 1.4000000000000001,
+        "coordinate_response": 0.3541072857929129,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 1.5,
+        "coordinate_response": 0.2874715896256618,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 1.6,
+        "coordinate_response": 0.2219286048511907,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 1.7000000000000002,
+        "coordinate_response": 0.15805032137313652,
+        "symplectic_eigenvalue": 0.4999999999999998,
+        "symplectic_residual": 4.440892098500626e-16
+      },
+      {
+        "t": 1.8,
+        "coordinate_response": 0.09635927501281442,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 1.9000000000000001,
+        "coordinate_response": 0.03732636002929746,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.0811030075824585e-16
+      },
+      {
+        "t": 2.0,
+        "coordinate_response": -0.01863073016070307,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 1.894746233788621e-16
+      },
+      {
+        "t": 2.1,
+        "coordinate_response": -0.07114845552504252,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 2.2,
+        "coordinate_response": -0.119917801316507,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 1.2187989004886948e-16
+      },
+      {
+        "t": 2.3000000000000003,
+        "coordinate_response": -0.16468409953866,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.880703117074601e-16
+      },
+      {
+        "t": 2.4000000000000004,
+        "coordinate_response": -0.2052463337633792,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 2.5,
+        "coordinate_response": -0.2414559641290911,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 2.6,
+        "coordinate_response": -0.2732153118571747,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.9112869529319214e-16
+      },
+      {
+        "t": 2.7,
+        "coordinate_response": -0.30047554460486864,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 2.8000000000000003,
+        "coordinate_response": -0.32323430543786136,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 2.9000000000000004,
+        "coordinate_response": -0.3415330291703404,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.327214174915899e-16
+      },
+      {
+        "t": 3.0,
+        "coordinate_response": -0.35545399030447655,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 8.181412437501547e-17
+      },
+      {
+        "t": 3.1,
+        "coordinate_response": -0.3651171268283396,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 5.36915434965089e-17
+      },
+      {
+        "t": 3.2,
+        "coordinate_response": -0.37067668372749235,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 3.3000000000000003,
+        "coordinate_response": -0.37231771925996093,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 3.060511215363801e-18
+      },
+      {
+        "t": 3.4000000000000004,
+        "coordinate_response": -0.3702525158681556,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 3.5,
+        "coordinate_response": -0.3647169360876089,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 8.125527832425801e-17
+      },
+      {
+        "t": 3.6,
+        "coordinate_response": -0.35596676199542676,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.317322248916506e-16
+      },
+      {
+        "t": 3.7,
+        "coordinate_response": -0.3442740546564189,
+        "symplectic_eigenvalue": 0.5000000000000001,
+        "symplectic_residual": 8.7674337913712e-17
+      },
+      {
+        "t": 3.8000000000000003,
+        "coordinate_response": -0.3299235677077919,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.9216799892070624e-16
+      },
+      {
+        "t": 3.9000000000000004,
+        "coordinate_response": -0.3132092467100517,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 3.3306690738754696e-16
+      },
+      {
+        "t": 4.0,
+        "coordinate_response": -0.29443084321816687,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 3.66362992492242e-16
+      },
+      {
+        "t": 4.1000000000000005,
+        "coordinate_response": -0.2738906697283513,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 4.2,
+        "coordinate_response": -0.2518905187664753,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 4.3,
+        "coordinate_response": -0.22872876643737766,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 4.4,
+        "coordinate_response": -0.20469767778219491,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1592789571945148e-16
+      },
+      {
+        "t": 4.5,
+        "coordinate_response": -0.18008092832349412,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.0964208855905465e-16
+      },
+      {
+        "t": 4.6000000000000005,
+        "coordinate_response": -0.15515135324403603,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 4.7,
+        "coordinate_response": -0.13016893277089514,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 4.800000000000001,
+        "coordinate_response": -0.10537901954679534,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 4.9,
+        "coordinate_response": -0.0810108110870723,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 3.9264966088724867e-16
+      },
+      {
+        "t": 5.0,
+        "coordinate_response": -0.05727606786342995,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 3.9411167590477445e-16
+      },
+      {
+        "t": 5.1000000000000005,
+        "coordinate_response": -0.034368075142103494,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.7229119675880371e-16
+      },
+      {
+        "t": 5.2,
+        "coordinate_response": -0.012460844449188874,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 5.300000000000001,
+        "coordinate_response": 0.008291451547611784,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 6.603626667551467e-16
+      },
+      {
+        "t": 5.4,
+        "coordinate_response": 0.02775481885352179,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 5.324435389731313e-16
+      },
+      {
+        "t": 5.5,
+        "coordinate_response": 0.04581556648270635,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.6293488917987572e-15
+      },
+      {
+        "t": 5.6000000000000005,
+        "coordinate_response": 0.06238022665847406,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.7738308868280366e-15
+      },
+      {
+        "t": 5.7,
+        "coordinate_response": 0.07737528353949318,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 1.1120023573733735e-15
+      },
+      {
+        "t": 5.800000000000001,
+        "coordinate_response": 0.09074672425336884,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.3545902479847686e-15
+      },
+      {
+        "t": 5.9,
+        "coordinate_response": 0.10245942693958647,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.0662903867764147e-15
+      },
+      {
+        "t": 6.0,
+        "coordinate_response": 0.11249640122831689,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 6.624771547592935e-16
+      },
+      {
+        "t": 6.1000000000000005,
+        "coordinate_response": 0.12085789711424842,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 1.6241840167729408e-16
+      },
+      {
+        "t": 6.2,
+        "coordinate_response": 0.12756039853151396,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.0799261086510819e-16
+      },
+      {
+        "t": 6.300000000000001,
+        "coordinate_response": 0.13263551810433044,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 8.021492089969535e-16
+      },
+      {
+        "t": 6.4,
+        "coordinate_response": 0.13612880954694673,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 6.5,
+        "coordinate_response": 0.13809851402576934,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 6.6000000000000005,
+        "coordinate_response": 0.13861425648697093,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 6.7,
+        "coordinate_response": 0.13775570750615382,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 3.3306690738754696e-16
+      },
+      {
+        "t": 6.800000000000001,
+        "coordinate_response": 0.13561122564505554,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 5.543416122508544e-17
+      },
+      {
+        "t": 6.9,
+        "coordinate_response": 0.13227649461666777,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.8791645920346422e-17
+      },
+      {
+        "t": 7.0,
+        "coordinate_response": 0.12785316877763758,
+        "symplectic_eigenvalue": 0.5000000000000001,
+        "symplectic_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 7.1000000000000005,
+        "coordinate_response": 0.12244753959878765,
+        "symplectic_eigenvalue": 0.5000000000000001,
+        "symplectic_residual": 1.7571074607889086e-15
+      },
+      {
+        "t": 7.2,
+        "coordinate_response": 0.11616923482442078,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 1.6424605318788365e-15
+      },
+      {
+        "t": 7.300000000000001,
+        "coordinate_response": 0.10912996103208998,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.0638327429273864e-15
+      },
+      {
+        "t": 7.4,
+        "coordinate_response": 0.10144229925982311,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 5.592209562316354e-16
+      },
+      {
+        "t": 7.5,
+        "coordinate_response": 0.09321856229019299,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.312232548886283e-15
+      },
+      {
+        "t": 7.6000000000000005,
+        "coordinate_response": 0.08456972108247655,
+        "symplectic_eigenvalue": 0.4999999999999998,
+        "symplectic_residual": 1.7391539158060478e-15
+      },
+      {
+        "t": 7.7,
+        "coordinate_response": 0.07560440673730787,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 1.550476637924446e-15
+      },
+      {
+        "t": 7.800000000000001,
+        "coordinate_response": 0.06642799327392555,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 1.449042954673043e-16
+      },
+      {
+        "t": 7.9,
+        "coordinate_response": 0.05714176540892564,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 4.3963196745251456e-17
+      },
+      {
+        "t": 8.0,
+        "coordinate_response": 0.04784217445715005,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 4.643108804510435e-16
+      },
+      {
+        "t": 8.1,
+        "coordinate_response": 0.03862018443902487,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1695745326822854e-15
+      },
+      {
+        "t": 8.200000000000001,
+        "coordinate_response": 0.02956070948246821,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 3.299826763402461e-15
+      },
+      {
+        "t": 8.3,
+        "coordinate_response": 0.020742142658766064,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 3.5773327120563407e-16
+      },
+      {
+        "t": 8.4,
+        "coordinate_response": 0.012235975496981938,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 5.715849651853283e-15
+      },
+      {
+        "t": 8.5,
+        "coordinate_response": 0.0041065065860783,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 4.315806565619569e-15
+      },
+      {
+        "t": 8.6,
+        "coordinate_response": -0.0035893630973878156,
+        "symplectic_eigenvalue": 0.5000000000000001,
+        "symplectic_residual": 2.8933445488344294e-16
+      },
+      {
+        "t": 8.700000000000001,
+        "coordinate_response": -0.010802251201626683,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 4.125411435208203e-15
+      },
+      {
+        "t": 8.8,
+        "coordinate_response": -0.017490335050449286,
+        "symplectic_eigenvalue": 0.5000000000000001,
+        "symplectic_residual": 8.233609975630995e-15
+      },
+      {
+        "t": 8.9,
+        "coordinate_response": -0.023619316991069835,
+        "symplectic_eigenvalue": 0.4999999999999999,
+        "symplectic_residual": 1.2212570466421319e-14
+      },
+      {
+        "t": 9.0,
+        "coordinate_response": -0.029162318783526178,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 4.8240187398930345e-15
+      },
+      {
+        "t": 9.1,
+        "coordinate_response": -0.034099710188207635,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.2179123342388631e-14
+      },
+      {
+        "t": 9.200000000000001,
+        "coordinate_response": -0.03841887724582206,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.3177403856101157e-14
+      },
+      {
+        "t": 9.3,
+        "coordinate_response": -0.04211393600902082,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 1.4105968925334242e-14
+      },
+      {
+        "t": 9.4,
+        "coordinate_response": -0.04518539767851238,
+        "symplectic_eigenvalue": 0.5,
+        "symplectic_residual": 2.4853422415084723e-15
+      },
+      {
+        "t": 9.5,
+        "coordinate_response": -0.047639791221096364,
+        "symplectic_eigenvalue": 0.5000000000000001,
+        "symplectic_residual": 3.193096651446922e-15
+      },
+      {
+        "t": 9.600000000000001,
+        "coordinate_response": -0.049489249605464934,
+        "symplectic_eigenvalue": 0.49999999999999983,
+        "symplectic_residual": 2.3389800362596696e-15
+      },
+      {
+        "t": 9.700000000000001,
+        "coordinate_response": -0.050751065787119354,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 6.4903253440513e-16
+      },
+      {
+        "t": 9.8,
+        "coordinate_response": -0.05144722451005836,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 6.320500727696004e-17
+      },
+      {
+        "t": 9.9,
+        "coordinate_response": -0.051603915874064855,
+        "symplectic_eigenvalue": 0.49999999999999994,
+        "symplectic_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 10.0,
+        "coordinate_response": -0.051251036446819956,
+        "symplectic_eigenvalue": 0.5000000000000001,
+        "symplectic_residual": 3.0910855366036993e-15
+      }
+    ]
+  },
+  "max_errors": {
+    "spectral_sum_rule": 8.072431612049513e-13,
+    "kernel_first_variation": 5.008798931172009e-12,
+    "kernel_second_variation": 1.0742512435157892e-09,
+    "lapse_scaling": 1.7763568394002505e-15,
+    "metric_curvature_counterexample": 1.7696955012524995e-11
+  },
+  "status": {
+    "band_strength_vs_floor_damping": "Separated: positive band strength gives zero on-shell damping below the hard gap",
+    "canonical_spectral_sum_rule": "Verified only after isolated poles and continuum are included",
+    "bound_mode_occupation": "OPEN; not selected by relaxation into the gapped bath",
+    "physical_metric_vertices_and_mode_density": "OPEN",
+    "compression_C2": "OPEN; identical background spectra admit different second metric variations",
+    "continuum_PSD8": "OPEN; the finite-band control is not a complete IHD continuum normalization"
+  }
+}

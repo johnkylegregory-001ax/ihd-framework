@@ -1,0 +1,368 @@
+{
+  "study": "IHD-WEB-035",
+  "date_pacific": "2026-12-17",
+  "scope": "Measure-preserving log bins and an explicitly specified ground-shift allocation",
+  "symbolic_residuals": {
+    "log_jacobian": "0",
+    "ratio_independent_of_reference": "0",
+    "uniform_coupling_allocation": "0",
+    "first_order_integral_primitive": "0",
+    "first_order_integral_limit": "0"
+  },
+  "canonical_controls": [
+    {
+      "control": 0,
+      "bins_per_decade": 10,
+      "bins": 7,
+      "continuum_weight": 0.35830801681392577,
+      "coordinate_integral_residual": 7.977507543444062e-13,
+      "complete_weight": 0.9999999999999906,
+      "sum_rule_residual": 9.43689570931383e-15,
+      "midpoint_absolute_error": 0.0006823581829692449
+    },
+    {
+      "control": 0,
+      "bins_per_decade": 30,
+      "bins": 19,
+      "continuum_weight": 0.35830801681392555,
+      "coordinate_integral_residual": 7.975287097394812e-13,
+      "complete_weight": 0.9999999999999903,
+      "sum_rule_residual": 9.658940314238862e-15,
+      "midpoint_absolute_error": 0.0008928097982868199
+    },
+    {
+      "control": 0,
+      "bins_per_decade": 100,
+      "bins": 61,
+      "continuum_weight": 0.358308016813928,
+      "coordinate_integral_residual": 7.999712003936565e-13,
+      "complete_weight": 0.9999999999999928,
+      "sum_rule_residual": 7.216449660063518e-15,
+      "midpoint_absolute_error": 0.0005051880906761785
+    },
+    {
+      "control": 0,
+      "bins_per_decade": 300,
+      "bins": 181,
+      "continuum_weight": 0.3583080168139254,
+      "coordinate_integral_residual": 7.973621762857874e-13,
+      "complete_weight": 0.9999999999999901,
+      "sum_rule_residual": 9.880984919163893e-15,
+      "midpoint_absolute_error": 0.00038241976681274714
+    },
+    {
+      "control": 1,
+      "bins_per_decade": 10,
+      "bins": 7,
+      "continuum_weight": 0.4871485095426468,
+      "coordinate_integral_residual": 6.772360450213455e-15,
+      "complete_weight": 0.9999999999999879,
+      "sum_rule_residual": 1.2101430968414206e-14,
+      "midpoint_absolute_error": 0.010983279342648367
+    },
+    {
+      "control": 1,
+      "bins_per_decade": 30,
+      "bins": 19,
+      "continuum_weight": 0.4871485095426452,
+      "coordinate_integral_residual": 8.382183835919932e-15,
+      "complete_weight": 0.9999999999999863,
+      "sum_rule_residual": 1.3655743202889425e-14,
+      "midpoint_absolute_error": 0.003411846525848805
+    },
+    {
+      "control": 1,
+      "bins_per_decade": 100,
+      "bins": 61,
+      "continuum_weight": 0.48714850954264854,
+      "coordinate_integral_residual": 5.051514762044462e-15,
+      "complete_weight": 0.9999999999999897,
+      "sum_rule_residual": 1.0325074129013956e-14,
+      "midpoint_absolute_error": 0.00021303717896342667
+    },
+    {
+      "control": 1,
+      "bins_per_decade": 300,
+      "bins": 181,
+      "continuum_weight": 0.48714850954264666,
+      "coordinate_integral_residual": 6.938893903907228e-15,
+      "complete_weight": 0.9999999999999877,
+      "sum_rule_residual": 1.2323475573339238e-14,
+      "midpoint_absolute_error": 0.00034721161639150733
+    },
+    {
+      "control": 2,
+      "bins_per_decade": 10,
+      "bins": 7,
+      "continuum_weight": 0.3959749730051629,
+      "coordinate_integral_residual": 1.9373391779708982e-14,
+      "complete_weight": 1.0000000000000022,
+      "sum_rule_residual": 2.220446049250313e-15,
+      "midpoint_absolute_error": 0.0029517843441072555
+    },
+    {
+      "control": 2,
+      "bins_per_decade": 30,
+      "bins": 19,
+      "continuum_weight": 0.3959749730051632,
+      "coordinate_integral_residual": 1.9040324872321435e-14,
+      "complete_weight": 1.0000000000000027,
+      "sum_rule_residual": 2.6645352591003757e-15,
+      "midpoint_absolute_error": 0.0022580485936615213
+    },
+    {
+      "control": 2,
+      "bins_per_decade": 100,
+      "bins": 61,
+      "continuum_weight": 0.39597497300516543,
+      "coordinate_integral_residual": 1.6819878823071122e-14,
+      "complete_weight": 1.0000000000000049,
+      "sum_rule_residual": 4.884981308350689e-15,
+      "midpoint_absolute_error": 0.0005330421905311855
+    },
+    {
+      "control": 2,
+      "bins_per_decade": 300,
+      "bins": 181,
+      "continuum_weight": 0.3959749730051644,
+      "coordinate_integral_residual": 1.787459069646502e-14,
+      "complete_weight": 1.0000000000000038,
+      "sum_rule_residual": 3.774758283725532e-15,
+      "midpoint_absolute_error": 0.0001488420519473732
+    },
+    {
+      "control": 3,
+      "bins_per_decade": 10,
+      "bins": 4,
+      "continuum_weight": 0.2348493243879655,
+      "coordinate_integral_residual": 1.5376588891058418e-14,
+      "complete_weight": 0.9999999999999997,
+      "sum_rule_residual": 3.3306690738754696e-16,
+      "midpoint_absolute_error": 0.0017934350281127998
+    },
+    {
+      "control": 3,
+      "bins_per_decade": 30,
+      "bins": 10,
+      "continuum_weight": 0.23484932438796516,
+      "coordinate_integral_residual": 1.5709655798445965e-14,
+      "complete_weight": 0.9999999999999993,
+      "sum_rule_residual": 6.661338147750939e-16,
+      "midpoint_absolute_error": 0.002508061896983327
+    },
+    {
+      "control": 3,
+      "bins_per_decade": 100,
+      "bins": 31,
+      "continuum_weight": 0.2348493243879689,
+      "coordinate_integral_residual": 1.1962653090336062e-14,
+      "complete_weight": 1.000000000000003,
+      "sum_rule_residual": 3.1086244689504383e-15,
+      "midpoint_absolute_error": 0.0007254726646020171
+    },
+    {
+      "control": 3,
+      "bins_per_decade": 300,
+      "bins": 91,
+      "continuum_weight": 0.2348493243879666,
+      "coordinate_integral_residual": 1.426636586643326e-14,
+      "complete_weight": 1.0000000000000009,
+      "sum_rule_residual": 8.881784197001252e-16,
+      "midpoint_absolute_error": 0.00016047660899348726
+    }
+  ],
+  "reference_checks": [
+    {
+      "control": 0,
+      "reference_ratio": 1e-08,
+      "integral_error": 8.328338019225612e-13
+    },
+    {
+      "control": 0,
+      "reference_ratio": 1.0,
+      "integral_error": 7.975287097394812e-13
+    },
+    {
+      "control": 0,
+      "reference_ratio": 100000000.0,
+      "integral_error": 7.506217869490683e-13
+    },
+    {
+      "control": 1,
+      "reference_ratio": 1e-08,
+      "integral_error": 4.701794509287538e-14
+    },
+    {
+      "control": 1,
+      "reference_ratio": 1.0,
+      "integral_error": 8.382183835919932e-15
+    },
+    {
+      "control": 1,
+      "reference_ratio": 100000000.0,
+      "integral_error": 2.4147350785597155e-14
+    },
+    {
+      "control": 2,
+      "reference_ratio": 1e-08,
+      "integral_error": 1.0769163338864018e-14
+    },
+    {
+      "control": 2,
+      "reference_ratio": 1.0,
+      "integral_error": 1.9040324872321435e-14
+    },
+    {
+      "control": 2,
+      "reference_ratio": 100000000.0,
+      "integral_error": 8.992806499463768e-15
+    },
+    {
+      "control": 3,
+      "reference_ratio": 1e-08,
+      "integral_error": 2.6700863742235015e-14
+    },
+    {
+      "control": 3,
+      "reference_ratio": 1.0,
+      "integral_error": 1.5709655798445965e-14
+    },
+    {
+      "control": 3,
+      "reference_ratio": 100000000.0,
+      "integral_error": 1.1407541578023483e-14
+    }
+  ],
+  "natural_log_continuum_residual": 1.5053458479741266e-10,
+  "energy_controls": [
+    {
+      "control": "scaled",
+      "bins_per_decade": 10,
+      "bins": 7,
+      "exact_shift": 0.6252524054245947,
+      "allocated_sum": 0.6252524054245948,
+      "allocation_sum_residual": 1.1102230246251565e-16,
+      "linear_sum_residual": 1.1102230246251565e-16,
+      "first_order_shift": 0.6993983051321196,
+      "leading_log_shift": 0.8825424006106064,
+      "leading_per_decade": 1.4658711977588557,
+      "determinant_quad_error_estimate": 2.7310973895744745e-12
+    },
+    {
+      "control": "scaled",
+      "bins_per_decade": 30,
+      "bins": 19,
+      "exact_shift": 0.6252524054245947,
+      "allocated_sum": 0.6252524054245948,
+      "allocation_sum_residual": 1.1102230246251565e-16,
+      "linear_sum_residual": 2.220446049250313e-16,
+      "first_order_shift": 0.6993983051321196,
+      "leading_log_shift": 0.8825424006106064,
+      "leading_per_decade": 1.4658711977588557,
+      "determinant_quad_error_estimate": 2.7310973895744745e-12
+    },
+    {
+      "control": "scaled",
+      "bins_per_decade": 100,
+      "bins": 61,
+      "exact_shift": 0.6252524054245947,
+      "allocated_sum": 0.6252524054245946,
+      "allocation_sum_residual": 1.1102230246251565e-16,
+      "linear_sum_residual": 6.661338147750939e-16,
+      "first_order_shift": 0.6993983051321196,
+      "leading_log_shift": 0.8825424006106064,
+      "leading_per_decade": 1.4658711977588557,
+      "determinant_quad_error_estimate": 2.7310973895744745e-12
+    },
+    {
+      "control": "wide",
+      "bins_per_decade": 1,
+      "bins": 32,
+      "exact_shift": 34.86841406609223,
+      "allocated_sum": 34.868414066092235,
+      "allocation_sum_residual": 7.105427357601002e-15,
+      "linear_sum_residual": 0.0,
+      "first_order_shift": 34.86847726178914,
+      "leading_log_shift": 34.868525005884905,
+      "leading_per_decade": 1.0994033983191418,
+      "determinant_quad_error_estimate": 1.6680967745790005e-12
+    },
+    {
+      "control": "wide",
+      "bins_per_decade": 3,
+      "bins": 96,
+      "exact_shift": 34.86841406609223,
+      "allocated_sum": 34.86841406609223,
+      "allocation_sum_residual": 0.0,
+      "linear_sum_residual": 0.0,
+      "first_order_shift": 34.86847726178914,
+      "leading_log_shift": 34.868525005884905,
+      "leading_per_decade": 1.0994033983191418,
+      "determinant_quad_error_estimate": 1.6680967745790005e-12
+    },
+    {
+      "control": "wide",
+      "bins_per_decade": 10,
+      "bins": 318,
+      "exact_shift": 34.86841406609223,
+      "allocated_sum": 34.86841406609223,
+      "allocation_sum_residual": 0.0,
+      "linear_sum_residual": 0.0,
+      "first_order_shift": 34.86847726178914,
+      "leading_log_shift": 34.868525005884905,
+      "leading_per_decade": 1.0994033983191418,
+      "determinant_quad_error_estimate": 1.6680967745790005e-12
+    }
+  ],
+  "allocation_paths": {
+    "uniform": {
+      "lower": 0.2859784407966447,
+      "upper": 0.3392739646279501
+    },
+    "lower_first": {
+      "lower": 0.30178529476933386,
+      "upper": 0.32346711065526085
+    },
+    "upper_first": {
+      "lower": 0.2698308280546062,
+      "upper": 0.35542157736998853
+    }
+  },
+  "accepted_width": {
+    "natural_log": 73.028468,
+    "decades": 31.715860674248205,
+    "source": "corpus/CURRENT_STATUS.md"
+  },
+  "grid_examples": [
+    {
+      "bins_per_decade": 1,
+      "fractional_width": 9.0
+    },
+    {
+      "bins_per_decade": 10,
+      "fractional_width": 0.2589254117941673
+    },
+    {
+      "bins_per_decade": 100,
+      "fractional_width": 0.0232929922807541
+    },
+    {
+      "bins_per_decade": 1000,
+      "fractional_width": 0.0023052380778996184
+    }
+  ],
+  "max_errors": {
+    "canonical_coordinate_change": 7.999712003936565e-13,
+    "canonical_sum_rule": 1.3655743202889425e-14,
+    "reference_change": 8.328338019225612e-13,
+    "energy_allocation_sum": 7.105427357601002e-15
+  },
+  "open_inputs": [
+    "Physical mode measure",
+    "Bound-sector state and full N/M covariance",
+    "Metric coupling and compression response",
+    "Band-strength normalization",
+    "Full continuum PSD-8"
+  ],
+  "interpretation": "Changing coordinates and specifying an allocation do not select a physical state or a measured energy spectrum"
+}

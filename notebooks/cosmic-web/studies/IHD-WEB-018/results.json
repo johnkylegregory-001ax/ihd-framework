@@ -1,0 +1,148 @@
+{
+  "study": "IHD-WEB-018",
+  "passed": 27,
+  "total": 27,
+  "checks": [
+    {
+      "name": "proper phase-space Jacobian",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "radial physical mode measure",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "complete action covariance Hermitian",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "complete action covariance quantum lower bound",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "action covariance energy trace",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Q-P coherences retained",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "Hamiltonian number-conserving vertex",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "passive control has no pair vertex",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "weighted coherence response vs full covariance",
+      "passed": true,
+      "error": 2.2297831789216227e-14
+    },
+    {
+      "name": "flat weights commute with all passive vertices",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "stationary weights give zero diagonal linear source",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "accessibility stiffness Frechet derivative",
+      "passed": true,
+      "error": 2.1555174312126724e-11
+    },
+    {
+      "name": "energy square-root Sylvester derivative",
+      "passed": true,
+      "error": 1.8308321872440025e-11
+    },
+    {
+      "name": "Sylvester equation",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "spectral derivative vs Hamiltonian vertex ratio",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "vertices agree on diagonal",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "off-diagonal distinction nonzero",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "TT spatial vertex transverse",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "TT spatial vertex independent of longitudinal offset",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "scalar Laplacian vertex including measure",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "half-density spatial derivative vs direct metric operator",
+      "passed": true,
+      "error": 7.10541975618659e-10
+    },
+    {
+      "name": "varied spatial operator self-adjoint",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "native TT coefficient at spectral minimum",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "curvature-scalar stiffness vertex survives at minimum",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "isotropic null waves have pressure one third energy",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "freely propagating wave energy scales a^-4",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "equal energy per log bin demands varying covariance",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "conditional_native_vertex": {
+    "E_star": 1.3,
+    "H": 0.7,
+    "lambda_min": 0.9099999999999999
+  },
+  "status": "Finite covariance/operator identities and conditional spatial vertices; no complete native spatial action or mass fit."
+}
