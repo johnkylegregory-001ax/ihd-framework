@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-054: What Euclid should see},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-054}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-054\par}\vspace{3pt}{\large What the Euclid Telescope Should See\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Purpose}
+Euclid opened its first data release on 12 November 2026. The parts needed for cosmology are announced for 16 June 2027. This document writes down what the IHD curve predicts for them, on 25 December 2026. Euclid's galaxies lie at $0.9<z<1.8$, where IHD-CAL-036 found the Gamma Energy Floor least well measured.
+
+\section{Predictions}
+\begin{table}[!ht]
+\centering\small
+\caption{Twelve numbers from the IHD curve that Planck alone sets (IHD-CAL-021), $r_d=147.35$ Mpc. Errors are those Planck leaves.}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Redshift bin & $D_M/r_d$ & $D_H/r_d$ & $f\sigma_8$ & $\Omega_I(z)$\\
+\midrule
+0.9--1.1 ($z=1.00$) & $23.00\pm0.02$ & $16.86\pm0.01$ & $0.430\pm0.001$ & 0.221\\
+1.1--1.3 ($z=1.20$) & $26.19\pm0.02$ & $15.03\pm0.01$ & $0.408\pm0.001$ & 0.176\\
+1.3--1.5 ($z=1.40$) & $29.03\pm0.02$ & $13.47\pm0.01$ & $0.386\pm0.001$ & 0.141\\
+1.5--1.8 ($z=1.65$) & $32.19\pm0.02$ & $11.82\pm0.01$ & $0.359\pm0.001$ & 0.109\\
+\bottomrule
+\end{tabular}
+\end{table}
+$D_M$ is the distance across the sky, $D_H=c/H$ the distance along the line of sight, $f\sigma_8$ the growth of structure.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-054_fig1.png}
+\caption{Difference from the IHD curve. Boxes: expected Euclid errors for the first release and the full survey. Points: DESI DR2 distances, SDSS and DESI DR1 growth. Dashed: a floor that moves.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Expected errors per bin in percent, first release / full survey, and what the line-of-sight distance alone says about the floor.}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+$z$ & $D_M/r_d$ & $D_H/r_d$ & $f\sigma_8$ & $\rho_I/\varepsilon_I$\\
+\midrule
+1.00 & 1.8 / 0.6 & 3.0 / 1.1 & 4.7 / 1.7 & 27 / 10\\
+1.20 & 1.7 / 0.6 & 2.9 / 1.1 & 4.9 / 1.8 & 33 / 12\\
+1.40 & 1.9 / 0.7 & 3.0 / 1.1 & 5.4 / 2.0 & 42 / 16\\
+1.65 & 1.9 / 0.7 & 2.9 / 1.1 & 5.4 / 2.0 & 53 / 20\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{What would count}
+\begin{itemize}
+\item \textbf{Agreement} means that the twelve values scatter around the curve as their errors allow.
+\item \textbf{The first release will not decide} whether the floor moves. The changing fit to DESI DR2, Planck and Pantheon+ ($w_0=-0.85$, $w_a=-0.52$) differs from IHD by under 1\% in distance here. The first release would show that at $0.8\sigma$, the full survey at $2.2\sigma$.
+\item \textbf{A limit for failure} is not set in this document. That choice belongs to the author.
+\end{itemize}
+
+\section{Limits}
+\begin{itemize}
+\item The errors are an ideal forecast, for 1,900 and 14,000 square degrees. The galaxy densities are those of Euclid Collaboration 2020 (arXiv:1910.09273). Real errors can be larger. The density of usable galaxies in the first release is not yet public.
+\item Euclid may publish other bins. The script gives the prediction for any redshift.
+\item The growth values assume that structure grows as in general relativity on the IHD curve (IHD-CAL-025).
+\item $\Lambda$CDM fitted to Planck predicts nearly the same numbers. Agreement would support both.
+\item The curve holds the floor at $\pi^2/4$, chosen after earlier Planck and DESI results. Euclid's results are new to it.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-054\_What\_Euclid\_Should\_See.py}, with results in \texttt{IHD-CAL-054\_results.json}. \textbf{Data.} IHD-CAL-021, 025 and 036. Release dates: arXiv:2611.16510 and euclid.caltech.edu.\par}
+\end{document}

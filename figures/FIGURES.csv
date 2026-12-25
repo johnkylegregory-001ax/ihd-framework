@@ -517,6 +517,10 @@ calibration,IHD-CAL-047,python,figures/calibration/IHD-CAL-047_fig1.png,682338,4
 calibration,IHD-CAL-048,python,figures/calibration/IHD-CAL-048_fig1.png,623484,23195c7da514fa8cd11f1f163b6d3a82f98aadd22ff1d39e79bef91f20d258dc
 calibration,IHD-CAL-049,python,figures/calibration/IHD-CAL-049_fig1.png,429874,2fbf310905729c7933869d221f53d80f6fd1e41e3963aa8d4832e46a14303c3e
 calibration,IHD-CAL-050,python,figures/calibration/IHD-CAL-050_fig1.png,431185,3e10b183c951b88a1523a0362ece3dbfef41367dd038bf57c5633405888eeb5b
+calibration,IHD-CAL-051,python,figures/calibration/IHD-CAL-051_fig1.png,445216,ff33ee03ba30f07ef58c4a4ced4f2424757ec6ef620113f0665cffda5c6b4f54
+calibration,IHD-CAL-052,python,figures/calibration/IHD-CAL-052_fig1.png,383388,2de3930c218dd166100d1e449f24d6aa4fe58e6e3cb19d80448bf0facc4695ac
+calibration,IHD-CAL-053,python,figures/calibration/IHD-CAL-053_fig1.png,461299,204e7f339c944f691b7e408627be7b473b6884a6591e37557a2a01aa1152c956
+calibration,IHD-CAL-054,python,figures/calibration/IHD-CAL-054_fig1.png,403273,d7f1eafe23c6a5101d14ea85f5218d8a03513230d068dce237b0616be85da8ec
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf,229814,84cdaacd3140a5b44c0ec3a4460aea7433a71e356596008d6bd1da242089053e
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.png,871254,35a67d6b71d32e0f585c49dca6399de3ea206cb7b5884821ad3bd70238122421
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf,80176,08c330fcf82c6e35a325b982e4df86f0a50bea4b7ec2c04d6f1d670e14769128
@@ -579,3 +583,11 @@ posters,IHD-CAL-049,python,figures/posters/IHD-CAL-049_Poster_Clusters.pdf,10123
 posters,IHD-CAL-049,python,figures/posters/IHD-CAL-049_Poster_Clusters.png,693993,8031cca4ca9e12fd131a35c82b0cba7d58f74dcfabef2a2cdc09fd6fbbdd6296
 posters,IHD-CAL-050,python,figures/posters/IHD-CAL-050_Poster_Hum_of_Space.pdf,113046,4ce669d40f3b864306ecefe08153297843234c24dcd530959d7b4ab6bfd70e4d
 posters,IHD-CAL-050,python,figures/posters/IHD-CAL-050_Poster_Hum_of_Space.png,694350,1dead468f66dec7f0ca6d981bb0252b2581da6a15e53fd3b4015713daa63f1a3
+posters,IHD-CAL-051,python,figures/posters/IHD-CAL-051_Poster_No_Brightness.pdf,87721,4f0171b4c15158c8cb53dc9a34a1d2ee93d1423b7591e6c2659b421c81d45bcd
+posters,IHD-CAL-051,python,figures/posters/IHD-CAL-051_Poster_No_Brightness.png,707389,d796b3acdee63546a95cfdb6f4fb2eb9a89427d674892c2ab9438e5d0439e03e
+posters,IHD-CAL-052,python,figures/posters/IHD-CAL-052_Poster_Empty_Space.pdf,116644,1f7b9409b2bb2082f5cd2f9e64c4d0c1ce24321d338abbc904baf69fa47916f9
+posters,IHD-CAL-052,python,figures/posters/IHD-CAL-052_Poster_Empty_Space.png,628373,0a29897401ffe7c8ad7ed863807231e8202c9791fb7645af7562df8ee55a5472
+posters,IHD-CAL-053,python,figures/posters/IHD-CAL-053_Poster_Horizon_Law.pdf,98715,a083ece9e313f85f21459266ffc2ee7caa18335bf973f47c0e5431f5b321147a
+posters,IHD-CAL-053,python,figures/posters/IHD-CAL-053_Poster_Horizon_Law.png,723229,642f4f1b04d60ab3a8e12a3e9e38457cc72dd415b82ff89af78def0d1a040b26
+posters,IHD-CAL-054,python,figures/posters/IHD-CAL-054_Poster_Euclid.pdf,101969,fda0b6ebf1278b023bf1d2173da1ed56e1aa35078bc232b99a4341c12badd4ea
+posters,IHD-CAL-054,python,figures/posters/IHD-CAL-054_Poster_Euclid.png,662997,284bb7591999503a1f04bcc61bfe5f855349876d5c04dd00287981c89bfd949c

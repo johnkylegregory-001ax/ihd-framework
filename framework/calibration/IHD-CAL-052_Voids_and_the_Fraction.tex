@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-052: Voids and the information fraction},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-052}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-052\par}\vspace{3pt}{\large The Information Fraction From Empty Space\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Prediction}
+Voids, the great empty regions between galaxies, have no preferred direction. On average they are round, but only if the right expansion curve turns angles and redshifts into distances (Alcock and Paczynski 1979). The test measures
+\[ \frac{D_M}{D_H}=E(z)\int_0^z\frac{dz'}{E(z')},\qquad E=\frac{H}{H_0} \]
+No ruler, clock or brightness enters. On a flat curve only the information fraction today is left (Revision 17.3): $\Omega_{I0}=0.692$ from Planck. The hydrogen clouds seen by DESI in the light of quasars allow the same test much farther away.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{Voids are round on the IHD curve.} Six groups of voids give $\chi^2=6.1$ for 6 values ($p=0.42$), with nothing adjusted.
+\item \textbf{They see the information fraction.} Voids alone give $\Omega_{I0}=0.63\pm0.03$, hydrogen $0.67\pm0.02$. A universe without it is ruled out at $15\sigma$ and $18\sigma$.
+\item \textbf{Both sit below the IHD value,} by $2.0\sigma$ and $1.0\sigma$. Galaxy clusters sit $2.3\sigma$ above it (IHD-CAL-049).
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-052_fig1.png}
+\caption{Top: measured shape divided by the IHD curve. Bottom: the information fraction today from voids and from hydrogen.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Information fraction today from shape alone, by source.}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Source & $\Omega_{I0}$ & From IHD\\
+\midrule
+Voids, SDSS & $0.632^{+0.030}_{-0.031}$ & $-2.0\sigma$\\
+Hydrogen clouds, DESI DR2 & $0.671\pm0.020$ & $-1.0\sigma$\\
+Sound ripples, DESI DR2 (IHD-CAL-040) & $0.702\pm0.018$ & $+0.6\sigma$\\
+Sound ripples, SDSS (IHD-CAL-040) & $0.716\pm0.037$ & $+0.6\sigma$\\
+Hot gas in clusters (IHD-CAL-049) & $0.80^{+0.04}_{-0.05}$ & $+2.3\sigma$\\
+IHD curve, Planck & 0.692 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item Voids are found in maps that were first corrected for the motion of galaxies, with a model. The published errors include tests on simulated maps.
+\item The voids use the same SDSS maps as the sound ripples, but other information in them. The hydrogen value leaves the ripples out.
+\item The published $D_M/D_H$ of the voids is weakly tied to the growth of structure (correlation $-0.15$ to $-0.35$). It is used here with growth left open.
+\item $\Lambda$CDM fitted to Planck gives nearly the same curve and the same small gaps.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-052\_Voids\_and\_the\_Fraction.py}, with results in \texttt{IHD-CAL-052\_results.json}. \textbf{Data.} Woodfinden et al.\ 2022, MNRAS 516, 4307 (arXiv:2205.06258), with Nadathur et al.\ 2020 at $z=0.69$. DESI DR2 Lyman-$\alpha$, broadband value, arXiv:2607.27410.\par}
+\end{document}
