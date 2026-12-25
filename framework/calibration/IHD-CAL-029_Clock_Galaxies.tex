@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-029: Clock galaxies},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-029}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-029\par}\vspace{3pt}{\large Old Galaxies as Clocks\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+Galaxies that stopped forming stars age at a known rate. Their ages give $H(z)$ without a distance ladder and without $r_d$, so they test IHD separately from both sides of the $H_0$ gap (IHD-CAL-027).
+\begin{itemize}
+\item \textbf{The Planck-only IHD curve fits:} $\chi^2=8.4$ for 32 values. $\Lambda$CDM also gives 8.4.
+\item \textbf{The clocks give $H_0=68.1\pm2.3$ km/s/Mpc} on the IHD curve shape. This is $0.1\sigma$ from IHD (67.89) and $2.2\sigma$ below the nearby value ($73.50\pm0.81$).
+\end{itemize}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Clock galaxies on the IHD theory branch. The last column keeps the shape of the curve and sets $H_0=73.5$.}
+\begin{tabular}{@{}lrrcr@{}}
+\toprule
+Data & Values & $\chi^2$ & $H_0$ from the clocks & $\chi^2$ at 73.5\\
+\midrule
+All & 32 & 8.4 & $68.1\pm2.3$ & 14.0\\
+With shared errors & 15 & 6.2 & $68.2\pm3.9$ & 8.0\\
+Others & 17 & 2.2 & $68.1\pm2.8$ & 6.0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-029_fig1.png}
+\caption{Top: expansion rate against redshift. Bottom: $H_0$ from the clocks. The band is the nearby value.}
+\end{figure}
+
+\section{Method}
+\[ H(z)=-\frac{1}{1+z}\,\frac{dz}{dt} \]
+The curve is the best fit of IHD-CAL-021, with an age of 13.78 billion years. The first test changes nothing. The second multiplies the curve by one number, fitted by generalised least squares.
+
+\section{Limits}
+\begin{itemize}
+\item $\chi^2$ is far below the number of values ($p>0.9999$), so the published errors are probably too large or the values are not independent.
+\item Fifteen values use the covariance of Moresco et al. The other 17 are treated as independent, although some use the same galaxies or the same stellar models.
+\item Galaxy ages depend on models of how stars age. A shared error there would move all the points together.
+\item $\pi^2/4$ is a working approximation chosen after earlier Planck and DESI results.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-029\_Clock\_Galaxies.py}, with results in \texttt{IHD-CAL-029\_results.json}. \textbf{Data.} Table 1 of arXiv:2609.04746; covariance of arXiv:2003.07362, from \texttt{github.com/ja-vazquez/SimpleMC}.\par}
+\end{document}

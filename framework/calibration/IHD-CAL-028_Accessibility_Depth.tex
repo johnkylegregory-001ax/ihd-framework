@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-028: Accessibility depth of supernova light},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-028}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-028\par}\vspace{3pt}{\large Does Supernova Light Lose Accessibility on Its Way?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+Revision 11 defines the differential accessibility $X_A=dD_I/d\ln(1+z)$. Revision 13 gives each channel its own depth. If supernova light lost accessibility with redshift, supernovae would look too far away and could disagree with other probes. Could this explain the nearby value of $H_0$ (IHD-CAL-027)?
+
+\section{Result}
+\begin{itemize}
+\item \textbf{A steady change does not explain it.} The nearby value needs $X_A=-3.6\pm0.5$. The data give $-0.04$ to $-0.08$.
+\item \textbf{A loss has the wrong sign.} It makes supernovae look farther and lowers the inferred $H_0$.
+\item \textbf{No loss is seen.} All four sets lean toward a small gain, by $1.3\sigma$ to $2.7\sigma$. This is the same offset that IHD-CAL-022 describes as a slightly higher $\Omega_m$.
+\end{itemize}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Constant $X_A$ fitted to each set on the Planck-only curve, and the shift it gives in the inferred $H_0$.}
+\begin{tabular}{@{}lrcrr@{}}
+\toprule
+Set & Values & $X_A$ & $\Delta\chi^2$ & Shift in $H_0$ (km/s/Mpc)\\
+\midrule
+Pantheon+ & 1590 & $-0.037\pm0.030$ & $-1.6$ & $+0.06\pm0.04$\\
+Union3 & 22 & $-0.077\pm0.042$ & $-3.3$ & $+0.11\pm0.06$\\
+DES-SN5YR & 1829 & $-0.073\pm0.027$ & $-7.3$ & $+0.11\pm0.04$\\
+DES-Dovekie & 1820 & $-0.038\pm0.025$ & $-2.2$ & $+0.06\pm0.04$\\
+\midrule
+Needed & & $-3.6\pm0.5$ & & $+5.6\pm0.8$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-028_fig1.png}
+\caption{Top: depth against redshift, relative to the IHD curve. Bottom: the fitted $X_A$. Points within a set share errors and can move together.}
+\end{figure}
+
+\section{Method}
+\[ f=\langle E_{\rm acc}\rangle=e^{-D},\qquad D=X_A\ln(1+z),\qquad \Delta\mu=\frac{2.5}{\ln10}\,D=1.086\,D \]
+Each fit has two free numbers, the absolute magnitude and $X_A$, and uses the full covariance. The curve is the best fit of IHD-CAL-021. Supernovae are calibrated at $z\approx0.005$ and used at $z\approx0.05$, so
+\[ H_0^{\rm inferred}=H_0\,e^{-\Delta D/2},\qquad \Delta D=X_A\ln\frac{1.05}{1.005}. \]
+
+\section{Limits}
+\begin{itemize}
+\item The revisions do not say how accessibility acts on received light. Taking $f$ as the received share of the light is an assumption made here.
+\item The two redshifts are typical values, chosen for this estimate.
+\item A sudden change between the calibrators and the distant supernovae, not tied to redshift, is not tested.
+\item The four sets share supernovae, so their results cannot be combined.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-028\_Accessibility\_Depth.py}, with results in \texttt{IHD-CAL-028\_results.json}. Needs the scripts of IHD-CAL-021 and IHD-CAL-022.\par}
+\end{document}

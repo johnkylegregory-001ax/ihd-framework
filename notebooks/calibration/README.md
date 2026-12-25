@@ -15,11 +15,14 @@ Names follow `IHD-SSS-NNN`: IHD, a three-letter series, and a permanent number. 
 | IHD-CAL-024 | [Nucleosynthesis](../../framework/calibration/IHD-CAL-024_Nucleosynthesis_Helium_and_Deuterium.pdf) | `IHD-CAL-024_Nucleosynthesis.py` | Comparison: helium agrees at 1.0σ. Deuterium is off by −2.0σ or +1.5σ, depending on the nuclear rates |
 | IHD-CAL-025 | [Lensing and growth](../../framework/calibration/IHD-CAL-025_Lensing_and_Growth.pdf) | `IHD-CAL-025_Lensing_Growth.py` | Comparison: Planck lensing χ² = 8.8 for 9 bands, SDSS growth 6.5 for 6 values, both DESI DR1 values within 0.4σ |
 | IHD-CAL-026 | [Matter power spectrum](../../framework/calibration/IHD-CAL-026_Matter_Power_Spectrum.pdf) | `IHD-CAL-026_Matter_Power.py` | Comparison: DES Y1 (χ² = 5.6 for 5 points) and the eBOSS Lyman-α forest (10.0 for 19) follow the Planck-only curve |
-| IHD-CAL-027 | [Hubble constant](../../framework/calibration/IHD-CAL-027_Hubble_Constant.pdf) | `IHD-CAL-027_Hubble_Constant.py` | **Disagreement**: H₀ = 67.89 ± 0.03 on the theory branch, against 73.50 ± 0.81 measured nearby (6.9σ). ΛCDM has the same problem |
+| IHD-CAL-027 | [Hubble constant](../../framework/calibration/IHD-CAL-027_Hubble_Constant.pdf) | `IHD-CAL-027_Hubble_Constant.py` | **Registered prediction**: H₀ = 67.89 ± 0.03, so the nearby distance scale is off by 0.172 ± 0.024 mag. Nearby measurements now give 73.50 ± 0.81, a 6.9σ gap that ΛCDM shares. The cause has not been shown |
+| IHD-CAL-028 | [Accessibility depth of supernova light](../../framework/calibration/IHD-CAL-028_Accessibility_Depth.pdf) | `IHD-CAL-028_Accessibility_Depth.py` | Comparison: a steady differential accessibility (Revisions 11 and 13) is −0.04 to −0.08 in four supernova sets. Explaining the nearby H₀ would need −3.6 ± 0.5, so it cannot be the cause if accessibility acts as the received share of light |
+| IHD-CAL-029 | [Clock galaxies](../../framework/calibration/IHD-CAL-029_Clock_Galaxies.pdf) | `IHD-CAL-029_Clock_Galaxies.py` | Comparison: ages of old galaxies give H₀ = 68.1 ± 2.3, 0.1σ from IHD and 2.2σ below the nearby value. χ² = 8.4 for 32 values, the same as ΛCDM |
+| IHD-CAL-030 | [Temperature history](../../framework/calibration/IHD-CAL-030_Temperature_History.pdf) | `IHD-CAL-030_Temperature_History.py` | Comparison: 46 temperatures out to z = 6.34 follow T₀(1+z), with β = 0.006 ± 0.011. ΛCDM uses the same law |
 
 ## Posters
 
-Print files, 24 × 36 in: [the oldest light](../../figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf), [galaxies](../../figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf), [polarized light](../../figures/posters/IHD-CAL-021_Poster_3_Polarized_Light.pdf), [supernovae](../../figures/posters/IHD-CAL-022_Poster_Supernovae.pdf), [the first three minutes](../../figures/posters/IHD-CAL-024_Poster_First_Three_Minutes.pdf), [lensing and growth](../../figures/posters/IHD-CAL-025_Poster_Matter_Bends_Light.pdf), [a second telescope](../../figures/posters/IHD-CAL-023_Poster_Second_Telescope.pdf), [every scale](../../figures/posters/IHD-CAL-026_Poster_Every_Scale.pdf), [the one that disagrees](../../figures/posters/IHD-CAL-027_Poster_The_One_That_Disagrees.pdf).
+Print files, 24 × 36 in: [the oldest light](../../figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf), [galaxies](../../figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf), [polarized light](../../figures/posters/IHD-CAL-021_Poster_3_Polarized_Light.pdf), [supernovae](../../figures/posters/IHD-CAL-022_Poster_Supernovae.pdf), [the first three minutes](../../figures/posters/IHD-CAL-024_Poster_First_Three_Minutes.pdf), [lensing and growth](../../figures/posters/IHD-CAL-025_Poster_Matter_Bends_Light.pdf), [a second telescope](../../figures/posters/IHD-CAL-023_Poster_Second_Telescope.pdf), [every scale](../../figures/posters/IHD-CAL-026_Poster_Every_Scale.pdf), [why the probes differ](../../figures/posters/IHD-CAL-027_Poster_Why_Probes_Differ.pdf), [supernova light](../../figures/posters/IHD-CAL-028_Poster_Light_Lost.pdf), [clock galaxies](../../figures/posters/IHD-CAL-029_Poster_Clock_Galaxies.pdf), [the temperature history](../../figures/posters/IHD-CAL-030_Poster_Hotter_Universe.pdf).
 
 ## Frozen background
 
@@ -62,12 +65,20 @@ python IHD-CAL-021_Fit.py train && python IHD-CAL-021_Fit.py fit 30000 && python
 python IHD-CAL-021_Expansion_History.py
 ```
 
-IHD-CAL-022, 024 and 025 read `IHD-CAL-021_results.json` and run in the same folder. IHD-CAL-024 needs only `camb`. IHD-CAL-025 also needs the Planck lensing data.
+IHD-CAL-022, 024, 025, 028 and 029 read `IHD-CAL-021_results.json` and run in the same folder. IHD-CAL-024 needs only `camb`. IHD-CAL-025 also needs the Planck lensing data.
 
 IHD-CAL-023 reads ACT DR6 from [candl_data](https://github.com/Lbalkenhol/candl_data) and IHD-CAL-026 reads [mpk_compilation](https://github.com/marius311/mpk_compilation):
 
 ```bash
 git clone https://github.com/Lbalkenhol/candl_data && export CANDL_DATA=$PWD/candl_data/candl_data
 git clone https://github.com/marius311/mpk_compilation && export MPK=$PWD/mpk_compilation
-python IHD-CAL-023_ACT_DR6.py && python IHD-CAL-026_Matter_Power.py && python IHD-CAL-027_Hubble_Constant.py
+python IHD-CAL-023_ACT_DR6.py && python IHD-CAL-026_Matter_Power.py
+```
+
+IHD-CAL-029 reads one covariance file from [SimpleMC](https://github.com/ja-vazquez/SimpleMC). Run it before IHD-CAL-027, and run IHD-CAL-027 before IHD-CAL-028, which also needs the supernova files. IHD-CAL-030 needs no other files:
+
+```bash
+git clone https://github.com/ja-vazquez/SimpleMC && export CC_COV=$PWD/SimpleMC/simplemc/data/cov_cc_MM_BC03.txt
+python IHD-CAL-029_Clock_Galaxies.py && python IHD-CAL-027_Hubble_Constant.py
+python IHD-CAL-028_Accessibility_Depth.py && python IHD-CAL-030_Temperature_History.py
 ```

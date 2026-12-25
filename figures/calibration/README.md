@@ -15,6 +15,9 @@
 <a href="IHD-CAL-023_fig1.png"><img src="IHD-CAL-023_fig1.png" width="380" alt="Planck and ACT DR6 spectra on the IHD curve set by Planck"></a>
 <a href="IHD-CAL-026_fig1.png"><img src="IHD-CAL-026_fig1.png" width="380" alt="The matter power spectrum on every measured scale against the IHD curve"></a>
 <a href="IHD-CAL-027_fig1.png"><img src="IHD-CAL-027_fig1.png" width="380" alt="The expansion rate today, from the oldest light and measured nearby"></a>
+<a href="IHD-CAL-028_fig1.png"><img src="IHD-CAL-028_fig1.png" width="380" alt="Accessibility depth of supernova light against redshift"></a>
+<a href="IHD-CAL-029_fig1.png"><img src="IHD-CAL-029_fig1.png" width="380" alt="The expansion rate from clock galaxies against the IHD curve"></a>
+<a href="IHD-CAL-030_fig1.png"><img src="IHD-CAL-030_fig1.png" width="380" alt="The temperature of the oldest light through time"></a>
 </p>
 
 Print versions are in [Posters](../posters/README.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).

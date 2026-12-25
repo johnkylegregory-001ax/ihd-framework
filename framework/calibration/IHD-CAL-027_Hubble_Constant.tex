@@ -17,25 +17,47 @@
 \pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-027}\rhead{25 December 2026}\cfoot{\thepage}
 \begin{document}
 \begin{center}
-{\LARGE\bfseries IHD-CAL-027\par}\vspace{3pt}{\large Today's Expansion Rate: the Test That Disagrees\par}\vspace{5pt}
+{\LARGE\bfseries IHD-CAL-027\par}\vspace{3pt}{\large Today's Expansion Rate: Why Do the Probes Differ?\par}\vspace{5pt}
 Research framework of John Kyle Gregory \quad|\quad 25 December 2026
 \end{center}
 
 \section{Result}
-With the floor held at $c=\pi^2/4$, Planck fixes $H_0=67.89\pm0.03$ km/s/Mpc. Adding ACT DR6 gives the same value. Direct measurements in the nearby universe give more.
+With the floor held at $c=\pi^2/4$, Planck fixes $H_0=67.89\pm0.03$ km/s/Mpc and $r_d=147.3$ Mpc. ACT DR6 leaves them unchanged.
 \begin{itemize}
-\item \textbf{The gap is $6.9\sigma$} against the Distance Network value, $73.50\pm0.81$ km/s/Mpc.
-\item \textbf{Two methods sit closer:} red giant stars from the Carnegie-Chicago program ($1.3\sigma$) and lensed quasars ($1.4\sigma$). Their errors are two to three times larger.
-\item \textbf{$\Lambda$CDM has the same problem.} It gives $67.46\pm0.50$ from ACT and Planck (IHD-CAL-023).
+\item \textbf{SDSS and DESI DR2 agree.} They measure the product $H_0r_d$, which is 10\,003 km/s here (IHD-CAL-021). DESI with an early-element prior gives $68.51\pm0.58$, and clock galaxies give $68.1\pm2.3$ (IHD-CAL-029).
+\item \textbf{The nearby Distance Network does not:} $73.50\pm0.81$ km/s/Mpc, a gap of $6.9\sigma$. $\Lambda$CDM shows the same gap, with $67.46\pm0.50$ from ACT and Planck (IHD-CAL-023).
 \end{itemize}
+
+\section{Two possible causes}
+\begin{table}[!ht]
+\centering\small
+\caption{Two ways to close the gap. SDSS and DESI fit both, because the product $H_0r_d$ is the same.}
+\begin{tabular}{@{}lccl@{}}
+\toprule
+What is off & $H_0$ & $r_d$ (Mpc) & Size\\
+\midrule
+Nearby distances & 67.89 & 147.3 & $0.172\pm0.024$ mag; distances 7.6\% too short\\
+Physics before the CMB was released & 73.50 & 136.1 & $r_d$ smaller by 7.6\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Registered prediction (25 December 2026).} IHD with $c=\pi^2/4$ and standard early physics fixes $r_d$, so it allows only the first row. It predicts that the nearby distance scale is off by $0.172\pm0.024$ mag and that nearby measurements will settle at $H_0=67.89$. This has not been shown. A nearby value confirmed at 73.5 by independent methods would rule the branch out.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-027_fig1.png}
+\caption{Top: the expansion rate set by Planck on the theory branch, with SDSS and DESI DR2, and the nearby value. Bottom: values of $H_0$ from the oldest light, from methods that avoid the distance ladder and the CMB, and from direct measurements.}
+\end{figure}
 
 \begin{table}[!ht]
 \centering\small
-\caption{Direct measurements against the IHD theory branch. $H_0$ in km/s/Mpc.}
+\caption{Measurements against the IHD theory branch. $H_0$ in km/s/Mpc.}
 \begin{tabular}{@{}llcr@{}}
 \toprule
 Measurement & Source & $H_0$ & Gap\\
 \midrule
+DESI DR2 BAO + nucleosynthesis, flat $\Lambda$CDM & arXiv:2503.14738 & $68.51\pm0.58$ & $+1.1\sigma$\\
+Clock galaxies & IHD-CAL-029 & $68.1\pm2.3$ & $+0.1\sigma$\\
 Distance Network 2026, all methods & arXiv:2510.23823 & $73.50\pm0.81$ & $+6.9\sigma$\\
 \quad without Cepheid stars & same, variant V08 & $72.51\pm1.30$ & $+3.6\sigma$\\
 \quad without Type Ia supernovae & same, variant V13 & $73.43\pm1.80$ & $+3.1\sigma$\\
@@ -45,23 +67,20 @@ Lensed quasars (TDCOSMO 2026) & arXiv:2610.14781 & $71.1^{+2.4}_{-2.3}$ & $+1.4\
 \end{tabular}
 \end{table}
 
-\begin{figure}[!ht]
-\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-027_fig1.png}
-\caption{Top: the expansion rate set by Planck on the theory branch, with SDSS and DESI DR2, and the nearby value. Bottom: values of $H_0$ from the oldest light and from direct measurements.}
-\end{figure}
-
-\section{What it means}
+\section{What the revisions say}
 \begin{itemize}
-\item With $c$ fixed, $H_0$ has almost no freedom, so this is a sharp test. If the nearby value is right and physics before the release of the CMB is standard, the theory branch is ruled out, and so is flat $\Lambda$CDM.
-\item Leaving $c$ free does not help. ACT and Planck then give $H_0=67.36\pm0.50$.
-\item IHD in its present form does not resolve the Hubble tension.
+\item \textbf{No revision explains the gap.} The closest are listed here.
+\item \textbf{Revisions 15.3 and 15.5} give a rate set by the floor alone, $H_\varepsilon=\sqrt{8\pi G\varepsilon_I/3c^2}$, which does not depend on a measured $H_0$. It is the same for every probe, so it can serve as a common reference.
+\item \textbf{Revisions 11 and 13} let each probe have its own accessibility, which can change with redshift. For supernovae the effect is about 50 times too small, and a loss has the wrong sign (IHD-CAL-028).
+\item \textbf{The response sector} (Revisions 10.1 and 14.11) lowers $H_0$ by up to 0.7 km/s/Mpc, also the wrong way.
 \end{itemize}
 
 \section{Limits}
 \begin{itemize}
-\item The five measurements are not independent. The Distance Network rows share most of their data, and red giants also enter the network.
+\item The measurements are not independent. The Distance Network rows share most of their data, and red giants also enter the network.
 \item The CCHP error adds its statistical, systematic and supernova terms in quadrature. TDCOSMO assumes flat $\Lambda$CDM and a supernova prior on $\Omega_m$.
+\item $\pi^2/4$ was chosen after earlier Planck and DESI results. With $c$ free, ACT and Planck give $H_0=67.36\pm0.50$.
 \end{itemize}
 
-{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-027\_Hubble\_Constant.py}, with results in \texttt{IHD-CAL-027\_results.json}. SDSS is arXiv:2007.08991 and DESI DR2 is arXiv:2503.14738.\par}
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-027\_Hubble\_Constant.py}, with results in \texttt{IHD-CAL-027\_results.json}. SDSS is arXiv:2007.08991.\par}
 \end{document}
