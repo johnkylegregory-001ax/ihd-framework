@@ -13,6 +13,10 @@ Research framework by John Kyle Gregory. This repository is in four parts:
 
 The latest revision is [17.3](framework/cosmology/rev17/IHD_Revision_17.3.pdf). Read it with [IHD-CAL-016](framework/calibration/IHD-CAL-016_Band_Migration_and_LCDM_Precision.pdf), which updates its background values and gives the comparison with ΛCDM. The [calibration series](framework/calibration/README.md) then compares that background with SDSS, DESI and growth data, and holds the registered prediction of the theory branch.
 
+[![Expansion history fixed by Planck alone, with SDSS and DESI on the IHD curve](figures/calibration/IHD-CAL-021_fig3.png)](framework/calibration/README.md)
+
+*The orange curve is fitted to Planck 2018 alone, with the energy floor held at π²/4, then carried forward to the SDSS and DESI measurements. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. ΛCDM also fits these data: Planck alone leaves it the shaded range, and adding the galaxies narrows that range. Details are in [IHD-CAL-021](framework/calibration/IHD-CAL-021_Full_Planck_CMB_Test.pdf).*
+
 Only Revisions are named "Revision". Other numbered documents and notebooks are named `IHD-SSS-NNN`: a three-letter series and a permanent number.
 
 The documents are theory-development work. Revisions state their own status, open items and corrections, and later revisions amend earlier ones, so read an early result together with what follows it. See [`KNOWN_ISSUES.md`](KNOWN_ISSUES.md) before using numerical results from the notebooks.

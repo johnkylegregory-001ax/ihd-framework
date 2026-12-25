@@ -8,7 +8,7 @@ Open a collection to see its gallery. [`FIGURES.csv`](FIGURES.csv) lists every f
 | [Ringdown](ringdown/README.md) | 72 | The ringdown plot atlas, then the plots from RDN-001 to 016 |
 | [Jewel statistics](jewel-statistics/README.md) | 61 | Notebook figures and calculations tied to published papers |
 | [Cosmic web](cosmic-web/README.md) | 61 | WEB studies 007 to 039 |
-| [Calibration](calibration/README.md) | 7 | The IHD-CAL series: ΛCDM, SDSS, DESI, growth, Planck and the theory branch |
+| [Calibration](calibration/README.md) | 8 | The IHD-CAL series: ΛCDM, SDSS, DESI, growth, Planck and the theory branch |
 | [Revision analysis](revision-analysis/README.md) | 33 | Figures behind Revisions 14 to 17.3 |
 | [Observational data](observational-data/README.md) | 12 | DESI, Euclid and lensing calculations |
 
