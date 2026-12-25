@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-047: Supernovae as clocks},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-047}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-047\par}\vspace{3pt}{\large Supernovae as Clocks: Stretched Space, Stretched Time\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Prediction}
+On the IHD curve, as in any expanding universe, light that left when space was smaller by $1+z$ arrives stretched by $1+z$. Its waves are longer, and events take longer:
+\[ \Delta t_{\rm seen}=(1+z)^{b}\,\Delta t_{\rm emitted},\qquad b=1 \]
+Without expansion, $b=0$. IHD-CAL-046 found the same stretch in gravitational waves.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{Distant supernovae run in slow motion.} In blue light a nearby supernova needs 12 days from its peak to half brightness. Where space has stretched by 1.5 it needs 17 days, and at 1.8 it needs 22.
+\item \textbf{Durations follow the stretch.} For 1,500 supernovae $b=1.10\pm0.02$. Six groups between $z=0.35$ and $1.1$ lie within 1\% of $1+z$.
+\item \textbf{The excess over 1 is a change in the mix.} Slow and fast supernovae exist at every distance, and the nearest sample has more fast ones. With each supernova's own pace taken out, $b=1.014\pm0.005$ for all and $0.995\pm0.011$ for the distant ones alone.
+\item \textbf{Two messengers agree.} The 55 light black-hole mergers of IHD-CAL-046 lie on the same line.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-047_fig1.png}
+\caption{Left: duration of each explosion against the stretch of space, with group averages and the gravitational-wave groups of IHD-CAL-046. Right: average brightness in blue light, by days on our clock.}
+\end{figure}
+
+\section{Method}
+Each supernova is fitted with one average light curve (SALT2, $x_1=0$) whose time axis is multiplied by a free factor $w$. The fit starts from $w=0.8$ to 2.6 and never uses the redshift for time. The redshift only says which rest colour each filter sees. Then $\ln w=a+b\ln(1+z)$ is fitted with a free scatter.
+
+\begin{table}[!ht]
+\centering\small
+\caption{The power $b$ for each choice of supernovae.}
+\begin{tabular}{@{}lrc@{}}
+\toprule
+Sample & Supernovae & $b$\\
+\midrule
+All & 1,500 & $1.104\pm0.016$\\
+Distant only (DES) & 1,137 & $1.097\pm0.023$\\
+Good fits only ($\chi^2$ per value below 1.5) & 1,360 & $1.093\pm0.015$\\
+Confirmed by a spectrum, no cut on shape & 652 & $1.176\pm0.032$\\
+\midrule
+All, own pace taken out & 1,500 & $1.014\pm0.005$\\
+Distant only, own pace taken out & 1,137 & $0.995\pm0.011$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item The pace of each supernova is the published $x_1$, which was measured assuming $1+z$. The lower two rows are a check of consistency, not a separate test.
+\item The published sample keeps only supernovae whose shape is normal after dividing by $1+z$. That could hide unstretched ones. Among 121 supernovae beyond $z=0.35$ confirmed by a spectrum, with no such cut, the middle one lasts 1.50 times as long as average and the shortest 1.11 times.
+\item Errors are statistical. The DES collaboration, with another method on the same survey, finds $b=1.003\pm0.005\pm0.010$ (arXiv:2406.05050).
+\item Every expanding universe predicts $b=1$, $\Lambda$CDM included. This tests expansion itself, not the shape of the curve.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-047\_Supernova\_Clocks.py}, with results in \texttt{IHD-CAL-047\_results.json}. \textbf{Data.} DES-SN5YR photometry with the DES-Dovekie Hubble diagram (github.com/des-science/DES-SN5YR); Pantheon+ photometry as in IHD-CAL-035. One row per supernova: \texttt{IHD-CAL-047\_widths.json}.\par}
+\end{document}

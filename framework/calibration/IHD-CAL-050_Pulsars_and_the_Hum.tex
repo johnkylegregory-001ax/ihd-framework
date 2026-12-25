@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-050: Pulsars and the hum of space},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-050}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-050\par}\vspace{3pt}{\large Pulsars and the Hum of Space\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Prediction}
+Gravitational waves with periods of years stretch and squeeze the space around the Earth. Pulsars all over the sky then seem to tick early or late together. Decision D16-14 of Revision 16 gives the waves the speed of light, no friction and no running mass, as in general relativity. The match between two pulsars then depends only on the angle $\xi$ between them (Hellings and Downs 1983):
+\[ \Gamma(\xi)=\frac32\,x\ln x-\frac{x}{4}+\frac12,\qquad x=\frac{1-\cos\xi}{2} \]
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The measured match follows the predicted curve.} NANOGrav's free fit at seven angles gives $\chi^2=5.4$ for 7 values ($p=0.61$), with nothing adjusted. With no match at all $\chi^2$ is 12.6 ($p=0.08$).
+\item \textbf{Chance rarely does this.} In 19 of 400,000 random shifts of the pulsars the signal is as strong as the real one. That is $3.9\sigma$.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-050_fig1.png}
+\caption{Top: the match between pulsars against the angle between them, left free at seven angles. Bars hold 68\%, shapes show the full probability. Bottom: signal strength in random trials and in the real data.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Match at each angle (68\%).}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Angle & $0^\circ$ & $25^\circ$ & $49^\circ$ & $83^\circ$ & $122^\circ$ & $150^\circ$ & $180^\circ$\\
+\midrule
+Measured & $0.46^{+0.16}_{-0.17}$ & $0.32^{+0.11}_{-0.10}$ & $0.17^{+0.12}_{-0.09}$ & $0.05^{+0.13}_{-0.12}$ & $0.06^{+0.12}_{-0.11}$ & $0.13^{+0.11}_{-0.13}$ & $0.21^{+0.19}_{-0.20}$\\
+Predicted & 0.50 & 0.27 & 0.00 & $-0.15$ & 0.00 & 0.17 & 0.25\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item The seven angles alone do not rule out other patterns. With its height left free, the predicted curve gives $\chi^2=3.5$, the same match at every angle 7.4, and a dipole 8.2, each for 6 degrees of freedom. The strength of the evidence comes from the full analysis of the collaboration, and from the lower plot.
+\item The free fit comes from the public tutorial of the release. It uses reduced data and may differ slightly from the published paper.
+\item $3.9\sigma$ is evidence, below the $5\sigma$ usual for a discovery.
+\item General relativity predicts the same curve. The source of the waves is not known. Pairs of giant black holes are the usual explanation.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-050\_Pulsars\_and\_the\_Hum.py}, with results in \texttt{IHD-CAL-050\_results.json}. \textbf{Data.} NANOGrav 15-year release (arXiv:2306.16213); github.com/nanograv/15yr\_stochastic\_analysis, commit 48abe0c.\par}
+\end{document}

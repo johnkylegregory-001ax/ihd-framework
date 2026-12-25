@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-049: Clusters and the information fraction},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-049}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-049\par}\vspace{3pt}{\large The Information Fraction From Galaxy Clusters\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Prediction}
+In the largest clusters, hot gas should make up the same share of the mass at every distance. The share a telescope reports depends on the distance assumed, as $D^{3/2}$. If the expansion curve is right, the share stays level. If it is wrong, it drifts. Revision 17.3 splits today's critical density as
+\[ \Omega_{I0}+\Omega_{m0}+\Omega_{r0}=1,\qquad \Omega_{I0}=0.692\ \mbox{(Planck, IHD-CAL-021)} \]
+Asking for a level share measures $\Omega_{I0}$ from the shape of the expansion alone.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{Clusters see the information fraction.} $\Omega_{I0}=0.80^{+0.04}_{-0.05}$ from 44 clusters. A universe without it, $\Omega_{I0}=0$, is ruled out at $7.0\sigma$.
+\item \textbf{They sit $2.3\sigma$ above the IHD value.} On the IHD curve the share falls slightly with redshift, by $15\pm5\%$ per unit of $z$. The fit there is still acceptable: $\chi^2=58.2$ for 43 degrees of freedom ($p=0.06$).
+\item \textbf{The average share agrees.} It implies that ordinary matter is $16.9\pm2.2\%$ of all matter. The IHD curve has 15.9\%.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-049_fig1.png}
+\caption{Top: hot gas share of each cluster on the IHD curve, relative to the average, with group averages. Bottom: the information fraction today from clusters, from Planck on the IHD curve, and from the shape of DESI DR2 (IHD-CAL-040).}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Information fraction today from shape alone.}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lc@{}}
+\toprule
+Source & $\Omega_{I0}$\\
+\midrule
+Clusters, 44 (this document) & $0.80^{+0.04}_{-0.05}$\\
+DESI DR2 (IHD-CAL-040) & $0.702\pm0.018$\\
+SDSS (IHD-CAL-040) & $0.716\pm0.037$\\
+IHD curve, Planck & 0.692\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Method}
+The published gas shares are converted to each curve with the formulas of the authors' code. The average share, its scatter between clusters (0 to 15\%) and a drift of the gas depletion of up to 5\% per unit of redshift are left open. For the scan $E^2=(1-\Omega_{I0})(1+z)^3+\Omega_{I0}$, since the dressing $F_I$ changes the shape by less than these data can see.
+
+\section{Limits}
+\begin{itemize}
+\item The $2.3\sigma$ gap rests mostly on six clusters beyond $z=0.7$. The authors find the same with $\Lambda$CDM, $\Omega_m=0.200\pm0.044$ from evolution alone. $\Lambda$CDM fitted to Planck shares the gap.
+\item If the most distant clusters truly hold less gas than nearby ones, by more than the 5\% allowed here, the gap would shrink.
+\item The average share uses the authors' mass calibration, $0.93\pm0.11$, and gas depletion, 0.71 to 0.87.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-049\_Clusters\_and\_the\_Fraction.py}, with results in \texttt{IHD-CAL-049\_results.json}. \textbf{Data.} Mantz et al.\ 2022, arXiv:2111.09343; github.com/abmantz/fgas-cosmo, commit 759723f.\par}
+\end{document}

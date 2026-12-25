@@ -44,6 +44,10 @@ The information density divided by the Gamma Energy Floor. IHD keeps it between 
 <a href="IHD-CAL-044_fig1.png"><img src="IHD-CAL-044_fig1.png" width="380" alt="Distance from gravitational waves over distance from light, against redshift"></a>
 <a href="IHD-CAL-045_fig1.png"><img src="IHD-CAL-045_fig1.png" width="380" alt="Shifts in frequency and damping time of 31 new black holes"></a>
 <a href="IHD-CAL-046_fig1.png"><img src="IHD-CAL-046_fig1.png" width="380" alt="Chirp mass as heard against distance, on the IHD curve"></a>
+<a href="IHD-CAL-047_fig1.png"><img src="IHD-CAL-047_fig1.png" width="380" alt="How long supernovae take against the stretch of space, with gravitational waves on the same line"></a>
+<a href="IHD-CAL-048_fig1.png"><img src="IHD-CAL-048_fig1.png" width="380" alt="Delay of fast radio bursts against redshift, on the IHD curve"></a>
+<a href="IHD-CAL-049_fig1.png"><img src="IHD-CAL-049_fig1.png" width="380" alt="Hot gas share of galaxy clusters against redshift, and the information fraction it gives"></a>
+<a href="IHD-CAL-050_fig1.png"><img src="IHD-CAL-050_fig1.png" width="380" alt="The match between pulsars against the angle between them"></a>
 <a href="IHD-CAL-036_fig1.png"><img src="IHD-CAL-036_fig1.png" width="380" alt="The information fraction and its complement against the size of the universe, with DESI, SDSS and clock galaxies"></a>
 </p>
 
