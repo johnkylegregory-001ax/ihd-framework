@@ -1,0 +1,114 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD calibration on SDSS and DESI DR2},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD calibration on SDSS and DESI DR2}\rhead{25 December 2026}\cfoot{\thepage}
+\newcommand{\LCDM}{\Lambda\mathrm{CDM}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Calibrating the IHD Background on SDSS and DESI\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad Companion to Addendum A of Revision 17.3
+\end{center}
+
+\section{Result}
+\begin{itemize}
+\item SDSS and DESI DR2 each fit the IHD background well: $\chi^2=11.46$ for 14 SDSS points and $10.20$ for 13 DESI points, with two free parameters.
+\item The two surveys give the same floor amplitude: $\alpha_I=0.716\pm0.017$ (SDSS) and $0.716\pm0.009$ (DESI).
+\item The frozen background of Addendum A is consistent with both. The frozen floor, $\epsilon_I=5.474\times10^{-10}$ J\,m$^{-3}$, lies $0.1\sigma$ from SDSS and $1.8\sigma$ below DESI.
+\item IHD and flat $\LCDM$ fit equally well: their $\chi^2$ differ by less than $0.2$ in every combination here.
+\end{itemize}
+
+\section{Method}
+The band length is fixed at $L_\hbar=73.028468$ and $\Omega_{r0}=9\times10^{-5}$. BAO distances then constrain two numbers: $\Omega_{m0}$, equivalent to the floor amplitude $\alpha_I$ through $1-\Omega_{m0}-\Omega_{r0}=\alpha_IF_I(\Delta_0)$, and the ruler scale $h\,r_d$. Obtaining $H_0$, and hence
+\begin{equation}
+\epsilon_I=\alpha_I\,\frac{3H_0^2c^2}{8\pi G},
+\end{equation}
+also needs the sound horizon $r_d$. It is set here in two ways: by the nucleosynthesis prior $\omega_b=0.02218\pm0.00055$, or by the DESI DR2 compressed CMB prior on $(\theta_*,\omega_b,\omega_{bc})$. Both assume standard physics before recombination.
+
+\textbf{Data.} SDSS: DR7 main galaxies ($z=0.15$), DR12 ($0.38,\,0.51$), DR16 luminous red galaxies ($0.698$), emission-line galaxies ($0.845$), quasars ($1.48$) and Lyman-$\alpha$ ($2.334$), BAO only. DESI: the 13 DR2 distances. The non-Gaussian SDSS likelihoods are used as published.
+
+\textbf{Pipeline check.} Run on flat $\LCDM$, the same code gives $\Omega_m=0.2975\pm0.0086$ and $h\,r_d=101.53\pm0.74$ Mpc for DESI (published: $0.2975\pm0.0086$, $101.54\pm0.73$), and $\Omega_m=0.298\pm0.016$ for SDSS (published $\Omega_\Lambda=0.701^{+0.017}_{-0.015}$).
+
+\section{Calibrated values}
+Table~\ref{tab:cal} gives the calibration from each survey on its own. The two agree on $\alpha_I$ from BAO alone; adding $r_d$ information separates them slightly, with SDSS below the frozen floor and DESI above it once the CMB prior is used.
+
+\begin{table}[!ht]
+\centering\small
+\caption{IHD calibration, mean and 68\% error. The last column is the frozen Addendum A background.}
+\label{tab:cal}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & SDSS & DESI DR2 & & Frozen\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{BAO alone}}\\
+$\Omega_{m0}$ & $0.298\pm0.016$ & $0.2974\pm0.0086$ & & 0.30768\\
+$\alpha_I$ & $0.716\pm0.017$ & $0.7164\pm0.0089$ & & 0.70583\\
+$\Delta_0$ & $0.6458\pm0.0044$ & $0.6460\pm0.0023$ & & 0.64325\\
+$w_{I0}$ & $-0.99786\pm0.00011$ & $-0.99787\pm0.00006$ & & $-0.99780$\\
+$q_0$ & $-0.550\pm0.024$ & $-0.551\pm0.013$ & & $-0.536$\\
+$h\,r_d$ (Mpc) & $100.5\pm1.3$ & $101.48\pm0.74$ & & --\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{With the nucleosynthesis prior}}\\
+$H_0$ (km\,s$^{-1}$\,Mpc$^{-1}$) & $67.2\pm1.0$ & $68.48\pm0.60$ & & 67.778\\
+$\epsilon_I$ ($10^{-10}$ J\,m$^{-3}$) & $5.45\pm0.17$ & $5.67\pm0.11$ & & 5.474\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{With the CMB prior}}\\
+$\Omega_{m0}$ & $0.3129\pm0.0062$ & $0.3013\pm0.0040$ & & 0.30768\\
+$\alpha_I$ & $0.7004\pm0.0064$ & $0.7124\pm0.0041$ & & 0.70583\\
+$H_0$ & $67.40\pm0.46$ & $68.27\pm0.31$ & & 67.778\\
+$\epsilon_I$ ($10^{-10}$ J\,m$^{-3}$) & $5.37\pm0.12$ & $5.606\pm0.082$ & & 5.474\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=\textwidth]{ihd_sdss_desi_calibration.png}
+\caption{(a) Floor amplitude and ruler scale from BAO alone: 68\% (thick) and 95\% (thin) regions. The star is the frozen background, drawn with $r_d=147.58$ Mpc. (b) The Gamma Energy Floor with the nucleosynthesis prior. The vertical line is the 17.3 value.}
+\end{figure}
+
+\section{Tests}
+\begin{table}[!ht]
+\centering\small
+\caption{Frozen Addendum A background against each survey. Nothing in the background is refitted.}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Survey & $\chi^2$, frozen, ruler free & $\chi^2$, best IHD fit & Increase\\
+\midrule
+SDSS (14 points) & 11.88 & 11.46 & 0.43\\
+DESI DR2 (13 points) & 11.66 & 10.20 & 1.46\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Do the surveys agree?} In $(\Omega_{m0},h\,r_d)$ they differ by $0.9\sigma$ if treated as independent, and by $1.3\sigma$ if correlated at 0.57, the value DESI adopts near $z=0.7$.
+
+\textbf{Band length.} BAO alone does not limit $L$. DESI with the CMB prior requires roughly $L\gtrsim7$ at 95\%, so $L_\hbar=73.03$ is well inside the allowed range but is not measured by these data.
+
+\textbf{The $\pi^2/4$ closure} (16.1, post hoc for these data). In units of $L_\hbar^2u_\gamma$, the floor is $2.41\pm0.05$ (SDSS + CMB) and $2.52\pm0.04$ (DESI + CMB). The candidate $\pi^2/4=2.467$ lies $1.0\sigma$ above the first and $1.4\sigma$ below the second.
+
+\section{Limits}
+\begin{itemize}
+\item \textbf{The surveys are not combined.} They share sky and galaxies, and no public joint covariance exists. DESI itself does not combine DR2 with SDSS. Adding the two as if independent would understate the errors.
+\item \textbf{Calibration is not prediction.} A value of $\alpha_I$ set by these data cannot later be tested against them. An independent test needs $\epsilon_I$ derived upstream, or data held out from the calibration.
+\item \textbf{Background only.} No growth, redshift-space distortion or full-shape data are used, and the CMB enters through three compressed numbers.
+\end{itemize}
+
+\section{Decision}
+\textbf{D17.3A-6 (author, 25 December 2026).} The framework keeps the frozen values: $\alpha_I=0.7058279389$, $H_0=67.777941$ and $\epsilon_I=5.474\times10^{-10}$ J\,m$^{-3}$. DESI DR2 is used for comparison and as a consistency check. The SDSS result is recorded alongside it.
+
+The fitted values in Table~\ref{tab:cal} are therefore comparison values and do not replace the frozen ones. For reference, the tightest of them is DESI DR2 with the CMB prior: $\alpha_I=0.7124\pm0.0041$, $H_0=68.27\pm0.31$, $\epsilon_I=(5.606\pm0.082)\times10^{-10}$ J\,m$^{-3}$, which places the frozen floor $1.6\sigma$ below it. This is a consistency check and not an independent test, because the frozen values carry earlier calibration ancestry (Revision 15.1).
+
+{\small\textbf{Sources and code.} DESI DR2: \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}. SDSS/eBOSS: \href{https://arxiv.org/abs/2007.08991}{arXiv:2007.08991}. Likelihood files: \url{https://github.com/CobayaSampler/bao_data}, commit \texttt{bb0c1c9}. The script \texttt{ihd\_sdss\_desi\_calib.py} regenerates the BAO results; \texttt{ihd\_sdss\_desi\_cmb.py} adds the CMB prior through \texttt{analysis/desi/de\_fit.py}.\par}
+\end{document}

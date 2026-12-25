@@ -1,0 +1,206 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array,tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,citecolor=blue!55!black,pdftitle={IHD Revision 17.3, Addendum A},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}
+\lhead{IHD Revision 17.3, Addendum A}\rhead{25 December 2026}\cfoot{\thepage}
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.7em}{}
+\newcommand{\Lh}{L_{\hbar}}
+\newcommand{\artanh}{\operatorname{artanh}}
+\newcommand{\LCDM}{\Lambda\mathrm{CDM}}
+\renewcommand{\thesection}{A\arabic{section}}
+\renewcommand{\theequation}{A\arabic{equation}}
+\renewcommand{\thetable}{A\arabic{table}}
+\renewcommand{\thefigure}{A\arabic{figure}}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Information-Horizon Dynamics (IHD)\\[2pt] Revision 17.3, Addendum A\par}
+\vspace{6pt}
+{\large Band-Length Migration and the $\LCDM$ Precision of the Background\par}
+\vspace{6pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\textbf{Scope.} This addendum moves the homogeneous background of Revision 17.3 to the band length adopted in D16.1-1, reports how closely that background follows flat $\LCDM$, restores four open inputs from Revision 16.3, and corrects two author names. It adds no new postulate and is not a new revision. Revision 17.3 stays as issued; where a number appears in Table~\ref{tab:mig}, the migrated value is the one to use.
+
+\section{Results}
+\begin{enumerate}
+\item With $\Lh=73.028468$ in place of $73.9474$, the background values of Revision 17.3 move by less than $0.5\%$, and the small quantities proportional to $1/L$ by about $1.3\%$. $\Delta_0$ does not move at all.
+\item The difference between the IHD and flat $\LCDM$ expansion laws is an exact expression proportional to $1/L$ (eq.~\ref{eq:id}). $\LCDM$ is the $L\to\infty$ limit, with $\rho_\Lambda=\epsilon_I$.
+\item At matched parameters, over $0\le z\le3$, IHD and $\LCDM$ agree to $0.083\%$ in $H(z)$, $0.062\%$ in distance, $0.084\%$ in growth and $0.158\%$ in $f\sigma_8$.
+\item The two models fit DESI DR2, the CMB prior and four supernova samples equally well: $|\Delta\chi^2|<0.46$ with the same number of parameters.
+\end{enumerate}
+
+\section{The adopted band length}
+D16.1-1 fixes the top of the band at the Planck energy built with $\hbar$:
+\begin{equation}
+\Lh=\ln\frac{T_P}{T_\gamma}=73.028468\pm0.000209,\qquad L_{\rm old}-\Lh=\tfrac12\ln(2\pi).
+\end{equation}
+Revisions 17.1--17.3 carried $L_{\log}=73.9474$ (eq.~37 of 17.3). The background law itself is unchanged:
+\begin{equation}
+E^2=\Omega_{m0}a^{-3}+\Omega_{r0}a^{-4}+\alpha_I F_I(\Delta),\quad
+F_I=1-\frac{g(\Delta)}{L},\quad g(\Delta)\equiv\artanh\Delta+\Delta,\quad
+\Delta^2=\frac{\alpha_I}{\alpha_I+E^2}.
+\end{equation}
+
+\textbf{What is held fixed.} As in the Revision 17/16.3 reconciliation, $\alpha_I=0.7058279389$, $H_0=67.777941$ and $\Omega_{r0}=9\times10^{-5}$ are held, so the floor is the input and the matter fraction follows. Then $\Delta_0^2=\alpha_I/(1+\alpha_I)$ contains no $L$, and
+\begin{equation}
+\Omega_{m0}\big|_{\hbar}-\Omega_{m0}\big|_{\rm old}=\alpha_I\,g(\Delta_0)\left(\frac1{\Lh}-\frac1{L_{\rm old}}\right)=+1.690\times10^{-4}.
+\end{equation}
+Holding $\Omega_{m0}=0.307511457$ instead would give $\alpha_I=0.7060014797$, $\Delta_0=0.6432993371$ and $w_{I0}=-0.997797748$. The two choices differ only in where the $1.7\times10^{-4}$ is placed; the comparison with $\LCDM$ in Section~\ref{sec:lcdm} is the same to the digits shown.
+
+\section{Migrated values}
+\begin{table}[!ht]
+\centering\small
+\caption{Background values of Revision 17.3 on the adopted band. The first column reproduces the values printed in 17.3; the second is the migrated value.}
+\label{tab:mig}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Quantity & 17.3 ($L=73.9474$) & Addendum A ($\Lh=73.028468$)\\
+\midrule
+$\Delta_0$ & 0.6432529861 & 0.6432529861 (unchanged)\\
+$\Omega_{m0}$ & 0.307511457 & 0.307680442\\
+$\Omega_{I0}$ & 0.692398543 & 0.692229558\\
+$w_{I0}$ & $-0.997825861$ & $-0.997796621$\\
+$q_0$ & $-0.536295$ & $-0.536011$\\
+Acceleration onset, $z$ & 0.6501 & 0.6497\\
+Matter--information equality, $z$ & 0.3117 & 0.3113\\
+$\mathsf A=0$ surface, $z$ ($\Omega_I$) & 0.3262 (0.4916) & 0.3261 (0.4915)\\
+Mode ratio $2{:}1$ ($\Delta=0.6$), $z$ & 0.2220 & 0.2219\\
+Balance surface $\mathsf A=\mathsf C$, $a$ ($\Omega_I$) & 2.7272 (0.9785) & 2.7164 (0.9782)\\
+Time from now to balance surface & 16.36 Gyr & 16.29 Gyr\\
+$\Delta_\infty$ & 0.71096324 & 0.71101254\\
+$H_\infty/H_0$ & 0.83100 & 0.83088\\
+$\mathcal C_*=\sqrt2/L$ & 0.0191246 & 0.0193652\\
+$c_2^{\min}c_s^2$ today & 0.00225806 & 0.00228787\\
+$\chi(z=1089.9)$ & 13917.302 Mpc & 13914.208 Mpc\\
+$\Omega_b^{\rm cand}=\Omega_{m0}/2\pi$ & 0.04894197 & 0.04896886\\
+$\omega_b^{\rm cand}$ & 0.02248320 & 0.02249556\\
+$\Omega_R^{\rm cand}$ & 0.25856949 & 0.25871158\\
+SN 2025ogs $\Delta\mu$: IHD & 9.320652 mag & 9.320337 mag\\
+SN 2025ogs $\Delta\mu$: IHD $-$ $\LCDM$ & $-0.001183$ mag & $-0.001198$ mag\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Does not depend on $L$.} The Kerr state count, thermodynamics and Weyl root, the Geometric Gate, the Kappa Transform Lock, the axial orbit identities, the special values $\Delta=1/\sqrt3$ and $1/\sqrt2$, the present mode-energy shares ($68.2157\%$ and $31.7843\%$), and the ratio $1/2\pi$ with its ACT comparison ($P=0.0223$ above the candidate) all stand as printed.
+
+\textbf{Not yet migrated.} The response coefficients that carry $\mathsf A,\mathsf C\propto1/L$ through $\widetilde K_Q$, $\Xi$ and $K_Q$; the WEB-series numerics; and the IHD curves in the CMB-003 to CMB-005 notebooks. The notebooks need a rerun with $\Lh$; Table~\ref{tab:mig} gives the background values that they should return.
+
+\section{Precision with \texorpdfstring{$\LCDM$}{LCDM}}
+\label{sec:lcdm}
+\textbf{Exact difference.} Take flat $\LCDM$ with the same $H_0$, $\Omega_{m0}$ and $\Omega_{r0}$, so $\Omega_{\Lambda0}=\Omega_{I0}=\alpha_IF_I(\Delta_0)$. At each $a$, subtracting the two Friedmann laws removes the matter, the radiation and the leading constant:
+\begin{equation}
+\boxed{\;E^2_{\rm IHD}(a)-E^2_{\LCDM}(a)=\frac{\alpha_I}{L}\Big[g(\Delta_0)-g\big(\Delta(a)\big)\Big]\;}
+\label{eq:id}
+\end{equation}
+Three consequences follow, because $g$ increases with $\Delta$ and $\Delta$ decreases with redshift:
+\begin{align}
+0\le E^2_{\rm IHD}-E^2_{\LCDM}&\le\frac{\alpha_I\,g(\Delta_0)}{L}=0.013598 &&\text{for all } z\ge0,\\
+E^2_{\rm IHD}&\to\Omega_{m0}a^{-3}+\Omega_{r0}a^{-4}+\alpha_I &&\text{as } L\to\infty,\label{eq:lim}\\
+1+w_I&=\frac{\Delta(2-\Delta^2)}{3L\,F_I}\,\epsilon_H>0,&&\epsilon_H=-\frac{d\ln H}{d\ln a}.\label{eq:w}
+\end{align}
+Equation~(\ref{eq:lim}) is flat $\LCDM$ with $\rho_\Lambda=\epsilon_I$. The closeness of the two models is therefore set by one number, the band length. Equation~(\ref{eq:w}) also fixes a sign: $w_I>-1$ at every epoch with $\epsilon_H>0$. At $\Lh$, $w_I$ is $-0.997797$ today and peaks at $-0.995789$ near $z=0.91$.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{ihd_lcdm_precision.png}
+\caption{IHD at $\Lh$ against flat $\LCDM$ with the same $H_0$, $\Omega_{m0}$ and $\Omega_{r0}$. (a) Percentage difference with redshift; growth uses the same early amplitude and a smooth information sector ($\mu=\Sigma=1$, the retained P-B1 branch). (b) Largest difference in $H(z)$ over $0\le z\le3$ as the band length is varied at fixed $\Omega_{m0}$; it falls as $1/L$ to within a few per cent.}
+\label{fig:p}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Largest departure of IHD from matched flat $\LCDM$ over $0\le z\le3$.}
+\label{tab:max}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Quantity & 17.3 band & $\Lh$ & at $z$\\
+\midrule
+Expansion rate $H(z)$ & $+0.0820\%$ & $+0.0830\%$ & 0.79\\
+Comoving distance & $-0.0615\%$ & $-0.0623\%$ & 1.52\\
+Growth factor & $-0.0833\%$ & $-0.0844\%$ & 0\\
+$f\sigma_8$ & $-0.1560\%$ & $-0.1580\%$ & 0.55\\
+Distance to $z=1089.9$ & $-0.0282\%$ & $-0.0286\%$ & 1089.9\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Against data.} The repository likelihoods (\texttt{analysis/desi}) were rerun with $\Lh$. Each model has the same free parameters: $\omega_b$, $\omega_c$ and $h$ in the joint fits, and $\Omega_m$ and the ruler scale for BAO alone. The earlier results at the old band reproduce.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Best-fit $\chi^2$. A negative difference favours IHD. The CMB enters as the DESI DR2 compressed prior on $(\theta_*,\omega_b,\omega_{bc})$.}
+\label{tab:chi}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Data & $\LCDM$ & IHD, $\Lh$ & Difference & Difference, 17.3 band\\
+\midrule
+DESI DR2 BAO alone (13 points) & 10.284 & 10.201 & $-0.083$ & $-0.082$\\
+DESI + CMB prior & 15.229 & 15.392 & $+0.163$ & $+0.161$\\
+\quad + Pantheon+ & 1421.023 & 1420.871 & $-0.152$ & $-0.150$\\
+\quad + Union3 & 43.660 & 43.546 & $-0.114$ & $-0.113$\\
+\quad + DES-SN5YR & 1664.731 & 1664.278 & $-0.453$ & $-0.447$\\
+\quad + DES-Dovekie & 1650.342 & 1650.096 & $-0.246$ & $-0.243$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{What this establishes.} The IHD background reproduces the $\LCDM$ expansion history at the sub-$0.1\%$ level because of its own structure, with no parameter added to tune the shape. IHD fits these data as well as $\LCDM$ does.
+
+\textbf{What it does not establish.} Differences in $\chi^2$ below 0.5 do not favour either model, so these data do not separate them. The level of the information term is calibrated: $\alpha_I$ still shares ancestry with the matter anchor (Revision 15.1), so agreement in $\Omega_{I0}$ is not an independent prediction. The repository's earlier fits prefer an evolving equation of state over $\LCDM$ at $2.3$--$3.8\sigma$, depending on the supernova sample; because IHD lies so close to $\LCDM$, that preference applies to IHD as well. Independent evidence requires a floor $\epsilon_I$ derived upstream, or an observable outside the homogeneous background.
+
+\section{Open inputs restored from Revision 16.3}
+Section 33 of Revision 17.3 does not list the four inputs localised by D16.3-3. They remain open and are carried here as items 9--12 of that list.
+\begin{enumerate}[start=9]
+\item \textbf{$y_0$, horizon film strength.} Needs one physical normalisation that the adopted model does not fix.
+\item \textbf{$K_{\rm floor}$, floor closure} (fitted $1.396\pm0.007$). Needs a derived friction $4.39\pm0.02$ times the bath's. This is distinct from the coarse coefficient $\mathcal K$ of Revision 17.
+\item \textbf{PSD-3, independent normalisation.} Needs one declared $\chi''_I(\omega,q)$ from a microscopic Hamiltonian in a stated state, with a tail falling faster than $1/|\omega|$.
+\item \textbf{Halt or bounce in collapse.} Needs one constitutive map $\mathsf g:\epsilon_I\mapsto(p_{r,I},p_{t,I})$.
+\end{enumerate}
+
+\section{Corrections to references}
+In the reference list of Revision 17.1: item 10 should read \emph{M.\ Blake}, A.\ Das and R.\ A.\ Davison (arXiv:2607.00866), not ``N.\ Blake''; item 12 should read \emph{A.\ Chakraborty}, T.\ Kibe, A.\ Mukhopadhyay and N.\ Pinochet (arXiv:2612.15638), not ``T.\ Chakraborty''. Revision 17.3 already has both right.
+
+\section{Verification record}
+\begin{itemize}
+\item \textbf{Background.} An independent solver reproduces the 17.3 values in Table~\ref{tab:mig} to every digit that 17.3 prints, and the CMB-003 distance table to 0.001 Mpc.
+\item \textbf{Equation (\ref{eq:id}).} Holds to better than $10^{-32}$ in 40-digit arithmetic at six redshifts from 0.3 to 1089.9, on both bands.
+\item \textbf{Equation (\ref{eq:w}).} Agrees with numerical differentiation of $F_I$ to $2\times10^{-11}$ over $0\le z\le3$.
+\item \textbf{Kerr sector.} $T_H$, $\Omega_H$, the Smarr relation, $n_H=a/r_+$ and the polar Weyl phase hold to about 25 digits at spins 0.3, 0.68 and 0.95.
+\item \textbf{Scope.} Growth is linear and assumes the smooth branch. No Boltzmann calculation of IHD perturbations and no full CMB likelihood was run. The SPT-3G gate stays closed.
+\end{itemize}
+
+\section{Decision ledger}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+ID & Decision & Basis\\
+\midrule
+D17.3A-1 & Use $\Lh=73.028468$ for the homogeneous background from this point. & Author; D16.1-1\\
+D17.3A-2 & Hold $\alpha_I$, $H_0$ and $\Omega_{r0}$ in the migration; $\Omega_{m0}$ follows. & Reconciliation \S2\\
+D17.3A-3 & Record eq.~(\ref{eq:id}) as the exact IHD--$\LCDM$ background difference. & Section~\ref{sec:lcdm}\\
+D17.3A-4 & Carry $y_0$, $K_{\rm floor}$, PSD-3 and $\mathsf g$ as open. & D16.3-3\\
+D17.3A-5 & Keep Revision 17.3 as issued; do not open a new revision. & Author\\
+D17.3A-6 & Keep the frozen $\alpha_I$ and $H_0$. Use DESI DR2 for comparison and as a consistency check, not to recalibrate. & Author\\
+\bottomrule
+\end{tabularx}
+
+\vspace{8pt}
+\textbf{Reproduction.} \sloppy The script \texttt{ihd\_17\_3\_addendum\_A.py} regenerates Tables~\ref{tab:mig} and~\ref{tab:max}. Table~\ref{tab:chi} uses \texttt{fit\_bao.py} and \texttt{de\_fit.py} from \texttt{analysis/desi}, with \texttt{L\_LOG} set to $\Lh$ and no other change. The DESI DR2 BAO data (arXiv:2503.14738) come from \texttt{CobayaSampler/bao\_data}; the supernova sets come from \texttt{CobayaSampler/sn\_data}, with matching checksums.
+\end{document}
