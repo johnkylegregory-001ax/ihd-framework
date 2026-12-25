@@ -18,6 +18,7 @@
 <a href="IHD-CAL-028_fig1.png"><img src="IHD-CAL-028_fig1.png" width="380" alt="Accessibility depth of supernova light against redshift"></a>
 <a href="IHD-CAL-029_fig1.png"><img src="IHD-CAL-029_fig1.png" width="380" alt="The expansion rate from clock galaxies against the IHD curve"></a>
 <a href="IHD-CAL-030_fig1.png"><img src="IHD-CAL-030_fig1.png" width="380" alt="The temperature of the oldest light through time"></a>
+<a href="IHD-CAL-031_fig1.png"><img src="IHD-CAL-031_fig1.png" width="380" alt="The expansion rate set by the energy floor and each survey's shape"></a>
 </p>
 
 Print versions are in [Posters](../posters/README.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).

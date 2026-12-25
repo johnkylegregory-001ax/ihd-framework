@@ -494,6 +494,7 @@ calibration,IHD-CAL-027,python,figures/calibration/IHD-CAL-027_fig1.png,462168,b
 calibration,IHD-CAL-028,python,figures/calibration/IHD-CAL-028_fig1.png,383062,a42331ea73462f4facc8b418e7e9e874879029f949dbdf5ddce3198e7ea36fc6
 calibration,IHD-CAL-029,python,figures/calibration/IHD-CAL-029_fig1.png,413356,1bfbe5469f8673418fe9632cf2aaf5a9a7b3a6738e3e36664cc1d961de497a13
 calibration,IHD-CAL-030,python,figures/calibration/IHD-CAL-030_fig1.png,349594,5d38bd1caa48e80ed006ca30bff7b2d941a665a57da2a7bacfa979f539949813
+calibration,IHD-CAL-031,python,figures/calibration/IHD-CAL-031_fig1.png,448752,582ca691de207b401aa3096c539e3cb77af10bd7b98008852fd4b1c699a74c7b
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf,229814,84cdaacd3140a5b44c0ec3a4460aea7433a71e356596008d6bd1da242089053e
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.png,871254,35a67d6b71d32e0f585c49dca6399de3ea206cb7b5884821ad3bd70238122421
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf,80176,08c330fcf82c6e35a325b982e4df86f0a50bea4b7ec2c04d6f1d670e14769128
@@ -518,3 +519,5 @@ posters,IHD-CAL-029,python,figures/posters/IHD-CAL-029_Poster_Clock_Galaxies.pdf
 posters,IHD-CAL-029,python,figures/posters/IHD-CAL-029_Poster_Clock_Galaxies.png,763956,fe215d6062c37a9e2b092aaaefa5edafcf39f25ee2980d2827d9eaf3d32a5243
 posters,IHD-CAL-030,python,figures/posters/IHD-CAL-030_Poster_Hotter_Universe.pdf,91686,8819cc16643cec1d798345891e212c0343449c2d55457914039700170f990e32
 posters,IHD-CAL-030,python,figures/posters/IHD-CAL-030_Poster_Hotter_Universe.png,702771,54602d73f85fb61fc1b078630143fec5ef8c5091537f01d753c3adb953eaf3bc
+posters,IHD-CAL-031,python,figures/posters/IHD-CAL-031_Poster_Floor_Rate.pdf,115088,0787f8d8ea5b9c58420fb936e22d15a972e3a947e5005df06592e35dd63ddfd1
+posters,IHD-CAL-031,python,figures/posters/IHD-CAL-031_Poster_Floor_Rate.png,776011,8fc4be5602b44a0a72bd05561ee7d3eceeccb14211acb5b0287a4efc68fc287e
