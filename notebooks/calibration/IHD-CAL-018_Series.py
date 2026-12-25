@@ -3,15 +3,18 @@
 c_N = 2 sum_{n<N} 1/(2n+1)^2, which converges to pi^2/4 (Revision 16.1, eq. 9).
 Free fit: omega_b, omega_c, h.   Closure fit: omega_b, h; omega_c follows from the floor.
 
-Needs camb, de_fit.py, ihd_cal_017_bao.py and the supernova files (data/fetch_sn.sh). About 2 minutes on two cores.
-    BAO_DATA=/path/to/bao_data python ihd_cal_018_series.py
+Needs camb, de_fit.py, IHD-CAL-017_BAO.py and the supernova files (data/fetch_sn.sh). About 2 minutes on two cores.
+    BAO_DATA=/path/to/bao_data python IHD-CAL-018_Series.py
 """
 import sys, json, numpy as np
 import os
 from pathlib import Path
 # de_fit.py lives with the earlier DESI fits
 for _p in ("../desi", "../revision-analysis/desi", "../../analysis/desi"): sys.path.append(str((Path(__file__).resolve().parent / _p).resolve()))
-import de_fit as DE, ihd_cal_017_bao as K
+def _load(f):
+    """Load a script by file name; the IHD-SSS-NNN names have hyphens, so a plain import cannot."""
+    import importlib.util as u; p=Path(__file__).resolve().parent/f; s=u.spec_from_file_location(p.stem,p); m=u.module_from_spec(s); sys.modules[p.stem]=m; s.loader.exec_module(m); return m
+import de_fit as DE; K=_load("IHD-CAL-017_BAO.py")
 from scipy.optimize import minimize
 DE.L_LOG=K.L_HBAR; LU=K.L_HBAR**2*K.U_GAMMA; CINF=np.pi**2/4
 S={n:K.Survey(n) for n in ("SDSS","DESI DR2")}

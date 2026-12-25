@@ -5,11 +5,15 @@ Growth: linear, smooth information sector (mu = Sigma = 1, D16-13).  f sigma_8(z
 Free: sigma_8 and the ruler scale r_d.  Data: SDSS BAO + redshift-space distortions (DR7, DR12, DR16).
 Then: sigma_8 predicted from the Planck primordial amplitude through the same growth, and the growth index gamma.
 
-Needs numpy, scipy, camb, ihd_cal_017_bao.py and github.com/CobayaSampler/bao_data.
-    BAO_DATA=/path/to/bao_data python ihd_cal_019_growth.py
+Needs numpy, scipy, camb, IHD-CAL-017_BAO.py and github.com/CobayaSampler/bao_data.
+    BAO_DATA=/path/to/bao_data python IHD-CAL-019_Growth.py
 """
 import os, sys, json, numpy as np
-import ihd_cal_017_bao as K
+from pathlib import Path
+def _load(f):
+    """Load a script by file name; the IHD-SSS-NNN names have hyphens, so a plain import cannot."""
+    import importlib.util as u; p=Path(__file__).resolve().parent/f; s=u.spec_from_file_location(p.stem,p); m=u.module_from_spec(s); sys.modules[p.stem]=m; s.loader.exec_module(m); return m
+K=_load("IHD-CAL-017_BAO.py")
 from scipy.integrate import solve_ivp
 from scipy.interpolate import RegularGridInterpolator
 from scipy.optimize import minimize, brentq

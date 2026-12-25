@@ -1,15 +1,18 @@
 
 """IHD-CAL-017: IHD at L_hbar on SDSS or DESI BAO with the DESI DR2 compressed CMB prior (theta_*, omega_b, omega_bc).
 
-Needs camb, ihd_cal_017_bao.py, and de_fit.py from the DESI fits. Takes about 4 minutes on two cores.
-    BAO_DATA=/path/to/bao_data python ihd_cal_017_cmb.py
+Needs camb, IHD-CAL-017_BAO.py, and de_fit.py from the DESI fits. Takes about 4 minutes on two cores.
+    BAO_DATA=/path/to/bao_data python IHD-CAL-017_CMB_Prior.py
 """
 import sys, json, time, numpy as np
 import os
 from pathlib import Path
 # de_fit.py lives with the earlier DESI fits
 for _p in ("../desi", "../revision-analysis/desi", "../../analysis/desi"): sys.path.append(str((Path(__file__).resolve().parent / _p).resolve()))
-import de_fit as DE, ihd_cal_017_bao as K
+def _load(f):
+    """Load a script by file name; the IHD-SSS-NNN names have hyphens, so a plain import cannot."""
+    import importlib.util as u; p=Path(__file__).resolve().parent/f; s=u.spec_from_file_location(p.stem,p); m=u.module_from_spec(s); sys.modules[p.stem]=m; s.loader.exec_module(m); return m
+import de_fit as DE; K=_load("IHD-CAL-017_BAO.py")
 from scipy.optimize import minimize
 S={n:K.Survey(n) for n in ("SDSS","DESI DR2")}
 def total(model,x,s,L=K.L_HBAR,parts=False):

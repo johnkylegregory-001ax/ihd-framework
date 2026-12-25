@@ -4,10 +4,14 @@ Theory branch: c = pi^2/4 (complete odd-integer series).  Data: free IHD fits, c
 The CMB prior is used once per fit.  "SDSS and DESI" adds both surveys as if independent, which they are not
 (shared sky), so its error is a lower limit.
 
-Needs the files of IHD-CAL-018.   BAO_DATA=/path/to/bao_data python ihd_cal_020_convergence.py
+Needs the files of IHD-CAL-018.   BAO_DATA=/path/to/bao_data python IHD-CAL-020_Convergence.py
 """
-import json, numpy as np
-import ihd_cal_018_series as M
+import sys, json, numpy as np
+from pathlib import Path
+def _load(f):
+    """Load a script by file name; the IHD-SSS-NNN names have hyphens, so a plain import cannot."""
+    import importlib.util as u; p=Path(__file__).resolve().parent/f; s=u.spec_from_file_location(p.stem,p); m=u.module_from_spec(s); sys.modules[p.stem]=m; s.loader.exec_module(m); return m
+M=_load("IHD-CAL-018_Series.py")
 from scipy.interpolate import CubicSpline
 from scipy.optimize import brentq, minimize_scalar
 K=M.K; C8=M.CINF; GRID=np.linspace(2.26,2.66,11)
