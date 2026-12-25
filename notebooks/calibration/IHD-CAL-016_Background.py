@@ -1,6 +1,6 @@
 """Reproduces the background numbers of IHD-CAL-016 (band migration and LCDM precision).
 
-Needs numpy and scipy.   Run:  python ihd_cal_016_background.py
+Needs numpy and scipy.   Run:  python IHD-CAL-016_Background.py
 The likelihood table uses analysis/desi/fit_bao.py and de_fit.py unchanged,
 with their module constant L_LOG set to L_HBAR.
 """

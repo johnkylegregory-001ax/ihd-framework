@@ -2,7 +2,7 @@
 """IHD-CAL-017: calibrate the IHD background (alpha_I, H0) on SDSS and DESI DR2 BAO at L = ln(T_P/T_gamma).
 
 Needs numpy, scipy and a copy of github.com/CobayaSampler/bao_data.
-    BAO_DATA=/path/to/bao_data python ihd_cal_017_bao.py
+    BAO_DATA=/path/to/bao_data python IHD-CAL-017_BAO.py
 The fits are comparison values: the framework keeps its frozen alpha_I and H0 (D17.3A-6).
 """
 import os, sys, json, numpy as np

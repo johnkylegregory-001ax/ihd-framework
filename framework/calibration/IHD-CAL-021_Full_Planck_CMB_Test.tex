@@ -1,0 +1,119 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-021: IHD against the full Planck CMB},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-021}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-021\par}\vspace{3pt}{\large IHD Against the Full Planck CMB Spectra\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+Earlier calibrations used a three-number summary of the CMB. Here the IHD background at $L_\hbar=73.028468$ meets the full Planck 2018 likelihood: TT, TE and EE spectra, large scales, and lensing.
+\begin{itemize}
+\item \textbf{IHD fits Planck as well as $\Lambda$CDM.} With the same number of free parameters, $\Delta\chi^2=-0.02$.
+\item \textbf{The theory branch fits with one parameter fewer.} Holding $c=\pi^2/4$ costs $\Delta\chi^2=1.5$ ($1.2\sigma$).
+\item \textbf{The frozen branch fits with two parameters fewer.} It costs $\Delta\chi^2=3.1$, probability 0.21.
+\item \textbf{The floor from the CMB alone:} $c=2.390\pm0.064$, so 2.467 is $1.2\sigma$ away.
+\item \textbf{Both open checks of IHD-CMB-005 are closed.} CAMB lensing is converged to 0.35\%, and an independent Limber integral agrees with it to 0.21\% up to $L=3000$.
+\end{itemize}
+
+\section{Fits}
+\begin{table}[!ht]
+\centering\small
+\caption{Best-fit $\chi^2$, computed directly with CAMB. ``Free'' counts parameters, including the Planck calibration.}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & Free & Planck & Planck + SDSS & Planck + DESI DR2\\
+\midrule
+$\Lambda$CDM & 7 & 1011.82 & 1024.38 & 1028.08\\
+IHD, floor free & 7 & 1011.81 & 1024.46 & 1028.36\\
+IHD, theory branch ($c=\pi^2/4$) & 6 & 1013.32 & 1025.30 & 1030.34\\
+IHD, frozen branch & 5 & 1014.92 & 1026.89 & 1032.22\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Means and 68\% errors. The last column is the distance of $c$ from $\pi^2/4=2.4674$.}
+\begin{tabular}{@{}llccccr@{}}
+\toprule
+Model & Data & $c$ & $H_0$ & $\Omega_{m0}$ & $\sigma_8$ & \\
+\midrule
+$\Lambda$CDM & Planck & -- & $67.34\pm0.54$ & $0.3154\pm0.0074$ & $0.811\pm0.006$ & \\
+IHD, floor free & Planck & $2.390\pm0.064$ & $67.24\pm0.53$ & $0.3163\pm0.0074$ & $0.810\pm0.006$ & $-1.2\sigma$\\
+ & Planck + SDSS & $2.424\pm0.049$ & $67.52\pm0.41$ & $0.3124\pm0.0056$ & $0.809\pm0.006$ & $-0.9\sigma$\\
+ & Planck + DESI & $2.523\pm0.035$ & $68.34\pm0.30$ & $0.3014\pm0.0038$ & $0.807\pm0.006$ & $+1.6\sigma$\\
+IHD, theory branch & Planck & 2.4674 & $67.89\pm0.03$ & $0.3075\pm0.0006$ & $0.808\pm0.006$ & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.84\textwidth]{IHD-CAL-021_fig1.png}
+\caption{(a) Planck 2018 temperature spectrum and the IHD theory branch. (b) Both minus the $\Lambda$CDM best fit, in groups of five bins and in units of each group's error.}
+\end{figure}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.84\textwidth]{IHD-CAL-021_fig2.png}
+\caption{The floor coefficient left free, from the full Planck likelihood alone and with each survey.}
+\end{figure}
+
+\section{CMB-003 to 005 on the new band}
+\begin{table}[!ht]
+\centering\small
+\caption{Lensing spectrum $C_L^{\kappa\kappa}$ on the frozen IHD background, as a percentage difference from the most accurate CAMB run (lensing accuracy 8, boost 2, 6.1 s).}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Calculation & Time & $L=300$ & 1000 & 2000 & 3000\\
+\midrule
+CAMB, lensing accuracy 1 & 0.3 s & $-0.08$ & $-0.96$ & $-5.35$ & $-13.86$\\
+CAMB, lensing accuracy 2 & 0.3 s & $-0.03$ & $-0.18$ & $-0.95$ & $-2.53$\\
+CAMB, lensing accuracy 4 & 0.5 s & $-0.02$ & $-0.03$ & $-0.14$ & $-0.35$\\
+CAMB, lensing accuracy 8 & 0.8 s & $-0.01$ & $+0.05$ & $+0.11$ & $+0.15$\\
+Limber integral, $k_{\max}=100$ Mpc$^{-1}$ & & $-0.02$ & $+0.03$ & $+0.12$ & $+0.21$\\
+\midrule
+IHD minus $\Lambda$CDM, same parameters & & $-0.11$ & $-0.13$ & $-0.15$ & $-0.16$\\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{itemize}
+\item CMB-005 found differences of 21.7\% (accuracy 1 against 2) and 5.6\% (Limber against CAMB). The same kind of difference appears here at low CAMB lensing accuracy and vanishes at higher accuracy, so it is numerical and not an IHD effect. The multipoles of those runs are not in the archive, so the two figures themselves were not reproduced.
+\item Accuracy 4 gives the best return for its time.
+\item The lensing signal of IHD is $0.10$ to $0.16\%$ below $\Lambda$CDM at the same parameters.
+\end{itemize}
+
+\section{Reading the result}
+\begin{itemize}
+\item \textbf{What is tested.} The value of the floor. The shape of the IHD background is within 0.1\% of $\Lambda$CDM, so Planck cannot separate the two models.
+\item \textbf{Assumed physics.} The information sector is smooth ($\mu=\Sigma=1$, D16-13), with standard physics before recombination. A CMB spectrum from IHD's own perturbations is still open.
+\item \textbf{Registered numbers stay.} IHD-CAL-018 registered $H_0=67.85\pm0.03$ and $\Omega_{m0}=0.3066$ from the summary CMB data. The full likelihood gives $67.89\pm0.03$ and $0.3075\pm0.0006$ for the same branch. The change comes from the CMB input, not from $c$.
+\item \textbf{Growth.} The theory branch gives $\sigma_8=0.808\pm0.006$ from Planck. SDSS growth (IHD-CAL-019) gives $0.851^{+0.035}_{-0.032}$, which is $1.3\sigma$ higher.
+\item \textbf{Not new evidence.} Planck and DESI results were known when $\pi^2/4$ was chosen. This is a consistency check.
+\item \textbf{SPT-3G stays closed.} The corrected lensing release (3.1.0) was not out on 25 December 2026, so its likelihood was not used.
+\end{itemize}
+
+\section{Checks}
+\begin{itemize}
+\item \textbf{Pipeline.} $\Lambda$CDM gives the Planck 2018 values to within $0.1\sigma$. Published: $H_0=67.36\pm0.54$, $\Omega_{m0}=0.3153\pm0.0073$, $\sigma_8=0.811\pm0.006$ (arXiv:1807.06209).
+\item \textbf{Interpolation.} CAMB was run at 512 points for each model and interpolated between them. At 30 posterior points for each model, the interpolated $\chi^2$ differs from CAMB by 0.06 or less (standard deviation), and by at most 0.21.
+\item \textbf{Chains.} Three per case, $R-1<0.003$.
+\item \textbf{Accuracy setting.} Doubling the lensing accuracy at the best fits changes $\chi^2$ by less than 0.02.
+\end{itemize}
+
+{\small\sloppy\textbf{Sources and code.} Planck 2018 likelihoods (arXiv:1907.12875, 1807.06210) from \texttt{CobayaSampler/planck\_native\_data} v1 and \texttt{planck\_supp\_data\_and\_covmats} v2.1; plik lite for the high multipoles. BAO as in IHD-CAL-017. CAMB 2.0.5, Cobaya 3.6.2. Scripts: \texttt{IHD-CAL-021\_Model.py}, \texttt{\_Likelihood.py}, \texttt{\_Convergence.py}, \texttt{\_Fit.py}. Results: \texttt{IHD-CAL-021\_results.json}, \texttt{IHD-CAL-021\_convergence.json}.\par}
+\end{document}
