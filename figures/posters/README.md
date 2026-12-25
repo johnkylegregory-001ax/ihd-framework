@@ -19,7 +19,7 @@ Nineteen posters, 24 × 36 in. Click one for the print file (PDF). Each uses the
 <a href="IHD-CAL-033_Poster_Follow_the_Light.pdf"><img src="IHD-CAL-033_Poster_Follow_the_Light.png" width="270" alt="Does the gap follow the light?"></a>
 <a href="IHD-CAL-034_Poster_Nearby_Light.pdf"><img src="IHD-CAL-034_Poster_Nearby_Light.png" width="270" alt="Is nearby light dimmer?"></a>
 <a href="IHD-CAL-035_Poster_Fade_Alike.pdf"><img src="IHD-CAL-035_Poster_Fade_Alike.png" width="270" alt="Supernovae near and far fade alike"></a>
-<a href="IHD-CAL-036_Poster_Dark_Energy.pdf"><img src="IHD-CAL-036_Poster_Dark_Energy.png" width="270" alt="Is dark energy changing?"></a>
+<a href="IHD-CAL-036_Poster_Information_Fraction.pdf"><img src="IHD-CAL-036_Poster_Information_Fraction.png" width="270" alt="The information fraction, measured"></a>
 <a href="IHD-CAL-037_Poster_Oldest_Stars.pdf"><img src="IHD-CAL-037_Poster_Oldest_Stars.png" width="270" alt="Old stars favour the older universe"></a>
 <a href="IHD-CAL-038_Poster_Clumpiness.pdf"><img src="IHD-CAL-038_Poster_Clumpiness.png" width="270" alt="How clumpy is matter?"></a>
 </p>

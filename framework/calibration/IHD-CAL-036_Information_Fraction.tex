@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-036: The information fraction, measured},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-036}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-036\par}\vspace{3pt}{\large The Information Fraction, Measured\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Definitions}
+Revision 17.3 (sections 26 to 28) writes the background in the master coordinate $\Delta$:
+\[ \Omega_I(\Delta)=\kappa_I\,F_I(\Delta),\qquad \kappa_I=\frac{\Delta^2}{1-\Delta^2}=\frac{\alpha_I}{E^2},\qquad F_I=1-\frac{\operatorname{artanh}\Delta+\Delta}{L_{\log}},\qquad 1-\Omega_I=\Omega_m+\Omega_r \]
+\begin{itemize}
+\item $\Omega_I$ is the \textbf{information fraction}. It is dressed by $F_I(\Delta)$ and is not a cosmological-constant energy density.
+\item The \textbf{complement} is matter and radiation. $\Omega_m$ is the total matter fraction.
+\item The \textbf{Gamma Energy Floor} $\epsilon_I$ is stationary. The information density is $\rho_I=\epsilon_IF_I(\Delta)$, so evolution enters only through $F_I$ (Revision 9.2, section 8).
+\end{itemize}
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The measured fraction follows $\Omega_I(\Delta)$.} $\chi^2=7.3$ for 6 DESI DR2 values ($p=0.29$), 8.2 for 5 from SDSS ($p=0.15$) and 1.4 for 5 groups of clock galaxies ($p=0.92$).
+\item \textbf{The floor has the right height.} Freed as one number, it is $1.016\pm0.014$ times $\epsilon_I=(\pi^2/4)L_\hbar^2u_\gamma$.
+\item \textbf{IHD allows very little change.} $\Delta$ ends at 0.711, so $\rho_I/\epsilon_I$ must stay between 0.978 and 1 for all time.
+\item \textbf{One range stands out.} Freed in four ranges, the floor reads $1.16\pm0.05$ at $0.4<z<0.8$. The four levels fit better than the constant floor by $2.8\sigma$ with Pantheon+, $2.5\sigma$ with Union3 and $1.9\sigma$ with DES-Dovekie.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.78\textwidth]{IHD-CAL-036_fig1.png}
+\caption{The information fraction and its complement on the theory branch, past and future. Points use only the measured expansion rate and early-universe values, with nothing about the information sector.}
+\end{figure}
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.7\textwidth]{IHD-CAL-036_fig2.png}
+\caption{The information density over the floor. IHD requires the thin orange band. The lowest SDSS point, from the Lyman-$\alpha$ forest, lies $2.1\sigma$ below it in the fraction.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Named surfaces of Revision 17.3 on the theory branch fitted to Planck (IHD-CAL-021).}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Surface & $z$ & $\Delta$ & $\Omega_I$ & Billion years from now\\
+\midrule
+Expansion speeds up & 0.650 & 0.504 & 0.335 & $-6.2$\\
+Accessibility inflection, $\Delta=1/\sqrt3$ & 0.327 & 0.577 & 0.492 & $-3.8$\\
+Matter--information equality & 0.312 & 0.581 & 0.500 & $-3.6$\\
+Today & 0 & 0.643 & 0.692 & 0\\
+Information--Geometry Balance, $\kappa_I=1$ & (future) & 0.707 & 0.978 & $+16.3$\\
+Fixed point & (future) & 0.711 & 1 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Level of the floor, in units of $\epsilon_I$, from DESI DR2 with early-universe values and one supernova set. The last column compares four free levels with the constant floor.}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+With & One level & $z<0.4$ & $0.4$--$0.8$ & $0.8$--$1.5$ & $>1.5$ & Preference\\
+\midrule
+No supernovae & $1.021\pm0.014$ & $1.00\pm0.03$ & $1.15\pm0.06$ & $0.93\pm0.07$ & $0.59\pm0.23$ & $2.3\sigma$\\
+Pantheon+ & $1.016\pm0.014$ & $0.99\pm0.02$ & $1.16\pm0.05$ & $0.91\pm0.07$ & $0.60\pm0.23$ & $2.8\sigma$\\
+DES-Dovekie & $1.015\pm0.014$ & $1.01\pm0.02$ & $1.09\pm0.04$ & $0.94\pm0.07$ & $0.58\pm0.23$ & $1.9\sigma$\\
+Union3 & $1.017\pm0.014$ & $0.99\pm0.02$ & $1.14\pm0.05$ & $0.92\pm0.07$ & $0.59\pm0.23$ & $2.5\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{What would rule it out}
+$\rho_I$ can never rise above $\epsilon_I$, because $\operatorname{artanh}\Delta+\Delta\ge0$, and it can never fall below $0.978\,\epsilon_I$. A firm measurement outside that range, at any epoch, rules out the present floor.
+
+The surveys describe the same data with their own two numbers, $w_0$ and $w_a$, which assume no floor. Those fits (dashed in Figure 2) are preferred over IHD by $2.3\sigma$ (Pantheon+), $2.8\sigma$ (DES-Dovekie) and $3.3\sigma$ (Union3), and over $\Lambda$CDM by the same amounts. They rise to 1.03 to 1.06 of the floor near $z=0.4$ and drop to 0.70 to 0.79 at $z=2$. IHD allows neither.
+
+\section{Method}
+\[ \Omega_I(z)=1-\frac{\omega_m(1+z)^3+\omega_r(z)}{h^2(z)},\qquad \frac{\rho_I}{\epsilon_I}=\frac{h^2(z)-\omega_m(1+z)^3-\omega_r(z)}{(H_\epsilon/100)^2},\qquad H_\epsilon=57.04 \]
+\begin{itemize}
+\item \textbf{Expansion rate:} BAO along the line of sight, $h=c/(100\,D_H)$, with $r_d=147.3$ Mpc computed from the early-universe values. Clock galaxies give $h$ directly.
+\item \textbf{Early-universe values:} $\omega_m=0.1421\pm0.0012$, $\omega_b$ and the acoustic angle from the DESI DR2 prior (arXiv:2503.14738, Appendix A).
+\item \textbf{Joint fit:} all 13 DESI DR2 values, the same prior and one supernova set. In each range $\rho_I=R\,\epsilon_IF_I(\Delta)$ with $R$ free.
+\end{itemize}
+
+\section{Limits}
+\begin{itemize}
+\item $\pi^2/4$ was chosen after earlier Planck and DESI results, so the height of the floor is a consistency check.
+\item All points share the early-universe values, and DESI and SDSS overlap on the sky. The surveys are not combined.
+\item At $z>1.5$ matter is about 90\% of the total, so the information density is poorly measured there.
+\item $\Lambda$CDM follows nearly the same fraction. The difference is that IHD fixes the height of the floor and the small dressing.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-036\_Information\_Fraction.py}, with results in \texttt{IHD-CAL-036\_results.json}. Survey fits: \texttt{run\_de\_fit.py}. \textbf{Data.} arXiv:2503.14738 (DESI DR2), 2007.08991 (SDSS), 2202.04077 (Pantheon+), 2311.12098 (Union3); clock galaxies as in IHD-CAL-029.\par}
+\end{document}
