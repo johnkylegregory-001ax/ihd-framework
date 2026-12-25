@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-040: Geometry without a ruler},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-040}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-040\par}\vspace{3pt}{\large The Information Fraction From Shape Alone\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Idea}
+The pattern of galaxies has no preferred direction, so on average it is round. A survey sees it squashed or stretched if the wrong expansion is assumed (Alcock and Paczynski, 1979). The ratio of the two directions measures
+\[ F_{\rm AP}(z)=\frac{D_M}{D_H}=E(z)\int_0^z\frac{dz'}{E(z')} \]
+The sound horizon and $H_0$ both cancel. On the IHD curve $F_{\rm AP}$ depends on one number, today's information fraction $\Omega_{I0}=1-\Omega_{m0}-\Omega_{r0}$. With no information it is $2[(1+z)^{3/2}-(1+z)]$.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{DESI DR2 gives $\Omega_{I0}=0.702^{+0.017}_{-0.018}$ and SDSS gives $0.716^{+0.035}_{-0.039}$.} Planck gives 0.692 on the same branch, $0.5\sigma$ and $0.6\sigma$ away.
+\item \textbf{A universe without information is ruled out by shape alone,} at $23\sigma$ by DESI and $11\sigma$ by SDSS.
+\item \textbf{The Planck curve fits both.} $\chi^2=6.1$ for 6 DESI values ($p=0.41$) and 7.8 for 5 from SDSS ($p=0.17$).
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-040_fig1.png}
+\caption{Top: the measured shape, divided by redshift. Bottom: today's information fraction from each measurement alone.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Shape measurements against the two curves.}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Survey & $z$ & $F_{\rm AP}$ & IHD & Matter only & $\Omega_{I0}$ alone\\
+\midrule
+DESI DR2 & 0.510 & $0.621\pm0.017$ & 0.592 & 0.691 & 0.54\\
+DESI DR2 & 0.706 & $0.892\pm0.021$ & 0.875 & 1.045 & 0.65\\
+DESI DR2 & 0.934 & $1.223\pm0.019$ & 1.247 & 1.511 & 0.73\\
+DESI DR2 & 1.321 & $1.947\pm0.045$ & 1.988 & 2.430 & 0.73\\
+DESI DR2 & 1.484 & $2.381\pm0.136$ & 2.340 & 2.862 & 0.66\\
+DESI DR2 & 2.330 & $4.517\pm0.097$ & 4.526 & 5.493 & 0.70\\
+\midrule
+SDSS & 0.380 & $0.410\pm0.016$ & 0.423 & 0.482 & 0.80\\
+SDSS & 0.510 & $0.599\pm0.021$ & 0.592 & 0.691 & 0.66\\
+SDSS & 0.698 & $0.924\pm0.035$ & 0.863 & 1.029 & 0.50\\
+SDSS & 1.480 & $2.314\pm0.092$ & 2.331 & 2.851 & 0.70\\
+SDSS & 2.334 & $4.173\pm0.185$ & 4.538 & 5.507 & 0.80\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item The two surveys overlap on the sky and are not combined.
+\item Shape is measured on the acoustic feature. Its size is not used.
+\item The fit assumes a flat universe and the IHD curve. $\Lambda$CDM gives nearly the same fraction, so this test does not separate the two.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-040\_Geometry\_Without\_a\_Ruler.py}, with results in \texttt{IHD-CAL-040\_results.json}. \textbf{Data.} \texttt{CobayaSampler/bao\_data}; arXiv:2503.14738, 2007.08991.\par}
+\end{document}

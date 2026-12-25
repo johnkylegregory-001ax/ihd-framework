@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-042: One ruler across the sky},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-042}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-042\par}\vspace{3pt}{\large One Ruler, From the Oldest Light to Nearby Galaxies\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Idea}
+Sound in the young universe left one length, the sound horizon $r_d=147.3$ Mpc. It is seen on the sky as an angle,
+\[ \theta(z)=\frac{r_d}{D_M(z)},\qquad D_M(z)=\int_0^z\frac{c\,dz'}{H(z')} \]
+The oldest light fixes the IHD curve. Galaxy maps then show whether the same length keeps the right angle down to the nearby universe.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The ruler keeps its size.} The angle grows from $0.6^\circ$ in the oldest light to $5.6^\circ$ at $z=0.38$, along the IHD curve.
+\item \textbf{DESI DR2 follows it within 1\%.} The average angle is $1.0075\pm0.0046$ of the curve, with $\chi^2=7.4$ for 6 values ($p=0.28$).
+\item \textbf{SDSS agrees with it,} $0.9997\pm0.0086$, with $\chi^2=4.6$ for 5 values ($p=0.47$).
+\item \textbf{DES Y6 is 4.4\% high ($2.0\sigma$).} It uses images alone, without spectra.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.8\textwidth]{IHD-CAL-042_fig1.png}
+\caption{Top: the ruler at different distances, to scale with the full Moon. Middle: angle against redshift. Bottom: difference from the IHD curve.}
+\end{figure}
+
+\section{Method}
+\begin{itemize}
+\item \textbf{Curve:} the best fit to Planck 2018 with $c=\pi^2/4$ (IHD-CAL-021). No galaxy data enter.
+\item \textbf{Oldest light:} $100\,\theta_*=1.04110\pm0.00031$. It shows the sound horizon at last scattering, 1.8\% shorter than $r_d$. The plot scales it to $r_d$.
+\item \textbf{Galaxy maps:} the published $D_M/r_d$, turned into an angle.
+\end{itemize}
+
+\section{Limits}
+\begin{itemize}
+\item The oldest light sets the curve, so its own point is not a test.
+\item DESI and SDSS overlap on the sky. The three surveys are not combined.
+\item The curve of $\Lambda$CDM is nearly the same.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-042\_One\_Ruler.py}, with results in \texttt{IHD-CAL-042\_results.json}. \textbf{Data.} arXiv:1807.06209 (Planck), 2503.14738 (DESI DR2), 2007.08991 (SDSS), 2402.10696 (DES Y6).\par}
+\end{document}

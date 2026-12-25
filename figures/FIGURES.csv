@@ -505,6 +505,10 @@ calibration,IHD-CAL-036,python,figures/calibration/IHD-CAL-036_fig1.png,449468,9
 calibration,IHD-CAL-036,python,figures/calibration/IHD-CAL-036_fig2.png,329952,13ac90ca015c7db1e6d43a4d23daadb64894337fad9b8f3c2a5352336d50a27d
 calibration,IHD-CAL-037,python,figures/calibration/IHD-CAL-037_fig1.png,394051,1809a8767c3b6512e136c0173da8f029faf250b8abfee60b5dd4184db527120f
 calibration,IHD-CAL-038,python,figures/calibration/IHD-CAL-038_fig1.png,402085,80d552f1c8e7582e63aaa46e97dd638b67beb57c581459beab4d6f23c8110f66
+calibration,IHD-CAL-039,python,figures/calibration/IHD-CAL-039_fig1.png,391298,11d0eae5a3a3fd32227b3771d0dfca88a8b6ac17f041730cef5029e8235ef821
+calibration,IHD-CAL-040,python,figures/calibration/IHD-CAL-040_fig1.png,350666,e15d703d5cb36f746d33b77685af4ead9711d6e48e5190c1bc39fe7539e4c84a
+calibration,IHD-CAL-041,python,figures/calibration/IHD-CAL-041_fig1.png,1807989,7bd104181ad4e5d75e4e4bf6bba305a0add7ec6d59d1208655a38ca180930eb6
+calibration,IHD-CAL-042,python,figures/calibration/IHD-CAL-042_fig1.png,389802,842d276304a52b626a4e7a50bc538d7fb242ec1db93a91ac4dd9bc97ebe4c329
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf,229814,84cdaacd3140a5b44c0ec3a4460aea7433a71e356596008d6bd1da242089053e
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.png,871254,35a67d6b71d32e0f585c49dca6399de3ea206cb7b5884821ad3bd70238122421
 posters,IHD-CAL-021,python,figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf,80176,08c330fcf82c6e35a325b982e4df86f0a50bea4b7ec2c04d6f1d670e14769128
@@ -543,3 +547,11 @@ posters,IHD-CAL-037,python,figures/posters/IHD-CAL-037_Poster_Oldest_Stars.pdf,1
 posters,IHD-CAL-037,python,figures/posters/IHD-CAL-037_Poster_Oldest_Stars.png,734828,9ab7db275aa61c06c926b38325e02fc6fffa2325c1373198cadce07040ed6f22
 posters,IHD-CAL-038,python,figures/posters/IHD-CAL-038_Poster_Clumpiness.pdf,89158,07e4ccf8c386a6fac840dde124ec104a8b84ffccd4bde49104c76299b7717cbc
 posters,IHD-CAL-038,python,figures/posters/IHD-CAL-038_Poster_Clumpiness.png,722928,1c0643ec18ea2271488e98778e5c0dc27d6e8dd0d6e02109e089c6de2a24d688
+posters,IHD-CAL-039,python,figures/posters/IHD-CAL-039_Poster_One_Coordinate.pdf,100292,7c8c610e5b132793c10df777d45648e68469119d7e6ecc9a993d57e39b4c4410
+posters,IHD-CAL-039,python,figures/posters/IHD-CAL-039_Poster_One_Coordinate.png,740705,2357df179a9d57f293c44736ab7c2f36e3fa6facba331c861c9013596f39f19f
+posters,IHD-CAL-040,python,figures/posters/IHD-CAL-040_Poster_Shape_Alone.pdf,73353,a6bc62befa50af3c48b60e0b01d9250725b6b8b40896b01325026cf089132841
+posters,IHD-CAL-040,python,figures/posters/IHD-CAL-040_Poster_Shape_Alone.png,661165,c70424107810a002c901de6d9be2036621b51d0280f7c8616795087e4036eed4
+posters,IHD-CAL-041,python,figures/posters/IHD-CAL-041_Poster_Every_Direction.pdf,1085367,e773b3754160ca8db877e920732eb907b54e9b514ecafbcdd23ec67b555ed458
+posters,IHD-CAL-041,python,figures/posters/IHD-CAL-041_Poster_Every_Direction.png,1562207,76ccdb78110fc02547044410cd57c0702703792f0ceadf4f152b7454346f9595
+posters,IHD-CAL-042,python,figures/posters/IHD-CAL-042_Poster_One_Ruler.pdf,86756,767e7a335b323381c3f1f8170dc9e43ff77bc361d07966b44480f6630c6eba97
+posters,IHD-CAL-042,python,figures/posters/IHD-CAL-042_Poster_One_Ruler.png,676313,791a90b8ab213263d9cd5aa9541f7e4c08bca56a7fbd98af4afc8bf4b281000d

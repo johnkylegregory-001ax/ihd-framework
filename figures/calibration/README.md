@@ -36,6 +36,10 @@ The information density divided by the Gamma Energy Floor. IHD keeps it between 
 <a href="IHD-CAL-035_fig3.png"><img src="IHD-CAL-035_fig3.png" width="380" alt="The supernova gap in each filter against dust"></a>
 <a href="IHD-CAL-035_fig4.png"><img src="IHD-CAL-035_fig4.png" width="380" alt="Shape, colour and host properties of the two supernova groups"></a>
 <a href="IHD-CAL-036_fig2.png"><img src="IHD-CAL-036_fig2.png" width="380" alt="The information density over the Gamma Energy Floor at each epoch"></a>
+<a href="IHD-CAL-039_fig1.png"><img src="IHD-CAL-039_fig1.png" width="380" alt="The master coordinate read from measured expansion rates"></a>
+<a href="IHD-CAL-040_fig1.png"><img src="IHD-CAL-040_fig1.png" width="380" alt="The shape of the galaxy pattern and the information fraction it gives"></a>
+<a href="IHD-CAL-041_fig1.png"><img src="IHD-CAL-041_fig1.png" width="380" alt="Sky map of supernovae against the IHD curve"></a>
+<a href="IHD-CAL-042_fig1.png"><img src="IHD-CAL-042_fig1.png" width="380" alt="The sound horizon as an angle, from the oldest light to nearby galaxies"></a>
 <a href="IHD-CAL-036_fig1.png"><img src="IHD-CAL-036_fig1.png" width="380" alt="The information fraction and its complement against the size of the universe, with DESI, SDSS and clock galaxies"></a>
 </p>
 
