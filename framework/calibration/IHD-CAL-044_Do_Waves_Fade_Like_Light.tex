@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-044: Do waves fade like light?},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-044}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-044\par}\vspace{3pt}{\large Do Gravitational Waves Fade the Way Light Does?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Prediction}
+Decision D16-14 of Revision 16 retires the tensor friction term and the running tensor mass, and sets the tensor speed to 1. A gravitational wave then fades with distance exactly as light does:
+\[ \Xi(z)\equiv\frac{D_L^{\rm GW}(z)}{D_L^{\rm EM}(z)}=1\qquad\mbox{at every redshift} \]
+The collaboration fits $\Xi(z)=\Xi_0+(1-\Xi_0)(1+z)^{-n}$ to 302 mergers, with the expansion rate left open.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{No friction is seen.} With the expansion rate open, $\Xi=1.04^{+0.28}_{-0.16}$ at $z=0.5$ and $1.06^{+0.34}_{-0.21}$ at $z=1$.
+\item \textbf{On the IHD expansion curve the test sharpens.} Keeping samples within 4 km/s/Mpc of $H_0=67.89$ gives $\Xi=0.99^{+0.14}_{-0.10}$ at $z=0.5$ and $0.99^{+0.16}_{-0.13}$ at $z=1$.
+\item \textbf{One collision gives both distances.} For GW170817 the wave says $43.8^{+2.9}_{-6.9}$ Mpc and the light of its galaxy $40.7\pm2.4$ Mpc, a ratio of $1.08^{+0.10}_{-0.18}$.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-044_fig1.png}
+\caption{Top: distance from the wave divided by distance from light. Wide bands hold 90\%, the inner orange band 68\%. Bottom: redshifts of the 302 mergers, from their distances on the IHD curve.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{$\Xi$ at $z=0.5$ (68\%) for each choice of mass model and prior.}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Fit & Rate open & On the IHD curve\\
+\midrule
+Main (two peaks) & $1.04^{+0.28}_{-0.16}$ & $0.99^{+0.14}_{-0.10}$\\
+Three peaks & $1.13^{+0.29}_{-0.20}$ & $1.09^{+0.21}_{-0.13}$\\
+Free-form masses & $1.18^{+0.33}_{-0.24}$ & $1.10^{+0.24}_{-0.16}$\\
+Main, flat prior on $\Xi_0$ & $1.19^{+0.29}_{-0.21}$ & $1.06^{+0.23}_{-0.13}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item The four fits differ by less than their errors, and all hold 1 within 90\%. The centre moves with the mass model.
+\item The IHD row keeps 506 to 702 samples of about 3,900, so its edges are uncertain by a few percent.
+\item The collaboration's fit uses $\Omega_m=0.3065$, against 0.3075 on the IHD curve.
+\item General relativity also predicts 1. A friction smaller than about 10\% at $z=0.5$ would not show in these data.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-044\_Do\_Waves\_Fade\_Like\_Light.py}, with results in \texttt{IHD-CAL-044\_results.json}. \textbf{Data.} LIGO, Virgo and KAGRA open data on Zenodo (CC BY 4.0): record 24369472 (GWTC-6.0 cosmology, arXiv:2612.23218). GW170817: Abbott et al.\ 2017, Nature 551, 85; arXiv:1801.06080.\par}
+\end{document}

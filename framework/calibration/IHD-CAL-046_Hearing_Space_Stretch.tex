@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-046: Hearing space stretch},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-046}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-046\par}\vspace{3pt}{\large Hearing Space Stretch With Gravitational Waves\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Idea}
+A merger's wave carries its own distance. It also carries a mass, the chirp mass $\mathcal M$, and expansion stretches it on the way:
+\[ \mathcal M_{\rm heard}=(1+z)\,\mathcal M \]
+Light black holes pile up at one chirp mass. If space stretches, the pile sounds heavier the farther away it is, by the factor $1+z(D_L)$ of the expansion curve.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The stretch is heard directly.} In 55 mergers the middle mass climbs from 8.8 to 12.3 solar masses between 0.36 and 1.9 billion parsecs ($p=10^{-4}$).
+\item \textbf{It is the stretch the IHD curve predicts.} The slope of $\ln\mathcal M_{\rm heard}$ against $\ln(1+z)$ is $1.02\pm0.25$. Prediction 1, no stretching 0. With the stretch divided out, no trend is left ($p=0.98$).
+\item \textbf{The whole population agrees.} The collaboration's fit to 302 mergers, with $H_0$ and $\Omega_m$ open, is tightest at $z=0.31$: $H=84^{+15}_{-14}$ km/s/Mpc, where the IHD curve gives 80.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-046_fig1.png}
+\caption{Top: chirp mass as heard against distance, with one mass stretched along the IHD curve. Bottom: the expansion rate from all masses, with the IHD curve and the rate set by the Gamma Energy Floor.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Light mergers by distance. Masses in solar masses.}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Distance (Mpc) & Mergers & Middle distance & As heard & Stretch removed\\
+\midrule
+0--500 & 5 & 356 & $8.8\pm0.6$ & 8.1\\
+500--900 & 13 & 664 & $9.4\pm0.3$ & 8.2\\
+900--1200 & 19 & 1086 & $9.8\pm0.4$ & 8.1\\
+1200--1600 & 15 & 1285 & $10.1\pm0.2$ & 8.1\\
+1600--3000 & 3 & 1939 & $12.3\pm0.7$ & 9.0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item The 55 mergers are chosen by heard mass alone, 7 to 13 solar masses. Windows of 7 to 13.5, 7 to 14 and 6 to 15 give slopes of 1.04, 1.10 and 1.4.
+\item Heavier mergers are louder and heard from farther. In a simulation without expansion this gives a slope of $0.11\pm0.11$, and none of 3,000 runs reached 1.02. The simulation is simple and does not replace the collaboration's selection study.
+\item The height of the orange line, 8.1 solar masses, is taken from these mergers. Only its rise is a test.
+\item The catalogue's distances assume sources spread evenly in volume. The 55 mergers are also among the 302, so the two plots are not separate evidence.
+\item With galaxies and GW170817 the collaboration finds $H_0=71.9^{+8.8}_{-6.3}$. It holds both the IHD value, 67.89, and the nearby value, 73.5. $\Lambda$CDM gives nearly the same curve.
+\item $H_\epsilon=57.04$ km/s/Mpc uses $\pi^2/4$, chosen after earlier Planck and DESI results.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-046\_Hearing\_Space\_Stretch.py}, with results in \texttt{IHD-CAL-046\_results.json}. \textbf{Data.} LIGO, Virgo and KAGRA open data on Zenodo (CC BY 4.0): records 20275769, 20348005, 24406113 (event tables) and 24369472 (GWTC-6.0 cosmology, arXiv:2612.23218).\par}
+\end{document}
