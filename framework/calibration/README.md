@@ -10,6 +10,14 @@ Names follow `IHD-SSS-NNN`: IHD, a three-letter series, and a permanent number. 
 | IHD-CAL-019 | [Growth and σ₈](IHD-CAL-019_Growth_and_sigma8.pdf) | [`IHD-CAL-019_Growth.py`](../../notebooks/calibration/IHD-CAL-019_Growth.py) | Calibration: σ₈ = 0.851 (+0.035, −0.032) |
 | IHD-CAL-020 | [Convergence on the theory branch](IHD-CAL-020_Convergence_on_the_Theory_Branch.pdf) | [`IHD-CAL-020_Convergence.py`](../../notebooks/calibration/IHD-CAL-020_Convergence.py) | Comparison: all 15 data combinations within 1.9σ of π²/4, not yet converged |
 | IHD-CAL-021 | [Full Planck CMB test](IHD-CAL-021_Full_Planck_CMB_Test.pdf) | [`IHD-CAL-021_Fit.py`](../../notebooks/calibration/IHD-CAL-021_Fit.py), [`IHD-CAL-021_Convergence.py`](../../notebooks/calibration/IHD-CAL-021_Convergence.py), [`IHD-CAL-021_Model.py`](../../notebooks/calibration/IHD-CAL-021_Model.py), [`IHD-CAL-021_Likelihood.py`](../../notebooks/calibration/IHD-CAL-021_Likelihood.py), [`IHD-CAL-021_Expansion_History.py`](../../notebooks/calibration/IHD-CAL-021_Expansion_History.py) | Comparison: theory branch fits Planck 2018 at Δχ² = 1.5 with one parameter fewer. CMB alone gives c = 2.390 ± 0.064. Closes the open checks of CMB-005. The Planck-only curve predicts SDSS (χ² = 12.0 for 14 values) and DESI DR2 (17.3 for 13): [figure 3](IHD-CAL-021_fig3.png) |
+| IHD-CAL-022 | [Supernova distances](IHD-CAL-022_Supernova_Distances.pdf) | [`IHD-CAL-022_Supernovae.py`](../../notebooks/calibration/IHD-CAL-022_Supernovae.py) | Comparison: the Planck-only curve against four supernova sets. Pantheon+ χ² = 1404.5 for 1590 values. Gaps of 1.3σ to 2.6σ, largest for the original DES analysis. ΛCDM does about as well |
+| IHD-CAL-023 | Reserved for ACT DR6 | | Not started |
+| IHD-CAL-024 | [Nucleosynthesis](IHD-CAL-024_Nucleosynthesis_Helium_and_Deuterium.pdf) | [`IHD-CAL-024_Nucleosynthesis.py`](../../notebooks/calibration/IHD-CAL-024_Nucleosynthesis.py) | Comparison: helium agrees at 1.0σ. Deuterium is off by −2.0σ or +1.5σ, depending on the nuclear rates |
+| IHD-CAL-025 | [Lensing and growth](IHD-CAL-025_Lensing_and_Growth.pdf) | [`IHD-CAL-025_Lensing_Growth.py`](../../notebooks/calibration/IHD-CAL-025_Lensing_Growth.py) | Comparison: Planck lensing χ² = 8.8 for 9 bands, SDSS growth 6.5 for 6 values, both DESI DR1 values within 0.4σ |
+
+## Posters
+
+Print files, 24 × 36 in: [the oldest light](../../figures/posters/IHD-CAL-021_Poster_1_Oldest_Light.pdf), [galaxies](../../figures/posters/IHD-CAL-021_Poster_2_Galaxies.pdf), [polarized light](../../figures/posters/IHD-CAL-021_Poster_3_Polarized_Light.pdf), [supernovae](../../figures/posters/IHD-CAL-022_Poster_Supernovae.pdf), [the first three minutes](../../figures/posters/IHD-CAL-024_Poster_First_Three_Minutes.pdf), [lensing and growth](../../figures/posters/IHD-CAL-025_Poster_Matter_Bends_Light.pdf).
 
 ## Frozen background
 

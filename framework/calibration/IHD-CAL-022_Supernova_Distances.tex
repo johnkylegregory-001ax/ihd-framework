@@ -1,0 +1,64 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-022: Supernova distances},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-022}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-022\par}\vspace{3pt}{\large Do Supernovae Follow the Planck-Only Curve?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+The IHD theory branch ($c=\pi^2/4$) is fitted to Planck 2018 alone in IHD-CAL-021. Its distance curve is compared here with four supernova sets. Only the absolute magnitude of each set is adjusted.
+\begin{itemize}
+\item \textbf{The curve fits.} $\chi^2=1404.5$ for the 1590 Pantheon+ light curves, against $2101.2$ for a universe with matter only.
+\item \textbf{Three sets agree within $1.8\sigma$.} The original DES-SN5YR analysis sits $2.6\sigma$ away. Its recalibrated version (DES-Dovekie) sits $1.4\sigma$ away.
+\item \textbf{$\Lambda$CDM does about as well.} Its own Planck fit gives $\chi^2$ lower by 0.8 to 2.0. Supernovae do not separate the two models.
+\end{itemize}
+
+\section{Method}
+\[ \mu(z)=5\log_{10}\!\left[\frac{(1+z_{\rm hel})\,D_M(z)}{\rm Mpc}\right]+25+\mathcal M,\qquad D_M(z)=\int_0^z\frac{c_{\rm light}\,dz'}{H(z')} \]
+$H(z)$ is the best fit of IHD-CAL-021 ($H_0=67.89$ km/s/Mpc, $\Omega_{m0}=0.3075$). The offset $\mathcal M$ is marginalised analytically with each set's full covariance. The last column of Table 1 is $\sqrt{\Delta\chi^2}$ between this curve and flat $\Lambda$CDM with $\Omega_m$ fitted to that set alone.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Supernovae against curves fixed by Planck. $\Omega_m$ is the value each set prefers alone in flat $\Lambda$CDM.}
+\begin{tabular}{@{}lrrrrcc@{}}
+\toprule
+Set & Values & IHD $\chi^2$ & $\Lambda$CDM $\chi^2$ & Matter only $\chi^2$ & $\Omega_m$ alone & Gap\\
+\midrule
+Pantheon+ ($z>0.01$) & 1590 & 1404.5 & 1403.7 & 2101.2 & $0.331\pm0.018$ & $1.3\sigma$\\
+Union3 & 22 & 27.2 & 26.4 & 295.5 & $0.356^{+0.028}_{-0.026}$ & $1.8\sigma$\\
+DES-SN5YR & 1829 & 1647.1 & 1645.1 & 2394.8 & $0.352\pm0.017$ & $2.6\sigma$\\
+DES-Dovekie & 1820 & 1633.5 & 1632.4 & 2558.5 & $0.330\pm0.015$ & $1.4\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.8\textwidth]{IHD-CAL-022_fig1.png}
+\caption{Top: Pantheon+ and the IHD curve. Bottom: each set averaged in redshift with its full covariance, minus the curve. Points within a set share errors and can move together.}
+\end{figure}
+
+\section{Limits}
+\begin{itemize}
+\item The four sets share supernovae, and the two DES sets are the same survey. Their gaps cannot be combined. Pantheon+ also holds several light curves for some supernovae (1473 distinct ones).
+\item All four sets prefer a higher $\Omega_m$ than Planck does, in IHD and in $\Lambda$CDM.
+\item $\pi^2/4$ is a working approximation chosen after earlier Planck and DESI results, so this is a consistency check.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-022\_Supernovae.py}, with results in \texttt{IHD-CAL-022\_results.json}. \textbf{Data.} \texttt{CobayaSampler/sn\_data}; Pantheon+ is arXiv:2202.04077.\par}
+\end{document}

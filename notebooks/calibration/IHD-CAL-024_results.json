@@ -1,0 +1,130 @@
+{
+ "observed": {
+  "DH_1e5": [
+   2.513,
+   0.028
+  ],
+  "Yp": [
+   0.2458,
+   0.0013
+  ]
+ },
+ "omega_b": {
+  "theory": [
+   0.022491139481136208,
+   0.00010912025510560888
+  ],
+  "lcdm": [
+   0.022370594948003364,
+   0.00014477657538748367
+  ]
+ },
+ "predictions": [
+  {
+   "table": "PRIMAT 2024",
+   "branch": "theory",
+   "DH_1e5": 2.4248021277854535,
+   "error_from_omega_b": 0.019326487404301096,
+   "error_nuclear": 0.027199367799749404,
+   "DH_sigma": -2.0248271782735388,
+   "Yp": 0.24703942824581795,
+   "Yp_sigma": 0.9500688891460372
+  },
+  {
+   "table": "PRIMAT 2024",
+   "branch": "lcdm",
+   "DH_1e5": 2.446292364833008,
+   "error_from_omega_b": 0.025982292592912293,
+   "error_nuclear": 0.027339178955830903,
+   "DH_sigma": -1.4201119167940701,
+   "Yp": 0.24698723114825658,
+   "Yp_sigma": 0.9100564515205112
+  },
+  {
+   "table": "PRIMAT 2021",
+   "branch": "theory",
+   "DH_1e5": 2.4266529140566764,
+   "error_from_omega_b": 0.019333213916574277,
+   "error_nuclear": 0.03043809467423993,
+   "DH_sigma": -1.8913534694167478,
+   "Yp": 0.24723918040554893,
+   "Yp_sigma": 1.1021529732737085
+  },
+  {
+   "table": "PRIMAT 2021",
+   "branch": "lcdm",
+   "DH_1e5": 2.448150785729303,
+   "error_from_omega_b": 0.025993912747994008,
+   "error_nuclear": 0.030576631962757197,
+   "DH_sigma": -1.3252169037274153,
+   "Yp": 0.24718739657539046,
+   "Yp_sigma": 1.0624953268550221
+  },
+  {
+   "table": "PArthENoPE 2017",
+   "branch": "theory",
+   "DH_1e5": 2.563411265688229,
+   "error_from_omega_b": 0.01954797340863834,
+   "error_nuclear": null,
+   "DH_sigma": 1.4762345713053777,
+   "Yp": 0.24677135559946875,
+   "Yp_sigma": 0.7471966149759689
+  },
+  {
+   "table": "PArthENoPE 2017",
+   "branch": "lcdm",
+   "DH_1e5": 2.5854674638289015,
+   "error_from_omega_b": 0.026930258932843065,
+   "error_nuclear": null,
+   "DH_sigma": 1.8653660787033512,
+   "Yp": 0.2467256332135234,
+   "Yp_sigma": 0.7120255488641558
+  },
+  {
+   "table": "PArthENoPE 2017, Marcucci rate",
+   "branch": "theory",
+   "DH_1e5": 2.430249261390031,
+   "error_from_omega_b": 0.02006923285371487,
+   "error_nuclear": null,
+   "DH_sigma": -2.4020821038645215,
+   "Yp": 0.24678215068062911,
+   "Yp_sigma": 0.7555005235608643
+  },
+  {
+   "table": "PArthENoPE 2017, Marcucci rate",
+   "branch": "lcdm",
+   "DH_1e5": 2.4527152521925037,
+   "error_from_omega_b": 0.027111647024736785,
+   "error_nuclear": null,
+   "DH_sigma": -1.5467589678491172,
+   "Yp": 0.24672982323332346,
+   "Yp_sigma": 0.7152486410180523
+  }
+ ],
+ "omega_b_from_deuterium": [
+  {
+   "table": "PRIMAT 2024",
+   "omega_b": 0.02200628171082421,
+   "error": 0.00021108056286267248,
+   "nuclear_error_included": true
+  },
+  {
+   "table": "PRIMAT 2021",
+   "omega_b": 0.02201637696880336,
+   "error": 0.00022375919255614217,
+   "nuclear_error_included": true
+  },
+  {
+   "table": "PArthENoPE 2017",
+   "omega_b": 0.022776977108902922,
+   "error": 0.0001558233950875435,
+   "nuclear_error_included": false
+  },
+  {
+   "table": "PArthENoPE 2017, Marcucci rate",
+   "omega_b": 0.022049711118080406,
+   "error": 0.00014859825070621786,
+   "nuclear_error_included": false
+  }
+ ]
+}
