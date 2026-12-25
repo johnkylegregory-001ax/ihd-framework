@@ -20,6 +20,7 @@
 <a href="IHD-CAL-030_fig1.png"><img src="IHD-CAL-030_fig1.png" width="380" alt="The temperature of the oldest light through time"></a>
 <a href="IHD-CAL-031_fig1.png"><img src="IHD-CAL-031_fig1.png" width="380" alt="The expansion rate set by the energy floor and each survey's shape"></a>
 <a href="IHD-CAL-033_fig1.png"><img src="IHD-CAL-033_fig1.png" width="380" alt="Nearby expansion rates with and without brightness, and the size of each IHD effect"></a>
+<a href="IHD-CAL-034_fig1.png"><img src="IHD-CAL-034_fig1.png" width="380" alt="Nearby and distant supernovae against the IHD curve, with the step expected from a loss of light"></a>
 </p>
 
 Print versions are in [Posters](../posters/README.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).
