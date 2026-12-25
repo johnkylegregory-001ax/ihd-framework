@@ -1,6 +1,6 @@
-"""Reproduces the background numbers of IHD Revision 17.3, Addendum A.
+"""Reproduces the background numbers of IHD-CAL-016 (band migration and LCDM precision).
 
-Needs numpy and scipy.   Run:  python ihd_17_3_addendum_A.py
+Needs numpy and scipy.   Run:  python ihd_cal_016_background.py
 The likelihood table uses analysis/desi/fit_bao.py and de_fit.py unchanged,
 with their module constant L_LOG set to L_HBAR.
 """
@@ -72,5 +72,5 @@ def report(tag, b):
 
 
 report("Revision 17.3 as issued", IHD(L_OLD, ALPHA))
-report("Addendum A (alpha_I fixed)", IHD(L_HBAR, ALPHA))
+report("IHD-CAL-016 (alpha_I fixed)", IHD(L_HBAR, ALPHA))
 report("Alternative (Omega_m0 fixed)", IHD(L_HBAR, om=OM173))

@@ -1,0 +1,64 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-020: Convergence on the theory branch},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-020}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-020\par}\vspace{3pt}{\large Do the Data Converge on $\pi^2/4$?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+The theory branch (IHD-CAL-018, D17.3A-7) fixes $c=\epsilon_I/(L_\hbar^2u_\gamma)=\pi^2/4=2.4674$. Here $c$ is left free and fitted to 15 data combinations.
+\begin{itemize}
+\item \textbf{Compatible everywhere.} All 15 values lie within $1.9\sigma$ of 2.4674.
+\item \textbf{Not yet converged.} SDSS sits below (2.38 to 2.42) and DESI DR2 above (2.49 to 2.52).
+\item \textbf{With both surveys,} $c=2.49$ to $2.51$, which is $0.7$ to $1.3\sigma$ above the theory value.
+\item Adding supernovae lowers $c$ in every case. That moves DESI toward the theory value and SDSS away from it.
+\end{itemize}
+
+\section{Fits}
+\begin{table}[!ht]
+\centering\small
+\caption{Best-fit $c$ with 68\% errors, and its distance from $\pi^2/4$ in $\sigma$. Every fit includes the compressed CMB prior once.}
+\begin{tabular}{@{}lcrcrcr@{}}
+\toprule
+ & SDSS & & DESI DR2 & & Both & \\
+\midrule
+BAO + CMB & $2.418\pm0.051$ & $-1.0$ & $2.519\pm0.036$ & $+1.5$ & $2.509\pm0.032$ & $+1.3$\\
+\quad + Pantheon+ & $2.403\pm0.049$ & $-1.3$ & $2.507\pm0.035$ & $+1.1$ & $2.499\pm0.032$ & $+1.0$\\
+\quad + Union3 & $2.400\pm0.050$ & $-1.4$ & $2.508\pm0.035$ & $+1.2$ & $2.500\pm0.032$ & $+1.0$\\
+\quad + DES-SN5YR & $2.379\pm0.048$ & $-1.8$ & $2.494\pm0.035$ & $+0.8$ & $2.489\pm0.032$ & $+0.7$\\
+\quad + DES-Dovekie & $2.398\pm0.047$ & $-1.4$ & $2.503\pm0.034$ & $+1.0$ & $2.496\pm0.032$ & $+0.9$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.86\textwidth]{IHD-CAL-020_fig1.png}
+\caption{The floor coefficient fitted to data, against the theory branch (vertical line).}
+\end{figure}
+
+\section{Reading the result}
+\begin{itemize}
+\item The rows are not independent. The supernova sets overlap, and every row shares the CMB prior.
+\item ``Both'' treats SDSS and DESI as independent. They share sky, so those errors are too small.
+\item The present error is about $0.03$. The same data allow $5/2$, which lies within $0.4\sigma$ of the combined values. Separating $\pi^2/4$ from $5/2$ at $3\sigma$ needs an error near $0.01$.
+\item The theory value was set before these fits but after earlier DESI and Planck comparisons (Revision 16.1). Only data not used so far can confirm it.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{ihd\_cal\_020\_convergence.py}, with results in \texttt{IHD-CAL-020\_results.json}. Data sources are listed in IHD-CAL-018.\par}
+\end{document}
