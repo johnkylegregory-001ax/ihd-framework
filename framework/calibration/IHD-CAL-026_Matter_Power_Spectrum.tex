@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-026: Matter power spectrum},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-026}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-026\par}\vspace{3pt}{\large The Matter Power Spectrum on Every Measured Scale\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+The Planck-only theory branch ($c=\pi^2/4$) predicts how unevenly matter is spread today, $P(k)$. It is compared with five kinds of data over four powers of ten in scale.
+\begin{itemize}
+\item \textbf{Data outside the fit agree.} DES Y1 cosmic shear gives $\chi^2=5.6$ for 5 points. The eBOSS DR14 Lyman-$\alpha$ forest gives 10.0 for 19 points.
+\item \textbf{Planck's own spectra} (temperature, polarization, lensing) lie along the curve, as they should. They are part of the IHD-CAL-021 fit.
+\item \textbf{$\Lambda$CDM does equally well.}
+\end{itemize}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Agreement with each curve fitted to Planck. This $\chi^2$ ignores correlations between points and errors in $k$, so it is a rough guide only.}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Data & Points & IHD & $\Lambda$CDM & In the Planck fit?\\
+\midrule
+Planck temperature & 19 & 9.7 & 10.2 & yes\\
+Planck polarization & 14 & 16.1 & 15.5 & yes\\
+Planck lensing & 7 & 7.8 & 7.9 & yes\\
+DES Y1 cosmic shear & 5 & 5.6 & 5.1 & no\\
+eBOSS DR14 Lyman-$\alpha$ & 19 & 10.0 & 10.1 & no\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.78\textwidth]{IHD-CAL-026_fig1.png}
+\caption{Top: the linear matter power spectrum today. Horizontal bars show the range of scales each point responds to. Bottom: measured over predicted.}
+\end{figure}
+
+\section{Method}
+Each measurement is an average of $P(k)$ over a response function (Tegmark and Zaldarriaga, arXiv:astro-ph/0207047; Chabanier et al., arXiv:1905.08103). A point is drawn at the median $k$ of that response, at the height
+\[ P_{\rm point}=P_{\rm IHD}(k)\,\frac{\rm measured}{\rm predicted}. \]
+The published code is rewritten in Python with the IHD background. As a check, its $\Lambda$CDM version gives 5.1 (DES) and 10.1 (Lyman-$\alpha$), against 5.4 and 9.9 in the published notebook.
+
+\section{Limits}
+\begin{itemize}
+\item Points are placed using the curve itself. The figure shows consistency and is not a model-free map of $P(k)$.
+\item DES nuisance values are held at the DES best fit. The Lyman-$\alpha$ points were scaled to today with $\Lambda$CDM by their authors.
+\item The SDSS DR7 galaxy points of the original figure are left out, since they need a separate halo model.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-026\_Matter\_Power.py}, with results in \texttt{IHD-CAL-026\_results.json}. \textbf{Data.} \texttt{github.com/marius311/mpk\_compilation}.\par}
+\end{document}

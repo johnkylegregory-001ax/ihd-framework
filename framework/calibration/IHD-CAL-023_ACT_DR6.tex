@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-023: ACT DR6},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-023}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-023\par}\vspace{3pt}{\large A Second Telescope: ACT DR6 Against the Planck-Only Curve\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+The theory branch ($c=\pi^2/4$), fitted to Planck 2018 alone in IHD-CAL-021, is compared with the ACT DR6 temperature and polarization spectra. Only ACT's calibration and polarization efficiency are adjusted.
+\begin{itemize}
+\item \textbf{The Planck-only curve carries over.} $\chi^2=161.9$ for 135 bandpowers ($p=0.05$), against $162.6$ for the $\Lambda$CDM curve fitted to Planck, which has one parameter more.
+\item \textbf{ACT alone prefers a lower floor.} With $c$ free it gives $c=2.23\pm0.10$, which is $2.4\sigma$ below $\pi^2/4$ ($\Delta\chi^2=5.9$).
+\item \textbf{ACT and Planck together} give $c=2.40\pm0.06$, which is $1.1\sigma$ below $\pi^2/4$ ($\Delta\chi^2=1.1$).
+\item \textbf{The registered prediction stands} (IHD-CAL-018). It fails if $c$ settles more than $3\sigma$ from 2.467.
+\end{itemize}
+
+\section{Fits}
+\begin{table}[!ht]
+\centering\small
+\caption{Best fits. $\chi^2$ includes the priors. ACT + Planck uses Planck TT below $\ell=1000$ and TE, EE below $\ell=600$, with ACT above.}
+\begin{tabular}{@{}llrccc@{}}
+\toprule
+Data (values) & Model & $\chi^2$ & $c$ & $H_0$ & $\Omega_{m0}$\\
+\midrule
+ACT (135) & IHD, $c=\pi^2/4$ & 158.0 & 2.467 & $67.91\pm0.04$ & $0.3080\pm0.0007$\\
+ & IHD, $c$ free & 152.1 & $2.23\pm0.10$ & $65.99\pm0.81$ & $0.338\pm0.013$\\
+ & $\Lambda$CDM & 152.1 & & $66.09\pm0.81$ & $0.337\pm0.013$\\
+\midrule
+ACT + Planck (387) & IHD, $c=\pi^2/4$ & 379.7 & 2.467 & $67.89\pm0.02$ & $0.3074\pm0.0005$\\
+ & IHD, $c$ free & 378.6 & $2.40\pm0.06$ & $67.36\pm0.50$ & $0.315\pm0.007$\\
+ & $\Lambda$CDM & 378.6 & & $67.46\pm0.50$ & $0.314\pm0.007$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-023_fig1.png}
+\caption{Top and middle: temperature and polarization from Planck and ACT, with the IHD curve fitted to Planck alone. Bottom: the floor coefficient when it is left free.}
+\end{figure}
+
+\section{Method}
+\begin{itemize}
+\item The data are the 135 bandpowers with foregrounds already removed, with their windows and covariance. Spectra come from CAMB to $\ell=8700$ with non-linear lensing.
+\item The fits use Gauss-Newton steps, and every best fit is recomputed with CAMB. Errors are Gaussian. Priors: $\tau=0.0544\pm0.0073$, ACT calibration $1\pm0.003$.
+\item \textbf{Checks.} The published test value of the data package is reproduced exactly (695.587). The ACT team's own test gives $-392.9$ against $-395.5$ for $\ln\mathcal L$, at a point far from the data. Newer CAMB tables explain part of this. ACT + Planck in $\Lambda$CDM gives $H_0=67.46\pm0.50$, close to the published $67.62\pm0.50$.
+\end{itemize}
+
+\section{Limits}
+\begin{itemize}
+\item $p=0.05$ is only fair, for both models. The best $\Lambda$CDM fit to ACT itself has $\chi^2=152$ for 135 values.
+\item ACT and Planck view overlapping sky. Step 1 treats the Planck curve as exact.
+\item ACT DR6 was published in March 2025, before $\pi^2/4$ was adopted, but it was not used in this framework until now.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-023\_ACT\_DR6.py}, with results in \texttt{IHD-CAL-023\_results.json}. \textbf{Data.} ACT DR6, arXiv:2503.14452, from \texttt{github.com/Lbalkenhol/candl\_data}. The file inside \texttt{ACTCollaboration/DR6-ACT-lite} is a simulated test set and was not used.\par}
+\end{document}
