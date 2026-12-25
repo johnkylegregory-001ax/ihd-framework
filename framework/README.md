@@ -1,6 +1,6 @@
 # Framework
 
-Every revision as issued. Files are not edited after issue; corrections appear in a later revision. [`REVISIONS.csv`](REVISIONS.csv) lists each file with its SHA-256.
+Every revision as issued. Files are not edited after issue; corrections appear in an addendum or a later revision. [`REVISIONS.csv`](REVISIONS.csv) lists each file with its SHA-256.
 
 | Folder | Contents |
 |---|---|
@@ -8,10 +8,10 @@ Every revision as issued. Files are not edited after issue; corrections appear i
 | [`jewel-statistics/`](jewel-statistics/) | Jewel accessibility statistics: foundations, closure notes, supplements |
 | [`horizon-sector/`](horizon-sector/) | Horizon sector, Revisions 1 to 3, and the collapse report |
 | [`programs-and-references/`](programs-and-references/) | Roman lensing program, bibliography, quantum reference, calibration tables |
-| [`companion-notes/`](companion-notes/) | Audits, corpus map and reviews. Not revisions |
+| [`companion-notes/`](companion-notes/) | Audits, corpus map, reviews and the SDSS and DESI check. Not revisions |
 | [`drafts/`](drafts/) | Revision 16.4, drafted and not marked accepted |
 
-The latest cosmology revision is [17.3](cosmology/rev17/IHD_Revision_17.3.pdf).
+The latest cosmology revision is [17.3](cosmology/rev17/IHD_Revision_17.3.pdf), with [Addendum A](cosmology/rev17/IHD_Revision_17.3_Addendum_A.pdf).
 
 ## Where the record begins
 
