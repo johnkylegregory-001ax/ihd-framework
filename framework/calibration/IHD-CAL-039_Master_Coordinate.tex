@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-039: The master coordinate},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-039}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-039\par}\vspace{3pt}{\large The Master Coordinate $\Delta$, Read From the Sky\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Definition}
+Revision 17.3 (section 26) writes the background in one coordinate, $E^2=\alpha_I(1-\Delta^2)/\Delta^2$. With $\alpha_I=(H_\epsilon/H_0)^2$ (Revision 15.5) this becomes
+\[ \Delta=\left[1+\left(\frac{H}{H_\epsilon}\right)^2\right]^{-1/2},\qquad H_\epsilon=\sqrt{\frac{8\pi G\epsilon_I}{3c^2}}=57.04\ {\rm km\,s^{-1}\,Mpc^{-1}} \]
+One measured expansion rate and the Gamma Energy Floor give one value of $\Delta$. No matter fraction is needed.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The surveys trace the coordinate.} Against the curve set by Planck, $\chi^2=7.3$ for 6 DESI DR2 values ($p=0.29$), 7.8 for 5 from SDSS ($p=0.17$) and 1.3 for 5 groups of clock galaxies ($p=0.93$).
+\item \textbf{The sky has passed the accessibility inflection.} Measurements lie on both sides of $\Delta=1/\sqrt3$.
+\item \textbf{Today is where methods split.} Gravitational waves give $\Delta_0=0.638^{+0.032}_{-0.036}$, on the curve (0.643). Nearby distances give $0.613\pm0.004$, which is the $H_0$ gap of IHD-CAL-027 in this coordinate.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-039_fig1.png}
+\caption{Top: $\Delta$ from each measured expansion rate, with the named values of Revision 17.3. Bottom: minus the curve.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{The most precise values of $\Delta$.}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Survey & $z$ & $H$ (km/s/Mpc) & $\Delta$ measured & $\Delta$ on the curve\\
+\midrule
+DESI DR2 & 2.330 & 235.8 & $0.235\pm0.003$ & 0.235\\
+DESI DR2 & 1.321 & 143.6 & $0.369\pm0.005$ & 0.367\\
+DESI DR2 & 0.934 & 115.4 & $0.443\pm0.004$ & 0.441\\
+DESI DR2 & 0.706 & 104.6 & $0.479\pm0.006$ & 0.491\\
+DESI DR2 & 0.510 & 93.1 & $0.522\pm0.007$ & 0.536\\
+Clock galaxies & 0.150 & 73.0 & $0.616\pm0.016$ & 0.617\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item DESI and SDSS measure $H\,r_d$. The sound horizon $r_d=147.3$ Mpc comes from early-universe values, which include a matter density. Clock galaxies need neither.
+\item The data are those of IHD-CAL-036 in another coordinate. The two are not separate evidence.
+\item $H_\epsilon$ uses $\pi^2/4$, chosen after earlier Planck and DESI results.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-039\_Master\_Coordinate.py}, with results in \texttt{IHD-CAL-039\_results.json}. \textbf{Data.} arXiv:2503.14738, 2007.08991, 2510.23823, 2612.23218; clock galaxies as in IHD-CAL-029.\par}
+\end{document}

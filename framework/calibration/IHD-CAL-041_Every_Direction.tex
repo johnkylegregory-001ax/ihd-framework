@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-041: One curve in every direction},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-041}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-041\par}\vspace{3pt}{\large Does One Curve Hold in Every Direction?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+The IHD background has one coordinate $\Delta(t)$ for the whole sky. Supernovae must then follow the same distance curve in every direction.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{No preferred direction is found.} A single dipole has amplitude $0.019$ mag. Chance alone gives 0.013 on average and up to 0.026 in 95\% of skies ($p=0.51$).
+\item \textbf{The direction of our own motion shows nothing.} Six groups, from behind us to ahead of us, all lie within 0.009 mag of the curve.
+\item \textbf{The largest patch is $3.5\sigma$ from the rest.} Among 8459 overlapping patches, chance gives $3.0\sigma$ on average, and 15\% of simulated skies do at least as well.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.8\textwidth]{IHD-CAL-041_fig1.png}
+\caption{Top: Pantheon+ supernovae on the sky. Colour shows the offset between each patch of $45^\circ$ and the rest. Dark areas have too few supernovae. Bottom: offset against the direction of our motion.}
+\end{figure}
+
+\section{Method}
+\begin{itemize}
+\item \textbf{Data:} 1303 supernovae (1365 light curves) beyond $z=0.0233$, minus the IHD curve fitted to Planck (IHD-CAL-021), with one common offset.
+\item \textbf{Patches:} supernovae within $45^\circ$ of each direction against all others, with the full Pantheon+ covariance. A patch needs at least 30 supernovae.
+\item \textbf{Chance:} 2000 simulated skies with the same positions and covariance, searched in the same way.
+\end{itemize}
+
+\section{Limits}
+\begin{itemize}
+\item Coverage is uneven. Many supernovae sit in small survey fields, such as the SDSS stripe, and the far south is thin.
+\item Redshifts are already corrected for our motion and for nearby flows. This tests what is left.
+\item An even sky is also what $\Lambda$CDM expects.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-041\_Every\_Direction.py}, with results in \texttt{IHD-CAL-041\_results.json}. \textbf{Data.} Pantheon+, arXiv:2112.03863, 2202.04077. Motion of the Sun: Planck 2018, arXiv:1807.06205.\par}
+\end{document}
