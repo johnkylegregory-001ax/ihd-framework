@@ -1,6 +1,6 @@
 # Posters
 
-Twenty-three posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
+Twenty-seven posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
 
 <p>
 <a href="IHD-CAL-021_Poster_1_Oldest_Light.pdf"><img src="IHD-CAL-021_Poster_1_Oldest_Light.png" width="270" alt="One curve through the oldest light"></a>
@@ -26,6 +26,10 @@ Twenty-three posters, 24 × 36 in. Click one for the print file (PDF). Each uses
 <a href="IHD-CAL-040_Poster_Shape_Alone.pdf"><img src="IHD-CAL-040_Poster_Shape_Alone.png" width="270" alt="Shape alone sees the information"></a>
 <a href="IHD-CAL-041_Poster_Every_Direction.pdf"><img src="IHD-CAL-041_Poster_Every_Direction.png" width="270" alt="One curve in every direction"></a>
 <a href="IHD-CAL-042_Poster_One_Ruler.pdf"><img src="IHD-CAL-042_Poster_One_Ruler.png" width="270" alt="One ruler across the sky"></a>
+<a href="IHD-CAL-043_Poster_Information_Ledger.pdf"><img src="IHD-CAL-043_Poster_Information_Ledger.png" width="270" alt="Every merger writes information"></a>
+<a href="IHD-CAL-044_Poster_Waves_Fade.pdf"><img src="IHD-CAL-044_Poster_Waves_Fade.png" width="270" alt="Gravitational waves fade like light"></a>
+<a href="IHD-CAL-045_Poster_Black_Holes_Ring.pdf"><img src="IHD-CAL-045_Poster_Black_Holes_Ring.png" width="270" alt="Black holes ring in tune"></a>
+<a href="IHD-CAL-046_Poster_Space_Stretch.pdf"><img src="IHD-CAL-046_Poster_Space_Stretch.png" width="270" alt="You can hear space stretch"></a>
 </p>
 
 The calculations are in the [calibration series](../../framework/calibration/README.md).

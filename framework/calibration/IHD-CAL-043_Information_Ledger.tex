@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-043: The information ledger},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-043}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-043\par}\vspace{3pt}{\large The Information Ledger of Black-Hole Mergers\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{The ledger}
+Revision 16 (section 11) keeps the ledger of a horizon in bits. One bit takes $4\ln2$ Planck areas, so a hole of mass $M$ and spin $a$ holds
+\[ N=\frac{A}{4\ln2\;\ell_P^2}=\frac{2\pi}{\ln2}\,\frac{GM^2}{\hbar c}\left(1+\sqrt{1-a^2}\right) \]
+which is $1.513\times10^{77}$ bits for one solar mass without spin. The revision worked one merger, GW250114. Here the ledger covers every binary black hole of the fourth observing run, June 2023 to November 2025.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{257 mergers wrote $4.4\times10^{82}$ bits.} Their horizons held $9.1\times10^{82}$ bits before and $1.35\times10^{83}$ after, while 663 solar masses left as gravitational waves.
+\item \textbf{The ledger of Revision 16 is reproduced.} For GW250114 the catalogue gives $3.30\times10^{80}$ bits before and $5.18\times10^{80}$ after. The revision has 3.28 and 5.16.
+\item \textbf{One event tests the area law.} The two halves of GW250114 are measured apart. The inspiral gives $3.29^{+0.26}_{-0.34}\times10^{80}$ bits, the ringing gives $5.66^{+0.41}_{-0.42}\times10^{80}$. The ratio is $1.73^{+0.23}_{-0.19}$, above 1 by $3.8\sigma$ in a direct count of the released samples.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-043_fig1.png}
+\caption{Top: bits on the two parent horizons and on the new one, for each merger. Bottom: bits after divided by bits before. The star measures the two halves of GW250114 separately.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{The ledger.}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Bits before & Bits after & After / before\\
+\midrule
+GW250114, Revision 16 & $3.28\times10^{80}$ & $5.16\times10^{80}$ & 1.57\\
+GW250114, catalogue fit & $3.30\times10^{80}$ & $5.18\times10^{80}$ & 1.57\\
+GW250114, two halves & $3.29\times10^{80}$ & $5.66\times10^{80}$ & $1.73^{+0.23}_{-0.19}$\\
+GW231123, the largest & $4.15\times10^{81}$ & $5.85\times10^{81}$ & 1.41\\
+All 257 mergers & $9.06\times10^{82}$ & $1.35\times10^{83}$ & 1.49\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item Except for the star, the remnant's mass and spin come from a fit that assumes general relativity. Those points are a ledger, not a test.
+\item The parents' spins are set to $|\chi_{\rm eff}|$. A spin of 0.3 lowers a hole's count by 2\%.
+\item With a normal approximation to the same samples, the area test gives $4.3\sigma$ and $4.7\sigma$ for the two ringdown analyses. The direct count depends on few samples in the tail.
+\item The area law and the count in bits are standard results (Bekenstein, Hawking). General relativity gives the same ledger.
+\item Mergers with a partner below 3 solar masses are left out, since it may be a neutron star.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-043\_Information\_Ledger.py}, with results in \texttt{IHD-CAL-043\_results.json}. \textbf{Data.} LIGO, Virgo and KAGRA open data on Zenodo (CC BY 4.0): records 20275769, 20348005, 24406113 (GWTC-4.1, 5.0, 6.0) and 16877102 (GW250114, arXiv:2509.08054). Table: \texttt{IHD-CAL-043\_ledger.csv}.\par}
+\end{document}

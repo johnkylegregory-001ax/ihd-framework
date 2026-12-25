@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-045: How black holes ring},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-045}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-045\par}\vspace{3pt}{\large How a New Black Hole Rings\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Prediction}
+Decision D16-10 of Revision 16: the waveform of a merger is that of general relativity. The main tone of the new hole ($\ell=m=2$, $n=0$) then has the frequency and damping time that its mass and spin give. Both fractional shifts are zero:
+\[ \delta f_{220}=0,\qquad \delta\tau_{220}=0 \]
+The collaboration lets both shifts float in 31 mergers.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The frequency agrees.} All events together give $\delta f_{220}=+1.3\pm1.0\%$.
+\item \textbf{The damping time runs long at $2.1\sigma$.} Together the events give $\delta\tau_{220}=+7.0^{+3.8}_{-3.4}\%$. One catalogue earlier it was $+17\pm7\%$, at $2.8\sigma$.
+\item \textbf{The clearest event shows no excess.} GW250114 alone gives $+1.6\pm1.3\%$ and $-1.3^{+5.9}_{-5.6}\%$.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-045_fig1.png}
+\caption{Left: 90\% range of the two shifts for each event. The cross is Revision 16. Right: all events together, in GWTC-5.0 (filled) and GWTC-4.0 (dashed).}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Shifts in percent (68\%), and the distance of the damping time from zero.}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Frequency & Damping time & \\
+\midrule
+All events share one value, GWTC-5.0 & $+1.3^{+0.8}_{-1.1}$ & $+7.0^{+3.8}_{-3.4}$ & $2.1\sigma$\\
+Events may differ, GWTC-5.0 & $+1.0^{+1.5}_{-1.6}$ & $+9.1^{+6.6}_{-5.5}$ & $1.5\sigma$\\
+All events share one value, GWTC-4.0 & $-0.4^{+1.7}_{-1.4}$ & $+17.1^{+6.7}_{-6.7}$ & $2.8\sigma$\\
+GW250114 alone & $+1.6^{+1.3}_{-1.3}$ & $-1.3^{+5.9}_{-5.6}$ & $0.2\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item A long damping time at $2\sigma$ is not a detection. It fell from 17\% to 7\% as data were added.
+\item Noise and the choice of waveform can bias the damping time. This document does not decide between them.
+\item Revision 14.7 found that a partly reflecting horizon rings longer. Revision 14.8 qualified that result and Revision 16 (D16-12) retired it as an observable, so it is not used as an explanation here.
+\item General relativity predicts the same two zeros.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-045\_How\_Black\_Holes\_Ring.py}, with results in \texttt{IHD-CAL-045\_results.json}. \textbf{Data.} LIGO, Virgo and KAGRA open data on Zenodo (CC BY 4.0): record 21454847 (GWTC-5.0 tests of general relativity), pSEOBNR analysis.\par}
+\end{document}
