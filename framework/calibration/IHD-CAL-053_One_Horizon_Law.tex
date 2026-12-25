@@ -1,0 +1,69 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-053: One horizon law},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-053}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-053\par}\vspace{3pt}{\large One Horizon Law, From Ten Suns to Six Billion\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Prediction}
+Revision 16 (section 11) counts a horizon in bits of area. Without spin a hole of mass $M$ holds
+\[ N=1.513\times10^{77}\left(\frac{M}{M_\odot}\right)^{2}\ {\rm bits} \]
+at every mass. Decision D16-10 keeps black holes as general relativity describes them, so the size of a hole follows from its mass, apart from a small effect of spin: $\delta=0$ without spin, down to $-8\%$ for the shadow of a fast spinning hole.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The law holds at both ends of the scale.} The ringing of GW250114 (63 Suns) gives a size of $0.984\pm0.013$ of the expected one. The shadow of Sgr A* (4.3 million Suns) gives $0.92\pm0.09$, that of M87* (6.1 billion Suns) $0.99\pm0.17$.
+\item \textbf{Five hundred million times in mass} lie between the lightest merger and M87*. The bits grow by seventeen powers of ten, from $2\times10^{79}$ to $6\times10^{96}$.
+\item \textbf{One value disagrees.} If the mass of M87* is taken from its gas (3.45 billion Suns), the shadow is $1.78\pm0.30$ times too large.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-053_fig1.png}
+\caption{Top: bits on the horizon against mass. Stars: mass from the motion of stars, size from the shadow. Bottom: measured size over expected size. The band shows the effect of spin on a shadow.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Size measured over size expected (68\%).}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Black hole & Mass (Suns) & Size from & Ratio\\
+\midrule
+GW250114 & 63 & ringing & $0.984\pm0.013$\\
+31 mergers together & about 58 & ringing & $0.987^{+0.011}_{-0.008}$\\
+Sgr A*, orbits seen with the VLTI & $4.30\times10^6$ & shadow & $0.92\pm0.09$\\
+Sgr A*, orbits seen with Keck & $3.95\times10^6$ & shadow & $0.96^{+0.09}_{-0.10}$\\
+M87*, mass from stars & $6.14\times10^9$ & shadow & $0.99\pm0.17$\\
+M87*, mass from gas & $3.45\times10^9$ & shadow & $1.78\pm0.30$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limits}
+\begin{itemize}
+\item The 257 merged holes come from fits that assume general relativity. They show the law and do not test it (IHD-CAL-043).
+\item For the ringing, size means the inverse of the pitch, $1/(1+\delta f_{220})$. It stands for the orbit of light around the hole, not for the horizon itself.
+\item Shadows are read from a bright ring with the help of simulations. The bits of the two giants are drawn for no spin.
+\item Both rows for Sgr A* use the same image. Whether gas or stars give the true mass of M87* was settled in favour of the stars by the image itself, if general relativity holds.
+\item General relativity predicts the same law. Nothing here tells IHD apart from it.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-053\_One\_Horizon\_Law.py}, with results in \texttt{IHD-CAL-053\_results.json}. \textbf{Data.} IHD-CAL-043 and 045 (LIGO, Virgo and KAGRA). Event Horizon Telescope 2019, ApJL 875, L6, and 2022, arXiv:2311.08680.\par}
+\end{document}

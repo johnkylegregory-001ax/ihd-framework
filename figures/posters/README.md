@@ -1,6 +1,6 @@
 # Posters
 
-Thirty-one posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
+Thirty-five posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
 
 <p>
 <a href="IHD-CAL-021_Poster_1_Oldest_Light.pdf"><img src="IHD-CAL-021_Poster_1_Oldest_Light.png" width="270" alt="One curve through the oldest light"></a>
@@ -34,6 +34,10 @@ Thirty-one posters, 24 × 36 in. Click one for the print file (PDF). Each uses t
 <a href="IHD-CAL-048_Poster_Hidden_Matter.pdf"><img src="IHD-CAL-048_Poster_Hidden_Matter.png" width="270" alt="Radio flashes weigh the hidden matter"></a>
 <a href="IHD-CAL-049_Poster_Clusters.pdf"><img src="IHD-CAL-049_Poster_Clusters.png" width="270" alt="Clusters see the information fraction"></a>
 <a href="IHD-CAL-050_Poster_Hum_of_Space.pdf"><img src="IHD-CAL-050_Poster_Hum_of_Space.png" width="270" alt="Pulsars hear the hum of space"></a>
+<a href="IHD-CAL-051_Poster_No_Brightness.pdf"><img src="IHD-CAL-051_Poster_No_Brightness.png" width="270" alt="Distances that need no brightness"></a>
+<a href="IHD-CAL-052_Poster_Empty_Space.pdf"><img src="IHD-CAL-052_Poster_Empty_Space.png" width="270" alt="Empty space is round"></a>
+<a href="IHD-CAL-053_Poster_Horizon_Law.pdf"><img src="IHD-CAL-053_Poster_Horizon_Law.png" width="270" alt="One law for every black hole"></a>
+<a href="IHD-CAL-054_Poster_Euclid.pdf"><img src="IHD-CAL-054_Poster_Euclid.png" width="270" alt="What Euclid should see"></a>
 </p>
 
 The calculations are in the [calibration series](../../framework/calibration/README.md).

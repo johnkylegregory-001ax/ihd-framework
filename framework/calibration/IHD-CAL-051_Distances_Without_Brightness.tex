@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-051: Distances without brightness},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-051}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-051\par}\vspace{3pt}{\large Distances That Need No Brightness\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+The nearby expansion rate, $73.50\pm0.81$, lies above the IHD value of 67.89 km/s/Mpc. It rests on the brightness of Cepheids and supernovae. IHD-CAL-018 and 027 register the prediction that the nearby distance scale is off. If brightness alone is the cause, distances that use none should land on the IHD curve:
+\[ \frac{D_{\rm measured}}{D_{\rm IHD}(z)}=1\ \mbox{(IHD)},\qquad \frac{67.89}{73.50}=0.924\ \mbox{(nearby rate)} \]
+IHD-CAL-033 compared the averages of such methods. Here each object is set on the curve by itself.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The fifteen objects lean towards the nearby rate.} With the mass profile of the lenses left open, all together give a ratio of $0.93\pm0.03$. That is $2.4\sigma$ from the IHD curve and $0.2\sigma$ from the nearby rate.
+\item \textbf{Water masers give the same picture alone:} $0.92\pm0.04$, $2.0\sigma$ from IHD.
+\item \textbf{The lenses depend on one assumption.} With a simple power law for the mass of the lens they are $3.4\sigma$ from IHD. With the profile left open and held only by the speeds of stars, $1.3\sigma$.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-051_fig1.png}
+\caption{Measured distance divided by the distance on the IHD curve, with 68\% errors. Diamonds are combinations.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Combined ratios (68\%), the expansion rate each stands for, and the gaps.}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Objects & Ratio & $H_0$ (km/s/Mpc) & IHD & Nearby\\
+\midrule
+Water masers, 6 & $0.924\pm0.038$ & $73.5^{+3.1}_{-2.9}$ & $2.0\sigma$ & $0.0\sigma$\\
+GW170817 & $0.93^{+0.11}_{-0.14}$ & $73^{+13}_{-8}$ & $0.3\sigma$ & $0.3\sigma$\\
+Lensed quasars, 8, power law & $0.912^{+0.022}_{-0.020}$ & $74.4^{+1.7}_{-1.8}$ & $3.4\sigma$ & $0.6\sigma$\\
+Lensed quasars, profile open & $0.94\pm0.05$ & $72.2^{+3.9}_{-3.4}$ & $1.3\sigma$ & $0.2\sigma$\\
+\midrule
+All fifteen, profile open & $0.931\pm0.030$ & $72.9^{+2.3}_{-2.4}$ & $2.4\sigma$ & $0.2\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{What it means for the open question}
+A loss or change of brightness alone would leave these distances on the IHD curve. They lean the other way, at $2.4\sigma$. This is not decisive. It does count against an explanation that touches only starlight, together with IHD-CAL-034 and 035.
+
+\section{Limits}
+\begin{itemize}
+\item The maser galaxies are near, and their own motion matters. An error of 250 km/s is allowed for each. Pesce et al.\ show that corrections for local flows move their result by a few km/s/Mpc.
+\item Averages over other methods without brightness, such as gravitational-wave populations and clock galaxies, lie lower (IHD-CAL-029, 033, 046).
+\item GW170817 is one event. Its distance hangs on the tilt of the orbit.
+\item The profile-open result reads the public TDCOSMO chain for time-delay lenses alone, at the matter fraction of the IHD curve.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-051\_Distances\_Without\_Brightness.py}, with results in \texttt{IHD-CAL-051\_results.json}. \textbf{Data.} Pesce et al.\ 2020, arXiv:2001.09213. Abbott et al.\ 2017, Nature 551, 85. TDCOSMO 2025, arXiv:2506.03023, github.com/TDCOSMO/TDCOSMO2025\_public.\par}
+\end{document}
