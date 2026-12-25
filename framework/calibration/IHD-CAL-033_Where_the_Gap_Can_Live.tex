@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-033: Where the gap can live},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-033}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-033\par}\vspace{3pt}{\large The Nearby $H_0$ Gap: What IHD Can and Cannot Explain\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{What has to be explained}
+SDSS, DESI DR2 and Pantheon+ agree with the shape of the IHD curve set by Planck (IHD-CAL-021 and 022). Supernovae enter with their absolute magnitude free. What is left is one number, the brightness scale set by nearby objects:
+\[ \Delta m=5\log_{10}\frac{73.50}{67.89}=0.172\pm0.024\ {\rm mag}. \]
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The effects already in IHD are too small.} None gives more than $+0.5$ km/s/Mpc as a typical size, and $+5.6$ is needed (Table 1).
+\item \textbf{One form stays open.} Revision 13 allows a depth $D_I(Z,Y)$ with a variable $Y$ besides redshift. A depth $D=0.159\pm0.022$ in the nearby light alone, a loss of 15\%, would close the gap with the right sign.
+\item \textbf{It can be tested.} Such a loss changes only methods that use brightness. Four methods that do not average $69.9\pm1.4$ km/s/Mpc, $1.4\sigma$ above IHD and $2.2\sigma$ below the nearby value. This does not decide the question.
+\end{itemize}
+No revision says what $Y$ is, so this is a candidate and not an explanation.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Shift each effect can give to a nearby measurement of $H_0$, in km/s/Mpc.}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Effect & Source & Shift\\
+\midrule
+Steady change of accessibility with redshift & Revisions 11, 13; IHD-CAL-028 & $+0.06$ to $+0.11$\\
+Local clumps and voids, within $z=0.05$ & IHD matter spectrum & $\pm0.5$\\
+Response sector & Revisions 10.1, 14.11 & down to $-0.7$\\
+\midrule
+Needed & IHD-CAL-027 & $+5.6$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.74\textwidth]{IHD-CAL-033_fig1.png}
+\caption{Top: measurements that use brightness (Distance Network 2026 and its variants) and four that do not. Bottom: the size of each IHD effect against the shift needed.}
+\end{figure}
+
+\section{Method}
+\textbf{Local structure.} A sphere of radius $R$ with density contrast $\delta$ expands faster or slower by
+\[ \frac{\Delta H}{H}=-\frac f3\,\delta,\qquad f=0.521. \]
+The IHD spectrum gives $\sigma(\delta)=0.038$ within $z=0.05$ and $0.108$ within $z=0.023$. The gap needs $\delta=-0.48$, a fluctuation of $12\sigma$ and $4.4\sigma$ in those two volumes.
+
+\textbf{A depth in the nearby light.} With $f_{\rm acc}=e^{-D}$, the depth needed is $D=2\ln(73.50/67.89)$. The loss makes calibrating objects look too faint. Distant objects of the same kind are then placed too near, and $H_0$ comes out too high.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Methods that do not use brightness. $H_0$ in km/s/Mpc.}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Method & Source & $H_0$\\
+\midrule
+Spinning gas disks (masers) & arXiv:2609.17684 & $71.6\pm3.7$ (statistical)\\
+Lensed quasars & arXiv:2610.14781 & $71.1^{+2.4}_{-2.3}$\\
+Gravitational waves & arXiv:2612.23218 & $68.9^{+6.5}_{-5.8}$\\
+Clock galaxies & IHD-CAL-029 & $68.1\pm2.3$\\
+\midrule
+Average & & $69.9\pm1.4$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{What a candidate must satisfy}
+\begin{itemize}
+\item \textbf{It acts on several kinds of star alike.} The Distance Network stays between 72.5 and 73.6 when Cepheids, red giants or supernovae are left out.
+\item \textbf{It acts on all three anchors alike.} Leaving out the Milky Way, the Magellanic Clouds or NGC 4258 moves $H_0$ by 0.4 at most.
+\item \textbf{It has gone by $z\approx0.02$.} Beyond that, supernovae show no drift of the needed size (IHD-CAL-028).
+\item \textbf{It leaves the non-brightness methods at 67.89.} If they settle at 73.5, this candidate is ruled out.
+\end{itemize}
+
+\section{Limits}
+\begin{itemize}
+\item The average depends on the choice of data. The earlier maser value, $73.9\pm3.0$ (arXiv:2001.09213), raises it to $70.5\pm1.4$, midway between the two. Without the clocks it is $71.0\pm1.9$.
+\item The four methods are treated as independent. The lensed quasars use a supernova prior on $\Omega_m$ and assume flat $\Lambda$CDM.
+\item The Distance Network also includes masers. Leaving them out gives $73.63\pm0.84$.
+\item An ordinary calibration error of 0.17 mag would look the same as this candidate.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-033\_Where\_the\_Gap\_Can\_Live.py}, with results in \texttt{IHD-CAL-033\_results.json}. Distance Network values: arXiv:2510.23823, Table 4.\par}
+\end{document}

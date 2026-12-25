@@ -1,6 +1,6 @@
 # Posters
 
-Thirteen posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
+Fourteen posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
 
 <p>
 <a href="IHD-CAL-021_Poster_1_Oldest_Light.pdf"><img src="IHD-CAL-021_Poster_1_Oldest_Light.png" width="270" alt="One curve through the oldest light"></a>
@@ -16,6 +16,7 @@ Thirteen posters, 24 × 36 in. Click one for the print file (PDF). Each uses the
 <a href="IHD-CAL-029_Poster_Clock_Galaxies.pdf"><img src="IHD-CAL-029_Poster_Clock_Galaxies.png" width="270" alt="Old galaxies as clocks"></a>
 <a href="IHD-CAL-030_Poster_Hotter_Universe.pdf"><img src="IHD-CAL-030_Poster_Hotter_Universe.png" width="270" alt="The universe was hotter"></a>
 <a href="IHD-CAL-031_Poster_Floor_Rate.pdf"><img src="IHD-CAL-031_Poster_Floor_Rate.png" width="270" alt="The floor sets the rate"></a>
+<a href="IHD-CAL-033_Poster_Follow_the_Light.pdf"><img src="IHD-CAL-033_Poster_Follow_the_Light.png" width="270" alt="Does the gap follow the light?"></a>
 </p>
 
 The calculations are in the [calibration series](../../framework/calibration/README.md).
