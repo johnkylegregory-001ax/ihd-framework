@@ -1,6 +1,6 @@
 # Posters
 
-Twenty-seven posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
+Thirty-one posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
 
 <p>
 <a href="IHD-CAL-021_Poster_1_Oldest_Light.pdf"><img src="IHD-CAL-021_Poster_1_Oldest_Light.png" width="270" alt="One curve through the oldest light"></a>
@@ -30,6 +30,10 @@ Twenty-seven posters, 24 × 36 in. Click one for the print file (PDF). Each uses
 <a href="IHD-CAL-044_Poster_Waves_Fade.pdf"><img src="IHD-CAL-044_Poster_Waves_Fade.png" width="270" alt="Gravitational waves fade like light"></a>
 <a href="IHD-CAL-045_Poster_Black_Holes_Ring.pdf"><img src="IHD-CAL-045_Poster_Black_Holes_Ring.png" width="270" alt="Black holes ring in tune"></a>
 <a href="IHD-CAL-046_Poster_Space_Stretch.pdf"><img src="IHD-CAL-046_Poster_Space_Stretch.png" width="270" alt="You can hear space stretch"></a>
+<a href="IHD-CAL-047_Poster_Slow_Motion.pdf"><img src="IHD-CAL-047_Poster_Slow_Motion.png" width="270" alt="Distant explosions run in slow motion"></a>
+<a href="IHD-CAL-048_Poster_Hidden_Matter.pdf"><img src="IHD-CAL-048_Poster_Hidden_Matter.png" width="270" alt="Radio flashes weigh the hidden matter"></a>
+<a href="IHD-CAL-049_Poster_Clusters.pdf"><img src="IHD-CAL-049_Poster_Clusters.png" width="270" alt="Clusters see the information fraction"></a>
+<a href="IHD-CAL-050_Poster_Hum_of_Space.pdf"><img src="IHD-CAL-050_Poster_Hum_of_Space.png" width="270" alt="Pulsars hear the hum of space"></a>
 </p>
 
 The calculations are in the [calibration series](../../framework/calibration/README.md).

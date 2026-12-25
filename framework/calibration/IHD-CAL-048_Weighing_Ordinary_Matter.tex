@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-048: Weighing ordinary matter},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-048}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-048\par}\vspace{3pt}{\large Weighing Ordinary Matter With Fast Radio Bursts\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Prediction}
+Free electrons delay the low notes of a radio burst. The delay (dispersion measure) counts the electrons on the way. Planck, on the IHD curve, fixes the amount of ordinary matter, $\Omega_bh^2=0.02249$, so the average delay at each redshift is fixed too:
+\[ \langle{\rm DM}\rangle(z)=f_d\;c\,n_{e0}\int_0^z\frac{(1+z')\,dz'}{H(z')},\qquad n_{e0}=\frac{\rho_b}{m_p}\left(1-\frac{Y}{2}\right) \]
+Here $f_d$ is the share of ordinary matter spread out as gas. It cannot exceed 1. Stars and cold gas hold a few percent, so about 0.9 is expected.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The ordinary matter is there.} 94 bursts give $f_d=1.07^{+0.12}_{-0.13}$ (95\%: 0.83 to 1.30). That agrees with all of it, and with 0.9 at $1.3\sigma$.
+\item \textbf{The count does not hang on the Milky Way.} With the halo of our galaxy held at 30, 50 or 70 pc\,cm$^{-3}$, $f_d$ is 1.06, 1.07 and 1.02.
+\item \textbf{Far bursts agree with near ones.} Beyond $z=0.25$, $f_d=1.10^{+0.16}_{-0.19}$. Nearer, it is $1.23^{+0.25}_{-0.28}$.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.78\textwidth]{IHD-CAL-048_fig1.png}
+\caption{Left: delay outside the Milky Way against redshift. The line is the average on the IHD curve if all ordinary matter is spread out. Right: the share of ordinary matter that the bursts find.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{The fit (68\%). Delays in pc\,cm$^{-3}$.}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lc@{}}
+\toprule
+Quantity & Value\\
+\midrule
+Share of ordinary matter found, $f_d$ & $1.07^{+0.12}_{-0.13}$\\
+Unevenness of the gas, $F$ & $0.54^{+0.29}_{-0.23}$\\
+Middle delay inside the burst's own galaxy & $103^{+27}_{-25}$\\
+Halo of the Milky Way (allowed 30 to 70) & $39^{+8}_{-7}$\\
+Average delay on the IHD curve at $z=0.1$, 0.5, 1 & 100, 533, 1090\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Method}
+The delay is the sum of the Milky Way disc (NE2001, 20\% error), its halo, the gas between galaxies, and the burst's own galaxy divided by $1+z$. The gas scatters about its average as in Macquart et al.\ (2020), $p(D)\propto D^{-3}\exp[-(D^{-3}-C_0)^2/18\sigma^2]$ with $\sigma=Fz^{-1/2}$. The burst's galaxy follows a log-normal.
+
+\section{Limits}
+\begin{itemize}
+\item The shape of the scatter is assumed. The data barely limit $F$, and a larger $F$ goes with a larger $f_d$.
+\item Telescopes miss faint and strongly delayed bursts, and only bursts with a known galaxy are used. Neither effect is modelled.
+\item FRB 20220319D is left out, since its delay is smaller than the Milky Way's own. Bursts nearer than $z=0.03$ are left out too.
+\item $\Lambda$CDM with Planck predicts nearly the same line.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-048\_Weighing\_Ordinary\_Matter.py}, with results in \texttt{IHD-CAL-048\_results.json}. \textbf{Data.} github.com/FRBs/FRB, commit 95501a2. Macquart et al.\ 2020, Nature 581, 391.\par}
+\end{document}
