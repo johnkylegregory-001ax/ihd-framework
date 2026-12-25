@@ -21,6 +21,13 @@
 <a href="IHD-CAL-031_fig1.png"><img src="IHD-CAL-031_fig1.png" width="380" alt="The expansion rate set by the energy floor and each survey's shape"></a>
 <a href="IHD-CAL-033_fig1.png"><img src="IHD-CAL-033_fig1.png" width="380" alt="Nearby expansion rates with and without brightness, and the size of each IHD effect"></a>
 <a href="IHD-CAL-034_fig1.png"><img src="IHD-CAL-034_fig1.png" width="380" alt="Nearby and distant supernovae against the IHD curve, with the step expected from a loss of light"></a>
+<a href="IHD-CAL-035_fig1.png"><img src="IHD-CAL-035_fig1.png" width="380" alt="Average light curves of calibrator and distant supernovae, with the shape expected from delayed light"></a>
+<a href="IHD-CAL-036_fig1.png"><img src="IHD-CAL-036_fig1.png" width="380" alt="IHD on the map of dark energy today and its change over time"></a>
+<a href="IHD-CAL-037_fig1.png"><img src="IHD-CAL-037_fig1.png" width="380" alt="The age of the universe from two expansion rates, against the oldest stars"></a>
+<a href="IHD-CAL-038_fig1.png"><img src="IHD-CAL-038_fig1.png" width="380" alt="The clumpiness of matter in five surveys against the IHD value"></a>
+<a href="IHD-CAL-035_fig2.png"><img src="IHD-CAL-035_fig2.png" width="380" alt="The supernova gap for each match in shape, light, and host"></a>
+<a href="IHD-CAL-035_fig3.png"><img src="IHD-CAL-035_fig3.png" width="380" alt="The supernova gap in each filter against dust"></a>
+<a href="IHD-CAL-035_fig4.png"><img src="IHD-CAL-035_fig4.png" width="380" alt="Shape, colour and host properties of the two supernova groups"></a>
 </p>
 
 Print versions are in [Posters](../posters/README.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).

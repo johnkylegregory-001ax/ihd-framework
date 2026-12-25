@@ -1,0 +1,69 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-038: The clumpiness of matter},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-038}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-038\par}\vspace{3pt}{\large How Clumpy Is Matter?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+The oldest light fixes how strongly matter should clump today. Surveys measure that clumping directly. Do they agree with IHD?
+
+\section{Result}
+\begin{itemize}
+\item \textbf{IHD expects $S_8=0.818\pm0.006$,} from Planck alone.
+\item \textbf{KiDS-Legacy and CMB lensing agree,} at $0.2\sigma$ and $0.8\sigma$.
+\item \textbf{DES Y6 is 3.5\% lower ($2.2\sigma$). eRASS1 galaxy clusters are 5\% higher ($3.6\sigma$).}
+\item \textbf{The surveys disagree with each other.} Treated as independent, four of them scatter with $\chi^2=17$ for 3 degrees of freedom. IHD lies in the middle.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-038_fig1.png}
+\caption{Clumpiness against the share of matter. Star and band: IHD from Planck. KiDS-Legacy is placed at the right edge because only its $S_8$ is used.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Published values for flat $\Lambda$CDM, compared with IHD.}
+\begin{tabular}{@{}lcccl@{}}
+\toprule
+Survey & $S_8$ & $\Omega_m$ & From IHD & Source\\
+\midrule
+DES Y6, galaxies and lensing & $0.789\pm0.012$ & $0.333^{+0.023}_{-0.028}$ & $-2.2\sigma$ & arXiv:2601.14559\\
+DES Y6, lensing only & $0.783^{+0.019}_{-0.015}$ & $0.321^{+0.036}_{-0.047}$ & $-1.8\sigma$ & arXiv:2601.14559\\
+KiDS-Legacy & $0.815^{+0.016}_{-0.021}$ & & $-0.2\sigma$ & arXiv:2503.19441\\
+CMB lensing with DESI & $0.829\pm0.013$ & $0.300\pm0.007$ & $+0.8\sigma$ & arXiv:2504.20038\\
+Clusters, eRASS1 & $0.86\pm0.01$ & $0.29^{+0.01}_{-0.02}$ & $+3.6\sigma$ & arXiv:2402.08458\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Method}
+\[ S_8=\sigma_8\sqrt{\Omega_m/0.3} \]
+The IHD values are $\sigma_8=0.808\pm0.006$ and $\Omega_{m0}=0.3075\pm0.0006$ (IHD-CAL-021). For CMB lensing, $S_8$ is computed from the published $\sigma_8=0.829\pm0.009$ and $\Omega_m$ with independent errors.
+
+\section{Limits}
+\begin{itemize}
+\item The survey values assume $\Lambda$CDM. IHD-CAL-025 finds IHD and $\Lambda$CDM growth within 0.4\% of each other, so the comparison holds at this precision.
+\item The two DES rows share data. The other surveys overlap on the sky, so the $\chi^2$ is a rough guide.
+\item Clusters depend on how their masses are calibrated, and lensing depends on the alignment of galaxies and on gas.
+\item This test does not separate IHD from $\Lambda$CDM.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-038\_Clumpiness\_Map.py}, with results in \texttt{IHD-CAL-038\_results.json}. \textbf{Data.} The papers in Table 1.\par}
+\end{document}

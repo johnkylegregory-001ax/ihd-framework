@@ -1,0 +1,70 @@
+{
+ "H0_ihd": 67.88832614097082,
+ "omega_m": 0.30746556325382673,
+ "age_ihd": 13.778372194286622,
+ "age_near": 12.726403064182502,
+ "age_near_error": 0.14025015621752146,
+ "acceleration_z": 0.6502476852371046,
+ "events": [
+  {
+   "name": "A galaxy seen\nat z = 14.4",
+   "z": 14.44,
+   "ihd": 13.494759988284704,
+   "near": 12.464444452772728
+  },
+  {
+   "name": "Galaxies form\nstars fastest",
+   "z": 2.0,
+   "ihd": 10.495243666520338,
+   "near": 9.69393911512505
+  },
+  {
+   "name": "Expansion\nspeeds up",
+   "z": 0.6502476852371046,
+   "ihd": 6.181775574016719,
+   "near": 5.709801310192301
+  },
+  {
+   "name": "Earth\nforms",
+   "z": null,
+   "ihd": 4.57,
+   "near": 4.57
+  }
+ ],
+ "stars": [
+  {
+   "name": "Oldest star clusters,\nGaia distances",
+   "age": 13.39,
+   "error": 0.25079872407968906,
+   "universe": 13.57,
+   "low": 0.26925824035672524,
+   "source": "arXiv:2503.19481",
+   "sigma_ihd": -0.7738749016949695,
+   "sigma_near": 2.7786890481861106
+  },
+  {
+   "name": "Oldest star clusters,\ntwo populations",
+   "age": 13.61,
+   "error": 0.3397057550292606,
+   "universe": 13.81,
+   "low": 0.3397057550292606,
+   "source": "arXiv:2603.04872",
+   "sigma_ihd": 0.09310353223381426,
+   "sigma_near": 2.948411845947468
+  },
+  {
+   "name": "Oldest single stars\nin the Milky Way",
+   "age": 13.6,
+   "error": 1.6401219466856727,
+   "universe": 13.8,
+   "low": 1.7204650534085253,
+   "source": "A&A 707, A111",
+   "sigma_ihd": 0.012570906726952073,
+   "sigma_near": 0.6219524334041233
+  }
+ ],
+ "H0_from_clusters": [
+  68.9307756239804,
+  1.3677361349253654
+ ]
+}

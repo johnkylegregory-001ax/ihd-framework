@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-037: The age of the universe},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-037}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-037\par}\vspace{3pt}{\large Is the Universe Older Than Its Oldest Stars?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+A faster expansion means a younger universe. The IHD curve and the nearby rate therefore predict different ages, and the oldest stars can tell them apart.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{IHD gives 13.78 billion years.} The nearby rate $H_0=73.50\pm0.81$ with the same curve shape gives $12.73\pm0.14$.
+\item \textbf{The oldest star clusters agree with IHD.} They put the age of the universe at $13.57\pm0.27$ or $13.81\pm0.34$ billion years, within $0.8\sigma$ of IHD.
+\item \textbf{They sit $2.8\sigma$ to $2.9\sigma$ above the age from the nearby rate.}
+\item \textbf{Read as an expansion rate,} the Gaia-distance clusters give $H_0=68.9\pm1.4$ km/s/Mpc.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.76\textwidth]{IHD-CAL-037_fig1.png}
+\caption{Two histories on one time axis. Events keep their redshift, so they shift between the bars. Points: ages of the oldest stars. Dashed: the Big Bang in each history.}
+\end{figure}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Star ages and the age of the universe they imply, in billions of years. The studies add about 0.2 for the time before the first stars. The last two columns are the differences from the two histories.}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Stars & Age & Universe & From 13.78 & From 12.73\\
+\midrule
+Clusters, Gaia distances & $13.39\pm0.25$ & $13.57\pm0.27$ & $-0.8\sigma$ & $+2.8\sigma$\\
+Clusters, two populations & $13.61\pm0.34$ & $13.81\pm0.34$ & $+0.1\sigma$ & $+2.9\sigma$\\
+Single stars, Milky Way & $13.6\pm1.6$ & $13.8\pm1.7$ (at least) & $0.0\sigma$ & $+0.6\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Method}
+\[ t_0=\int_0^\infty\frac{dz}{(1+z)\,H(z)} \]
+$H(z)$ is the best fit of IHD-CAL-021. For the nearby rate, only $H_0$ changes, so every age scales by $67.89/73.50$.
+
+\section{Limits}
+\begin{itemize}
+\item The two cluster studies use overlapping clusters and the same method. They count as one measurement.
+\item Most of the error is systematic and comes from stellar models. Statistical and systematic errors are added in quadrature here.
+\item Cluster ages use the brightness of stars. A loss of light from stars would make them look fainter and change these ages too.
+\item The comparison assumes the shape measured by Planck. A model with a different history could be older at the same $H_0$.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-037\_Age\_of\_the\_Universe.py}, with results in \texttt{IHD-CAL-037\_results.json}. \textbf{Data.} arXiv:2503.19481, 2603.04872; A\&A 707, A111 (2026).\par}
+\end{document}

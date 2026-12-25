@@ -1,0 +1,83 @@
+{
+ "ihd": {
+  "S8": 0.8180376519451902,
+  "error": 0.006126739792728665,
+  "omega_m": 0.3075,
+  "omega_m_error": 0.0006
+ },
+ "surveys": [
+  {
+   "name": "DES Y6, galaxies and lensing",
+   "S8": 0.789,
+   "plus": 0.012,
+   "minus": 0.012,
+   "omega_m": 0.333,
+   "omega_plus": 0.023,
+   "omega_minus": 0.028,
+   "colour": "#8FC2FF",
+   "source": "arXiv:2601.14559",
+   "sigma": 2.155157377472163,
+   "percent": -3.549671812311117
+  },
+  {
+   "name": "DES Y6, lensing only",
+   "S8": 0.783,
+   "plus": 0.019,
+   "minus": 0.015,
+   "omega_m": 0.321,
+   "omega_plus": 0.036,
+   "omega_minus": 0.047,
+   "colour": "#5E93D6",
+   "source": "arXiv:2601.14559",
+   "sigma": 1.7550952987737747,
+   "percent": -4.283134384080611
+  },
+  {
+   "name": "KiDS-Legacy, lensing",
+   "S8": 0.815,
+   "plus": 0.016,
+   "minus": 0.021,
+   "omega_m": null,
+   "omega_plus": null,
+   "omega_minus": null,
+   "colour": "#7FE0B0",
+   "source": "arXiv:2503.19441",
+   "sigma": 0.17729914005577266,
+   "percent": -0.3713340013099753
+  },
+  {
+   "name": "CMB lensing with DESI",
+   "S8": 0.829,
+   "plus": 0.0132,
+   "minus": 0.0132,
+   "omega_m": 0.3,
+   "omega_plus": 0.007,
+   "omega_minus": 0.007,
+   "colour": "#C3A6FF",
+   "source": "arXiv:2504.20038",
+   "sigma": -0.7532935553047575,
+   "percent": 1.340078666152178
+  },
+  {
+   "name": "Galaxy clusters, eRASS1",
+   "S8": 0.86,
+   "plus": 0.01,
+   "minus": 0.01,
+   "omega_m": 0.29,
+   "omega_plus": 0.01,
+   "omega_minus": 0.02,
+   "colour": "#FF8FA3",
+   "source": "arXiv:2402.08458",
+   "sigma": -3.5780804582407106,
+   "percent": 5.129635286961265
+  }
+ ],
+ "average": {
+  "S8": 0.8339691873729661,
+  "error": 0.006723494950926533,
+  "chi2": 16.958243769039772,
+  "values": 4,
+  "scaled_error": 0.015985450964001703,
+  "note": "lensing-only DES value, KiDS, CMB lensing with DESI, eRASS1; treated as independent"
+ }
+}

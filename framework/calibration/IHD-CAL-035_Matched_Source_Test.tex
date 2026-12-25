@@ -1,0 +1,119 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-035: Matched source test},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-035}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-035\par}\vspace{3pt}{\large Matched Source Test: Calibrators Against Hubble-Flow Supernovae\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Question}
+Supernovae at Cepheid distances are $0.173\pm0.031$ mag fainter than the IHD curve needs, with distant (Hubble-flow) supernovae as the zero point. That is the $H_0$ gap. If supernova light causes it, the two groups must still differ after the published standardisation. This study matches them in light-curve shape, peak against summed light, rest-frame wavelength and host galaxy.
+
+\section{Result}
+\begin{itemize}
+\item \textbf{The gap survives every match.} For the closest matches in shape, colour and host mass it is $0.140\pm0.037$ mag; for the five closest, $0.170\pm0.032$.
+\item \textbf{The light curves have the same shape.} The width $x_1$ differs by $-0.14\pm0.12$. Delayed light strong enough to make the gap would raise $x_1$ by 1.05, which is $9.8\sigma$ away.
+\item \textbf{Peak and summed light give the same gap,} $0.173$ and $0.185$ mag, a difference of $-0.013\pm0.014$. Delayed light predicts $+0.089$ ($7.5\sigma$ away).
+\item \textbf{The gap does not look like dust.} Dust needs a reddening of 0.056 mag. The two groups differ by $0.013\pm0.013$. The gap is still $0.15\pm0.03$ mag in the infrared.
+\item \textbf{Calibrator hosts are heavier,} by $0.60\pm0.16$ in $\log_{10}$ of mass. The gap is present in heavy and light hosts, and in star-forming and quiet ones.
+\end{itemize}
+The supernovae used for the scale and those it is applied to behave as one kind of object. The cause of the gap is unlikely to lie in their light. Together with IHD-CAL-034, this points to the distances of the calibrator galaxies, which come from Cepheids and their anchors.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.62\textwidth]{IHD-CAL-035_fig1.png}
+\caption{Average B-band light curves of 33 calibrators and 47 distant supernovae. Dashed: the calibrators if a delay $e^{-s/\tau}/\tau$ with $\tau=4.5$ days made the gap. Bottom: the difference, with errors from the spread between supernovae.}
+\end{figure}
+
+\section{Light-curve shape, and peak against summed light}
+A delay keeps the total light and spreads it in time:
+\[ F_{\rm obs}(t)=\int_0^\infty\frac{e^{-s/\tau}}{\tau}\,F(t-s)\,ds,\qquad \int F_{\rm obs}\,dt=\int F\,dt \]
+The peak drops and the light curve widens. The survey's fit then adds a correction for the width. The table uses the delay whose offset after that correction equals the gap. A plain loss of light lowers the peak and the total together and leaves the shape alone.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Calibrators minus distant supernovae. The last two columns are the values expected if each cause made the whole gap.}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Quantity & Measured & Delayed light & Plain loss\\
+\midrule
+Light-curve width $x_1$ & $-0.14\pm0.12$ & $+1.05$ & 0\\
+Peak minus summed light, B (mag) & $-0.013\pm0.014$ & $+0.089$ & 0\\
+Peak minus summed light, V (mag) & $0.000\pm0.011$ & $+0.041$ & 0\\
+Colour $c$ & $0.013\pm0.013$ & $+0.03$ & 0 (grey) or 0.17 (dust)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+From $x_1$, delayed light can make at most 0.01 mag of the gap (95\% limit, $\tau<1.0$ day). For dust, 0.17 is the reddening needed after the survey's own colour correction has removed part of the loss.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.62\textwidth]{IHD-CAL-035_fig2.png}
+\caption{The gap for each match. Diamond: the gap expected in summed light if light is delayed.}
+\end{figure}
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.62\textwidth]{IHD-CAL-035_fig3.png}
+\caption{The gap in each filter, with the survey's colour correction undone. All circles share the error of the average gap (pale band).}
+\end{figure}
+
+\section{Wavelength}
+In the rest frame, the offset is $0.28\pm0.07$ (U), $0.22\pm0.04$ (B), $0.20\pm0.03$ (V), $0.20\pm0.02$ (r) and $0.20\pm0.02$ (i) mag before any colour correction. The Distance Network finds $H_0=72.7\pm1.2$ from supernovae in J alone and $72.5\pm1.1$ in H alone (arXiv:2510.23823). These are offsets of $0.149\pm0.035$ and $0.141\pm0.033$ mag. Milky Way dust that dims V by the full gap would leave 0.04 and 0.03 mag there.
+
+\section{Host galaxy}
+\begin{table}[!ht]
+\centering\small
+\caption{The gap in parts of the sample, each part compared with distant supernovae of the same kind.}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Part & Calibrators & Distant & Gap (mag)\\
+\midrule
+All & 42 & 238 & $0.173\pm0.031$\\
+Host above $10^{10}$ solar masses & 28 & 113 & $0.192\pm0.035$\\
+Host below $10^{10}$ solar masses & 14 & 125 & $0.130\pm0.046$\\
+Star-forming host & 30 & 192 & $0.164\pm0.034$\\
+Quiet host & 8 & 27 & $0.207\pm0.067$\\
+Slow fading ($x_1>0$) & 21 & 138 & $0.116\pm0.039$\\
+Fast fading ($x_1<0$) & 22 & 104 & $0.221\pm0.039$\\
+\bottomrule
+\end{tabular}
+\end{table}
+The largest contrast is between slow and fast faders, 0.105 mag at about $1.9\sigma$. With four such splits, one at this level is not unusual. Fitting extra terms in $x_1$, $c$ and host mass leaves the gap at $0.174\pm0.031$.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.62\textwidth]{IHD-CAL-035_fig4.png}
+\caption{Shape and colour agree between the groups. Host masses do not, so the matches include host mass.}
+\end{figure}
+
+\section{Method}
+\begin{itemize}
+\item \textbf{Gap:} Pantheon+SH0ES standardised brightness with its full covariance. Calibrators use Cepheid distances. Distant supernovae use the best fit of IHD-CAL-021.
+\item \textbf{Light curves:} photometry, filters and the SALT2 model from the public Pantheon+ release. Each measurement is divided by a standard supernova ($x_1=0$, $c=0$) seen through the same filter at the same redshift. Usable light curves exist for 40 calibrators and 165 distant supernovae.
+\item \textbf{Summed light:} five-day averages from $-8$ to $+35$ rest-frame days, with at least six of nine bins filled.
+\item \textbf{Delay:} applied to the SALT2 template in B, V and r, then refitted for brightness, $x_1$, $c$ and date.
+\item \textbf{Errors:} bootstrap over supernovae for filters and widths, with one zero point per survey and filter.
+\end{itemize}
+
+\section{Limits}
+\begin{itemize}
+\item A loss equal at every wavelength that acts on the calibrators alone would pass all four tests. IHD-CAL-034 rules it out for nearby galaxies in general.
+\item Rows of the figures share supernovae and are not independent.
+\item Cadence is not matched: calibrators have more measurements each (median 54 against 28). Spectra and polarisation are not compared.
+\item Many distant supernovae have no B-band photometry, so the shape test rests on 47 of them.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-035\_Light\_Curves.py}, with results in \texttt{IHD-CAL-035\_results.json}. The comparison is in \texttt{IHD-CAL-035\_Matched\_Source\_Test.py}. \textbf{Data.} \texttt{PantheonPlusSH0ES/DataRelease}; arXiv:2202.04077, 2112.03863.\par}
+\end{document}
