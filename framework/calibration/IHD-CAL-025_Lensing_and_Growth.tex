@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-025: Lensing and growth},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-025}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-025\par}\vspace{3pt}{\large Lensing of the Oldest Light and the Growth of Structure\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+The Planck-only theory branch ($c=\pi^2/4$, IHD-CAL-021) is compared with two effects of gravity: the bending of the CMB by matter, and the growth rate of structure.
+\begin{itemize}
+\item \textbf{Lensing.} $\chi^2=8.8$ for the nine Planck 2018 bands. These bands are part of the IHD-CAL-021 fit.
+\item \textbf{SDSS growth.} $\chi^2=6.5$ for six $f\sigma_8$ values that were not in the fit ($p=0.37$). The largest gap is $1.9\sigma$, for the quasars at $z=1.48$.
+\item \textbf{DESI DR1 growth.} Both published values lie within $0.4\sigma$ of the curve.
+\item \textbf{$\Lambda$CDM does equally well:} $\chi^2=8.8$ and $6.4$.
+\end{itemize}
+
+\section{Method}
+\[ \phi=-2\int_0^{\chi_*}\!d\chi\,\Psi\,\frac{\chi_*-\chi}{\chi_*\chi},\qquad \ddot\delta+2H\dot\delta=4\pi G\rho_m\delta,\qquad f=\frac{d\ln\delta}{d\ln a} \]
+The information sector is smooth ($\mu=\Sigma=1$, D16-13), so IHD changes both effects only through $H(z)$ and the fitted parameters. CAMB gives the spectra and $f\sigma_8(z)$. The best fit has $\sigma_8=0.807$ (IHD) and $0.811$ ($\Lambda$CDM). The SDSS $\chi^2$ uses each release's covariance for $f\sigma_8$, and the full likelihood grid for the emission-line galaxies.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Growth rate $f\sigma_8$ against the IHD curve set by Planck.}
+\begin{tabular}{@{}lcccr@{}}
+\toprule
+Survey & $z$ & Measured & IHD & Gap\\
+\midrule
+SDSS MGS & 0.15 & $0.53\pm0.16$ & 0.452 & $+0.5\sigma$\\
+SDSS BOSS & 0.38 & $0.497\pm0.045$ & 0.471 & $+0.6\sigma$\\
+SDSS BOSS & 0.51 & $0.459\pm0.038$ & 0.470 & $-0.3\sigma$\\
+SDSS eBOSS LRG & 0.698 & $0.473\pm0.044$ & 0.460 & $+0.3\sigma$\\
+SDSS eBOSS ELG & 0.845 & $0.311\pm0.097$ & 0.447 & $-1.4\sigma$\\
+SDSS eBOSS QSO & 1.48 & $0.462\pm0.045$ & 0.377 & $+1.9\sigma$\\
+\midrule
+DESI DR1 & 0.07 & $0.440^{+0.080}_{-0.096}$ & 0.437 & $+0.0\sigma$\\
+DESI DR1 & 0.70 & $0.444^{+0.050}_{-0.047}$ & 0.460 & $-0.3\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.8\textwidth]{IHD-CAL-025_fig1.png}
+\caption{Top: Planck lensing bands and the best-fit curves. Bottom: growth rate from SDSS and DESI DR1. The dashed line is $\Lambda$CDM at its own Planck best fit.}
+\end{figure}
+
+\section{Limits}
+\begin{itemize}
+\item The measured growth rates assume a reference expansion history, and are used here marginalised over the distances. SDSS and DESI share sky and cannot simply be combined.
+\item Fitted to SDSS growth and distances, IHD-CAL-019 found $\sigma_8=0.851^{+0.035}_{-0.032}$, which is $1.3\sigma$ above the Planck value used here.
+\item These data test the smooth-sector choice only weakly. A clustering information sector would need its own prediction.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-025\_Lensing\_Growth.py}, with results in \texttt{IHD-CAL-025\_results.json}. \textbf{Data.} Planck 2018 lensing (arXiv:1807.06210), SDSS (arXiv:2007.08991), DESI DR1 (arXiv:2512.03231, arXiv:2610.21235).\par}
+\end{document}

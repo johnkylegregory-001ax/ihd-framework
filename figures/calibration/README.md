@@ -9,6 +9,9 @@
 <a href="IHD-CAL-021_fig1.png"><img src="IHD-CAL-021_fig1.png" width="380" alt="Planck temperature spectrum and the IHD theory branch"></a>
 <a href="IHD-CAL-021_fig2.png"><img src="IHD-CAL-021_fig2.png" width="380" alt="The floor coefficient from the full Planck likelihood"></a>
 <a href="IHD-CAL-021_fig3.png"><img src="IHD-CAL-021_fig3.png" width="380" alt="Expansion history fixed by Planck alone, with SDSS and DESI on the IHD curve"></a>
+<a href="IHD-CAL-022_fig1.png"><img src="IHD-CAL-022_fig1.png" width="380" alt="Supernova distances against the IHD curve set by Planck"></a>
+<a href="IHD-CAL-024_fig1.png"><img src="IHD-CAL-024_fig1.png" width="380" alt="Helium and deuterium against the density of ordinary matter"></a>
+<a href="IHD-CAL-025_fig1.png"><img src="IHD-CAL-025_fig1.png" width="380" alt="Planck lensing and the growth of structure against the IHD curve"></a>
 </p>
 
-The documents are in [`framework/calibration`](../../framework/calibration/README.md).
+Print versions are in [Posters](../posters/README.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).

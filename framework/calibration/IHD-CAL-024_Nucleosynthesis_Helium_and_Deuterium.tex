@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={IHD-CAL-024: Nucleosynthesis, helium and deuterium},pdfauthor={John Kyle Gregory}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}\lhead{IHD-CAL-024}\rhead{25 December 2026}\cfoot{\thepage}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries IHD-CAL-024\par}\vspace{3pt}{\large Do the First Minutes Agree With the Oldest Light?\par}\vspace{5pt}
+Research framework of John Kyle Gregory \quad|\quad 25 December 2026
+\end{center}
+
+\section{Result}
+On the theory branch ($c=\pi^2/4$), Planck gives a baryon density $\Omega_bh^2=0.02249\pm0.00011$. Standard nucleosynthesis turns that into helium and deuterium, which are measured separately.
+\begin{itemize}
+\item \textbf{Helium agrees.} Predicted $Y_p=0.2470$, measured $0.2458\pm0.0013$: a gap of $1.0\sigma$.
+\item \textbf{Deuterium depends on the nuclear rates.} The gap is $-2.0\sigma$ with PRIMAT 2024 and $+1.5\sigma$ with PArthENoPE 2017.
+\item \textbf{IHD and $\Lambda$CDM differ slightly.} The theory branch has $\Omega_bh^2$ higher by $0.00012$. That widens the PRIMAT gap ($\Lambda$CDM: $-1.4\sigma$) and narrows the PArthENoPE one ($+1.9\sigma$).
+\end{itemize}
+
+\section{Why only the baryon density matters}
+At $z\approx3\times10^8$, when deuterium forms, the information sector is a fraction $\alpha_I F_I/\Omega_{r0}(1+z)^4<10^{-29}$ of the energy. The expansion is that of standard radiation, so IHD enters only through $\Omega_bh^2$. This test therefore probes the baryon density and not the information term itself.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Deuterium, $10^5\,$D/H, against the measured $2.513\pm0.028$. Errors on the predictions: baryon density, then nuclear rates.}
+\begin{tabular}{@{}lccrr@{}}
+\toprule
+Rates & IHD, $c=\pi^2/4$ & $\Lambda$CDM & IHD gap & $\Lambda$CDM gap\\
+\midrule
+PRIMAT 2024 & $2.425\pm0.019\pm0.027$ & $2.446\pm0.026\pm0.027$ & $-2.0\sigma$ & $-1.4\sigma$\\
+PRIMAT 2021 & $2.427\pm0.019\pm0.030$ & $2.448\pm0.026\pm0.031$ & $-1.9\sigma$ & $-1.3\sigma$\\
+PArthENoPE 2017 & $2.563\pm0.020$ & $2.585\pm0.027$ & $+1.5\sigma$ & $+1.9\sigma$\\
+PArthENoPE 2017, Marcucci rate & $2.430\pm0.020$ & $2.453\pm0.027$ & $-2.4\sigma$ & $-1.5\sigma$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=0.8\textwidth]{IHD-CAL-024_fig1.png}
+\caption{Top and middle: abundances against baryon density (PRIMAT 2024), the measured bands, and the density from Planck on the IHD theory branch. Bottom: deuterium for each set of rates.}
+\end{figure}
+
+\section{Limits}
+\begin{itemize}
+\item The two PArthENoPE tables carry no nuclear error, so their gaps are overstated.
+\item Turned around, deuterium alone gives $\Omega_bh^2=0.02201\pm0.00021$ with PRIMAT 2024 and $0.02278\pm0.00016$ with PArthENoPE 2017 (no nuclear error). Planck on the theory branch lies between them.
+\item The nuclear rates now limit this test. Better $d(d,n){}^3$He and $d(d,p)t$ rates would sharpen it.
+\end{itemize}
+
+{\small\sloppy\textbf{Code.} \texttt{IHD-CAL-024\_Nucleosynthesis.py}, with results in \texttt{IHD-CAL-024\_results.json}. \textbf{Data.} Helium: LBT $Y_p$ Project, arXiv:2601.22238. Deuterium: the 12-absorber value adopted in arXiv:2601.22239. Tables: PRIMAT and PArthENoPE as shipped with CAMB 2.0.5.\par}
+\end{document}
