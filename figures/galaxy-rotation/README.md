@@ -194,11 +194,17 @@ At 36.5 kiloparsecs, 68% to 84% of the mass needed is not seen. The range comes 
 
 Neither prediction is fitted to Andromeda. The mass of its stars is too uncertain for the disk to choose between them.
 
-### Far outside the disk, the speeds fall
+### Far outside the disk
 
-<a href="IHD-VRP-008_fig4.png"><img src="IHD-VRP-008_fig4.png" width="780" alt="Circular speed in Andromeda from 3 to 560 kiloparsecs, from hydrogen, star clusters, a stellar stream and satellites"></a>
+<a href="IHD-VRP-008_fig4.png"><img src="IHD-VRP-008_fig4.png" width="780" alt="Circular speed in Andromeda from 3 to 560 kiloparsecs, from hydrogen, star clusters, a stellar stream and satellites, with a new estimate from 29 satellites"></a>
 
-Both predictions run high past 100 kiloparsecs. They treat Andromeda as alone. The outer speeds rest on mass estimates that assume Newtonian gravity. The grey line is a cold halo that the 2010 paper fitted to the disk alone.
+Older estimates fall with distance, but the outermost ones rest on only 7, 11 and 16 satellites and assume Newtonian gravity. The blue squares are our estimate from the velocities of 29 satellites, with the shape of their orbits left open. Its errors are large, and it does not choose between the curves. The grey line is a cold halo that the 2010 paper fitted to the disk alone.
+
+### Satellites do not move in circles
+
+<a href="IHD-VRP-010_fig2.png"><img src="IHD-VRP-010_fig2.png" width="780" alt="Sideways speed against speed toward or away from the centre for 36 satellites of the Milky Way"></a>
+
+This is why satellites are harder to read than a disk. Gas and stars in a disk move nearly in circles, so their speed is the orbital speed. In 26 of these 36 satellites, more than a quarter of the speed is toward or away from the centre. Only many of them together tell how strong the pull is.
 
 ## Data
 
@@ -213,3 +219,5 @@ Both predictions run high past 100 kiloparsecs. They treat Andromeda as alone. T
 - Barmby and others 2006, ApJ 650, L45, [arXiv:astro-ph/0608593](https://arxiv.org/abs/astro-ph/0608593)
 - Chemin, Carignan and Foster 2009, ApJ 705, 1395, [arXiv:0909.3846](https://arxiv.org/abs/0909.3846)
 - Corbelli and others 2010, A&A 511, A89, [arXiv:0912.4133](https://arxiv.org/abs/0912.4133)
+- Watkins, Evans and van de Ven 2013, MNRAS 430, 971, [arXiv:1211.2638](https://arxiv.org/abs/1211.2638)
+- Li and others 2021, ApJ 916, 8, [arXiv:2104.03974](https://arxiv.org/abs/2104.03974)
