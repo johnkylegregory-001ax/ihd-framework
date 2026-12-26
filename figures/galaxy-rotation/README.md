@@ -1,6 +1,6 @@
 # The Vera Rubin Problem
 
-Vera Rubin and her colleagues found that galaxies turn too fast for the matter we can see in them. These plots measure what is missing, with data only. No IHD model is fitted: IHD does not yet have an equation for how the unseen matter is arranged in a galaxy, and nothing here separates IHD from ΛCDM.
+Vera Rubin and her colleagues found that galaxies turn too fast for the matter we can see in them. These plots measure what is missing, then ask whether halos of unseen matter can supply it. IHD does not yet have an equation for how the unseen matter is arranged in a galaxy, and nothing here separates IHD from ΛCDM.
 
 The study is in progress. Its documents and code are under review and will follow.
 
@@ -87,6 +87,40 @@ Partly. Growth with distance fits better, as McGaugh and co-workers found in 200
 <a href="IHD-VRP-002_fig6.png"><img src="IHD-VRP-002_fig6.png" width="780" alt="Unseen pull against light and brightness per area"></a>
 
 Light to the power 0.13 ± 0.02, with 0.24 dex of scatter.
+
+## Halos on the IHD background
+
+IHD sets the expansion history and the amount of matter. The halo recipe is borrowed, not derived from IHD: NFW shape, masses from Moster, Naab and White 2013 ([arXiv:1205.5807](https://arxiv.org/abs/1205.5807)), concentrations from Diemer and Joyce 2019 ([arXiv:1809.07326](https://arxiv.org/abs/1809.07326)). No rotation curve is used to set a halo. The same recipe on ΛCDM gives the same outer speeds within 0.4%.
+
+### 153 galaxies, with halos and no fit
+
+<a href="IHD-VRP-003_fig2.png"><img src="IHD-VRP-003_fig2.png" width="780" alt="Measured curves of 153 galaxies with the speed from stars, gas and a halo"></a>
+
+Every galaxy with the halo that its star mass calls for.
+
+### Halos on the IHD background
+
+<a href="IHD-VRP-003_fig1.png"><img src="IHD-VRP-003_fig1.png" width="780" alt="Six rotation curves with halos set by star mass alone"></a>
+
+At the last measured point the speed is 0.99 ± 0.02 of the measured one, in the median of 153 galaxies.
+
+### Right at the edge, too fast inside small galaxies
+
+<a href="IHD-VRP-003_fig3.png"><img src="IHD-VRP-003_fig3.png" width="780" alt="Ratio of recipe to measured speed against galaxy mass, at the edge and inside"></a>
+
+The recipe fails in two places: inside small galaxies, and at the edge of the ten heaviest.
+
+### The acceleration relation comes out of the halos
+
+<a href="IHD-VRP-003_fig4.png"><img src="IHD-VRP-003_fig4.png" width="780" alt="Total pull against the pull of stars and gas, measured and from halos"></a>
+
+Nothing in the recipe refers to this relation.
+
+### How well do halos fit?
+
+<a href="IHD-VRP-003_fig5.png"><img src="IHD-VRP-003_fig5.png" width="780" alt="Typical speed error of halos and of simple forms"></a>
+
+A halo with a soft core fits best.
 
 ## Data
 
