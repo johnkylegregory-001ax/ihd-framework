@@ -172,6 +172,34 @@ Two predictions with nothing fitted to these curves. Both fail on NGC 4736, wher
 
 NGC 2903 is left out, because the two surveys disagree on its starlight.
 
+## Andromeda, 1939 to 2010
+
+Five measurements of the nearest large spiral, moved to one distance (785 kiloparsecs).
+
+### Andromeda, measured for 71 years
+
+<a href="IHD-VRP-008_fig1.png"><img src="IHD-VRP-008_fig1.png" width="780" alt="Rotation speeds of Andromeda measured in 1939, 1970, 1975, 2009 and 2010"></a>
+
+The decline that Rubin and Ford saw in 1970 between 14 and 27 kiloparsecs is in both modern surveys. Farther out the speeds hold or climb. Horace Babcock's outermost point of 1939, 375 km/s, is not supported by later work, though his conclusion that mass continues outward is.
+
+### The mass keeps growing past the light
+
+<a href="IHD-VRP-008_fig2.png"><img src="IHD-VRP-008_fig2.png" width="780" alt="Mass inside each distance in Andromeda, with the share from stars and gas"></a>
+
+At 36.5 kiloparsecs, 68% to 84% of the mass needed is not seen. The range comes from the uncertain mass of the stars.
+
+### How far can the visible galaxy take us?
+
+<a href="IHD-VRP-008_fig3.png"><img src="IHD-VRP-008_fig3.png" width="780" alt="Measured speeds of Andromeda with the published acceleration relation and the cold halo recipe"></a>
+
+Neither prediction is fitted to Andromeda. The mass of its stars is too uncertain for the disk to choose between them.
+
+### Far outside the disk, the speeds fall
+
+<a href="IHD-VRP-008_fig4.png"><img src="IHD-VRP-008_fig4.png" width="780" alt="Circular speed in Andromeda from 3 to 560 kiloparsecs, from hydrogen, star clusters, a stellar stream and satellites"></a>
+
+Both predictions run high past 100 kiloparsecs. They treat Andromeda as alone. The outer speeds rest on mass estimates that assume Newtonian gravity. The grey line is a cold halo that the 2010 paper fitted to the disk alone.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
@@ -180,3 +208,8 @@ NGC 2903 is left out, because the two surveys disagree on its starlight.
 - Bosma 1981, AJ 86, 1825
 - de Blok and others 2008 (THINGS), AJ 136, 2648, [arXiv:0810.2100](https://arxiv.org/abs/0810.2100)
 - McGaugh, Lelli and Schombert 2016, PRL 117, 201101, [arXiv:1609.05917](https://arxiv.org/abs/1609.05917)
+- Babcock 1939, Lick Observatory Bulletin 19, 41
+- Roberts and Whitehurst 1975, ApJ 201, 327
+- Barmby and others 2006, ApJ 650, L45, [arXiv:astro-ph/0608593](https://arxiv.org/abs/astro-ph/0608593)
+- Chemin, Carignan and Foster 2009, ApJ 705, 1395, [arXiv:0909.3846](https://arxiv.org/abs/0909.3846)
+- Corbelli and others 2010, A&A 511, A89, [arXiv:0912.4133](https://arxiv.org/abs/0912.4133)
