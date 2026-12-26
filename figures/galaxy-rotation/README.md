@@ -1,6 +1,6 @@
 # The Vera Rubin Problem
 
-Vera Rubin and her colleagues found that galaxies turn too fast for the matter we can see in them. These plots measure what is missing, then ask whether halos of unseen matter can supply it. IHD does not yet have an equation for how the unseen matter is arranged in a galaxy, and nothing here separates IHD from ΛCDM.
+Vera Rubin and her colleagues found that galaxies turn too fast for the matter we can see in them. These plots measure what is missing, then ask whether halos of unseen matter can supply it. IHD has not yet adopted an equation for galaxies, and nothing here separates IHD from ΛCDM.
 
 The study is in progress. Its documents and code are under review and will follow.
 
@@ -122,9 +122,61 @@ Nothing in the recipe refers to this relation.
 
 A halo with a soft core fits best.
 
+## The shapes of rotation curves
+
+A curve's climb is its speed at the last point over its speed a fifth of the way out. The sequence itself was known: Rubin, Ford and Thonnard 1980, and Persic, Salucci and Stel 1996.
+
+### Rotation curves form one sequence
+
+<a href="IHD-VRP-004_fig1.png"><img src="IHD-VRP-004_fig1.png" width="780" alt="145 rotation curves scaled to their last point and shaded by climb"></a>
+
+One pattern carries 94 ± 1% of the variety in shape. Climb runs from 0.7 to 5.
+
+### Shape follows mass and brightness
+
+<a href="IHD-VRP-004_fig2.png"><img src="IHD-VRP-004_fig2.png" width="780" alt="Climb against visible mass and surface brightness"></a>
+
+Heavy, bright galaxies are flat or falling. Light, faint ones are still climbing at the last point.
+
+### Five steps along the sequence
+
+<a href="IHD-VRP-004_fig3.png"><img src="IHD-VRP-004_fig3.png" width="780" alt="Middle measured curve, stars and gas, and unseen part in five groups of galaxies"></a>
+
+The unseen part rises outward in all five groups.
+
+### What predicts the shape
+
+<a href="IHD-VRP-004_fig4.png"><img src="IHD-VRP-004_fig4.png" width="780" alt="Measured climb against the climb predicted by stars and gas, the acceleration relation and halos"></a>
+
+The published acceleration relation gives 72 ± 4% of the variety, the halo recipe 58 ± 3%. It was fitted to these same galaxies, though not to their shapes one by one.
+
+## A second survey: THINGS
+
+The 2008 paper prints no table of speeds, so its curves were read from the line drawings in the PDF.
+
+### Two surveys, the same curves
+
+<a href="IHD-VRP-007_fig1.png"><img src="IHD-VRP-007_fig1.png" width="780" alt="Eleven galaxies measured by THINGS and by the sources of SPARC"></a>
+
+Outer speeds differ by about 1% in a typical galaxy and by up to 13%.
+
+### Four galaxies outside SPARC
+
+<a href="IHD-VRP-007_fig2.png"><img src="IHD-VRP-007_fig2.png" width="780" alt="Measured and predicted rotation curves of NGC 3621, NGC 3031, NGC 925 and NGC 4736"></a>
+
+Two predictions with nothing fitted to these curves. Both fail on NGC 4736, where stars and gas alone already match the outer half.
+
+### The acceleration relation, drawn again
+
+<a href="IHD-VRP-007_fig3.png"><img src="IHD-VRP-007_fig3.png" width="780" alt="Measured pull against the pull of stars and gas for SPARC and THINGS"></a>
+
+NGC 2903 is left out, because the two surveys disagree on its starlight.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
 - Rubin and Ford 1970, ApJ 159, 379
 - Rubin, Ford and Thonnard 1978, ApJ 225, L107; 1980, ApJ 238, 471
 - Bosma 1981, AJ 86, 1825
+- de Blok and others 2008 (THINGS), AJ 136, 2648, [arXiv:0810.2100](https://arxiv.org/abs/0810.2100)
+- McGaugh, Lelli and Schombert 2016, PRL 117, 201101, [arXiv:1609.05917](https://arxiv.org/abs/1609.05917)
