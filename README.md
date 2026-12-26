@@ -19,6 +19,10 @@ The latest revision is [17.3](framework/cosmology/rev17/IHD_Revision_17.3.pdf). 
 
 The same curve is compared with supernovae, helium and deuterium, lensing, ACT DR6 and the matter power spectrum in the [posters](figures/posters/README.md) and the [calibration series](framework/calibration/README.md). One gap stands out: distances measured nearby give a faster expansion today than IHD, by 6.9σ, and ΛCDM shows the same gap. IHD makes a registered prediction for nearby distances, that their scale is off by 0.172 ± 0.024 mag ([IHD-CAL-027](framework/calibration/IHD-CAL-027_Hubble_Constant.pdf)). This has not been shown. The energy floor gives a close value without Planck: held at π²/4 and combined with the shape of the expansion from DESI DR2, it gives H₀ = 67.4 ± 0.4 ([IHD-CAL-031](framework/calibration/IHD-CAL-031_Floor_Rate.pdf)).
 
+[![Rotation curves of 153 galaxies, each with the speed its stars and gas allow](figures/galaxy-rotation/IHD-VRP-001_fig7.png)](figures/galaxy-rotation/README.md)
+
+*The [Vera Rubin Problem](figures/galaxy-rotation/README.md): 153 galaxies, each turning faster at its edge (orange) than its stars and gas allow (blue). IHD keeps Newton's gravity in galaxies, so it needs unseen matter there too. The study is in progress.*
+
 Only Revisions are named "Revision". Other numbered documents and notebooks are named `IHD-SSS-NNN`: a three-letter series and a permanent number.
 
 The documents are theory-development work. Revisions state their own status, open items and corrections, and later revisions amend earlier ones, so read an early result together with what follows it. See [`KNOWN_ISSUES.md`](KNOWN_ISSUES.md) before using numerical results from the notebooks.
