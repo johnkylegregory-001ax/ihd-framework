@@ -9,7 +9,7 @@ Open a collection to see its gallery. [`FIGURES.csv`](FIGURES.csv) lists every f
 | [Jewel statistics](jewel-statistics/README.md) | 61 | Notebook figures and calculations tied to published papers |
 | [Cosmic web](cosmic-web/README.md) | 61 | WEB studies 007 to 039 |
 | [Calibration](calibration/README.md) | 48 | The IHD-CAL series: ΛCDM, SDSS, DESI, Planck, supernovae, nucleosynthesis, lensing, growth, ACT DR6, matter power, H₀, clock galaxies and the temperature history |
-| [Galaxy rotation](galaxy-rotation/README.md) | 25 | The Vera Rubin Problem: what 153 galaxies need beyond stars and gas, the founding papers of 1970 to 1981, halos on the IHD background, the shapes of the curves, and a second survey |
+| [Galaxy rotation](galaxy-rotation/README.md) | 29 | The Vera Rubin Problem: what 153 galaxies need beyond stars and gas, the founding papers of 1970 to 1981, halos on the IHD background, the shapes of the curves, a second survey, and Andromeda from 1939 to 2010 |
 | [Posters](posters/README.md) | 39 | The Planck-only curve against data, 24 × 36 in print files |
 | [Revision analysis](revision-analysis/README.md) | 33 | Figures behind Revisions 14 to 17.3 |
 | [Observational data](observational-data/README.md) | 12 | DESI, Euclid and lensing calculations |
