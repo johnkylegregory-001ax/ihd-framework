@@ -12,5 +12,6 @@ Working papers of the galaxy rotation study, IHD-VRP. They are not peer reviewed
 | IHD-VRP-008 | Papers nine to twelve: Andromeda, 1939 to 2010 | [PDF](IHD-VRP-008_Andromeda_1939_to_2010.pdf) |
 | IHD-VRP-014 | Papers thirteen to sixteen: Andromeda to 125 kpc, small galaxies, weak lensing | [PDF](IHD-VRP-014_Papers_Thirteen_to_Sixteen.pdf) |
 | IHD-VRP-015 | Papers seventeen to twenty: stars against gas, dwarf masses, the IHD clock and floor | [PDF](IHD-VRP-015_Papers_Seventeen_to_Twenty.pdf) |
+| IHD-VRP-016 | Papers twenty-one to twenty-four: gravity beside a neighbour, dwarf galaxies, star clusters | [PDF](IHD-VRP-016_Papers_Twenty_One_to_Twenty_Four.pdf) |
 
 Numbers that are missing belong to work in progress.
