@@ -20,6 +20,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           URL: https://api.github.com/repos/${{ github.repository }}/tarball/${{ github.ref }}
-        run: mkdir repo && curl -sSfL --max-time 400 -H "Authorization: Bearer $GH_TOKEN" "$URL" | tar xz -C repo --strip-components=1
+        run: |
+          set -o pipefail
+          mkdir repo && curl -sSfL --max-time 400 -H "Authorization: Bearer $GH_TOKEN" "$URL" | tar xz -C repo --strip-components=1
       - name: Check galleries, links, captions and hashes
         run: python3 repo/.github/check_public.py
