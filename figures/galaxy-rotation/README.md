@@ -2,7 +2,7 @@
 
 Vera Rubin and her colleagues found that galaxies turn too fast for the matter we can see in them. These plots measure what is missing, then ask whether halos of unseen matter can supply it. IHD has not yet adopted an equation for galaxies, and nothing here separates IHD from ΛCDM.
 
-The study is in progress. Its documents and code are under review and will follow.
+The study is in progress. Its documents and code are under review and will follow. Each plot also comes as a [poster](../posters/README.md#the-vera-rubin-problem) to print.
 
 ## What galaxies need
 

@@ -1,6 +1,50 @@
 # Posters
 
-Thirty-nine posters, 24 × 36 in. Click one for the print file (PDF). Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
+Sixty-nine posters, 24 × 36 in. Click one for the print file (PDF).
+
+- [The Vera Rubin Problem](#the-vera-rubin-problem): 30 posters on galaxy rotation
+- [Calibration](#calibration): 39 posters on the IHD curve against data
+
+## The Vera Rubin Problem
+
+Vera Rubin and her colleagues found that galaxies turn too fast for the matter we can see in them. There is one poster for each plot of the [study](../galaxy-rotation/README.md), which is in progress. IHD has not yet adopted an equation for galaxies, and nothing here separates IHD from ΛCDM.
+
+<p>
+<a href="IHD-VRP-001_Poster_Too_Fast.pdf"><img src="IHD-VRP-001_Poster_Too_Fast.png" width="270" alt="Too fast for their stars and gas"></a>
+<a href="IHD-VRP-001_Poster_Still_Needed.pdf"><img src="IHD-VRP-001_Poster_Still_Needed.png" width="270" alt="What each galaxy still needs"></a>
+<a href="IHD-VRP-001_Poster_How_Much_and_Where.pdf"><img src="IHD-VRP-001_Poster_How_Much_and_Where.png" width="270" alt="How much is missing, and where"></a>
+<a href="IHD-VRP-001_Poster_Unseen_Follows_Seen.pdf"><img src="IHD-VRP-001_Poster_Unseen_Follows_Seen.png" width="270" alt="The unseen follows the seen"></a>
+<a href="IHD-VRP-001_Poster_Rubins_Curves.pdf"><img src="IHD-VRP-001_Poster_Rubins_Curves.png" width="270" alt="Rubin’s curves hold up"></a>
+<a href="IHD-VRP-001_Poster_Why_Unseen_Matter.pdf"><img src="IHD-VRP-001_Poster_Why_Unseen_Matter.png" width="270" alt="Why IHD needs unseen matter"></a>
+<a href="IHD-VRP-001_Poster_153_Galaxies.pdf"><img src="IHD-VRP-001_Poster_153_Galaxies.png" width="270" alt="153 galaxies, a gap in every one"></a>
+<a href="IHD-VRP-002_Poster_Andromeda_1970.pdf"><img src="IHD-VRP-002_Poster_Andromeda_1970.png" width="270" alt="Andromeda in 1970"></a>
+<a href="IHD-VRP-002_Poster_1978_Flat_Curves.pdf"><img src="IHD-VRP-002_Poster_1978_Flat_Curves.png" width="270" alt="1978: the curves are flat"></a>
+<a href="IHD-VRP-002_Poster_1980_No_Edge.pdf"><img src="IHD-VRP-002_Poster_1980_No_Edge.png" width="270" alt="1980: no edge in sight"></a>
+<a href="IHD-VRP-002_Poster_1981_Radio.pdf"><img src="IHD-VRP-002_Poster_1981_Radio.png" width="270" alt="1981: radio has held up"></a>
+<a href="IHD-VRP-002_Poster_Follow_the_Gas.pdf"><img src="IHD-VRP-002_Poster_Follow_the_Gas.png" width="270" alt="Does the unseen follow the gas?"></a>
+<a href="IHD-VRP-002_Poster_Brighter_Pull_Harder.pdf"><img src="IHD-VRP-002_Poster_Brighter_Pull_Harder.png" width="270" alt="Brighter galaxies pull harder"></a>
+<a href="IHD-VRP-003_Poster_Halos_from_Starlight.pdf"><img src="IHD-VRP-003_Poster_Halos_from_Starlight.png" width="270" alt="Halos from starlight alone"></a>
+<a href="IHD-VRP-003_Poster_Halos_No_Fit.pdf"><img src="IHD-VRP-003_Poster_Halos_No_Fit.png" width="270" alt="153 galaxies, halos and no fit"></a>
+<a href="IHD-VRP-003_Poster_Right_at_the_Edge.pdf"><img src="IHD-VRP-003_Poster_Right_at_the_Edge.png" width="270" alt="Right at the edge, wrong inside"></a>
+<a href="IHD-VRP-003_Poster_Relation_from_Halos.pdf"><img src="IHD-VRP-003_Poster_Relation_from_Halos.png" width="270" alt="The relation comes out of the halos"></a>
+<a href="IHD-VRP-003_Poster_How_Well_Halos_Fit.pdf"><img src="IHD-VRP-003_Poster_How_Well_Halos_Fit.png" width="270" alt="How well do halos fit?"></a>
+<a href="IHD-VRP-004_Poster_One_Family.pdf"><img src="IHD-VRP-004_Poster_One_Family.png" width="270" alt="One family of curves"></a>
+<a href="IHD-VRP-004_Poster_Shape_Follows_Mass.pdf"><img src="IHD-VRP-004_Poster_Shape_Follows_Mass.png" width="270" alt="Shape follows mass"></a>
+<a href="IHD-VRP-004_Poster_Falling_to_Climbing.pdf"><img src="IHD-VRP-004_Poster_Falling_to_Climbing.png" width="270" alt="From falling to climbing"></a>
+<a href="IHD-VRP-004_Poster_What_Predicts_Shape.pdf"><img src="IHD-VRP-004_Poster_What_Predicts_Shape.png" width="270" alt="What predicts the shape?"></a>
+<a href="IHD-VRP-007_Poster_Two_Surveys.pdf"><img src="IHD-VRP-007_Poster_Two_Surveys.png" width="270" alt="Two surveys, the same curves"></a>
+<a href="IHD-VRP-007_Poster_Four_Outside.pdf"><img src="IHD-VRP-007_Poster_Four_Outside.png" width="270" alt="Four galaxies outside SPARC"></a>
+<a href="IHD-VRP-007_Poster_Relation_Again.pdf"><img src="IHD-VRP-007_Poster_Relation_Again.png" width="270" alt="The relation, drawn again"></a>
+<a href="IHD-VRP-008_Poster_Andromeda_71_Years.pdf"><img src="IHD-VRP-008_Poster_Andromeda_71_Years.png" width="270" alt="Andromeda, over 71 years"></a>
+<a href="IHD-VRP-008_Poster_Mass_Beyond_Light.pdf"><img src="IHD-VRP-008_Poster_Mass_Beyond_Light.png" width="270" alt="Mass beyond the light"></a>
+<a href="IHD-VRP-008_Poster_How_Far_Light_Takes_Us.pdf"><img src="IHD-VRP-008_Poster_How_Far_Light_Takes_Us.png" width="270" alt="How far can the light take us?"></a>
+<a href="IHD-VRP-008_Poster_Far_Outside.pdf"><img src="IHD-VRP-008_Poster_Far_Outside.png" width="270" alt="Far outside the disk"></a>
+<a href="IHD-VRP-010_Poster_Not_in_Circles.pdf"><img src="IHD-VRP-010_Poster_Not_in_Circles.png" width="270" alt="Satellites do not move in circles"></a>
+</p>
+
+## Calibration
+
+Each uses the IHD theory branch, with the energy floor held at π²/4. Most show the curve fitted to Planck 2018. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. “Why do the probes differ?” shows the one large gap, 6.9σ, between IHD and the expansion rate measured nearby. ΛCDM shows the same gap. IHD predicts that the cause lies in the nearby distances, which has not been shown.
 
 <p>
 <a href="IHD-CAL-021_Poster_1_Oldest_Light.pdf"><img src="IHD-CAL-021_Poster_1_Oldest_Light.png" width="270" alt="One curve through the oldest light"></a>
@@ -45,3 +89,7 @@ Thirty-nine posters, 24 × 36 in. Click one for the print file (PDF). Each uses 
 </p>
 
 The calculations are in the [calibration series](../../framework/calibration/README.md).
+
+## Other plots
+
+The other collections have their own galleries: [black-hole clocks](../black-hole-clocks/README.md), [ringdown](../ringdown/README.md), [Jewel statistics](../jewel-statistics/README.md), [cosmic web](../cosmic-web/README.md), [observational data](../observational-data/README.md) and [revision analysis](../revision-analysis/README.md).
