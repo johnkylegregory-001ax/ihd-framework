@@ -10,5 +10,12 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 .github/check_public.py
+      # actions/checkout cannot read repositories in SHA-256 format, so plain git is used
+      - name: Get the repository
+        env:
+          REF: ${{ github.ref }}
+        run: |
+          git clone -q --depth 1 "https://github.com/${{ github.repository }}.git" repo
+          git -C repo fetch -q --depth 1 origin "$REF"
+          git -C repo checkout -q FETCH_HEAD
+      - run: python3 repo/.github/check_public.py
