@@ -412,6 +412,30 @@ Both values are from Cerny and others 2026, a preprint.
 
 All lines are set equal at 100,000 Suns. Only the slopes carry meaning. The powers are our own calculation; two of them are also in the 2011 paper.
 
+### Clusters stay near their stars, dwarfs do not
+
+<a href="IHD-VRP-017_fig10.png"><img src="IHD-VRP-017_fig10.png" width="780" alt="Measured spread of speeds against the spread that stars alone explain for 84 dwarf galaxies, 32 star clusters and 4 objects of unknown kind"></a>
+
+Newton's speed for a Plummer ball with 2 Suns of mass per Sun of light in galaxies and 1.81 elsewhere. Bars are published errors.
+
+### Can double stars fake the speeds?
+
+<a href="IHD-VRP-017_fig11.png"><img src="IHD-VRP-017_fig11.png" width="780" alt="Chance of a spread of speeds as large as measured in five faint satellites, against the share of double stars"></a>
+
+Companions as for solar-type stars near the Sun. The error of one star's speed is inferred from the published error of the spread.
+
+### Eleven stars, measured 200,000 times
+
+<a href="IHD-VRP-017_fig12.png"><img src="IHD-VRP-017_fig12.png" width="780" alt="Spread of speeds in mock copies of the Balbinot 1 sample with no double stars and with half of the stars double"></a>
+
+The mock stars move only as their own mass asks.
+
+### 81 dwarfs: halo mass shows no trend with light
+
+<a href="IHD-VRP-017_fig13.png"><img src="IHD-VRP-017_fig13.png" width="780" alt="Mass of the cold halo that fits each of 81 dwarf galaxies, against starlight"></a>
+
+The background is IHD's, fitted to Planck. Halo shape and concentration follow the standard recipe. Tides are not counted.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
