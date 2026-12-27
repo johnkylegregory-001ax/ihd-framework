@@ -2,6 +2,8 @@
 
 Research framework by John Kyle Gregory. This repository is in four parts:
 
+> **New to IHD or interested in collaborating?** Start with [**An Introduction to IHD for Researchers**](docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md) (mathematical core, internal theorems, retired claims, and open scientific gates), the [**Collaboration & Database Guide**](docs/COLLABORATION_AND_DATABASE_GUIDE.md), and [**Contributing**](CONTRIBUTING.md).
+
 | Part | What it holds |
 |---|---|
 | [`framework/`](framework/README.md) | The framework itself: every revision, as issued, with companion documents |
