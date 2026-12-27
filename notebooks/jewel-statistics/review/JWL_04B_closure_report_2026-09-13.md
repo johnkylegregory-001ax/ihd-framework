@@ -90,7 +90,7 @@ missing dependency named, and both belong to the He-II / JEWEL program.
 Everything downstream is a functional of the three finite-*T* Yang–Yang solutions:
 the dressed energy `ε(k)`, the filling `θ(k)`, and the total state density `ρ_t(k)`.
 
-![dispersion](../Jewel_Statistics/outputs/figures/JWL_04B_dispersion.png)
+![dispersion](../../../figures/jewel-statistics/notebooks/JWL_04B_dispersion.png)
 
 The TBA kernel `K(k−k′) = 2/(1 + (k−k′)²)` is symmetric Toeplitz on a uniform
 grid, so it is now applied by FFT and the state-density equation solved
@@ -126,7 +126,7 @@ constraint that appears as acceptance criterion J3, as the degree of the
 per-orbital generating polynomial, and as the domain of the availability factor
 `a_g`.
 
-![FES kernels](../Jewel_Statistics/outputs/figures/JWL_04B_fes_kernels.png)
+![FES kernels](../../../figures/jewel-statistics/notebooks/JWL_04B_fes_kernels.png)
 
 ---
 
@@ -151,7 +151,7 @@ to implement rather than only to itself.
 | Fermi endpoint W₁ = C(N,m) | 7.2e-15 | 1e-12 |
 | Bose endpoint W₀ = C(N+m−1,m) | 6.5e-14 | 1e-12 |
 
-![product kernel](../Jewel_Statistics/outputs/figures/JWL_04B_product_kernel.png)
+![product kernel](../../../figures/jewel-statistics/notebooks/JWL_04B_product_kernel.png)
 
 ---
 
@@ -176,7 +176,7 @@ windowing artefact.
 The window holds 7.7 / 13.3 / 24.9 % of the total pair measure at 260 / 840 /
 3911 nK; the excluded remainder is band-edge pairs at u ~ 10⁴.
 
-![accessible phase space](../Jewel_Statistics/outputs/figures/JWL_04B_accessible_phase_space.png)
+![accessible phase space](../../../figures/jewel-statistics/notebooks/JWL_04B_accessible_phase_space.png)
 
 ---
 
@@ -197,7 +197,7 @@ pairs in the sum — which is the finding.
 | 400 | 79 759 | 0.781970 | 1.7 % | 38 | 251 |
 | 600 | 179 597 | 0.789185 | 0.8 % | 87 | 574 |
 
-![cloud convergence](../Jewel_Statistics/outputs/figures/JWL_04B_wapsi_cloud_convergence.png)
+![cloud convergence](../../../figures/jewel-statistics/notebooks/JWL_04B_wapsi_cloud_convergence.png)
 
 **Nine pairs out of 19 878 carry half of Z_J** at the frozen grid. The reason is
 physical rather than a coding fault: `P_J(E)` peaks at the `u → 0` boundary, where
@@ -229,7 +229,7 @@ compared through `f_acc`.
 `Φ_J` is monotone at every temperature, so `E_s` is the `u → 0` boundary minimum
 and there is nothing to expand a Gaussian about.
 
-![closure chain](../Jewel_Statistics/outputs/figures/JWL_04B_wapsi_chain.png)
+![closure chain](../../../figures/jewel-statistics/notebooks/JWL_04B_wapsi_chain.png)
 
 ### Finding 3 — what the crossover is, and is not
 
@@ -272,7 +272,7 @@ term.
 Measure frozen at 840 nK, `dT` = 15 nK. The residual falls as `dT²`: 1.8e-2,
 4.0e-3, 9.9e-4, 3.6e-4 at `dT` = 100, 50, 25, 15 nK.
 
-![closure](../Jewel_Statistics/outputs/figures/JWL_04B_wapsi_closure.png)
+![closure](../../../figures/jewel-statistics/notebooks/JWL_04B_wapsi_closure.png)
 
 **Gate item 2 passes.** The accessibility term is 47 % of `⟨H⟩_J`, so assuming the
 standard canonical identity would have been a 32 % error in `U_J`. It had to be
@@ -321,7 +321,7 @@ than by clipping — consequence 1 of rev 8 §5i.2.
 
 Every root bracketed, residuals ≤ 5.4e-7 — this is not a solver artefact.
 
-![fixed point](../Jewel_Statistics/outputs/figures/JWL_04B_fixed_point.png)
+![fixed point](../../../figures/jewel-statistics/notebooks/JWL_04B_fixed_point.png)
 
 **A definitional question for the framework.** All eight Gate-4 rows satisfy
 `g_⊥ = 1 − e^(−D_⊥)` to ≤ 5.4e-6, so that table is the accessibility law restated
@@ -344,7 +344,7 @@ carries `θ_p(1−θ_h)`, integrated independently over the same pair set, so
 `Ω_rev/Ω_fwd = e^(−u)` is a test the code can fail. It holds to **1.7e-4** at
 840 nK.
 
-![c prime threshold](../Jewel_Statistics/outputs/figures/JWL_04B_c_prime_threshold.png)
+![c prime threshold](../../../figures/jewel-statistics/notebooks/JWL_04B_c_prime_threshold.png)
 
 **Rev 8 §5e.1 confirmed on the real spectrum.** The flat-DOS derivation puts the
 threshold at `c′ = 2`. Measured on the real Lieb–Liniger spectrum it is
@@ -384,7 +384,7 @@ by particle number rather than energetics.
 | 840 | 18 | 3.607e+28 | 0.59816 | 83.5 % | 0.4769 | no |
 | 3911 | 30 | 3.364e+60 | 0.69403 | 89.3 % | 0.4753 | no |
 
-![sectors](../Jewel_Statistics/outputs/figures/JWL_04B_sectors.png)
+![sectors](../../../figures/jewel-statistics/notebooks/JWL_04B_sectors.png)
 
 ---
 
@@ -404,7 +404,7 @@ ladders at 840 nK, n = 4 pairs.
 The sum rule holds to ≤ 2.2e-16 at every level of every ladder, so no level is
 contaminated.
 
-![convergence](../Jewel_Statistics/outputs/figures/JWL_04B_convergence.png)
+![convergence](../../../figures/jewel-statistics/notebooks/JWL_04B_convergence.png)
 
 **The momentum axis is the worst offender because it looks best.** It reaches
 `ε_D` = 1.6e-5, two orders below the others, and thereby certifies a value 0.027

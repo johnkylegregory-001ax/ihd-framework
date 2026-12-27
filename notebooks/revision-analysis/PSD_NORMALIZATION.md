@@ -166,7 +166,7 @@ element is the physics input `chi''_I` and a finite-tail prescription. PSD-3 is
 
 ## 9. Qualification added 13 December 2026: stationary spectral weight
 
-[WEB-031](web/studies/IHD-WEB-031/IHD-WEB-031_Spectral_Normalization.md) makes the covariance normalization explicit and carries forward the nonzero constant energy noise already present in WEB-028/030.
+[WEB-031](../cosmic-web/studies/IHD-WEB-031/IHD-WEB-031_Spectral_Normalization.md) makes the covariance normalization explicit and carries forward the nonzero constant energy noise already present in WEB-028/030.
 
 For a centered Hermitian observable in a Gibbs reference, with fixed source operator and convergent moments,
 
@@ -182,7 +182,7 @@ The recorded WEB-028 stationary reference has differing effective beta values fo
 
 ## 10. Qualification added 13 December 2026: horizon count and the physical state
 
-[WEB-032](web/studies/IHD-WEB-032/IHD-WEB-032_Horizon_Normalization.md) restores Revision 16.1's existing horizon relation before assigning any new bulk mode measure. With I_epsilon = S_therm/k_B, E_0 = 2 hbar H_epsilon and zeta_I = 1,
+[WEB-032](../cosmic-web/studies/IHD-WEB-032/IHD-WEB-032_Horizon_Normalization.md) restores Revision 16.1's existing horizon relation before assigning any new bulk mode measure. With I_epsilon = S_therm/k_B, E_0 = 2 hbar H_epsilon and zeta_I = 1,
 
     U_epsilon/E_0 = I_epsilon/(4 pi),
     X_H = epsilon_I/E_0 = I_epsilon/(4 pi V_epsilon)
@@ -204,7 +204,7 @@ The result identifies a missing entropy/state/metric-energy dictionary. It does 
 
 ## 11. Qualification added 13 December 2026: coarse bath normalization and metric source
 
-[WEB-033](web/studies/IHD-WEB-033/IHD-WEB-033_Coarse_State_and_Metric_Energy.md) uses Revision 16.1 section 13's existing bath-induced ground shift to distinguish the physical objects that the preceding entropy test must match.
+[WEB-033](../cosmic-web/studies/IHD-WEB-033/IHD-WEB-033_Coarse_State_and_Metric_Energy.md) uses Revision 16.1 section 13's existing bath-induced ground shift to distinguish the physical objects that the preceding entropy test must match.
 
 For a specified equilibrium total action and free-bath reference at the same beta and external geometry,
 
@@ -227,7 +227,7 @@ The stationary geometric horizon entropy remains an action-defined quantity. No 
 
 ## 12. Qualification added 13 December 2026: gapped bath spectrum and metric vertices
 
-[WEB-034](web/studies/IHD-WEB-034/IHD-WEB-034_Gapped_Bath_and_Metric_Coupling.md) analytically continues Revision 16.1's finite Ohmic band, reproduces its three printed ground-energy controls, and makes its already stated below-band inertial regime explicit:
+[WEB-034](../cosmic-web/studies/IHD-WEB-034/IHD-WEB-034_Gapped_Bath_and_Metric_Coupling.md) analytically continues Revision 16.1's finite Ohmic band, reproduces its three printed ground-energy controls, and makes its already stated below-band inertial regime explicit:
 
     gamma_hat_B(s) = (2 gamma_B/pi)[atan(omega_2/s) - atan(omega_1/s)],
     gamma_hat_B(s) = delta_Z_B s + O(s^3),
@@ -249,7 +249,7 @@ Bound-sector preparation, the physical mode measure, bath metric dependence, ind
 
 ## 13. Qualification added 17 December 2026: logarithmic spectral measures
 
-[WEB-035](web/studies/IHD-WEB-035/IHD-WEB-035_Logarithmic_Spectral_Measure.md) implements the author's equal-logarithmic-interval proposal. With x = log10(omega/omega_ref), d omega = ln(10) omega dx. The canonical continuum density per decade is therefore (2 ln(10)/pi) omega^2 Im chi_R. Isolated poles retain their integrated weights Z_b; a zero-frequency atom, if present, remains separate because it has no finite logarithmic coordinate. The canonical sum is unchanged. A stationary matrix-valued density with one frequency argument transforms entrywise with the same positive Jacobian. General two-frequency covariance requires transforming both measures; the scalar controls do not replace the full normal and pair matrices or impose a diagonal IHD state.
+[WEB-035](../cosmic-web/studies/IHD-WEB-035/IHD-WEB-035_Logarithmic_Spectral_Measure.md) implements the author's equal-logarithmic-interval proposal. With x = log10(omega/omega_ref), d omega = ln(10) omega dx. The canonical continuum density per decade is therefore (2 ln(10)/pi) omega^2 Im chi_R. Isolated poles retain their integrated weights Z_b; a zero-frequency atom, if present, remains separate because it has no finite logarithmic coordinate. The canonical sum is unchanged. A stationary matrix-valued density with one frequency argument transforms entrywise with the same positive Jacobian. General two-frequency covariance requires transforming both measures; the scalar controls do not replace the full normal and pair matrices or impose a diagonal IHD state.
 
 The accepted L = 73.028468 corresponds to 31.7158606742 decades. This is a representation of the supplied range, not a derived level spacing, physical mode measure or instrument resolution. Changes of reference and logarithm base preserve the integrals. Fixed logarithmic bins are integrated adaptively; midpoint sampling alone can miss hard-edge structure. No rescaling is used to enforce normalization.
 
@@ -265,7 +265,7 @@ The physical state, bound-sector covariance, independent mode measure, band stre
 
 ## 14. Qualification added 17 December 2026: a declared metric completion
 
-[WEB-036](web/studies/IHD-WEB-036/IHD-WEB-036_Metric_Completion_and_Compression.md) supplies a conditional proper-volume, single-clock completion of the inherited bath ground-energy contribution. It declares U(tau,X) = n_mode(tau,X) e(tau,X) and Gamma_local = -integral sqrt(-g) U, with X = -g^{mu nu} partial_mu tau partial_nu tau and no factor of one half. This measure is a matching assumption, not an independently derived IHD mode count. A covariant single-oscillator action alone does not supply it.
+[WEB-036](../cosmic-web/studies/IHD-WEB-036/IHD-WEB-036_Metric_Completion_and_Compression.md) supplies a conditional proper-volume, single-clock completion of the inherited bath ground-energy contribution. It declares U(tau,X) = n_mode(tau,X) e(tau,X) and Gamma_local = -integral sqrt(-g) U, with X = -g^{mu nu} partial_mu tau partial_nu tau and no factor of one half. This measure is a matching assumption, not an independently derived IHD mode count. A covariant single-oscillator action alone does not supply it.
 
 The resulting local source and coefficients are
 
@@ -285,7 +285,7 @@ Physical selection of the mode measure, clock/metric coupling, amplitude, state 
 
 ## 15. Qualification added 17 December 2026: state-dependent metric response
 
-[WEB-037](web/studies/IHD-WEB-037/IHD-WEB-037_State_Dependence_and_Metric_Response.md) evaluates the missing state derivative for declared protocols. Under WEB-036's physical common scaling s(X), let a = s_X(1), b = s_XX(1) and hold the proper-volume multiplicity n_mode fixed. An isolated adiabatic state retains its mode populations and has E_ad(X) = s(X) E0. A frozen covariance in the original coordinates is not that transported state.
+[WEB-037](../cosmic-web/studies/IHD-WEB-037/IHD-WEB-037_State_Dependence_and_Metric_Response.md) evaluates the missing state derivative for declared protocols. Under WEB-036's physical common scaling s(X), let a = s_X(1), b = s_XX(1) and hold the proper-volume multiplicity n_mode fixed. An isolated adiabatic state retains its mode populations and has E_ad(X) = s(X) E0. A frozen covariance in the original coordinates is not that transported state.
 
 For a stationary Gibbs comparison at fixed coordinate temperature T0, the local temperature is T_local = T0 / N = T0 sqrt(X). The restricted hydrostatic generator uses U_hs(X) = n_mode F(T0 sqrt(X), s(X)), not the temperature-dependent mean energy. With k_B = 1 and baseline E, entropy S and heat capacity C_V,
 
@@ -309,7 +309,7 @@ The inherited non-KMS state is not reset to Gibbs. The next physical input is a 
 
 ## 16. Qualification added 17 December 2026: conserved exchange and coupling
 
-[WEB-038](web/studies/IHD-WEB-038/IHD-WEB-038_Coarse_Energy_Exchange_and_Coupling.md) starts from the resolved/unresolved covariance current already derived in WEB-017/022/025. For the counterterm-complete finite bath with g_j = g_j(xi), its coarse coupling force is
+[WEB-038](../cosmic-web/studies/IHD-WEB-038/IHD-WEB-038_Coarse_Energy_Exchange_and_Coupling.md) starts from the resolved/unresolved covariance current already derived in WEB-017/022/025. For the counterterm-complete finite bath with g_j = g_j(xi), its coarse coupling force is
 
     <H_xi> = sum_j g_j' [g_j <Q^2> / omega_j^2 - <Q x_j>].
 
@@ -339,7 +339,7 @@ Its sector noises are equal and opposite, preserving total energy. The conductan
 
 ## 17. Qualification added 17 December 2026: coupling selection rules
 
-[WEB-039](web/studies/IHD-WEB-039/IHD-WEB-039_Coupling_Selection_Rules.md) differentiates the inherited homogeneous canonical action at fixed mode label and scale factor. For F = p^2 + W/p^2, W = A H^2 + B H^4, its diagonal lapse coefficient is
+[WEB-039](../cosmic-web/studies/IHD-WEB-039/IHD-WEB-039_Coupling_Selection_Rules.md) differentiates the inherited homogeneous canonical action at fixed mode label and scale factor. For F = p^2 + W/p^2, W = A H^2 + B H^4, its diagonal lapse coefficient is
 
     d(p) = 1 - H F_H/(2F) = (p^4 - B H^4)/(p^4 + W).
 

@@ -1,8 +1,8 @@
 # Numerical checks
 
-> **Whole-framework overview:** [framework/FRAMEWORK_MODEL.md](framework/FRAMEWORK_MODEL.md) (theory as it stands, sources, errata, open items).
+> **The framework itself:** [all revisions and companion documents](../../framework/README.md).
 
-The [current research baseline](../corpus/CURRENT_STATUS.md) records which later revisions amend the calculations below. In particular, Revision 16.1 changes the band convention to `L_log = 73.028468`; older numerical checks that explicitly state `73.94740646` retain their original historical inputs.
+Later revisions amend some of the calculations below. In particular, Revision 16.1 changes the band convention to `L_log = 73.028468`; older numerical checks that explicitly state `73.94740646` retain their original historical inputs.
 
 The [microscopic derivation and PSD gate audit](PSD_GATE_AUDIT.md) tests what the accepted equations actually determine. It records the remaining normalization and coherence freedom without treating a constructed example as a physical PSD.
 

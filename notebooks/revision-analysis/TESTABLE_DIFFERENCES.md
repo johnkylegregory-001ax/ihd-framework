@@ -1,6 +1,6 @@
 # Where IHD differs from ΛCDM and standard gravity
 
-**Historical analysis snapshot.** This map was compiled before the accepted Revisions 16 and 16.1. Use the [current research baseline](../corpus/CURRENT_STATUS.md) for the active model and source hierarchy. In particular, the 28-film and 235 ms figures in item 2.5 and the three-mode relation in item 2.6 are no longer current.
+**Historical analysis snapshot.** This map was compiled before the accepted Revisions 16 and 16.1. Use the latest [revisions](../../framework/README.md) for the active model. In particular, the 28-film and 235 ms figures in item 2.5 and the three-mode relation in item 2.6 are no longer current.
 
 Compiled 2026-10-10 from a full read of the cosmology and horizon documents (Revisions 7.1, 8.3, 9–9.4, 10.1, 11, 13.1–15.4, the Roman programme, horizon sector Rev1–3 and 14.7–14.9), plus independent calculation in `analysis/`. Quotations are the corpus's own words.
 
