@@ -59,4 +59,4 @@ The information density divided by the Gamma Energy Floor. IHD keeps it between 
 <a href="IHD-CAL-036_fig1.png"><img src="IHD-CAL-036_fig1.png" width="380" alt="The information fraction and its complement against the size of the universe, with DESI, SDSS and clock galaxies"></a>
 </p>
 
-Print versions are in [Posters](../posters/README.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).
+Print versions are in [Posters](../posters/PRINT.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).

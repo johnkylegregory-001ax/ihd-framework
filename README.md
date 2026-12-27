@@ -9,6 +9,13 @@ Research framework by John Kyle Gregory. This repository is in four parts:
 | [`figures/`](figures/README.md) | Plots and figures, in galleries by topic |
 | [`animations/`](animations/README.md) | Films and stills. Start with the [reel](animations/reel/ihd_reel.mp4) |
 
+## New in pictures
+
+<!-- feed -->
+<!-- /feed -->
+
+[More cards, new every day](figures/posters/README.md)
+
 [![Two black holes merging, from the IHD films](animations/merger/merger_poster.png)](animations/README.md)
 
 The latest revision is [17.3](framework/cosmology/rev17/IHD_Revision_17.3.pdf). Read it with [IHD-CAL-016](framework/calibration/IHD-CAL-016_Band_Migration_and_LCDM_Precision.pdf), which updates its background values and gives the comparison with ΛCDM. The [calibration series](framework/calibration/README.md) then compares that background with SDSS, DESI and growth data, and holds the registered prediction of the theory branch.
@@ -17,7 +24,7 @@ The latest revision is [17.3](framework/cosmology/rev17/IHD_Revision_17.3.pdf). 
 
 *The orange curve is fitted to Planck 2018 alone, with the energy floor held at π²/4, then carried forward to the SDSS and DESI measurements. The value π²/4 is a working approximation, chosen after earlier Planck and DESI results were known. ΛCDM also fits these data: Planck alone leaves it the shaded range, and adding the galaxies narrows that range. Details are in [IHD-CAL-021](framework/calibration/IHD-CAL-021_Full_Planck_CMB_Test.pdf).*
 
-The same curve is compared with supernovae, helium and deuterium, lensing, ACT DR6 and the matter power spectrum in the [posters](figures/posters/README.md) and the [calibration series](framework/calibration/README.md). One gap stands out: distances measured nearby give a faster expansion today than IHD, by 6.9σ, and ΛCDM shows the same gap. IHD makes a registered prediction for nearby distances, that their scale is off by 0.172 ± 0.024 mag ([IHD-CAL-027](framework/calibration/IHD-CAL-027_Hubble_Constant.pdf)). This has not been shown. The energy floor gives a close value without Planck: held at π²/4 and combined with the shape of the expansion from DESI DR2, it gives H₀ = 67.4 ± 0.4 ([IHD-CAL-031](framework/calibration/IHD-CAL-031_Floor_Rate.pdf)).
+The same curve is compared with supernovae, helium and deuterium, lensing, ACT DR6 and the matter power spectrum in the [posters](figures/posters/PRINT.md) and the [calibration series](framework/calibration/README.md). One gap stands out: distances measured nearby give a faster expansion today than IHD, by 6.9σ, and ΛCDM shows the same gap. IHD makes a registered prediction for nearby distances, that their scale is off by 0.172 ± 0.024 mag ([IHD-CAL-027](framework/calibration/IHD-CAL-027_Hubble_Constant.pdf)). This has not been shown. The energy floor gives a close value without Planck: held at π²/4 and combined with the shape of the expansion from DESI DR2, it gives H₀ = 67.4 ± 0.4 ([IHD-CAL-031](framework/calibration/IHD-CAL-031_Floor_Rate.pdf)).
 
 [![Rotation curves of 153 galaxies, each with the speed its stars and gas allow](figures/galaxy-rotation/IHD-VRP-001_fig7.png)](figures/galaxy-rotation/README.md)
 
