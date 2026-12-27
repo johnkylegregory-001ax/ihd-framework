@@ -6,16 +6,20 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      # actions/checkout cannot read repositories in SHA-256 format, so plain git is used
-      - name: Get the repository
+      # This repository is in SHA-256 format, which actions/checkout cannot read,
+      # so the files are downloaded as an archive.
+      - name: Get the files
         env:
-          REF: ${{ github.ref }}
-        run: |
-          git clone -q --depth 1 "https://github.com/${{ github.repository }}.git" repo
-          git -C repo fetch -q --depth 1 origin "$REF"
-          git -C repo checkout -q FETCH_HEAD
-      - run: python3 repo/.github/check_public.py
+          GH_TOKEN: ${{ github.token }}
+          URL: https://api.github.com/repos/${{ github.repository }}/tarball/${{ github.ref }}
+        run: mkdir repo && curl -sSfL --max-time 400 -H "Authorization: Bearer $GH_TOKEN" "$URL" | tar xz -C repo --strip-components=1
+      - name: Check galleries, links, captions and hashes
+        run: python3 repo/.github/check_public.py

@@ -4,7 +4,11 @@ Checks the galleries, FIGURES.csv, links, alt texts, repeated pictures and stray
 import collections, csv, hashlib, os, re, subprocess, sys, urllib.parse
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 PIC = (".png", ".svg", ".jpg", ".jpeg", ".gif", ".webp"); bad = []; note = []
-T = [f for f in subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], capture_output=True, text=True).stdout.split("\0") if f and os.path.exists(f)]
+if os.path.isdir(".git"):
+    T = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], capture_output=True, text=True).stdout.split("\0")
+else:                                                      # a downloaded archive
+    T = [os.path.relpath(os.path.join(d, f), ".").replace(os.sep, "/") for d, _, l in os.walk(".") for f in l if "__pycache__" not in d]
+T = sorted(f for f in T if f and os.path.exists(f))
 sha = lambda f: hashlib.sha256(open(f, "rb").read()).hexdigest()
 read = lambda f: open(f, encoding="utf-8", errors="ignore").read()
 
