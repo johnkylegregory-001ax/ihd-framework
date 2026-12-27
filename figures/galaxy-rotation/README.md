@@ -318,6 +318,24 @@ Star masses are assumed: 2 Suns per unit of infrared light, 1.5 in star clusters
 
 The star speeds of Quirk and others (2019) with their random motion counted. The halo comes from a published recipe placed on the IHD background; it is borrowed, not derived from IHD. With the heaviest star mass the typical miss is 6%, with the lightest it is 27%. ΛCDM gives the same halo.
 
+### Andromeda's stars on the IHD clock
+
+<a href="IHD-VRP-015_fig18.png"><img src="IHD-VRP-015_fig18.png" width="780" alt="Information fraction of the universe in IHD over 13.78 billion years, with the birth of four groups of Andromeda&#x27;s stars marked"></a>
+
+The curve is the IHD theory branch, fitted to Planck. The speeds beside the gas are from Quirk and others (2019). The two are shown together to place the stars in time; no link between them is claimed.
+
+### How often has it turned?
+
+<a href="IHD-VRP-015_fig19.png"><img src="IHD-VRP-015_fig19.png" width="780" alt="Number of laps around the centre since the beginning, against distance from the centre, for dwarfs, ellipticals, 153 disks and Andromeda"></a>
+
+Counted at today's speed over 13.78 billion years. Dwarfs have made 48 to 700 laps, disk edges 18 in the middle and at least 5. For systems without rotation the speed is the one that would balance the pull at the half-light radius.
+
+### How far above the energy floor?
+
+<a href="IHD-VRP-015_fig20.png"><img src="IHD-VRP-015_fig20.png" width="780" alt="Mean density of matter inside each distance over the density of the Gamma Energy Floor, from dwarf galaxies to lensing at 3 megaparsecs"></a>
+
+The floor equals 90 Suns per cubic kiloparsec. Beyond 0.3 megaparsec the lensing points may include neighbours. Mean matter in the universe today is 0.44 of the floor.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
