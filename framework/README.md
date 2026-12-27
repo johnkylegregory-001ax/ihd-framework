@@ -6,6 +6,7 @@ Every revision as issued. Files are not edited after issue; corrections appear i
 |---|---|
 | [`cosmology/`](cosmology/) | The main line, Revisions 5 to 17.3, one folder per major revision |
 | [`calibration/`](calibration/README.md) | The IHD-CAL series: calibration, comparison with surveys, and the registered prediction |
+| [`vera-rubin/`](vera-rubin/README.md) | The IHD-VRP series: galaxy rotation, working papers |
 | [`jewel-statistics/`](jewel-statistics/) | Jewel accessibility statistics: foundations, closure notes, supplements |
 | [`horizon-sector/`](horizon-sector/) | Horizon sector, Revisions 1 to 3, and the collapse report |
 | [`programs-and-references/`](programs-and-references/) | Roman lensing program, bibliography, quantum reference, calibration tables |
