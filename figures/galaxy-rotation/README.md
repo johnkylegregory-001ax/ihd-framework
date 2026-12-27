@@ -336,6 +336,56 @@ Counted at today's speed over 13.78 billion years. Dwarfs have made 48 to 700 la
 
 The floor equals 90 Suns per cubic kiloparsec. Beyond 0.3 megaparsec the lensing points may include neighbours. Mean matter in the universe today is 0.44 of the floor.
 
+## Four more papers: gravity theory, dwarf galaxies and star clusters
+
+### Same light, a thousand times the mass
+
+<a href="IHD-VRP-016_fig1.png"><img src="IHD-VRP-016_fig1.png" width="780" alt="Mass per light from speeds for 25 dwarf galaxies and 113 star clusters against their light"></a>
+
+Galaxies with only an upper limit on their speeds are left out. Most of the spread among faint clusters is measuring error and double stars.
+
+### One density splits galaxies from star clusters
+
+<a href="IHD-VRP-016_fig2.png"><img src="IHD-VRP-016_fig2.png" width="780" alt="Light against size for 29 dwarf galaxies and 115 star clusters with a line of equal density at 0.044 Suns per cubic parsec"></a>
+
+Astronomers sort such objects partly by size, so part of this border is made by the sorting. Rings mark a measured spread in iron.
+
+### Six far star clusters need no extra pull
+
+<a href="IHD-VRP-016_fig3.png"><img src="IHD-VRP-016_fig3.png" width="780" alt="Speeds in six star clusters beyond 38 kiloparsecs over the speeds that stars alone explain, beside the prediction of the 1984 field equation"></a>
+
+Stars at 1.81 Suns of mass per Sun of light, set by 22 clusters with strong gravity. Curve and scale of McGaugh and others 2016. Palomar 3, 4 and 14 rest on 14 to 23 stars.
+
+### Star clusters slow down outward
+
+<a href="IHD-VRP-016_fig4.png"><img src="IHD-VRP-016_fig4.png" width="780" alt="Spread of speeds against distance from the centre in 59 star clusters"></a>
+
+Each profile is divided by its value at one half-light radius. The dashed line is a Plummer ball, a simple model that real clusters do not follow exactly.
+
+### A neighbour squashes a small body's gravity
+
+<a href="IHD-VRP-016_fig5.png"><img src="IHD-VRP-016_fig5.png" width="780" alt="Lines of equal potential around a small mass in an outside pull, and how much an outside pull weakens its own gravity"></a>
+
+Left: the pull of the neighbour dominates and is weak. Right: curve of McGaugh and others 2016, averaged over directions.
+
+### Light changes 16,000-fold, the halo shows no trend
+
+<a href="IHD-VRP-016_fig6.png"><img src="IHD-VRP-016_fig6.png" width="780" alt="Mass of the cold halo that fits each of 22 dwarf galaxies, against starlight"></a>
+
+The background is IHD's, fitted to Planck. Halo shape and concentration follow the standard recipe. Tides of the Milky Way are not counted.
+
+### The heavy ones kept their iron
+
+<a href="IHD-VRP-016_fig7.png"><img src="IHD-VRP-016_fig7.png" width="780" alt="Spread in iron between the stars against mass per light for dwarf galaxies and star clusters"></a>
+
+Triangles are 95% limits. NGC 2419 is left out, as in the paper. For Palomar 14 the mass is a limit too.
+
+### Two families above the energy floor
+
+<a href="IHD-VRP-016_fig8.png"><img src="IHD-VRP-016_fig8.png" width="780" alt="Mean density inside the half-light radius over the Gamma Energy Floor for dwarf galaxies and star clusters"></a>
+
+The floor equals 90 Suns per cubic kiloparsec.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
