@@ -288,6 +288,36 @@ Bars are the stated errors. The old and new samples share some stars. Ursa Minor
 
 After Figure 4 of Wolf and others (2010), points read from the drawing. Star masses alone account for about 1 to 5 on this scale. The masses assume Newtonian gravity in balance. What makes up the difference is the open question.
 
+### Dwarf galaxies on the IHD background
+
+<a href="IHD-VRP-015_fig10.png"><img src="IHD-VRP-015_fig10.png" width="780" alt="Mass inside the half-light radius of nineteen dwarf galaxies against that radius, with curves for cold halos of a hundred million to a hundred billion Suns"></a>
+
+The plot of Wolf and others (2010) made again with the newest speeds and the IHD background. The halo shape is borrowed. The smallest dwarfs see only the innermost part of a halo, so their total masses are long extrapolations.
+
+### 50,000 times the light, no heavier a halo
+
+<a href="IHD-VRP-015_fig11.png"><img src="IHD-VRP-015_fig11.png" width="780" alt="Halo mass that each of nineteen dwarf galaxies needs against its starlight; the middle value is 4 billion Suns and there is no trend"></a>
+
+Rank correlation -0.22, p = 0.36. Single dwarfs differ by a factor of about 18. Wolf and others found the same missing trend in 2010 on a ΛCDM background.
+
+### IHD keeps Newton's gravity in the smallest galaxies too
+
+<a href="IHD-VRP-015_fig12.png"><img src="IHD-VRP-015_fig12.png" width="780" alt="Extra pull that 24 galaxies need beyond their stars, with the size of IHD&#x27;s own correction to gravity far below"></a>
+
+Theorem A of Revision 17.3 limits the correction to about H²r²/c², here at most two parts in a trillion. The coefficient is taken as 1. One of the 25 systems, NGC 731, needs nothing beyond its stars and is left out.
+
+### Who holds more than a fair share?
+
+<a href="IHD-VRP-015_fig13.png"><img src="IHD-VRP-015_fig13.png" width="780" alt="All matter over star mass for seven kinds of systems, with the ratio of all matter to ordinary matter in the IHD background marked at 6.3"></a>
+
+Star masses are assumed: 2 Suns per unit of infrared light, 1.5 in star clusters. Gas is not counted with the stars, which matters most in galaxy clusters. ΛCDM fitted to Planck gives nearly the same cosmic ratio.
+
+### Four ages of stars ask for the same halo
+
+<a href="IHD-VRP-015_fig9.png"><img src="IHD-VRP-015_fig9.png" width="780" alt="Speeds that balance the pull in Andromeda from stars of four ages, with the range predicted by stars and gas alone and with a cold halo on the IHD background"></a>
+
+The star speeds of Quirk and others (2019) with their random motion counted. The halo comes from a published recipe placed on the IHD background; it is borrowed, not derived from IHD. With the heaviest star mass the typical miss is 6%, with the lightest it is 27%. ΛCDM gives the same halo.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
