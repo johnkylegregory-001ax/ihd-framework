@@ -244,6 +244,50 @@ Weak lensing by Brouwer and others (2021). Red and blue galaxies have the same s
 
 Speeds at 0.05 to 0.3 megaparsec grow as mass to the power 0.28 ± 0.02. Farther out, neighbours missed by the selection may add to the pull. 0.3 megaparsec is about a million light years.
 
+## Four more papers: tracers and masses, 1972 to 2019
+
+### Stars and gas part ways in Andromeda's heart
+
+<a href="IHD-VRP-015_fig1.png"><img src="IHD-VRP-015_fig1.png" width="780" alt="Speeds of starlight and glowing gas within 2 kiloparsecs of Andromeda&#x27;s centre, on both sides, with the speed that would balance the pull"></a>
+
+Star speeds measured by Rubin, Ford and Kumar (1973), each good to 25 km/s. Gas speeds are read from their drawing. Starlight turns slowly here because the bulge is held up mostly by random motion, and because it adds up stars all along the line of sight.
+
+### Andromeda changes its colours with distance
+
+<a href="IHD-VRP-015_fig2.png"><img src="IHD-VRP-015_fig2.png" width="780" alt="Oxygen and nitrogen line strength against hydrogen for 53 emission regions of Andromeda, against distance from the centre"></a>
+
+From Table 1 of Rubin, Kumar and Ford (1972). Between 5 and 17 kiloparsecs the oxygen ratio grows by 0.075 ± 0.012 powers of ten for each kiloparsec of their scale. The nitrogen ratio changes by -0.013 ± 0.012.
+
+### What made the dip of 1970?
+
+<a href="IHD-VRP-015_fig3.png"><img src="IHD-VRP-015_fig3.png" width="780" alt="Inner part of the 1970 rotation curve of Andromeda; five regions with odd spectra are marked, two of them among the three innermost"></a>
+
+The odd regions shine in sulphur 1.5 times as bright as in hydrogen, ten times more than their neighbours. The paper of 1972 notes that in our Galaxy only supernova remnants do that. The flat part farther out does not depend on them.
+
+### The older the stars, the further they fall behind
+
+<a href="IHD-VRP-015_fig4.png"><img src="IHD-VRP-015_fig4.png" width="780" alt="Rotation speeds of stars in four age groups in Andromeda with the cold gas beside them, from 5 to 19 kiloparsecs"></a>
+
+After Quirk and others (2019). Points are read from their drawing; the median lags agree with the printed ones within 3 km/s. Lines are medians in rings of one kiloparsec with at least 20 stars.
+
+### One pull for stars of every age
+
+<a href="IHD-VRP-015_fig5.png"><img src="IHD-VRP-015_fig5.png" width="780" alt="Star speed divided by gas speed for four ages, as seen and after random motion is counted; the corrected values lie between 0.94 and 1.06"></a>
+
+The correction assumes a steady disk. Thick bars span two shapes of orbit, thin ends add the scatter between rings. This tests the bookkeeping of motion. Cold dark matter and other ideas all ask for one pull on all matter.
+
+### The smallest galaxies, measured again
+
+<a href="IHD-VRP-015_fig6.png"><img src="IHD-VRP-015_fig6.png" width="780" alt="Spread of star speeds in fifteen dwarf galaxies in the table of 2010 and in the newest measurements; ten are lower now"></a>
+
+Bars are the stated errors. The old and new samples share some stars. Ursa Minor, Hercules and Bootes I moved by more than twice the combined error. Four more dwarfs of the 2010 table have no newer entry.
+
+### Where the light runs out
+
+<a href="IHD-VRP-015_fig7.png"><img src="IHD-VRP-015_fig7.png" width="780" alt="Mass for each unit of starlight against mass inside the half-light radius, from star clusters to clusters of galaxies"></a>
+
+After Figure 4 of Wolf and others (2010), points read from the drawing. Star masses alone account for about 1 to 5 on this scale. The masses assume Newtonian gravity in balance. What makes up the difference is the open question.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
