@@ -4,7 +4,7 @@ Open a collection to see its gallery. [`FIGURES.csv`](FIGURES.csv) lists every f
 
 | Collection | Images | What it shows |
 |---|---|---|
-| [Cards and posters](posters/README.md) | 69 | New cards every day, then 69 posters to print: galaxy rotation (30) and the Planck-only curve against data (39) |
+| [Cards and posters](posters/README.md) | 75 | New cards every day, then 69 posters to print: galaxy rotation (30) and the Planck-only curve against data (39) |
 | [Black-hole clocks](black-hole-clocks/README.md) | 218 | Every plot from BHC-002 to 023, Python and Wolfram |
 | [Ringdown](ringdown/README.md) | 72 | The ringdown plot atlas, then the plots from RDN-001 to 016 |
 | [Jewel statistics](jewel-statistics/README.md) | 43 | Notebook figures and calculations tied to published papers |

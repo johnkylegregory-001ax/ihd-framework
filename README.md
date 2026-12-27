@@ -12,6 +12,12 @@ Research framework by John Kyle Gregory. This repository is in four parts:
 ## New in pictures
 
 <!-- feed -->
+<p>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0006_UGC02885_Needs_More.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0006_UGC02885_Needs_More.png" width="270" alt="Rotation curve of UGC 2885. The measured speed at the edge is 298 km/s; stars and gas allow 145 km/s."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0002_Every_Pair_Becomes_One.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0002_Every_Pair_Becomes_One.png" width="270" alt="Lines join the two starting masses of 257 black-hole mergers on the left to the final mass on the right."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0001_To_Look_Far.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0001_To_Look_Far.png" width="270" alt="Map with us at the centre: 1,543 supernovae placed by sky direction and by the travel time of their light, inside a ring for the cosmic microwave background."></a>
+</p>
+
 <!-- /feed -->
 
 [More cards, new every day](figures/posters/README.md)
