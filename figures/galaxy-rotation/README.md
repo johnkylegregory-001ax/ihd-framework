@@ -206,6 +206,44 @@ Older estimates fall with distance, but the outermost ones rest on only 7, 11 an
 
 This is why satellites are harder to read than a disk. Gas and stars in a disk move nearly in circles, so their speed is the orbital speed. In 26 of these 36 satellites, more than a quarter of the speed is toward or away from the centre. Only many of them together tell how strong the pull is.
 
+## Four newer papers: 2015 to 2024
+
+### Andromeda, now out to 125 kiloparsecs
+
+<a href="IHD-VRP-014_fig1.png"><img src="IHD-VRP-014_fig1.png" width="780" alt="Rotation curve of Andromeda from 3 to 125 kiloparsecs with 2009 and 2010 gas curves, 2024 disk stars, 2024 halo objects, and the range that stars and gas allow"></a>
+
+Zhang and others (2024) use 13,679 stars, nebulae and clusters. The halo points share their main errors, about 21%, so together they are no more precise than one. At the last point 82 to 91% of the needed pull is not seen, depending on the star masses taken.
+
+### Same top speed, different hearts
+
+<a href="IHD-VRP-014_fig2.png"><img src="IHD-VRP-014_fig2.png" width="780" alt="Speed at 2 kiloparsecs against the greatest speed for 132 SPARC galaxies and 203 galaxies of a published table; IC 2574 and UGC 5721 are marked"></a>
+
+After Oman and others (2015). In their cold matter simulations, galaxies with the same top speed have nearly the same curve. Real small galaxies do not. For some galaxies the curve still rises at its end, so the greatest speed is a lower limit.
+
+### The extremes escape both recipes
+
+<a href="IHD-VRP-014_fig3.png"><img src="IHD-VRP-014_fig3.png" width="780" alt="Measured against predicted speed at 2 kiloparsecs for 55 small galaxies, for the acceleration relation and for a cold halo recipe"></a>
+
+Nothing is fitted here. The acceleration relation gives 48 ± 14% of the variety in shape, the cold halo recipe 46 ± 6%. The recipe takes halo mass from star mass and is borrowed, not derived from IHD.
+
+### The variety is not the method's doing
+
+<a href="IHD-VRP-014_fig4.png"><img src="IHD-VRP-014_fig4.png" width="780" alt="Speed at 2 kiloparsecs of sixteen dwarf galaxies from two analyses of the same radio data; the pairs lie close together"></a>
+
+Di Teodoro and Fraternali (2015) fit the full data cube and allow for the blur of the telescope. The older curves were matched by eye. Both use the same observations, so errors in the data themselves are not tested. Points were read from the paper's drawing.
+
+### From the disk to empty space
+
+<a href="IHD-VRP-014_fig5.png"><img src="IHD-VRP-014_fig5.png" width="780" alt="Measured pull against the pull of stars and gas, from inside galaxies to 3 megaparsecs, with lensing points for red and blue galaxies"></a>
+
+Weak lensing by Brouwer and others (2021). Red and blue galaxies have the same star masses. Hot gas around red galaxies could close the gap, and a stricter choice of isolated galaxies in the same survey makes it smaller (Mistele and others 2024). Cold halos allow such a gap. The points were read from the paper's drawing.
+
+### Still no edge at a million light years
+
+<a href="IHD-VRP-014_fig6.png"><img src="IHD-VRP-014_fig6.png" width="780" alt="Lensing speeds from 30 kiloparsecs to 3 megaparsecs for four groups of galaxies by mass"></a>
+
+Speeds at 0.05 to 0.3 megaparsec grow as mass to the power 0.28 ± 0.02. Farther out, neighbours missed by the selection may add to the pull. 0.3 megaparsec is about a million light years.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
