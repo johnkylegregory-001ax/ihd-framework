@@ -386,6 +386,32 @@ Triangles are 95% limits. NGC 2419 is left out, as in the paper. For Palomar 14 
 
 The floor equals 90 Suns per cubic kiloparsec.
 
+## The border between dwarf galaxies and star clusters
+
+### Same size, fewer stars, more hidden pull
+
+<a href="IHD-VRP-017_fig1.png"><img src="IHD-VRP-017_fig1.png" width="780" alt="Squared speed that stars do not explain against star mass for ten dwarf galaxies and ten star clusters of similar size"></a>
+
+Half-light radii of 15 to 45 parsecs, measured speeds only. Bars hold the speed errors. Unseen double stars can raise the speeds of the lightest systems.
+
+### Sagittarius II stands out in every survey
+
+<a href="IHD-VRP-017_fig2.png"><img src="IHD-VRP-017_fig2.png" width="780" alt="Published spreads of speeds for Sagittarius II and Palomar 4, 5 and 14 beside what their stars explain"></a>
+
+White lines: a Plummer ball with 1.81 Suns of mass per Sun of light.
+
+### One star decides the faintest measurements
+
+<a href="IHD-VRP-017_fig3.png"><img src="IHD-VRP-017_fig3.png" width="780" alt="Spread of speeds in five very faint satellites with all stars and with one star removed"></a>
+
+Both values are from Cerny and others 2026, a preprint.
+
+### Each kind of term draws its own border
+
+<a href="IHD-VRP-017_fig4.png"><img src="IHD-VRP-017_fig4.png" width="780" alt="Radius inside which four published gravity terms switch off, against mass"></a>
+
+All lines are set equal at 100,000 Suns. Only the slopes carry meaning. The powers are our own calculation; two of them are also in the 2011 paper.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
