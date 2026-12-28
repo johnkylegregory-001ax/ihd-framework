@@ -15,9 +15,9 @@ Research framework by John Kyle Gregory. This repository is in four parts:
 
 <!-- feed -->
 <p>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0006_UGC02885_Needs_More.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0006_UGC02885_Needs_More.png" width="270" alt="Rotation curve of UGC 2885. The measured speed at the edge is 298 km/s; stars and gas allow 145 km/s."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0002_Every_Pair_Becomes_One.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0002_Every_Pair_Becomes_One.png" width="270" alt="Lines join the two starting masses of 257 black-hole mergers on the left to the final mass on the right."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0001_To_Look_Far.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0001_To_Look_Far.png" width="270" alt="Map with us at the centre: 1,543 supernovae placed by sky direction and by the travel time of their light, inside a ring for the cosmic microwave background."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0009_We_Are_Not_Central.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0009_We_Are_Not_Central.png" width="270" alt="Map of the Milky Way&#x27;s star clusters from above. They crowd around the centre; the Sun stands well to one side."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0007_Still_No_Edge.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0007_Still_No_Edge.png" width="270" alt="Speed that the pull would hold, against distance, for four groups of galaxies by mass. The measured lines stay level or rise; dashed lines for stars and gas alone fall."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0012_GW231123_Two_Became_One.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0012_GW231123_Two_Became_One.png" width="270" alt="GW231123 to scale: two black holes of 128 and 108 Suns above, the final one of 222 Suns below."></a>
 </p>
 
 <!-- /feed -->

@@ -2,6 +2,44 @@
 
 [Back to the newest](../../README.md)
 
+## 28 December 2026
+
+### 800,000 light years out, and still no edge
+
+<a href="IHD-OBS-0007_Still_No_Edge.png"><img src="IHD-OBS-0007_Still_No_Edge.png" width="540" alt="Speed that the pull would hold, against distance, for four groups of galaxies by mass. The measured lines stay level or rise; dashed lines for stars and gas alone fall."></a>
+
+IHD-OBS-0007. Beyond this distance neighbouring galaxies may add to the signal, so the plot stops there. IHD keeps Newton's gravity in galaxies, so it needs unseen matter here. Cold halos of ΛCDM give the same picture. *Data: KiDS-1000 lensing (Brouwer and others 2021), points read from the drawing; distances for H0 = 70. Study IHD-VRP-014.*
+
+### The faintest galaxies are the darkest
+
+<a href="IHD-OBS-0008_Faintest_Are_Darkest.png"><img src="IHD-OBS-0008_Faintest_Are_Darkest.png" width="540" alt="Mass for each unit of light against mass, for 523 systems from star clusters to clusters of galaxies. The faint dwarf galaxies stand highest."></a>
+
+IHD-OBS-0008. Ellipticals hold little unseen mass inside the radius of half their light. The mass comes from the motions of the stars. IHD needs unseen matter in these galaxies, as ΛCDM does. *Data: points of Figure 4 of Wolf and others 2010, read from the drawing; infrared light, inside the half-light radius. Study IHD-VRP-015.*
+
+### Star clusters show that we live off centre
+
+<a href="IHD-OBS-0009_We_Are_Not_Central.png"><img src="IHD-OBS-0009_We_Are_Not_Central.png" width="540" alt="Map of the Milky Way&#x27;s star clusters from above. They crowd around the centre; the Sun stands well to one side."></a>
+
+IHD-OBS-0009. Harlow Shapley used star clusters in this way about a century ago to find the centre. Half of the clusters lie within 5.2 kiloparsecs of it, and the catalogue puts the Sun at 8.1. *Data: Local Volume Database (Pace 2024), clusters after Harris 1996. 18 clusters lie farther out than the picture.*
+
+### The smaller the galaxy, the less iron
+
+<a href="IHD-OBS-0010_Less_Iron.png"><img src="IHD-OBS-0010_Less_Iron.png" width="540" alt="Share of iron against light for 109 dwarf galaxies, on scales of powers of ten. The points climb along a line that ends below the Sun."></a>
+
+IHD-OBS-0010. The band holds the usual scatter, a factor of 1.7 either way. Pictor II has the least iron, 1/980 of the Sun's share. IHD makes no separate claim about iron. *Data: Local Volume Database (Pace 2024), 109 dwarf galaxies with iron from spectra. Line: straight fit.*
+
+### New black holes spin alike
+
+<a href="IHD-OBS-0011_New_Holes_Spin_Alike.png"><img src="IHD-OBS-0011_New_Holes_Spin_Alike.png" width="540" alt="257 dots stacked by the spin of the new black hole. Most stand between 0.6 and 0.8."></a>
+
+IHD-OBS-0011. Each dot is the middle of a range. The final spin is worked out from the two first holes with general relativity, so the narrow peak also reflects that most of them spin little along the orbit. *Data: LIGO, Virgo and KAGRA, GWTC-4.1 and 5.0. Middle values, computed with general relativity.*
+
+### GW231123: two became one
+
+<a href="IHD-OBS-0012_GW231123_Two_Became_One.png"><img src="IHD-OBS-0012_GW231123_Two_Became_One.png" width="540" alt="GW231123 to scale: two black holes of 128 and 108 Suns above, the final one of 222 Suns below."></a>
+
+IHD-OBS-0012. The horizons are drawn to scale from the published masses and final spin. The two first holes are drawn without spin. *Data: LIGO, Virgo and KAGRA, GWTC-4.1 and 5.0. Middle values, which assume general relativity. Horizons to scale.*
+
 ## 27 December 2026
 
 ### To look far is to look back
