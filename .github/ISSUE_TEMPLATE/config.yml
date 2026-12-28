@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Known issues
+    url: https://github.com/johnkylegregory-001ax/ihd-framework/blob/main/KNOWN_ISSUES.md
+    about: Look here first. Some notebook values are already known to be wrong.
+  - name: Introduction for researchers
+    url: https://github.com/johnkylegregory-001ax/ihd-framework/blob/main/docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md
+    about: What is proposed, what is retired, and which questions are open.

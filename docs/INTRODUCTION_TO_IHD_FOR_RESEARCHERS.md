@@ -128,6 +128,8 @@ $$E^2(z) = \Omega_{m0}(1+z)^3 + \Omega_{r0}(1+z)^4 + \alpha_I F_I(\Delta), \qqua
 
 - **Latest integrated revision:** [Revision 17.3](../framework/cosmology/rev17/IHD_Revision_17.3.pdf) and [IHD-CAL-016 (Band Migration)](../framework/calibration/IHD-CAL-016_Band_Migration_and_LCDM_Precision.pdf)
 - **Empirical confrontation & posters:** [Calibration Series](../framework/calibration/README.md) · [Figure Galleries](../figures/README.md) · [Known Issues](../KNOWN_ISSUES.md)
+- **Compute with IHD:** [`ihd-cosmo`](https://github.com/johnkylegregory-001ax/ihd-cosmo), a Python package, command line and local workbench
+- **Galaxy rotation:** [The Vera Rubin Problem, working papers](../framework/vera-rubin/README.md)
 - **Collaboration, Stewardship & Data Infrastructure:** [Collaboration & Database Guide](COLLABORATION_AND_DATABASE_GUIDE.md) · [Contributing Guidelines](../CONTRIBUTING.md)
 - **Citation & Licences:** [CITATION.cff](../CITATION.cff) · Code: [MIT](../LICENSE) · Docs & Figures: [CC BY 4.0](../LICENSE-docs)
 
