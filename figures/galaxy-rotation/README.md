@@ -436,6 +436,26 @@ The mock stars move only as their own mass asks.
 
 The background is IHD's, fitted to Planck. Halo shape and concentration follow the standard recipe. Tides are not counted.
 
+## A fair scoring rule for faint systems
+
+### Eleven stars blur a speed
+
+<a href="IHD-VRP-018_fig1.png"><img src="IHD-VRP-018_fig1.png" width="780" alt="Spread of speeds that eleven stars show for three true spreads of 0.5, 2.5 and 6 km/s"></a>
+
+Each star's speed is known to 3 km/s. Dashed lines mark the true spreads.
+
+### The old rule threw out the truth
+
+<a href="IHD-VRP-018_fig2.png"><img src="IHD-VRP-018_fig2.png" width="780" alt="Share of right answers rejected by the old and the new scoring rule, against the true spread of speeds"></a>
+
+Mock samples with a known answer. Old rule: used in IHD-VRP-013 to 017. New rule: used from now on.
+
+### What one measurement really says
+
+<a href="IHD-VRP-018_fig3.png"><img src="IHD-VRP-018_fig3.png" width="780" alt="Support for each true spread of speeds from the published measurements of Balbinot 1, Kim 1 and Hydrus I"></a>
+
+Best value set to 100%. The rest of the curve shows what else the measurement allows.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
