@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.0",
+  "suite": "core",
+  "overall_status": "PASS",
+  "passed_count": 10,
+  "failed_count": 0,
+  "skipped_count": 0,
+  "checks": [
+    {
+      "check_id": "IHD-CAL-016-BG",
+      "benchmark": "IHD-CAL-016 (Frozen Background & Milestones)",
+      "status": "PASS",
+      "measured": {
+        "L": 73.02846793078524,
+        "omega_m0": 0.30768044186656296,
+        "w_I0": -0.9977966206771659,
+        "E2_0": 1.0,
+        "z_acc": 0.6496973217171109,
+        "z_eq": 0.31133116320884513,
+        "a_IGB": 2.716352011032281,
+        "Delta_inf": 0.7110125362149903,
+        "E_inf": 0.8308799173398055,
+        "q_0": -0.5360114707575869
+      },
+      "expected": {
+        "L": 73.02846793078524,
+        "omega_m0": 0.307680441866563,
+        "w_I0": -0.997796621,
+        "E2_0": 1.0,
+        "z_acc": 0.6496973217,
+        "z_eq": 0.3113311632,
+        "a_IGB": 2.716352011,
+        "Delta_inf": 0.7110125362,
+        "E_inf": 0.8308799173,
+        "q_0": -0.5360114708
+      },
+      "tolerance": {
+        "L": 1e-12,
+        "omega_m0": 1e-09,
+        "w_I0": 1e-07,
+        "E2_0": 1e-13,
+        "milestones_and_q": 1e-08
+      },
+      "backend": "pure-python",
+      "notes": "Verified frozen D17.3A-6 branch on canonical band L_hbar."
+    },
+    {
+      "check_id": "IHD-CAL-017-DESI-BAO",
+      "benchmark": "IHD-CAL-017 (DESI DR2 13-point BAO)",
+      "status": "PASS",
+      "measured": {
+        "omega_m0_fit": 0.29706989339901,
+        "chi2_fit": 10.200978310180748,
+        "delta_chi2_vs_lcdm": -0.0827469286512823,
+        "chi2_at_0297": 10.201042547426184
+      },
+      "expected": {
+        "omega_m0_fit": 0.297,
+        "chi2_fit": 10.201,
+        "delta_chi2_vs_lcdm_abs_max": 0.5,
+        "chi2_at_0297": 10.2010426
+      },
+      "tolerance": {
+        "omega_m0_atol": 0.005,
+        "chi2_fit_atol": 0.05,
+        "delta_chi2_abs_max": 0.5,
+        "chi2_at_0297_atol": 0.02
+      },
+      "backend": "pure-python",
+      "notes": "Analytically profiled BAO scale A_bao over 13x13 Cholesky covariance."
+    },
+    {
+      "check_id": "IHD-CAL-017-SDSS-GRID",
+      "benchmark": "IHD-CAL-017 (SDSS DR16 MGS Tabulated Grid)",
+      "status": "PASS",
+      "measured": {
+        "dv_over_rd_z015": 4.280282248447889,
+        "chi2_theory_planck": 1.215711958261523,
+        "chi2_at_ref_mean": 0.0,
+        "oob_at_ref_mean": false,
+        "joint_additivity_err": 0.0
+      },
+      "expected": {
+        "dv_over_rd_z015": 4.28028225,
+        "chi2_theory_planck": 1.215712,
+        "chi2_at_ref_mean_max": 0.0001,
+        "oob_at_ref_mean": false,
+        "joint_additivity_err": 0.0
+      },
+      "tolerance": {
+        "dv_over_rd_atol": 0.0001,
+        "chi2_theory_planck_atol": 0.001,
+        "joint_additivity_atol": 1e-12
+      },
+      "backend": "pure-python",
+      "notes": "Verified 1D spline grid evaluation and JointDataset additivity."
+    },
+    {
+      "check_id": "IHD-CAL-019-GROWTH",
+      "benchmark": "IHD-CAL-019 (Linear Growth ODE & P-B1 No-Slip)",
+      "status": "PASS",
+      "measured": {
+        "z": [
+          0.0,
+          0.51,
+          1.48
+        ],
+        "fsigma8": [
+          0.4181336184477496,
+          0.4674761987657152,
+          0.3739579153786285
+        ],
+        "max_rel_err": 9.12511899070189e-07,
+        "pb1_noslip": {
+          "mu": 1.0,
+          "Sigma": 1.0,
+          "gamma_slip": 1.0,
+          "c_T": 1.0
+        }
+      },
+      "expected": {
+        "z": [
+          0.0,
+          0.51,
+          1.48
+        ],
+        "fsigma8": [
+          0.418134,
+          0.467476,
+          0.373958
+        ],
+        "pb1_noslip": {
+          "mu": 1.0,
+          "Sigma": 1.0,
+          "gamma_slip": 1.0,
+          "c_T": 1.0
+        }
+      },
+      "tolerance": {
+        "rtol": 0.0005
+      },
+      "backend": "pure-python",
+      "notes": "Pure-Python ODE with Omega_r0=9e-5; IHD-CAL-019 CAMB mnu=0.06 at z=0 is 0.418818 (0.16% higher)."
+    },
+    {
+      "check_id": "IHD-CAL-022-SN-OFFSET",
+      "benchmark": "IHD-CAL-022 (SN Distance-Modulus Offset Profiling)",
+      "status": "PASS",
+      "measured": {
+        "z": [
+          0.05,
+          0.25,
+          0.5,
+          1.0,
+          1.5,
+          2.087
+        ],
+        "delta_mu_tp_minus_frozen": [
+          -0.003515330497833702,
+          -0.003444451678390692,
+          -0.0033656802566426336,
+          -0.0032479730744086055,
+          -0.003172382347138125,
+          -0.0031158305791691987
+        ],
+        "delta_mu_tp_minus_matched_lcdm": [
+          -0.00012165576711709036,
+          -0.0005482374400074264,
+          -0.0009294570983371386,
+          -0.0012833985188649422,
+          -0.0013539500465213905,
+          -0.0013198914867231792
+        ],
+        "profiled_delta_M": -19.252999999999997,
+        "chi2_self_after_profiling": 2.4018901051611906e-25,
+        "chi2_frozen_after_profiling": 0.0004421033493292708,
+        "binned_min_eig": 0.00011825624122191202
+      },
+      "expected": {
+        "delta_mu_tp_minus_frozen": [
+          -0.003515330497833702,
+          -0.003444451678390692,
+          -0.0033656802566426336,
+          -0.0032479730744086055,
+          -0.003172382347138125,
+          -0.0031158305791691987
+        ],
+        "delta_mu_tp_minus_matched_lcdm": [
+          -0.00012165576711709036,
+          -0.0005482374400074264,
+          -0.0009294570983371386,
+          -0.0012833985188649422,
+          -0.0013539500465213905,
+          -0.0013198914867231792
+        ],
+        "profiled_delta_M": -19.253,
+        "chi2_self_after_profiling": 0.0
+      },
+      "tolerance": {
+        "delta_mu_atol": 1e-07,
+        "delta_M_atol": 1e-10,
+        "chi2_self_atol": 1e-12
+      },
+      "backend": "pure-python",
+      "notes": "Analytic reference check for IHD-CAL-022 distance-modulus offset profiling Delta_mu(z=0.05..2.087) on THEORY_PLANCK vs FROZEN (IHD-CAL-016) and matched LCDM. Full multi-thousand-lightcurve Pantheon+, Union3, and DES-SN5YR catalogs are fetched externally rather than bundled inside ihd-cosmo."
+    },
+    {
+      "check_id": "IHD-CAL-036-FLOOR-BAND",
+      "benchmark": "IHD-CAL-036 (Floor Ratio & Epoch Band [0.978, 1.0])",
+      "status": "PASS",
+      "measured": {
+        "floor_band": [
+          0.978,
+          1.0
+        ],
+        "floor_ratio": [
+          0.9807318558990674,
+          0.98439821351861,
+          0.9878926884003619,
+          0.9925235559176229,
+          0.998865879985768
+        ],
+        "floor_ratio_z0": 0.9807318558990674,
+        "epoch_all_in_band": true,
+        "epoch_rho_over_eps": [
+          0.982374647873795,
+          0.9853934966683842,
+          0.9887873787523499,
+          0.9925235559176229
+        ]
+      },
+      "expected": {
+        "floor_band": [
+          0.978,
+          1.0
+        ],
+        "floor_ratio_z0": 0.98073186,
+        "monotonic_increasing": true,
+        "epoch_all_in_band": true
+      },
+      "tolerance": {
+        "floor_ratio_z0_atol": 1e-06,
+        "band": [
+          0.978,
+          1.0
+        ]
+      },
+      "backend": "pure-python",
+      "notes": "Verified F_I(z) inside [0.978, 1.0] falsifier band and floor_by_epoch recovery."
+    },
+    {
+      "check_id": "IHD-CAL-039-DELTA-Z0",
+      "benchmark": "IHD-CAL-039 (Master Horizon Coordinate Delta(z=0) & 20-Object Residuals)",
+      "status": "PASS",
+      "measured": {
+        "Delta_0_theory_planck": 0.6433146866915941,
+        "Delta_0_analytic": 0.6433146866915941,
+        "H_eps_theory_planck": 57.04473738269276,
+        "Delta_0_frozen": 0.6432529860722964,
+        "n_objects_20obj": 20,
+        "max_H_residual_after_pct": 0.026256022935544632,
+        "max_DM_residual_after_pct": 0.02591212897586903
+      },
+      "expected": {
+        "Delta_0_theory_planck": 0.6433146867,
+        "Delta_0_consistency_atol": 1e-13,
+        "n_objects_20obj": 20,
+        "max_residual_after_pct_limit": 0.03
+      },
+      "tolerance": {
+        "Delta_0_atol": 1e-08,
+        "identity_atol": 1e-13,
+        "residual_pct_max": 0.03
+      },
+      "backend": "pure-python",
+      "notes": "Verified Delta(0) = [1 + (H0/H_eps)^2]^(-1/2) and 20-object diagnostic fixture."
+    },
+    {
+      "check_id": "ID-EXACT-DIFF",
+      "benchmark": "Analytic E2_IHD - E2_LCDM Identity",
+      "status": "PASS",
+      "measured": {
+        "max_abs_err": 2.052004399732965e-14,
+        "values": [
+          0.0,
+          0.0025890308674013577,
+          0.005055800739570565,
+          0.008323747801234153,
+          0.012798308640790254
+        ]
+      },
+      "expected": {
+        "max_abs_err_bound": 1e-13,
+        "values": [
+          0.0,
+          0.002589030867401254,
+          0.005055800739570682,
+          0.008323747801233239,
+          0.012798308640810774
+        ]
+      },
+      "tolerance": {
+        "rtol": 1e-12,
+        "atol": 1e-13
+      },
+      "backend": "pure-python",
+      "notes": "Checks E_IHD^2 - E_LCDM^2 == (alpha_I / L_hbar) * (g(Delta_0) - g(Delta(z)))."
+    },
+    {
+      "check_id": "ID-FLAT-LIMIT",
+      "benchmark": "Flat Limit L -> inf Recovers LCDM",
+      "status": "PASS",
+      "measured": {
+        "max_rel_diff": 5.905546860310555e-10
+      },
+      "expected": {
+        "max_rel_diff_bound": 1e-07
+      },
+      "tolerance": {
+        "rtol": 1e-07
+      },
+      "backend": "pure-python",
+      "notes": "Evaluated at L = 1e8 over z in [0, 3]."
+    },
+    {
+      "check_id": "ID-CHOLESKY-VS-INV",
+      "benchmark": "Cholesky vs Direct Covariance Inverse",
+      "status": "PASS",
+      "measured": {
+        "chi2_cholesky": 17.25125579644501,
+        "chi2_inv": 17.251255796445008,
+        "chi2_whitened": 17.25125579644501,
+        "abs_diff_inv": 3.552713678800501e-15,
+        "abs_diff_whitened": 0.0
+      },
+      "expected": {
+        "abs_diff_inv_max": 1e-10,
+        "abs_diff_whitened_max": 1e-12
+      },
+      "tolerance": {
+        "abs_diff_inv": 1e-10,
+        "abs_diff_whitened": 1e-12
+      },
+      "backend": "pure-python",
+      "notes": "Exact agreement between Cholesky solve_triangular and np.linalg.inv on DESI DR2."
+    }
+  ],
+  "environment": {
+    "ihd_cosmo_version": "0.1.0",
+    "python_version": "3.12.16",
+    "numpy_version": "2.6.0",
+    "scipy_version": "1.18.1",
+    "camb_version": null,
+    "backend_core": "pure-python",
+    "band_constant": 73.02846793078524,
+    "omega_r0_core": 9e-05
+  },
+  "input_sha256": {
+    "desi_dr2_bao_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "desi_dr2_bao_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "sdss_dr16_grid_fixture.json": "a2e0ec773713a05169edaca082d47357286728f9003628ca71842837b55503ef",
+    "ihd_20obj_residuals.csv": "1bb71e5ed602e2c5f2ce921e39de4e9bea4c7b6287fe1da9d5b2fe0f71e1d553"
+  }
+}

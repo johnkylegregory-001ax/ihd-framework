@@ -12,10 +12,20 @@ Research framework by John Kyle Gregory. Independent checks, corrections and new
 | Pick an open question | [Priority open gates](docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md#4-priority-open-scientific-gates) |
 | Report a replication or an error | [Open an issue](https://github.com/johnkylegregory-001ax/ihd-framework/issues/new/choose) |
 
+### Reproduce the public Python background benchmarks
+
+The toolkit's package manifest describes its Rev. 16.1/16.3 background engine; the included core suite checks ten named calibration and analytic benchmarks using bundled fixtures. Run in a clean Python 3.12+ environment (activation below is for Linux/macOS):
+
 ```bash
-pip install "git+https://github.com/johnkylegregory-001ax/ihd-cosmo"    # Python 3.12 or later
-ihd-cosmo verify --suite core                                            # reruns the core benchmarks
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install "ihd-cosmo @ git+https://github.com/johnkylegregory-001ax/ihd-cosmo.git@ff0bcacca25feabfe4dbfcc26ad0e0f4935b9fb8"
+ihd-cosmo verify --suite core --out runs/verify-core
 ```
+
+A clean installation of this exact package commit on December 28, 2026 passed **10/10 core checks** (Python 3.12.16, NumPy 2.6.0, SciPy 1.18.1). The resulting [verification report](docs/verification/2026-12-28-core/verification_report.json), [report SHA-256](docs/verification/2026-12-28-core/SHA256SUMS.txt) and [installed package versions](docs/verification/2026-12-28-core/environment.txt) record that run. This source pin does not pin all dependencies; compare the measured values, tolerances, input hashes and environment in your own report. Your `runs/verify-core/` directory contains a shareable JSON report and checksum.
+
+This is a bounded replication of the named Python benchmarks and fixtures, including the bundled BAO benchmark and analytic controls. It is **not** a full fit to every survey, a rerun of the moved notebooks or Mathematica/Wolfram companions, validation of the complete Rev. 17.3 framework, or evidence that IHD is preferred to ΛCDM. See [Known issues](KNOWN_ISSUES.md) for archive-specific limits.
 
 This repository is in four parts:
 
