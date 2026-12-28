@@ -11,6 +11,8 @@ Sixty-nine posters, 24 × 36 in. Click one for the print file (PDF).
 
 Vera Rubin and her colleagues found that galaxies turn too fast for the matter we can see in them. There is one poster for each plot of the [study](../galaxy-rotation/README.md), which is in progress. IHD has not yet adopted an equation for galaxies, and nothing here separates IHD from ΛCDM.
 
+**Andromeda 1970 poster source clarification (December 28, 2026):** The dashed line labeled “Radio curve, 1981” is the [Bosma (1981) optical and 21-cm composite, Fig. 3 and Table II](https://articles.adsabs.harvard.edu/pdf/1981AJ.....86.1825B#page=12), partly based on Rubin and Ford (1970). The 3 ± 6 km/s figure compares the optical points with that composite, not wholly independent radio data. The PNG and PDF artwork remain as issued; see the [full source clarification](../galaxy-rotation/README.md#andromeda-1970-flat-or-falling-was-still-open) before citing or reusing them.
+
 <p>
 <a href="IHD-VRP-001_Poster_Too_Fast.pdf"><img src="IHD-VRP-001_Poster_Too_Fast.png" width="270" alt="Too fast for their stars and gas"></a>
 <a href="IHD-VRP-001_Poster_Still_Needed.pdf"><img src="IHD-VRP-001_Poster_Still_Needed.png" width="270" alt="What each galaxy still needs"></a>
@@ -19,7 +21,7 @@ Vera Rubin and her colleagues found that galaxies turn too fast for the matter w
 <a href="IHD-VRP-001_Poster_Rubins_Curves.pdf"><img src="IHD-VRP-001_Poster_Rubins_Curves.png" width="270" alt="Rubin’s curves hold up"></a>
 <a href="IHD-VRP-001_Poster_Why_Unseen_Matter.pdf"><img src="IHD-VRP-001_Poster_Why_Unseen_Matter.png" width="270" alt="Why IHD needs unseen matter"></a>
 <a href="IHD-VRP-001_Poster_153_Galaxies.pdf"><img src="IHD-VRP-001_Poster_153_Galaxies.png" width="270" alt="153 galaxies, a gap in every one"></a>
-<a href="IHD-VRP-002_Poster_Andromeda_1970.pdf"><img src="IHD-VRP-002_Poster_Andromeda_1970.png" width="270" alt="Andromeda in 1970"></a>
+<a href="IHD-VRP-002_Poster_Andromeda_1970.pdf"><img src="IHD-VRP-002_Poster_Andromeda_1970.png" width="270" alt="Andromeda optical points and Bosma optical plus H I composite; see source clarification"></a>
 <a href="IHD-VRP-002_Poster_1978_Flat_Curves.pdf"><img src="IHD-VRP-002_Poster_1978_Flat_Curves.png" width="270" alt="1978: the curves are flat"></a>
 <a href="IHD-VRP-002_Poster_1980_No_Edge.pdf"><img src="IHD-VRP-002_Poster_1980_No_Edge.png" width="270" alt="1980: no edge in sight"></a>
 <a href="IHD-VRP-002_Poster_1981_Radio.pdf"><img src="IHD-VRP-002_Poster_1981_Radio.png" width="270" alt="1981: radio has held up"></a>

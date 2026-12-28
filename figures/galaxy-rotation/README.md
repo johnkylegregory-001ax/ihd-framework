@@ -52,9 +52,11 @@ Three galaxies measured both ways, then the outer slope of every galaxy.
 
 ### Andromeda, 1970: flat or falling was still open
 
-<a href="IHD-VRP-002_fig1.png"><img src="IHD-VRP-002_fig1.png" width="780" alt="Andromeda's gas clouds in 1970 with the 1981 radio curve"></a>
+<a href="IHD-VRP-002_fig1.png"><img src="IHD-VRP-002_fig1.png" width="780" alt="Andromeda optical gas-cloud points from 1970 compared with Bosma's 1981 optical and 21-cm composite"></a>
 
-Rubin and Ford 1970.
+Rubin and Ford 1970, compared with Bosma's later composite.
+
+**Source clarification (December 28, 2026):** The blue dashed line is digitized from [Bosma (1981), Fig. 3 and Table II, p. 1836](https://articles.adsabs.harvard.edu/pdf/1981AJ.....86.1825B#page=12). The M31 entry identifies a composite of optical and 21-cm H I data, using Rubin and Ford (1970) for the optical part with their dip omitted. The current artwork's “Radio curve, 1981” label is therefore imprecise: the line is not wholly independent of the earlier optical observations. The displayed 3 ± 6 km/s comparison is descriptive of the digitized composite, not an independent optical-versus-radio result across the full radial range. The distinct outer H I extension is supported by [Roberts and Whitehurst (1975), Fig. 10 and §VI](https://articles.adsabs.harvard.edu/pdf/1975ApJ...201..327R); their adopted Fig. 16 also incorporates the earlier optical curve. The existing figure and poster are preserved as issued; no plotted values or fit have been recomputed.
 
 ### 1978: flat curves, and mass that keeps growing
 
@@ -68,7 +70,7 @@ Rubin, Ford and Thonnard 1978. Curves are read off the printed figures; all elev
 
 Rubin, Ford and Thonnard 1980.
 
-### 1981: the radio curves have held up
+### 1981: the historical curves have held up
 
 <a href="IHD-VRP-002_fig4.png"><img src="IHD-VRP-002_fig4.png" width="780" alt="Bosma's 1981 curves against modern data"></a>
 
