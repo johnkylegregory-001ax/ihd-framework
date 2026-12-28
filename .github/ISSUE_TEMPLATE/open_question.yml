@@ -1,0 +1,16 @@
+name: Work on an open question
+description: Tell us which open question you want to work on, or propose a new test.
+title: "Open question: "
+labels: [help wanted]
+body:
+  - type: input
+    id: gate
+    attributes: {label: Which question, description: "A gate from the Introduction (PSD-3, N1, N2, CL-ε and so on), or your own", placeholder: "N2: energy going into the horizon, from numerical relativity"}
+    validations: {required: true}
+  - type: textarea
+    id: plan
+    attributes: {label: Your approach, description: "Method, data, and what result would count for or against"}
+    validations: {required: true}
+  - type: textarea
+    id: need
+    attributes: {label: What you need from us}

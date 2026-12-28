@@ -1,8 +1,23 @@
 # Information Horizon Dynamics (IHD)
 
-Research framework by John Kyle Gregory. This repository is in four parts:
+Research framework by John Kyle Gregory. Independent checks, corrections and new ideas are welcome.
 
 > **New to IHD or interested in collaborating?** Start with [**An Introduction to IHD for Researchers**](docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md) (mathematical core, internal theorems, retired claims, and open scientific gates), the [**Collaboration & Database Guide**](docs/COLLABORATION_AND_DATABASE_GUIDE.md), and [**Contributing**](CONTRIBUTING.md).
+
+| I want to | Go to |
+|---|---|
+| Compute with IHD myself | [`ihd-cosmo`](https://github.com/johnkylegregory-001ax/ihd-cosmo): Python package, command line and local workbench. Fits DESI DR2 or your own data next to ΛCDM |
+| See how it compares with surveys | [Calibration series](framework/calibration/README.md) |
+| Read about galaxy rotation | [The Vera Rubin Problem](framework/vera-rubin/README.md): working papers, in progress |
+| Pick an open question | [Priority open gates](docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md#4-priority-open-scientific-gates) |
+| Report a replication or an error | [Open an issue](https://github.com/johnkylegregory-001ax/ihd-framework/issues/new/choose) |
+
+```bash
+pip install "git+https://github.com/johnkylegregory-001ax/ihd-cosmo"    # Python 3.12 or later
+ihd-cosmo verify --suite core                                            # reruns the core benchmarks
+```
+
+This repository is in four parts:
 
 | Part | What it holds |
 |---|---|

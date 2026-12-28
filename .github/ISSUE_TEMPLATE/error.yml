@@ -1,0 +1,12 @@
+name: Error or unclear passage
+description: A mistake in a document, notebook, figure or link, or a derivation that does not follow.
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes: {label: Where, description: "File, page, equation or figure"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What is wrong or unclear, description: "If you can, say what it should be and why"}
+    validations: {required: true}

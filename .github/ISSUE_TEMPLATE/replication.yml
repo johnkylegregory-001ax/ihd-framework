@@ -1,0 +1,27 @@
+name: Replication report
+description: You recomputed a published IHD result. Confirmations and disagreements are equally welcome.
+title: "Replication: "
+body:
+  - type: input
+    id: result
+    attributes: {label: Which result, description: "Study number or revision, with section or equation", placeholder: "IHD-CAL-054, or Revision 17.3 section 26"}
+    validations: {required: true}
+  - type: dropdown
+    id: outcome
+    attributes: {label: Outcome, options: [Agrees, Agrees in part, Disagrees, Could not be run]}
+    validations: {required: true}
+  - type: textarea
+    id: numbers
+    attributes: {label: Your numbers next to the published ones, description: "With uncertainties or tolerances"}
+    validations: {required: true}
+  - type: textarea
+    id: method
+    attributes: {label: How you did it, description: "Code or notebook link, software versions, data release, and what you assumed"}
+    validations: {required: true}
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Data
+      options:
+        - label: I attach no proprietary, embargoed or copyrighted data
+          required: true
