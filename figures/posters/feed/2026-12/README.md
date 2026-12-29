@@ -2,6 +2,44 @@
 
 [Back to the newest](../../README.md)
 
+## 29 December 2026
+
+### Two families, one neighbourhood
+
+<a href="IHD-OBS-0013_Two_Families.png"><img src="IHD-OBS-0013_Two_Families.png" width="540" alt="Map of the Local Group. Small galaxies crowd inside two circles, one around the Milky Way and one around Andromeda; a few are scattered outside."></a>
+
+IHD-OBS-0013. The map lies in the plane of the two large galaxies, so a dot inside a circle can stand in front of it or behind it. White dots lie farther than 300 kiloparsecs from both. The gap means the space up to 300 kiloparsecs from the line between the two. The list holds dwarf galaxies, so a larger companion such as M33 is missing. In IHD, as in ΛCDM, both families need unseen matter to hold them. *Data: Local Volume Database (Pace 2024), confirmed galaxies. Faint ones are easier to find near us, so the counts are not complete.*
+
+### Small galaxies are mostly gas
+
+<a href="IHD-OBS-0014_Mostly_Gas.png"><img src="IHD-OBS-0014_Mostly_Gas.png" width="540" alt="Share of gas against light for 153 galaxies. The share falls from about 90% in the smallest to a few percent in the largest."></a>
+
+IHD-OBS-0014. 66 of the 153 hold more gas than stars. The sample is made of disk galaxies with hydrogen, so it says nothing about galaxies that lost their gas. IHD makes no separate claim here. *Data: SPARC (Lelli, McGaugh and Schombert 2016), 153 galaxies. Stars: 0.5 Suns per unit of infrared light. Gas: 1.33 times the hydrogen.*
+
+### Two corrections make a candle
+
+<a href="IHD-OBS-0015_Make_a_Candle.png"><img src="IHD-OBS-0015_Make_a_Candle.png" width="540" alt="Two sets of bars back to back. The upper one, brightness as measured, is wide; the lower one, after the corrections, is narrow."></a>
+
+IHD-OBS-0015. Slow and blue explosions are brighter. The published correction also takes in the mass of the host galaxy and selection effects, which are smaller. Spread: half of the range that holds the middle 68%. Twelve explosions lie outside the upper bars. *Data: Pantheon+ (Brout and others 2022), 1,169 supernovae, redshift 0.03 to 0.8, against a ΛCDM distance curve; the IHD curve is nearly the same.*
+
+### We look for exploding stars through keyholes
+
+<a href="IHD-OBS-0016_Keyholes.png"><img src="IHD-OBS-0016_Keyholes.png" width="540" alt="Map of the whole sky with 1,543 supernovae. Many crowd into a thin stripe on the equator and a dozen small knots."></a>
+
+IHD-OBS-0016. Colour shows redshift, from near in gold to far in blue. The near ones are spread widely, the far ones come from deep fields. The empty bands are the Milky Way and sky that few surveys watch. *Data: Pantheon+ (Brout and others 2022). Counted in 768 cells of equal area. Whole sky, equator of the Earth across the middle.*
+
+### The more equal the pair, the more it gives away
+
+<a href="IHD-OBS-0017_Equal_Pairs_Give_More.png"><img src="IHD-OBS-0017_Equal_Pairs_Give_More.png" width="540" alt="Share of mass lost against how equal the two black holes are, for 257 mergers. The middle line climbs from about 3% to 5%."></a>
+
+IHD-OBS-0017. Near-equal means a lighter hole above three quarters of the heavier one; lopsided means below half. The final mass is worked out from the first two with general relativity, so the trend follows that theory and does not test it. Two mergers with middle values below zero are not shown. *Data: LIGO, Virgo and KAGRA, GWTC-4.1 and 5.0, 257 mergers. Middle values, which assume general relativity.*
+
+### DDO 154 needs 7.8 times the pull
+
+<a href="IHD-OBS-0018_DDO154_Needs_More.png"><img src="IHD-OBS-0018_DDO154_Needs_More.png" width="540" alt="Rotation curve of DDO 154. The measured speed at the edge is 46 km/s; stars and gas allow 16 km/s."></a>
+
+IHD-OBS-0018. At its last measured point, DDO 154 needs 7.8 times the pull of its stars and gas. IHD keeps Newton's gravity in galaxies, so it needs unseen matter here, as ΛCDM does. *Data: SPARC (Lelli, McGaugh and Schombert 2016). Stars weighed at 0.5 (disk) and 0.7 (bulge) Suns per unit of light.*
+
 ## 28 December 2026
 
 ### 800,000 light years out, and still no edge

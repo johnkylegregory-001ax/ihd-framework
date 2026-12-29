@@ -41,9 +41,9 @@ This repository is in four parts:
 
 <!-- feed -->
 <p>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0009_We_Are_Not_Central.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0009_We_Are_Not_Central.png" width="270" alt="Map of the Milky Way&#x27;s star clusters from above. They crowd around the centre; the Sun stands well to one side."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0007_Still_No_Edge.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0007_Still_No_Edge.png" width="270" alt="Speed that the pull would hold, against distance, for four groups of galaxies by mass. The measured lines stay level or rise; dashed lines for stars and gas alone fall."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0012_GW231123_Two_Became_One.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0012_GW231123_Two_Became_One.png" width="270" alt="GW231123 to scale: two black holes of 128 and 108 Suns above, the final one of 222 Suns below."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0014_Mostly_Gas.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0014_Mostly_Gas.png" width="270" alt="Share of gas against light for 153 galaxies. The share falls from about 90% in the smallest to a few percent in the largest."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0013_Two_Families.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0013_Two_Families.png" width="270" alt="Map of the Local Group. Small galaxies crowd inside two circles, one around the Milky Way and one around Andromeda; a few are scattered outside."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0018_DDO154_Needs_More.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0018_DDO154_Needs_More.png" width="270" alt="Rotation curve of DDO 154. The measured speed at the edge is 46 km/s; stars and gas allow 16 km/s."></a>
 </p>
 
 <!-- /feed -->
