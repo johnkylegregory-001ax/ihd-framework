@@ -9,7 +9,7 @@
 # Exit status is nonzero if any script fails to run or reports FAIL; UNRESOLVED is not a failure.
 set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-PY=/path/to/ihd-wrk/.cache/ihd-rdn-venv/bin/python
+PY="${PYTHON:-python3}"
 LOGS="$HERE/../12_WEEKLY_UPDATES/supplement_logs"; mkdir -p "$LOGS"
 
 if (($#)); then ids=("$@"); else ids=($(cd "$HERE" && ls -d JWL-*/ | tr -d /)); fi

@@ -18,7 +18,7 @@ import numpy as np
 from scipy.special import lambertw
 
 HERE = Path(__file__).parent
-sys.path.insert(0, str(HERE.parents[1] / "analysis" / "ringdown"))
+sys.path.insert(0, str(HERE.parents[1] / "notebooks" / "revision-analysis" / "ringdown"))
 from film_depth import L_BAND_HBAR, bit_depth, floor_bit, stack_from_floor   # noqa: E402
 
 MASS, REDSHIFT, Y0 = 62.7, 0.09, 0.5

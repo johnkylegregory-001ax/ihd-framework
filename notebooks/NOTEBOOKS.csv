@@ -22,7 +22,7 @@ black-hole-clocks,IHD-BHC-014,Python,notebooks/black-hole-clocks/python/IHD-BHC-
 black-hole-clocks,IHD-BHC-015,Python,notebooks/black-hole-clocks/python/IHD-BHC-015_Ground_Strain_Ring_Line_Toy_Response_and_Noise_Gate.ipynb,623044,71f850ce764c7aeee473ab6d749c4f5969022e35a911b4c91c83f1cea636165c
 black-hole-clocks,IHD-BHC-016,Python,notebooks/black-hole-clocks/python/IHD-BHC-016_Ground_Strain_Sensitivity_Shape_Substitution.ipynb,599171,a8d07781efcd0736e9532521c8568833931122f605efb8cf9387b55e30d59e24
 black-hole-clocks,IHD-BHC-017,Python,notebooks/black-hole-clocks/python/IHD-BHC-017_Waveform_Efficiency_and_Orientation_Gate.ipynb,621635,500a50860a9210a5526e90125eb16fc42029e57dab49614b51dd486d58b82a7d
-black-hole-clocks,IHD-BHC-018,Python,notebooks/black-hole-clocks/python/IHD-BHC-018_Jewel_Accessibility_Statistics_Foundational_Kernel.ipynb,890129,bfb0fbc564a8c96a9056fc382a0e5a8b79015bece88828fc7ba26a3d1f5d40fe
+black-hole-clocks,IHD-BHC-018,Python,notebooks/black-hole-clocks/python/IHD-BHC-018_Jewel_Accessibility_Statistics_Foundational_Kernel.ipynb,890291,6157723a4e50a4bca292378ad2155a86873cd843cbb66132ae869ef78ab95b67
 black-hole-clocks,IHD-BHC-019,Python,notebooks/black-hole-clocks/python/IHD-BHC-019_Jewel_Occupation_Inversion_and_Thermodynamic_Surfaces.ipynb,505307,1661132c64260247ad7fee651fbf94940f9e4a8568b2c8080eb3f61d137142d2
 black-hole-clocks,IHD-BHC-020,Python,notebooks/black-hole-clocks/python/IHD-BHC-020_Counting_and_Stirling_Residual_Toggle_Tests.ipynb,559503,dfdf3ad9a94933e9c5e52e62ba094d44070bdd5495146a3e771ba44533b0c748
 black-hole-clocks,IHD-BHC-021,Python,notebooks/black-hole-clocks/python/IHD-BHC-021_Higher_Local_Cumulants_and_Lambda_Calibration.ipynb,504579,f4a48f3315018107f2158a758980ec17abbc139e62af14c960c50b45545183e6

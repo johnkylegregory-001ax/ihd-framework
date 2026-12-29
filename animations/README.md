@@ -148,4 +148,10 @@ Films and stills of the black holes of IHD, made from the same equations and cod
 
 ## Making them again
 
-Films are 1920 by 1080 at 30 frames a second. The scripts beside each film use Python, Blender and ffmpeg. They were written for one workstation: set `/path/to/ihd-wrk` to your own folder. Large intermediate arrays and Blender scene files are not included.
+Films are 1920 by 1080 at 30 frames a second. The scripts beside each film use Python, Blender and ffmpeg. They find their own folders, so no path has to be set; `ffmpeg` must be on your PATH. Large intermediate arrays (`.npz`) and Blender scene files are not included: run the preparing script first, where the entry names one.
+
+```bash
+cd animations/kerr_remnant
+python orbits.py                              # writes orbits.npz
+blender -b -P build_scene.py -- still         # the still; "anim" writes the frames of the film
+```

@@ -30,7 +30,7 @@ from scipy.integrate import solve_ivp
 from scipy.optimize import brentq
 
 HERE = Path(__file__).parent
-sys.path.insert(0, str(HERE.parents[1] / "analysis" / "ringdown"))
+sys.path.insert(0, str(HERE.parents[1] / "notebooks" / "revision-analysis" / "ringdown"))
 import echo_model as em  # noqa: E402
 import kerr_response as kr  # noqa: E402
 from film_depth import L_BAND_HBAR, bit_depth, floor_bit, lapse_constant, stack_from_floor, surface_gravity  # noqa: E402

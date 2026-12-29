@@ -16,7 +16,7 @@ import numpy as np
 from scipy.integrate import cumulative_trapezoid
 from scipy.optimize import brentq
 
-sys.path.insert(0, str(Path(__file__).parents[2] / "analysis" / "cosmology"))
+sys.path.insert(0, str(Path(__file__).parents[2] / "notebooks" / "revision-analysis" / "cosmology"))
 from normalisation import ALPHA_REG, C, G, H0_REG, HBAR, KB, L_HBAR, MPC, OMEGA_R, T_GAMMA, T_PLANCK, U_GAMMA, f_i, rho_crit  # noqa: E402
 
 EV, GYR = 1.602176634e-19, 3.15576e16

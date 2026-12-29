@@ -9,17 +9,18 @@ Scale, as in ../well_wave: the tube's length is depth in bits (first 100 bits dr
 visibility.  The mouth is drawn with the shape it has for a hole without spin; its rings carry the spinning hole's own
 radial coordinate.
 
-Run with:  ../run_anim.sh well_spin     or     flatpak run org.blender.Blender -b -P /abs/path/build_scene.py -- still EEVEE 135
+Run with:  blender -b -P build_scene.py -- still EEVEE 135
 """
 
 import math
+import os
 import sys
 
 import bpy
 import numpy as np
 
-HERE = "/path/to/ihd-wrk/Projects/IHD/visuals/well_spin"
-sys.path.insert(0, "/path/to/ihd-wrk/Projects/IHD/visuals/_lib")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "_lib"))
 import kit                                                    # noqa: E402
 
 ARGS = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else ["still"]

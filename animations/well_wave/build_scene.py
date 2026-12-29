@@ -7,22 +7,23 @@ Scale, as in ../well_anatomy: Flamm's paraboloid above the barrier is the true e
 bits (first 100 bits drawn short, last 34 enlarged); film strength y0 = 0.5 for visibility; no spin.
 The well lies on its side, floor at the left and the observer to the right, as in the flat film.
 
-Run with:  ../run_anim.sh well_wave     or     flatpak run org.blender.Blender -b -P /abs/path/build_scene.py -- still
+Run with:  blender -b -P build_scene.py -- still
 """
 
 import math
+import os
 import sys
 
 import bpy
 import numpy as np
 
-HERE = "/path/to/ihd-wrk/Projects/IHD/visuals/well_wave"
-sys.path.insert(0, "/path/to/ihd-wrk/Projects/IHD/visuals/_lib")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "_lib"))
 import kit                                                    # noqa: E402
 
 ARGS = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else ["still"]
 MODE, ENGINE = ARGS[0], (ARGS[1] if len(ARGS) > 1 else "EEVEE")
-d = np.load("/path/to/ihd-wrk/Projects/IHD/visuals/echo_well/echo_well.npz")
+d = np.load(os.path.join(HERE, "..", "echo_well", "echo_well.npz"))
 xs, ts, psi, obs, t_obs = d["x"], d["t"], d["psi"], d["obs"], d["t_obs"]
 x_films, bits, x_floor = d["x_films"], d["bits"], float(d["x_floor"])
 STEP_BITS = math.log(2) / 0.25

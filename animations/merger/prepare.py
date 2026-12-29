@@ -13,7 +13,7 @@ import numpy as np
 import sxs
 
 HERE = Path(__file__).parent
-sys.path.insert(0, str(HERE.parents[1] / "analysis" / "ringdown"))
+sys.path.insert(0, str(HERE.parents[1] / "notebooks" / "revision-analysis" / "ringdown"))
 from film_depth import GM_SUN_OVER_C2, GM_SUN_OVER_C3, L_BAND_HBAR, PLANCK_LENGTH, stack_from_floor   # noqa: E402
 
 REMNANT_SOLAR, REDSHIFT = 62.7, 0.09

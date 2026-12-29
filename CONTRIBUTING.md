@@ -16,6 +16,10 @@ Thank you for your interest in testing, critiquing, replicating, or advancing th
 - **Respect data rights:** Never commit proprietary, embargoed, or copyrighted third-party datasets or papers; reference public archives by official URI or DOI.
 - **Work on a topic branch:** Open a Pull Request against `main` describing the finite scientific question, verification steps, and pass/fail checks. The Principal Investigator approves scientific status promotions and merges into `main`.
 
+## Conduct
+
+The [code of conduct](CODE_OF_CONDUCT.md) applies to everyone. It also says how to report a problem in private.
+
 ## Licensing of Contributions
 
 By submitting a contribution to `ihd-framework`, you agree that code and notebook contributions are licensed under the repository's [MIT License](LICENSE) and documentation/figure contributions are licensed under [CC BY 4.0](LICENSE-docs).

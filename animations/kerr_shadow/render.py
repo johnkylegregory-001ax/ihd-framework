@@ -27,10 +27,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 HERE = Path(__file__).parent
-sys.path.insert(0, str(HERE.parents[1] / "analysis" / "ringdown"))
+sys.path.insert(0, str(HERE.parents[1] / "notebooks" / "revision-analysis" / "ringdown"))
 from film_depth import L_BAND_HBAR, stack_from_floor  # noqa: E402
 
-FFMPEG = "/path/to/ihd-wrk/miniforge3/envs/ihd-paraview/bin/ffmpeg"
+FFMPEG = "ffmpeg"      # on the PATH
 INK, DIM, GOLD_TXT = "#e8ecf4", "#aab3c7", "#ffd27a"
 plt.rcParams.update({"font.family": "DejaVu Sans", "text.color": INK})
 MASS, REDSHIFT, Y0, N_COPIES, GAIN = 62.7, 0.09, 0.3, 5, 30.0

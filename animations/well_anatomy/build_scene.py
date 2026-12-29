@@ -6,15 +6,16 @@ What is to scale and what is not:
   - The tube's length is depth in BITS of blueshift, not distance.  The first 100 bits are compressed; the last 34 are drawn larger.
   - Cell sizes on the films are symbolic.  In the model each film's cells are twice as wide as those of the film below.
 
-Run with:  flatpak run org.blender.Blender -b -P /abs/path/build_scene.py -- [still|turn]
+Run with:  blender -b -P build_scene.py -- [still|turn]
 """
 
 import math
+import os
 import sys
 
 import bpy
 
-OUT = "/path/to/ihd-wrk/Projects/IHD/visuals/well_anatomy"
+OUT = os.path.dirname(os.path.abspath(__file__))
 MODE = sys.argv[sys.argv.index("--") + 1] if "--" in sys.argv else "still"
 FLOOR_BIT, FIRST_BIT, N_FILMS = 134.07, 106.07, 29
 R_H = 2.0

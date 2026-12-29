@@ -8,17 +8,18 @@ The horizon turns 101 times a second; here it is slowed 675 times, and the light
 Brightness on the horizon follows the share of angular momentum each latitude carries.  The stripes only make the
 turning visible.  The film stack and the floor lie within 1e-26 m of this surface and cannot be drawn at this scale.
 
-Run with:  flatpak run org.blender.Blender -b -P /abs/path/build_scene.py -- still|anim [CYCLES|EEVEE]
+Run with:  blender -b -P build_scene.py -- still|anim [CYCLES|EEVEE]
 """
 
 import math
+import os
 import sys
 
 import bpy
 import numpy as np
 
-HERE = "/path/to/ihd-wrk/Projects/IHD/visuals/kerr_remnant"
-sys.path.insert(0, "/path/to/ihd-wrk/Projects/IHD/visuals/_lib")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "_lib"))
 import kit                                                    # noqa: E402
 
 ARGS = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else ["still"]

@@ -1,0 +1,28 @@
+{
+  "title": "Information Horizon Dynamics (IHD): framework revisions and computational notebooks",
+  "upload_type": "dataset",
+  "description": "<p>Research framework by John Kyle Gregory: every revision as issued, companion documents, working papers, computational notebooks in Python, Wolfram and R, figures and animations. The documents are theory-development work and are not peer reviewed; they state their own status, open items and corrections.</p><p>Licences: framework documents, reports, figures and animations CC BY 4.0; code and notebooks MIT; third-party data and results derived from it keep the terms of their original sources. See README.md.</p>",
+  "creators": [
+    {
+      "name": "Gregory, John Kyle"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "information horizon dynamics",
+    "cosmology",
+    "black holes",
+    "quasinormal modes",
+    "exclusion statistics",
+    "galaxy rotation curves"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/johnkylegregory-001ax/ihd-cosmo",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

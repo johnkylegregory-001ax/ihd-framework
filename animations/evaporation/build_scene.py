@@ -12,17 +12,18 @@ Three acts, with the numbers of levels.py (analysis/EVAPORATION_LOG_SPACE.md sec
 To scale: the count of levels and of films, and every number shown.  Not to scale: the ladder is drawn in bits, so the
 hole's size (which halves at every level) is not shown; time runs by levels, not by the clock.
 
-Run with:  ../run_anim.sh evaporation     or     flatpak run org.blender.Blender -b -P /abs/path/build_scene.py -- still EEVEE 300
+Run with:  blender -b -P build_scene.py -- still EEVEE 300
 """
 
 import math
+import os
 import sys
 
 import bpy
 import numpy as np
 
-HERE = "/path/to/ihd-wrk/Projects/IHD/visuals/evaporation"
-sys.path.insert(0, "/path/to/ihd-wrk/Projects/IHD/visuals/_lib")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "_lib"))
 sys.path.insert(0, HERE)
 import kit                                                    # noqa: E402
 import levels as lv                                           # noqa: E402

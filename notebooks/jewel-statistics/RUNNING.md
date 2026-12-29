@@ -3,10 +3,10 @@
 Two tracks, one command each. Both write their results to disk, so a run always
 leaves evidence it happened.
 
-Open Terminal and go to the project once:
+Open a terminal and go to this folder in your copy of the repository:
 
 ```bash
-cd "$HOME/Documents/IHD Programs and Builds/Jewel_Statistics"
+cd ihd-framework/notebooks/jewel-statistics
 ```
 
 ---
@@ -110,7 +110,7 @@ new final section calls the emitter and writes the same files a headless run
 would. Or from any notebook:
 
 ```wolfram
-SetDirectory["/path/to/ihd-workspace/Documents/IHD Programs and Builds/Jewel_Statistics"];
+SetDirectory["ihd-framework/notebooks/jewel-statistics"];   (* the full path of this folder in your copy *)
 Get["mathematica/scripts/run_M01_to_M03.wl"]
 ```
 

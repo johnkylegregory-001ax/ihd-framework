@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).parent
-RING = HERE.parents[1] / "analysis" / "ringdown"
+RING = HERE.parents[1] / "notebooks" / "revision-analysis" / "ringdown"
 sys.path.insert(0, str(RING))
 
 import echo_search_v2 as v2  # noqa: E402

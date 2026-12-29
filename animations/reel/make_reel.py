@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt
 
 HERE = Path(__file__).parent
 ROOT = HERE.parent
-FFMPEG = "/path/to/ihd-wrk/miniforge3/envs/ihd-paraview/bin/ffmpeg"
+FFMPEG = "ffmpeg"      # on the PATH
 BG, INK, DIM, GOLD = "#07090f", "#e8ecf4", "#7f8aa3", "#ffd27a"
 CARD_SECONDS, FADE, FPS, CRF = 3.2, 0.45, 30, 23
 

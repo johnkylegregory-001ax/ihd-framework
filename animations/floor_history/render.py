@@ -20,7 +20,6 @@ from matplotlib.animation import FFMpegWriter
 import history as hs
 
 HERE = Path(__file__).parent
-plt.rcParams["animation.ffmpeg_path"] = "/path/to/ihd-wrk/miniforge3/envs/ihd-paraview/bin/ffmpeg"
 BG, INK, DIM, CYAN, ORANGE, VIOLET, GOLD = "#07090f", "#e8ecf4", "#7f8aa3", "#5fd4ff", "#ff9a4d", "#c58bff", "#ffd27a"
 plt.rcParams.update({"figure.facecolor": BG, "axes.facecolor": BG, "savefig.facecolor": BG, "font.family": "DejaVu Sans", "font.size": 13,
                      "text.color": INK, "axes.edgecolor": "#2a3142", "axes.labelcolor": DIM, "xtick.color": DIM, "ytick.color": DIM,

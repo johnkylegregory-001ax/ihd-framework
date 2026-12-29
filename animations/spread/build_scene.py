@@ -12,17 +12,18 @@ Each cell shows the mean of sigma over it.  Within a layer brightness follows th
 to layer it falls with the logarithm of the image's peak, so the fading with height is shown but compressed.
 The layers are drawn equally spaced; their true heights double from one to the next.
 
-Run with:  ../run_anim.sh spread     or     flatpak run org.blender.Blender -b -P /abs/path/build_scene.py -- still
+Run with:  blender -b -P build_scene.py -- still
 """
 
 import math
+import os
 import sys
 
 import bpy
 import numpy as np
 
-HERE = "/path/to/ihd-wrk/Projects/IHD/visuals/spread"
-sys.path.insert(0, "/path/to/ihd-wrk/Projects/IHD/visuals/_lib")
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "_lib"))
 import kit                                                    # noqa: E402
 
 ARGS = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else ["still"]
