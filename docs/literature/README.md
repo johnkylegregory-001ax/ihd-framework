@@ -4,6 +4,16 @@ Daily, source-linked reading notes on astronomy, cosmology and gravitational phy
 
 ## December 2026
 
+### December 29 — Five papers on how gravity is inferred across scales
+
+[Read the article](2026-12-29.md) · [Download article (Markdown)](https://raw.githubusercontent.com/johnkylegregory-001ax/ihd-framework/main/docs/literature/2026-12-29.md)
+
+- Wu et al. (2026), Andromeda tracer kinematics and halo mass — [arXiv:2609.25758v1](https://arxiv.org/abs/2609.25758v1) · [DOI](https://doi.org/10.3847/1538-4357/aeab7f)
+- de Belsunce et al. (2026), matter power spectrum reconstruction — [arXiv:2612.32967v1](https://arxiv.org/abs/2612.32967v1)
+- Bayer, Eisenstein and Parker (2026), DESI reconstruction and external lensing — [arXiv:2612.13687v1](https://arxiv.org/abs/2612.13687v1)
+- Smith et al. (2026), SPARC and weak-lensing model comparison — [arXiv:2610.33157v1](https://arxiv.org/abs/2610.33157v1) · [DOI](https://doi.org/10.1093/mnras/stag2148)
+- Diakonov and Zverev (2026), equilibrium horizon entropy — [arXiv:2610.11777v1](https://arxiv.org/abs/2610.11777v1)
+
 ### December 28 — Five papers on what gravity and cosmology can actually measure
 
 [Read the article](2026-12-28.md) · [Download article (Markdown)](https://raw.githubusercontent.com/johnkylegregory-001ax/ihd-framework/main/docs/literature/2026-12-28.md)
