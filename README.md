@@ -9,6 +9,7 @@ Research framework by John Kyle Gregory. Independent checks, corrections and new
 | Compute with IHD myself | [`ihd-cosmo`](https://github.com/johnkylegregory-001ax/ihd-cosmo): Python package, command line and local workbench. Fits DESI DR2 or your own data next to ΛCDM |
 | See how it compares with surveys | [Calibration series](framework/calibration/README.md) |
 | Read about galaxy rotation | [The Vera Rubin Problem](framework/vera-rubin/README.md): working papers, in progress |
+| Browse the research literature | [Daily literature notes](docs/literature/README.md): original summaries and source references |
 | Pick an open question | [Priority open gates](docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md#4-priority-open-scientific-gates) |
 | Report a replication or an error | [Open an issue](https://github.com/johnkylegregory-001ax/ihd-framework/issues/new/choose) |
 
