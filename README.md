@@ -41,9 +41,9 @@ This repository is in four parts:
 
 <!-- feed -->
 <p>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0014_Mostly_Gas.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0014_Mostly_Gas.png" width="270" alt="Share of gas against light for 153 galaxies. The share falls from about 90% in the smallest to a few percent in the largest."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0013_Two_Families.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0013_Two_Families.png" width="270" alt="Map of the Local Group. Small galaxies crowd inside two circles, one around the Milky Way and one around Andromeda; a few are scattered outside."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0018_DDO154_Needs_More.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0018_DDO154_Needs_More.png" width="270" alt="Rotation curve of DDO 154. The measured speed at the edge is 46 km/s; stars and gas allow 16 km/s."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0020_Where_the_Outflow_Begins.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0020_Where_the_Outflow_Begins.png" width="270" alt="Speed against distance for 515 small galaxies. Close in, dots lie above and below zero; beyond about 3 million light years all lie above it and climb with distance."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0019_Loners_Keep_Gas.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0019_Loners_Keep_Gas.png" width="270" alt="Hydrogen gas in 106 small galaxies against distance to the nearer giant. Inside 300 kiloparsecs almost all are open triangles, upper limits; outside, most are filled dots."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0024_Heaviest_and_Lightest_Pair.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0024_Heaviest_and_Lightest_Pair.png" width="270" alt="Two large black holes of 128 and 108 Suns drawn to scale above two tiny ones of 7 and 5 Suns."></a>
 </p>
 
 <!-- /feed -->

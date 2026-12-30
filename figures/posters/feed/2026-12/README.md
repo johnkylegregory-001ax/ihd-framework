@@ -2,6 +2,44 @@
 
 [Back to the newest](../../README.md)
 
+## 30 December 2026
+
+### Loners keep their gas, companions rarely do
+
+<a href="IHD-OBS-0019_Loners_Keep_Gas.png"><img src="IHD-OBS-0019_Loners_Keep_Gas.png" width="540" alt="Hydrogen gas in 106 small galaxies against distance to the nearer giant. Inside 300 kiloparsecs almost all are open triangles, upper limits; outside, most are filled dots."></a>
+
+IHD-OBS-0019. The six companions with gas are the two Magellanic Clouds, IC 10, LGS 3, NGC 185 and NGC 205. A common explanation is that the hot gas around a giant sweeps a small galaxy clean; this plot shows the pattern and does not test the cause. The limits differ in depth, and the loners are on average brighter, which also helps them to keep gas. IHD makes no separate claim here. *Data: Local Volume Database (Pace 2024), confirmed galaxies within 1,500 kiloparsecs that were searched for hydrogen.*
+
+### Three million light years out, the great flight begins
+
+<a href="IHD-OBS-0020_Where_the_Outflow_Begins.png"><img src="IHD-OBS-0020_Where_the_Outflow_Begins.png" width="540" alt="Speed against distance for 515 small galaxies. Close in, dots lie above and below zero; beyond about 3 million light years all lie above it and climb with distance."></a>
+
+IHD-OBS-0020. Leo A is the farthest one that comes closer. Speeds are along our line of sight. A few of the distances were worked out from the flow itself. The steady stretching of space does this in IHD and in ΛCDM alike, and nearby motions scatter too much to tell the two apart. *Data: Local Volume Database (Pace 2024), 515 galaxies with distance and speed, both measured from the middle of the Local Group.*
+
+### Star clusters remember the young universe
+
+<a href="IHD-OBS-0021_Remember_the_Young_Universe.png"><img src="IHD-OBS-0021_Remember_the_Young_Universe.png" width="540" alt="Dots stacked by age for 111 star clusters. Most stand between 11 and 13.5 billion years, next to a white line at the Big Bang; eight trail off to younger ages."></a>
+
+IHD-OBS-0021. One cluster has a middle age just above that of the universe, well inside its error. The younger ones hold about five times more iron. The IHD curve and ΛCDM give the universe the same age to about 0.01 billion years, so these ages do not tell them apart. The other 44 clusters of the list have no age there. *Data: Local Volume Database (Pace 2024), ages from many papers, each good to about 0.6 billion years. Age of the universe: Planck, IHD curve.*
+
+### The lightest and the heaviest galaxy
+
+<a href="IHD-OBS-0022_Lightest_and_Heaviest.png"><img src="IHD-OBS-0022_Lightest_and_Heaviest.png" width="540" alt="Rotation curve of UGC 2487, flat at about 330 km/s out to 80 kiloparsecs, with the tiny curve of UGC 7577 in the corner and enlarged in a box."></a>
+
+IHD-OBS-0022. Lightest and heaviest mean the mass inside the last measured point, for a round distribution. The small galaxy is measured to 1.7 kiloparsecs only, so its full mass is not known. IHD keeps Newton's gravity in galaxies and needs unseen matter in the large one, as ΛCDM does. *Data: SPARC (Lelli, McGaugh and Schombert 2016), 153 galaxies. Mass = speed² × radius / G at the last point, for a round pull.*
+
+### Most black-hole pairs barely spin with their orbit
+
+<a href="IHD-OBS-0023_Barely_Spin_With_Orbit.png"><img src="IHD-OBS-0023_Barely_Spin_With_Orbit.png" width="540" alt="257 thin bars sorted by spin along the orbit, from 0.50 with the orbit at the top to 0.31 against it at the bottom. Most are shorter than 0.2."></a>
+
+IHD-OBS-0023. The effective spin adds up the parts of both spins that lie along the orbit. A small value can mean slow holes or holes that lie on their side. Each bar is the middle of a range, so some of the negative ones may be positive in truth. IHD and general relativity make the same waves here. *Data: LIGO, Virgo and KAGRA, GWTC-4.1, 5.0 and 6.0. Middle values of the effective spin, in which the heavier hole counts for more.*
+
+### The heaviest and the lightest pair, to scale
+
+<a href="IHD-OBS-0024_Heaviest_and_Lightest_Pair.png"><img src="IHD-OBS-0024_Heaviest_and_Lightest_Pair.png" width="540" alt="Two large black holes of 128 and 108 Suns drawn to scale above two tiny ones of 7 and 5 Suns."></a>
+
+IHD-OBS-0024. Compared by the sum of the two first masses. The ledger holds black-hole pairs only; pairs with a neutron star are lighter still. The wider of the large holes would span about 760 kilometres. *Data: LIGO, Virgo and KAGRA, GWTC-4.1, 5.0 and 6.0, 257 mergers. Middle values, which assume general relativity. Horizons drawn without spin.*
+
 ## 29 December 2026
 
 ### Two families, one neighbourhood
