@@ -15,5 +15,6 @@ Working papers of the galaxy rotation study, IHD-VRP. They are not peer reviewed
 | IHD-VRP-016 | Papers twenty-one to twenty-four: gravity beside a neighbour, dwarf galaxies, star clusters | [PDF](IHD-VRP-016_Papers_Twenty_One_to_Twenty_Four.pdf) |
 | IHD-VRP-017 | Which term draws the border between dwarf galaxies and star clusters? | [PDF](IHD-VRP-017_Which_Term_Draws_the_Border.pdf) |
 | IHD-VRP-018 | A fair scoring rule for faint systems | [PDF](IHD-VRP-018_Scoring_Rule.pdf) |
+| IHD-VRP-019 | Andromeda to 167 kiloparsecs | [PDF](IHD-VRP-019_Andromeda_to_167_Kiloparsecs.pdf) |
 
 Numbers that are missing belong to work in progress.

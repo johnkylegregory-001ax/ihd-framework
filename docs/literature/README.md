@@ -14,6 +14,8 @@ Daily, source-linked reading notes on astronomy, cosmology and gravitational phy
 - Smith et al. (2026), SPARC and weak-lensing model comparison — [arXiv:2610.33157v1](https://arxiv.org/abs/2610.33157v1) · [DOI](https://doi.org/10.1093/mnras/stag2148)
 - Diakonov and Zverev (2026), equilibrium horizon entropy — [arXiv:2610.11777v1](https://arxiv.org/abs/2610.11777v1)
 
+Plots made from these papers: [Andromeda to 167 kiloparsecs](../../figures/galaxy-rotation/README.md) (IHD-VRP-019) · [matter map of 2026](../../figures/calibration/README.md) (IHD-CAL-060)
+
 ### December 28 — Five papers on what gravity and cosmology can actually measure
 
 [Read the article](2026-12-28.md) · [Download article (Markdown)](https://raw.githubusercontent.com/johnkylegregory-001ax/ihd-framework/main/docs/literature/2026-12-28.md)
@@ -23,5 +25,7 @@ Daily, source-linked reading notes on astronomy, cosmology and gravitational phy
 - Sandford et al. (2026), Boötes I stellar chemodynamics — [arXiv:2509.02546v1](https://arxiv.org/abs/2509.02546v1)
 - Mena-Fernández et al. (2026), DES angular BAO outside DESI's footprint — [arXiv:2601.14864v2](https://arxiv.org/abs/2601.14864v2)
 - Jia, Qi and Gao (2026), dynamical black-hole entropy — [arXiv:2509.05700v3](https://arxiv.org/abs/2509.05700v3)
+
+Plots made from these papers: [new distances of 2026](../../figures/calibration/README.md) (IHD-CAL-059)
 
 [Return to the IHD framework](../../README.md).
