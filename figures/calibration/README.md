@@ -60,6 +60,8 @@ The information density divided by the Gamma Energy Floor. IHD keeps it between 
 <a href="IHD-CAL-059_fig1.png"><img src="IHD-CAL-059_fig1.png" width="380" alt="Geometric part of seven DESI distances against the IHD curve"></a>
 <a href="IHD-CAL-059_fig2.png"><img src="IHD-CAL-059_fig2.png" width="380" alt="Matter density from DESI distances read on two curves, and from the oldest light, against the IHD value"></a>
 <a href="IHD-CAL-059_fig3.png"><img src="IHD-CAL-059_fig3.png" width="380" alt="Distance at redshift 0.851 from five parts of the DES map, as a share of the IHD distance"></a>
+<a href="IHD-CAL-060_fig1.png"><img src="IHD-CAL-060_fig1.png" width="380" alt="Matter power measured by four kinds of data, divided by the IHD curve"></a>
+<a href="IHD-CAL-060_fig2.png"><img src="IHD-CAL-060_fig2.png" width="380" alt="Strength of matter ripples against the mass they hold, with the IHD curve"></a>
 </p>
 
 Print versions are in [Posters](../posters/PRINT.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).
