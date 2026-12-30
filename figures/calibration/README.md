@@ -57,6 +57,9 @@ The information density divided by the Gamma Energy Floor. IHD keeps it between 
 <a href="IHD-CAL-057_fig1.png"><img src="IHD-CAL-057_fig1.png" width="380" alt="The gap to the IHD curve under ten other choices in the ladder"></a>
 <a href="IHD-CAL-058_fig1.png"><img src="IHD-CAL-058_fig1.png" width="380" alt="Distances from other stars compared with Cepheids in the same galaxies"></a>
 <a href="IHD-CAL-036_fig1.png"><img src="IHD-CAL-036_fig1.png" width="380" alt="The information fraction and its complement against the size of the universe, with DESI, SDSS and clock galaxies"></a>
+<a href="IHD-CAL-059_fig1.png"><img src="IHD-CAL-059_fig1.png" width="380" alt="Geometric part of seven DESI distances against the IHD curve"></a>
+<a href="IHD-CAL-059_fig2.png"><img src="IHD-CAL-059_fig2.png" width="380" alt="Matter density from DESI distances read on two curves, and from the oldest light, against the IHD value"></a>
+<a href="IHD-CAL-059_fig3.png"><img src="IHD-CAL-059_fig3.png" width="380" alt="Distance at redshift 0.851 from five parts of the DES map, as a share of the IHD distance"></a>
 </p>
 
 Print versions are in [Posters](../posters/PRINT.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).
