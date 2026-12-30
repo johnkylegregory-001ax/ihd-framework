@@ -458,6 +458,32 @@ Mock samples with a known answer. Old rule: used in IHD-VRP-013 to 017. New rule
 
 Best value set to 100%. The rest of the curve shows what else the measurement allows.
 
+## Andromeda to 167 kiloparsecs
+
+### Andromeda's halo stars, out to 167 kiloparsecs
+
+<a href="IHD-VRP-019_fig1.png"><img src="IHD-VRP-019_fig1.png" width="780" alt="Spread of speeds of halo stars and clusters from 9 to 167 kiloparsecs, with bands for stars and gas alone and for two cold halos"></a>
+
+The spread is what telescopes measure. Bands cover four star masses and three orbit shapes. The halo is borrowed, not derived from IHD, and ΛCDM gives nearly the same.
+
+### Andromeda's disk: stars and gas agree again
+
+<a href="IHD-VRP-019_fig2.png"><img src="IHD-VRP-019_fig2.png" width="780" alt="Rotation speeds in Andromeda&#x27;s disk from surveys of 2009, 2010, 2024 and 2026"></a>
+
+The 2026 stars and nebulae follow the gas. The 2024 curve ran 15% lower from 7 to 18 kiloparsecs.
+
+### Does Andromeda hold its share of matter?
+
+<a href="IHD-VRP-019_fig3.png"><img src="IHD-VRP-019_fig3.png" width="780" alt="All mass over stars and gas inside 56, 84 and 110 kiloparsecs, against the average of the universe"></a>
+
+The answer depends on how much the stars weigh. Dots: four estimates of the star mass.
+
+### One set of stars, masses from 0.4 to 1.6 trillion Suns
+
+<a href="IHD-VRP-019_fig4.png"><img src="IHD-VRP-019_fig4.png" width="780" alt="Mass of Andromeda for three halo shapes and three orbit shapes, and for a halo on the IHD background"></a>
+
+Orbits 0 would be round in all directions, 1 purely inward and outward. The data do not fix this number.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
