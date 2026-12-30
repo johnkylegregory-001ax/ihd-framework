@@ -4,6 +4,16 @@ Daily, source-linked reading notes on astronomy, cosmology and gravitational phy
 
 ## December 2026
 
+### December 30 — Five papers on galaxy motion, cosmic structure, and the limits of inference
+
+[Read the article](2026-12-30.md) · [Download article (Markdown)](https://raw.githubusercontent.com/johnkylegregory-001ax/ihd-framework/main/docs/literature/2026-12-30.md)
+
+- Haubner et al. (2026), Apertif neutral-hydrogen rotation curves — [arXiv:2610.20718v1](https://arxiv.org/abs/2610.20718v1) · [DOI](https://doi.org/10.1051/0004-6361/202661305)
+- Richarte et al. (2026), DESI quasar voids and CMB lensing — [arXiv:2612.27141v1](https://arxiv.org/abs/2612.27141v1)
+- Chakraborty et al. (2026), holographic thermalization and information recovery — [arXiv:2612.15638v2](https://arxiv.org/abs/2612.15638v2) · [arXiv DOI](https://doi.org/10.48550/arXiv.2612.15638)
+- Karaçaylı et al. (DESI Collaboration, 2026), Lyman-alpha BAO multipoles — [arXiv:2603.04281v2](https://arxiv.org/abs/2603.04281v2) · [DOI](https://doi.org/10.1103/yl3v-cyck)
+- Ponomareva et al. (2026), MIGHTEE-HI galaxy mass models — [arXiv:2603.16992v1](https://arxiv.org/abs/2603.16992v1) · [DOI](https://doi.org/10.1093/mnras/stag531)
+
 ### December 29 — Five papers on how gravity is inferred across scales
 
 [Read the article](2026-12-29.md) · [Download article (Markdown)](https://raw.githubusercontent.com/johnkylegregory-001ax/ihd-framework/main/docs/literature/2026-12-29.md)
