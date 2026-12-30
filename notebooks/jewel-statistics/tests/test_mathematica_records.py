@@ -34,19 +34,27 @@ def test_every_emitter_script_exists():
         assert (SCRIPTS / f"{notebook_id}_emit_record.wl").is_file()
 
 
-def test_notebooks_call_their_emitter():
+# The notebooks carry their public names, JWL-SYM-###; the emitters keep JWL_M##.
+NOTEBOOK_NUMBERS = {
+    "JWL_M01": "001",
+    "JWL_M02": "002",
+    "JWL_M03": "003",
+    "JWL_M04": "004",
+    "JWL_M04B": "004B",
+}
+NOT_PUBLISHED = {"JWL_M04"}
+
+
+@pytest.mark.parametrize("notebook_id,number", sorted(NOTEBOOK_NUMBERS.items()))
+def test_notebook_calls_its_emitter(notebook_id, number):
     """A notebook run in the front end must leave the same artifact as a
     headless run, so each notebook has to invoke its own emitter."""
-    notebooks = {
-        "JWL_M01": "JWL_M01_Definitions_and_Endpoint_Proofs.nb",
-        "JWL_M02": "JWL_M02_Haldane_Wu_Corridor_Proofs.nb",
-        "JWL_M03": "JWL_M03_Boundary_Limits_and_Series.nb",
-        "JWL_M04": "JWL_M04_Blind_Occupation_Likelihood.nb",
-        "JWL_M04B": "JWL_M04B_Dynamics_and_Thermodynamic_Closure.nb",
-    }
-    for notebook_id, filename in notebooks.items():
-        text = (PROJECT_ROOT / "mathematica" / "notebooks" / filename).read_text()
-        assert f"{notebook_id}_emit_record.wl" in text, f"{filename} does not emit a record"
+    folder = PROJECT_ROOT / "mathematica" / "notebooks"
+    found = sorted(folder.glob(f"JWL-SYM-{number}_*.nb"))
+    if not found and notebook_id in NOT_PUBLISHED:
+        pytest.skip(f"JWL-SYM-{number} is not included in the public repository")
+    assert len(found) == 1, f"JWL-SYM-{number}: {len(found)} notebooks found"
+    assert f"{notebook_id}_emit_record.wl" in found[0].read_text(), f"{found[0].name} does not emit a record"
 
 
 @pytest.mark.parametrize("notebook_id,filename", sorted(RECORDS.items()))
