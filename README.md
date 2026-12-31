@@ -41,9 +41,9 @@ This repository is in four parts:
 
 <!-- feed -->
 <p>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0020_Where_the_Outflow_Begins.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0020_Where_the_Outflow_Begins.png" width="270" alt="Speed against distance for 515 small galaxies. Close in, dots lie above and below zero; beyond about 3 million light years all lie above it and climb with distance."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0019_Loners_Keep_Gas.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0019_Loners_Keep_Gas.png" width="270" alt="Hydrogen gas in 106 small galaxies against distance to the nearer giant. Inside 300 kiloparsecs almost all are open triangles, upper limits; outside, most are filled dots."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0024_Heaviest_and_Lightest_Pair.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0024_Heaviest_and_Lightest_Pair.png" width="270" alt="Two large black holes of 128 and 108 Suns drawn to scale above two tiny ones of 7 and 5 Suns."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0028_Too_Fast_to_Stay.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0028_Too_Fast_to_Stay.png" width="270" alt="Speed against distance for 47 small companions of the Milky Way. A blue funnel shows what stars and gas could hold; 25 dots lie outside it."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0025_Halo_Outruns.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0025_Halo_Outruns.png" width="270" alt="Measured speed spread of Andromeda&#x27;s halo stars over what stars and gas allow, at ten distances. The bars climb from just above 1 at 9 kiloparsecs to between 3.8 and 6.3 at 167."></a>
+<a href="figures/posters/feed/2026-12/IHD-OBS-0030_Pair_Up_Alike.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0030_Pair_Up_Alike.png" width="270" alt="Lighter against heavier mass for 257 black-hole pairs. Most dots fill the band between the line of equal masses and the line of half the mass."></a>
 </p>
 
 <!-- /feed -->

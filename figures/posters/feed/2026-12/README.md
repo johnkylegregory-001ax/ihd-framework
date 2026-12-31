@@ -2,6 +2,44 @@
 
 [Back to the newest](../../README.md)
 
+## 31 December 2026
+
+### Andromeda’s halo outruns its stars and gas
+
+<a href="IHD-OBS-0025_Halo_Outruns.png"><img src="IHD-OBS-0025_Halo_Outruns.png" width="540" alt="Measured speed spread of Andromeda&#x27;s halo stars over what stars and gas allow, at ten distances. The bars climb from just above 1 at 9 kiloparsecs to between 3.8 and 6.3 at 167."></a>
+
+IHD-OBS-0025. The measured quantity is the spread of speeds along our line of sight. What stars and gas allow depends on how heavy the stars are (66 to 137 billion Suns) and on the shape of the orbits, so each bar shows a range; the thin ends add the error of the measurement. The outermost point is uncertain by about 40%. IHD keeps Newton's gravity in galaxies and needs unseen matter here. A cold halo of ΛCDM fits as well. *Data: Wu and others 2026, DESI and SPLASH stars and star clusters. Bars: four star masses and three orbit shapes, IHD-VRP-019.*
+
+### Matter clumps as expected at almost every scale
+
+<a href="IHD-OBS-0026_Clumps_as_Expected.png"><img src="IHD-OBS-0026_Clumps_as_Expected.png" width="540" alt="Gap between 48 measurements of matter clumping and the IHD curve, in standard errors, against length. All but one lie within two errors; one point of the oldest light lies 2.8 below."></a>
+
+IHD-OBS-0026. The outlier is the long-known dip in the oldest light at multipoles 16 to 29; ΛCDM misses it by 2.9. The 18 galaxy points share their errors and count as about one gap, not 18. Planck data went into the fit of the curve, so its own points are no independent test. The values were read from the vector drawing of the paper, before its tables are out. IHD and ΛCDM differ by less than 3% here, so this does not tell them apart. *Data: de Belsunce and others 2026, points read from their drawing; Planck, ACT, DESI, hydrogen clouds. IHD-CAL-060, fitted to Planck only.*
+
+### At the edge, a galaxy has turned only 18 times
+
+<a href="IHD-OBS-0027_One_Lap.png"><img src="IHD-OBS-0027_One_Lap.png" width="540" alt="Speed against distance at the edge of 153 galaxies, with dashed lines of equal lap time from 100 million to 3 billion years. Most dots lie between 300 million and 3 billion."></a>
+
+IHD-OBS-0027. The edge is the last point where the speed was measured, not the end of the galaxy. NGC 6789 is measured only close to its centre and takes 72 million years there; UGC 9133 takes 2.9 billion. Dividing the age of the universe by the lap time gives 5 to 191 laps. That is a scale and no history: galaxies grew, and their speeds changed. IHD and ΛCDM give the same age to about 0.01 billion years. *Data: SPARC (Lelli, McGaugh and Schombert 2016), last measured point, as a circle. Age of the universe: Planck, IHD curve.*
+
+### Too fast to stay, if stars and gas were all there is
+
+<a href="IHD-OBS-0028_Too_Fast_to_Stay.png"><img src="IHD-OBS-0028_Too_Fast_to_Stay.png" width="540" alt="Speed against distance for 47 small companions of the Milky Way. A blue funnel shows what stars and gas could hold; 25 dots lie outside it."></a>
+
+IHD-OBS-0028. With stars and gas of 50 or 70 billion Suns the count is 27 or 23. Speeds are along our line of sight, with the motion of the Sun taken out, so true speeds are higher. Putting all stars and gas in one point gives them the best chance. A few of these galaxies may be passing by for the first time and need not be held at all. IHD keeps Newton's gravity here and needs unseen matter, as ΛCDM does. *Data: Local Volume Database (Pace 2024), companions of the Large Magellanic Cloud left out. Stars and gas: 60 billion Suns, in one point.*
+
+### Beyond seven billion years, only Hubble sees them
+
+<a href="IHD-OBS-0029_Only_Hubble.png"><img src="IHD-OBS-0029_Only_Hubble.png" width="540" alt="Look-back time of 1,701 supernova light curves in 18 rows, one for each survey. Most rows end near one billion years, four reach 4 to 7, and only the Hubble row passes 7."></a>
+
+IHD-OBS-0029. The gap between the deepest ground survey here (redshift 0.80) and the nearest Hubble point (0.84) is a matter of which stars entered this collection. Other telescopes have seen more distant ones since. Some stars were followed by more than one survey, so there are fewer stars than light curves. The three Hubble programmes of the list are drawn as one row. *Data: Pantheon+ (Brout, Scolnic and others 2022), 1,701 light curves of 18 surveys. Times on the IHD curve; ΛCDM gives nearly the same.*
+
+### Most black holes pair up with one of like size
+
+<a href="IHD-OBS-0030_Pair_Up_Alike.png"><img src="IHD-OBS-0030_Pair_Up_Alike.png" width="540" alt="Lighter against heavier mass for 257 black-hole pairs. Most dots fill the band between the line of equal masses and the line of half the mass."></a>
+
+IHD-OBS-0030. The middle pair has a lighter hole with 69% of the mass of the heavier one. The most even pair of the list is GW250114, at 95%. Each value is the middle of a range, and the lighter hole is by definition the one below. How pairs form is not settled, and IHD makes no separate claim about it. *Data: LIGO, Virgo and KAGRA, GWTC-4.1, 5.0 and 6.0. Middle values, which assume general relativity. Even pairs are also a little easier to hear.*
+
 ## 30 December 2026
 
 ### Loners keep their gas, companions rarely do
