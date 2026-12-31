@@ -4,6 +4,16 @@ Daily, source-linked reading notes on astronomy, cosmology and gravitational phy
 
 ## December 2026
 
+### December 31 — Five papers on tracing gravity, survey selection, and horizon thermodynamics
+
+[Read the article](2026-12-31.md) · [Download article (Markdown)](https://raw.githubusercontent.com/johnkylegregory-001ax/ihd-framework/main/docs/literature/2026-12-31.md)
+
+- Barba et al. (2026), DIVE stellar and gas kinematics — [arXiv:2612.13545v1](https://arxiv.org/abs/2612.13545v1)
+- Bonici et al. (2026), CMB–DESI posterior-predictive consistency — [arXiv:2612.18978v1](https://arxiv.org/abs/2612.18978v1)
+- Ma et al. (2026), Euclid DR1 cluster strong-lens catalogue — [arXiv:2612.39596v1](https://arxiv.org/abs/2612.39596v1)
+- Lines (2026), Roman commissioning galaxy-scale lenses — [arXiv:2612.29317v1](https://arxiv.org/abs/2612.29317v1)
+- Mo and Sun (2026), two-horizon quantum de Sitter thermodynamics — [arXiv:2612.36636v1](https://arxiv.org/abs/2612.36636v1)
+
 ### December 30 — Five papers on galaxy motion, cosmic structure, and the limits of inference
 
 [Read the article](2026-12-30.md) · [Download article (Markdown)](https://raw.githubusercontent.com/johnkylegregory-001ax/ihd-framework/main/docs/literature/2026-12-30.md)
