@@ -518,6 +518,12 @@ Bands cover four star masses. The halo is borrowed, not derived from IHD, and Λ
 
 Star clusters and the faintest dwarf galaxies can hold equally many stars. What sets them apart is size.
 
+### How close they came to the Milky Way
+
+<a href="IHD-VRP-024_fig1.png"><img src="IHD-VRP-024_fig1.png" width="780" alt="Closest approach against distance today for 52 dwarf galaxies and 36 star clusters"></a>
+
+Points on the dashed line are at their closest right now. The pull of the Large Magellanic Cloud on the orbits is left out.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
