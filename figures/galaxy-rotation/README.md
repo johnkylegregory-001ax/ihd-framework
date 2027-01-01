@@ -524,6 +524,32 @@ Star clusters and the faintest dwarf galaxies can hold equally many stars. What 
 
 Points on the dashed line are at their closest right now. The pull of the Large Magellanic Cloud on the orbits is left out.
 
+## Andromeda's star clusters
+
+### Andromeda's young star clusters ride with the gas
+
+<a href="IHD-VRP-025_fig1.png"><img src="IHD-VRP-025_fig1.png" width="780" alt="Speeds of 94 young star clusters from 8 to 20 kiloparsecs over the curve of the cold gas"></a>
+
+The clusters are 40 million to 1.3 billion years old. Each one is a group of stars born together.
+
+### From an ordered disk to a swarm
+
+<a href="IHD-VRP-025_fig2.png"><img src="IHD-VRP-025_fig2.png" width="780" alt="Rotation and random motion for six groups of star clusters, from the young disk to the outer halo"></a>
+
+Young clusters circle together like the gas. Old clusters with few metals move mostly at random.
+
+### Two groups of old clusters, two turning directions
+
+<a href="IHD-VRP-025_fig3.png"><img src="IHD-VRP-025_fig3.png" width="780" alt="Speed against direction on the sky for outer clusters on star streams and not on streams, with a fitted rotation for each"></a>
+
+Star streams are the remains of small galaxies that Andromeda pulled in. Their clusters turn another way than the rest.
+
+### Star clusters feel the missing pull out to 141 kiloparsecs
+
+<a href="IHD-VRP-025_fig4.png"><img src="IHD-VRP-025_fig4.png" width="780" alt="Typical speeds of 79 star clusters in five rings, over bands for stars and gas alone and with a cold halo"></a>
+
+Bands cover four star masses and three orbit shapes. The halo is borrowed, not derived from IHD, and ΛCDM gives nearly the same.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
