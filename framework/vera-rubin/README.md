@@ -18,5 +18,6 @@ Working papers of the galaxy rotation study, IHD-VRP. They are not peer reviewed
 | IHD-VRP-019 | Andromeda to 167 kiloparsecs | [PDF](IHD-VRP-019_Andromeda_to_167_Kiloparsecs.pdf) |
 | IHD-VRP-022 | Andromeda's stars by age: seven kinds of stars and the cold gas | [PDF](IHD-VRP-022_Papers_Twenty_Six_to_Twenty_Nine.pdf) |
 | IHD-VRP-025 | Andromeda's star clusters, from the young disk to 141 kiloparsecs | [PDF](IHD-VRP-025_Papers_Thirty_to_Thirty_Three.pdf) |
+| IHD-VRP-027 | Groups and clusters of galaxies at two distances from the centre | [PDF](IHD-VRP-027_Papers_Thirty_Four_and_Thirty_Five.pdf) |
 
 Numbers that are missing belong to work in progress.
