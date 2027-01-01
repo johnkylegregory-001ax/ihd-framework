@@ -41,9 +41,9 @@ This repository is in four parts:
 
 <!-- feed -->
 <p>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0028_Too_Fast_to_Stay.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0028_Too_Fast_to_Stay.png" width="270" alt="Speed against distance for 47 small companions of the Milky Way. A blue funnel shows what stars and gas could hold; 25 dots lie outside it."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0025_Halo_Outruns.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0025_Halo_Outruns.png" width="270" alt="Measured speed spread of Andromeda&#x27;s halo stars over what stars and gas allow, at ten distances. The bars climb from just above 1 at 9 kiloparsecs to between 3.8 and 6.3 at 167."></a>
-<a href="figures/posters/feed/2026-12/IHD-OBS-0030_Pair_Up_Alike.png"><img src="figures/posters/feed/2026-12/IHD-OBS-0030_Pair_Up_Alike.png" width="270" alt="Lighter against heavier mass for 257 black-hole pairs. Most dots fill the band between the line of equal masses and the line of half the mass."></a>
+<a href="figures/posters/feed/2027-01/IHD-OBS-0034_Do_Not_Slow_Down.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0034_Do_Not_Slow_Down.png" width="270" alt="Two fans of 153 lines, speed from halfway out to the edge. The measured fan leans upward, with 25 lines falling. The fan for stars and gas alone has 78 falling lines."></a>
+<a href="figures/posters/feed/2027-01/IHD-OBS-0031_One_Recipe.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0031_One_Recipe.png" width="270" alt="44 bars, one for each cluster of galaxies, from near to far. A short gold foot of stars and gas carries a violet stack of unseen matter, 7 to 13 times as high in all."></a>
+<a href="figures/posters/feed/2027-01/IHD-OBS-0036_Iron_Near_the_Centre.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0036_Iron_Near_the_Centre.png" width="270" alt="Share of iron against distance from the centre for 154 star clusters. Iron-rich ones crowd on the left, inside the Sun&#x27;s distance; far out nearly all are poor in iron."></a>
 </p>
 
 <!-- /feed -->
