@@ -2,6 +2,18 @@
 
 Daily, source-linked reading notes on astronomy, cosmology and gravitational physics. Each entry is an original summary of the cited work, distinguishing observations, model-dependent interpretations and theoretical results. Acquisition is not independent validation or endorsement. Original papers remain available through their authors' or publishers' links.
 
+## January 2027
+
+### January 1 — Five papers on galaxy populations, tidal lensing, and the geometry of radiation and horizons
+
+[Read the article](2027-01-01.md) · [Download article (Markdown)](https://raw.githubusercontent.com/johnkylegregory-001ax/ihd-framework/main/docs/literature/2027-01-01.md)
+
+- Sohn et al. (2026), Roman census of ultra-diffuse galaxies in Abell 3128 — [arXiv:2612.48105v1](https://arxiv.org/abs/2612.48105v1)
+- Taşdemir (2026), Gaia DR3 open-cluster disk kinematics — [arXiv:2612.47223v1](https://arxiv.org/abs/2612.47223v1)
+- Richarte and Lambas (2026), oriented cosmic-void CMB lensing — [arXiv:2612.49201v1](https://arxiv.org/abs/2612.49201v1)
+- Chluba (2026), boost-operator Compton scattering kernel — [arXiv:2612.48373v1](https://arxiv.org/abs/2612.48373v1)
+- Ong (2026), Kerr horizon thermodynamic geometry — [arXiv:2612.50940v1](https://arxiv.org/abs/2612.50940v1)
+
 ## December 2026
 
 ### December 31 — Five papers on tracing gravity, survey selection, and horizon thermodynamics
