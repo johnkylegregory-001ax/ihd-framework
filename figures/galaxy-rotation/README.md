@@ -510,6 +510,14 @@ Old stars circle more slowly because part of their motion is random. Counted tog
 
 Bands cover four star masses. The halo is borrowed, not derived from IHD, and ΛCDM gives nearly the same.
 
+## Classes of objects
+
+### Every class has its own place
+
+<a href="IHD-VRP-023_fig1.png"><img src="IHD-VRP-023_fig1.png" width="780" alt="Mass against size for 147 disks, 97 dwarf galaxies and 38 star clusters"></a>
+
+Star clusters and the faintest dwarf galaxies can hold equally many stars. What sets them apart is size.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
