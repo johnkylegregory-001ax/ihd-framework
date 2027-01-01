@@ -16,5 +16,6 @@ Working papers of the galaxy rotation study, IHD-VRP. They are not peer reviewed
 | IHD-VRP-017 | Which term draws the border between dwarf galaxies and star clusters? | [PDF](IHD-VRP-017_Which_Term_Draws_the_Border.pdf) |
 | IHD-VRP-018 | A fair scoring rule for faint systems | [PDF](IHD-VRP-018_Scoring_Rule.pdf) |
 | IHD-VRP-019 | Andromeda to 167 kiloparsecs | [PDF](IHD-VRP-019_Andromeda_to_167_Kiloparsecs.pdf) |
+| IHD-VRP-022 | Andromeda's stars by age: seven kinds of stars and the cold gas | [PDF](IHD-VRP-022_Papers_Twenty_Six_to_Twenty_Nine.pdf) |
 
 Numbers that are missing belong to work in progress.
