@@ -484,6 +484,32 @@ The answer depends on how much the stars weigh. Dots: four estimates of the star
 
 Orbits 0 would be round in all directions, 1 purely inward and outward. The data do not fix this number.
 
+## Andromeda's stars by age
+
+### Andromeda's yellow supergiants ride with the gas
+
+<a href="IHD-VRP-022_fig1.png"><img src="IHD-VRP-022_fig1.png" width="780" alt="Speeds of 37 yellow supergiants from 7 to 28 kiloparsecs over the curve of the cold gas"></a>
+
+Yellow supergiants live for only about 15 million years, so they still move like the gas they formed from.
+
+### Older stars move more wildly. How wildly is open
+
+<a href="IHD-VRP-022_fig2.png"><img src="IHD-VRP-022_fig2.png" width="780" alt="Spread of speeds against age for eight groups of stars in Andromeda, with stars near the Sun for comparison"></a>
+
+The arrow shows what happens when halo stars are taken out. Some of the nebulae may belong to the halo too.
+
+### Seven kinds of stars, nearly one pull
+
+<a href="IHD-VRP-022_fig3.png"><img src="IHD-VRP-022_fig3.png" width="780" alt="Speed over gas speed for seven kinds of stars, as seen and with random motion counted"></a>
+
+Old stars circle more slowly because part of their motion is random. Counted together, all ages need about the same pull.
+
+### Andromeda's stars of every age ask for more than we see
+
+<a href="IHD-VRP-022_fig4.png"><img src="IHD-VRP-022_fig4.png" width="780" alt="Speed needed by seven kinds of stars from 9 to 19 kiloparsecs, over bands for stars and gas alone and with a cold halo"></a>
+
+Bands cover four star masses. The halo is borrowed, not derived from IHD, and ΛCDM gives nearly the same.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
