@@ -1,0 +1,83 @@
+IHD CORPUS ADDENDUM
+Band constant: L_hbar = ln(T_P / T_gamma) = 73.028468 (replaces L_log = 73.947406)
+
+Prepared: 1 January 2027, at the request of the author (John Kyle Gregory)
+Prepared by: Perplexity (AI assistant), from the repository files named below
+Status: companion note, not a revision. It records provenance and does not change any result.
+
+--------------------------------------------------------------------
+1. SUMMARY
+--------------------------------------------------------------------
+The corpus uses two values of the band constant.
+
+  OLD  L_log    = 73.947406  (top of band = sqrt(2*pi) * k_B * T_P)
+  NEW  L_hbar   = 73.028468  (top of band = k_B * T_P, built with hbar)
+
+The new value was adopted in Revision 16.1 (11 October 2026), decision D16.1-1. The reason is a convention error in the old value: the top of the band had been built with Planck's h where hbar belongs. Revisions 17, 17.1 and 17.2 (December 2026) still carry the old value. The software package ihd-cosmo (27-28 December 2026) uses the new value as canonical and labels the old one retired.
+
+--------------------------------------------------------------------
+2. WHEN THE NEW VALUE STARTS
+--------------------------------------------------------------------
+Source: framework/cosmology/rev16/IHD_Revision_16_1_Microscopic_Spectrum_Open_Item_Closure_and_Energy_Floor_Closure.tex
+
+- Revision 16.1, dated 11 October 2026.
+- Its status box says it AMENDS D14.4-1: "the formula for L_log now uses hbar, L_log = ln(T_P/T_gamma) = 73.028468; its provenance rule stands."
+- Its Section 3 ("Convention: hbar at the top of the band") states the convention "for the whole corpus."
+- The decision is recorded as D16.1-1 (also named in its change ledger, item N4).
+- ihd-cosmo constants.py cites the same decision: "Canonical Rev 16.1 / D16.1-1 band constant: ln(T_P / T_gamma)".
+
+The new value is therefore the canonical band constant from Revision 16.1 onward.
+
+--------------------------------------------------------------------
+3. WHY IT WAS CREATED
+--------------------------------------------------------------------
+From Revision 16.1, Section 3:
+
+- The earlier top of the band, sqrt(2*pi) * k_B * T_P, "equals sqrt(h c^5 / G) to seven digits: it was Planck's h in place of hbar."
+- Rebuilding the top of the band with hbar gives L_hbar = ln(T_P/T_gamma) = 73.028468 +/- 0.000209 (105.358 bits), with critical frequency omega_c = kappa.
+- The change in the constant is exactly the extra factor: 73.947406 - 73.028468 = 0.918938, and ln(sqrt(2*pi)) = 0.918939. This confirms the old value differed only by the sqrt(2*pi) factor.
+- Revision 16.1 also states that the film-count offset of 3.98 in Revision 16 was log2(2*pi) for the temperature plus log2(sqrt(2*pi)) for the h, and that the sqrt(2*pi) "is removed (D16.1-1)."
+
+In short: a unit-convention correction (h versus hbar), not a change of physical model.
+
+--------------------------------------------------------------------
+4. WHAT CHANGED NUMERICALLY (as reported in Revision 16.1)
+--------------------------------------------------------------------
+- Background fits "do not move at their precision." The DESI fits of Revision 15.4 change in the sixth decimal of Omega_m and by 0.001 in chi-squared.
+- The registry's matter fraction moves from 0.307546 to 0.307715, about one fortieth of C_Omega.
+- Horizon film count for the GW250114 remnant goes from 28 to 30; the echo onset moves from 236.0 to 231.6 ms (4.4 ms earlier). For the seven events of the second search, shifts are 2.0 to 5.1 ms, inside every scanned window.
+- Today's information-floor suppression F_I is about 0.9810 with the old value (Revision 17) and about 0.9807 with the new value (ihd-cosmo frozen branch). The "about 2% dip" holds either way.
+
+--------------------------------------------------------------------
+5. WHERE THE OLD VALUE STILL APPEARS
+--------------------------------------------------------------------
+- Revision 17 (11 Dec 2026): L_log = 73.947406464; active background H0 = 67.8134755, Omega_m0 = 0.307546469 (the pre-16.1 registry value).
+- Revision 17.1 (18 Dec 2026): L_log = 73.9474, frozen H0 = 67.777941.
+- Revision 17.2 (19 Dec 2026): inherits the same background.
+- ihd-cosmo (27-28 Dec 2026): treats 73.947 as retired. It appears only behind legacy_audit=True, and outputs are stamped "RETIRED BAND - AUDIT ONLY". Its constants file calls it the "Retired Rev 17.3 band constant."
+
+--------------------------------------------------------------------
+6. WHAT THE RECORD DOES NOT SAY (needs the author)
+--------------------------------------------------------------------
+The repository files read do not explain why the later revisions carry the old value. The following is an inference from the files, not a documented fact:
+
+- Revision 17 states that Revision 16.3 "remains unprovided in the recovered material," that Revision 17 consolidates the WEB-001 to WEB-030 reports, and that it does not claim to re-audit earlier chapters. It is consistent with Revisions 17 to 17.2 having been built on a line that predates D16.1-1.
+- No file read records a decision to retire the old value at Revision 17.3, although ihd-cosmo labels it that way. The Revision 17.3 PDF and TeX were not read.
+
+Questions for the author:
+  (a) Was the old value kept in Revisions 17 to 17.2 deliberately or carried over by provenance?
+  (b) At which revision was the old value formally retired, and under what decision ID?
+  (c) Should the frozen-branch numbers (H0 = 67.777941, alpha_I = 0.7058279389) be re-derived on L_hbar and re-registered?
+
+--------------------------------------------------------------------
+7. RECOMMENDED CONVENTION FOR PUBLIC AND RESEARCHER MATERIAL
+--------------------------------------------------------------------
+Use L_hbar = 73.028468 (D16.1-1). If a reader compares against Revisions 17 to 17.2, point them to this addendum.
+
+--------------------------------------------------------------------
+SOURCES READ
+--------------------------------------------------------------------
+- framework/cosmology/rev16/IHD_Revision_16_1_..._Energy_Floor_Closure.tex
+- framework/cosmology/rev17/IHD_Revision_17.md, IHD_Revision_17.1.md, IHD_Revision_17.2.md
+- ihd-cosmo: src/ihd_cosmo/constants.py, README.md
+- framework/REVISIONS.csv (revision index)
