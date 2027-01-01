@@ -1,0 +1,60 @@
+{
+  "$schema": "https://repomix.com/schemas/latest/schema.json",
+  "output": {
+    "filePath": "repomix-ihd-framework-core.xml",
+    "style": "xml",
+    "parsableStyle": false,
+    "fileSummary": true,
+    "directoryStructure": true,
+    "files": true,
+    "removeComments": false,
+    "removeEmptyLines": false,
+    "topFilesLength": 15,
+    "showLineNumbers": false,
+    "headerText": "IHD Public Framework Fast-Start Pack (READMEs, active baseline, retirement ledger, KNOWN_ISSUES, and open gates). For sector deep-dives run: python3 tools/ihd_fetch.py --repomix <sector>."
+  },
+  "include": [
+    "llms.txt",
+    "README.md",
+    "KNOWN_ISSUES.md",
+    "CONTRIBUTING.md",
+    "CITATION.cff",
+    "docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md",
+    "docs/COLLABORATION_AND_DATABASE_GUIDE.md",
+    "docs/literature/README.md",
+    "framework/README.md",
+    "framework/calibration/README.md",
+    "framework/vera-rubin/README.md",
+    "notebooks/README.md",
+    "notebooks/calibration/README.md",
+    "notebooks/cosmic-web/README.md",
+    "notebooks/jewel-statistics/README.md",
+    "notebooks/microscopic-spectrum/README.md",
+    "notebooks/revision-analysis/README.md",
+    "figures/README.md",
+    "figures/calibration/README.md",
+    "figures/cosmic-web/README.md",
+    "figures/galaxy-rotation/README.md",
+    "figures/jewel-statistics/README.md",
+    "figures/observational-data/README.md",
+    "figures/revision-analysis/README.md",
+    "figures/ringdown/README.md",
+    "animations/README.md"
+  ],
+  "ignore": {
+    "useGitignore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      "**/*blind*",
+      "**/*seal*",
+      "**/*gate4*",
+      "**/*prereg*",
+      "repomix-output*.xml",
+      "repomix-ihd-*.xml",
+      ".env*"
+    ]
+  },
+  "security": {
+    "enableSecurityCheck": true
+  }
+}

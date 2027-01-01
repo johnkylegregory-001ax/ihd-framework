@@ -1,0 +1,67 @@
+# Information Horizon Dynamics (IHD) — Public Framework (`ihd-framework`)
+
+> Public research repository by John Kyle Gregory (`johnkylegregory-001ax/ihd-framework`).
+> Hosts selected, reviewed, and reproducible releases of the Information Horizon Dynamics framework, Jewel accessibility statistics, computational notebooks (Python, Wolfram, R), figure galleries, and animations.
+
+## Fast-Start Rules for Researchers & AI Models (Read First)
+
+1. **Active Baseline & Band Convention (`Rev 16.1` / `Rev 16.3`, `D16.1-1`):**
+   - Latest cosmology revision: `framework/cosmology/rev17/IHD_Revision_17.3.pdf`, read together with `framework/calibration/IHD-CAL-016_Band_Migration_and_LCDM_Precision.pdf`.
+   - Spectral band width uses Planck energy built with `hbar`: `L_log = ln(T_P / T_gamma) = 73.028468 ± 0.000209`, horizon critical frequency `omega_c = kappa`.
+   - Under this convention, GW250114 has 30 absorbing films and an echo onset of `231.6 ms`.
+   - Channel-Indexing Rule (`D12`): accessibility scales `E_*^(c)` are channel-indexed and NOT assumed universal across unrelated physical systems.
+2. **Retired Claims — Do NOT Cite as Active Theory:**
+   - Old band width `L_log = 73.94740646` (superseded by `73.028468`).
+   - `Rev 7.1 eq. 13` curvature/shear couplings, running tensor mass `M_T`, and tensor friction (`D16-14`; accepted conserved `P-B1` closure has `mu = Sigma = gamma_slip = 1` and `c_T = 1`).
+   - Leaf-level QNM pole shifts, memory index `eta`, and kernel-mode observables `CS-11/11a/11b` (`D16-12`).
+   - `Rev 16` retro-reflector statement on returned light (`Rev 16.2` withdraws it; Cyg X-1 bound is `y0 < 0.31` at best).
+   - Treating equal-occupation `Q_S/Y` ratios (`68.22% / 31.78%`) or `Omega_b / Omega_m = 1/(2*pi)` as derived cosmic mass theorems (`Rev 17.3`).
+3. **Observational Honesty, Null Results & Known Issues:**
+   - Always check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) before using numerical notebook results (`BHC-013..017` frequency scaling error, `BHC-019` non-monotonicity for `lambda > 0`, `RDN-006..008` design-only notebooks).
+   - All four predeclared gravitational-wave echo and returned-light searches (`Rev 16` / `Rev 16.1`, including the 7-merger cells-law search with combined `p = 0.996`) are **NULL** results.
+   - `CS-ECHO` and `CS-LIGHT` remain at maturity `H2` until theory derives a value or lower bound on `y0`.
+   - Always keep **predeclared as-run limits** strictly distinct from **post-run typical-background limits**.
+   - Use "Information" (not "dark energy"); distinguish Revisions from numbered `IHD-SSS-NNN` studies.
+   - Tag claims with evidence classes: `(I)` Identity, `(C)` Conditional consequence, `(N)` Numerical control, `(D)` Observational diagnostic, or `(O)` Open/unvalidated.
+4. **Open Scientific Gates (Where Collaborators Can Contribute):**
+   - **`PSD-3` / `PSD-8`**: Derive an independently normalized, UV-convergent microscopic response producing the Gamma Energy Floor `epsilon_I` to `< 0.33%`.
+   - **`N1` (`y0` lower bound)**: First-principles derivation or lower bound on outermost film strength `y0`.
+   - **`CL-epsilon` (Floor friction `gamma`)**: Physical origin of `K = 1.396 ± 0.007` (`gamma = 13.16 H_{gamma,crossing}`, `4.39x` bath-only friction).
+   - **`N2`, `N11`, `N12`**: Horizon-going merger wave energy from numerical relativity (`N2`), X-ray corona geometry (`N11`), and Kerr spin-dependent wave phase (`N12`).
+   - **Covariant S/I Parent Action & `WEB-039`**: Single covariant action closing `C_2`, `mu_0`, `delta M_{YY,0}^2`, and internal mode exchange.
+
+## Repository Map
+
+- [README.md](README.md): Overview, current empirical status (Planck/SDSS/DESI, Hubble tension gap, Vera Rubin galaxy rotation curves), AI disclosure, and licences (MIT for code/notebooks, CC BY 4.0 for documents/figures/animations).
+- [docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md](docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md): Complete researcher introduction — equations, internal theorems, retirement ledger, and open scientific gates.
+- [docs/COLLABORATION_AND_DATABASE_GUIDE.md](docs/COLLABORATION_AND_DATABASE_GUIDE.md): Collaboration workflow and Scientific Lakehouse / database access guide.
+- [docs/literature/README.md](docs/literature/README.md): Source-linked astronomy and physics literature reading notes.
+- [CONTRIBUTING.md](CONTRIBUTING.md): Contribution standards and pull-request checklist (`python .github/check_public.py` must report 0 problems).
+- [KNOWN_ISSUES.md](KNOWN_ISSUES.md): Errata and known notebook caveats — read before citing numerical values.
+- [CITATION.cff](CITATION.cff): Citation metadata.
+- [framework/README.md](framework/README.md) & [framework/REVISIONS.csv](framework/REVISIONS.csv): Every issued revision (Rev 5–17.3), Jewel foundations, horizon sector, and SHA-256 registry.
+- [framework/calibration/README.md](framework/calibration/README.md): The `IHD-CAL` observational calibration series.
+- [framework/vera-rubin/README.md](framework/vera-rubin/README.md): The `IHD-VRP` galaxy rotation series.
+- [notebooks/README.md](notebooks/README.md) & [notebooks/NOTEBOOKS.csv](notebooks/NOTEBOOKS.csv): Python, Wolfram, and R computational notebooks with SHA-256 digests.
+- [notebooks/cosmic-web/README.md](notebooks/cosmic-web/README.md): `WEB-001`–`039` theoretical studies, notebooks, and results.
+- [notebooks/jewel-statistics/README.md](notebooks/jewel-statistics/README.md): Jewel accessibility statistics notebooks and tests.
+- [notebooks/microscopic-spectrum/README.md](notebooks/microscopic-spectrum/README.md): Microscopic spectrum notebooks (`MS01`–`MS04`).
+- [notebooks/revision-analysis/README.md](notebooks/revision-analysis/README.md): Revision 14–17 scripts and independent R reproductions.
+- [figures/README.md](figures/README.md) & [figures/FIGURES.csv](figures/FIGURES.csv): Topic galleries and SHA-256 figure index.
+- [animations/README.md](animations/README.md): Visualisations and films.
+
+## Quick Commands
+
+```bash
+# 1. Build a curated, LLM-sized context pack of the public IHD framework:
+npx repomix
+
+# 2. List public sectors, generate sparse-clone commands, or build a sector bundle / AI pack:
+python3 tools/ihd_fetch.py --list
+python3 tools/ihd_fetch.py --sparse horizons-gw
+python3 tools/ihd_fetch.py --repomix calibration
+
+# 3. Scaffold a new independent reproduction or study (Python or R/Quarto) with SHA-256 manifest:
+python3 tools/new_study.py --id IHD-WEB-040 --sector cosmic-web --title "Short title" --gate PSD-3 --evidence C
+python3 tools/new_study.py --verify notebooks/cosmic-web/IHD-WEB-040
+```
