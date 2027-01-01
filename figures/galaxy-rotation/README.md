@@ -530,6 +530,12 @@ Points on the dashed line are at their closest right now. The pull of the Large 
 
 Galaxies follow one narrow relation. Clusters, hundreds of galaxies in a sea of hot gas, have a stronger pull than it gives. Others found this before, among them Tian and others in 2020.
 
+### Farther out, groups and clusters near the cosmic share
+
+<a href="IHD-VRP-027_fig1.png"><img src="IHD-VRP-027_fig1.png" width="780" alt="All matter divided by stars and gas at two distances in 20 groups and 28 clusters of galaxies, with the value for the whole universe"></a>
+
+Each line joins two distances in one system. Hot gas lies farther out than the rest, so the inside looks short of ordinary matter. ΛCDM gives the same.
+
 ## Andromeda's star clusters
 
 ### Andromeda's young star clusters ride with the gas
