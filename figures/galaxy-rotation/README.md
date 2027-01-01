@@ -524,6 +524,12 @@ Star clusters and the faintest dwarf galaxies can hold equally many stars. What 
 
 Points on the dashed line are at their closest right now. The pull of the Large Magellanic Cloud on the orbits is left out.
 
+### Clusters of galaxies pull harder than galaxies do
+
+<a href="IHD-VRP-026_fig1.png"><img src="IHD-VRP-026_fig1.png" width="780" alt="Measured pull against the pull of visible matter for 44 clusters of galaxies and 153 galaxies, with the relation found in galaxies"></a>
+
+Galaxies follow one narrow relation. Clusters, hundreds of galaxies in a sea of hot gas, have a stronger pull than it gives. Others found this before, among them Tian and others in 2020.
+
 ## Andromeda's star clusters
 
 ### Andromeda's young star clusters ride with the gas
