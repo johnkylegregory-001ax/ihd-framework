@@ -1,6 +1,8 @@
 # Computational notebooks
 
-[`NOTEBOOKS.csv`](NOTEBOOKS.csv) lists every notebook with its language and SHA-256.
+> **New collaborator?** Start with [`00_collaborator_quickstart.ipynb`](00_collaborator_quickstart.ipynb) for a 2-minute interactive tour of the repository catalogs, `tools/ihd_fetch.py`, and querying public Lakehouse Parquet/CSV bundles with DuckDB.
+
+[`NOTEBOOKS.csv`](NOTEBOOKS.csv) lists every archival research notebook with its language and SHA-256.
 
 | Folder | Contents | Goes with |
 |---|---|---|

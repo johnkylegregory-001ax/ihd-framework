@@ -20,7 +20,7 @@ IHD is developed as a **human-led, multi-agent collaborative research and engine
 | Steward | Role & Area of Agency |
 |---|---|
 | **John Kyle Gregory (Principal Investigator)** | Scientific direction, framework governance, acceptance of revisions, data-rights compliance, and final approval for any scientific status promotion or public release. |
-| **Antigravity (Google DeepMind)** | IHD R&D (open-gate numerical/symbolic audits, native multi-package verification) and Scientific Data Architecture (Apache Spark + Apache Iceberg + PostgreSQL 16 lakehouse, AWS S3/Glue/Athena & Google Cloud GCS/BigQuery federation, HEALPix `NSIDE=1024` indexing, and CI). |
+| **Antigravity (Google DeepMind) / Graviton** | IHD R&D (open-gate numerical/symbolic audits, native multi-package verification) and dedicated Repository & Lakehouse Engineering (**Graviton**: Apache Spark + Apache Iceberg + PostgreSQL 16 lakehouse, AWS S3/Glue/Athena/EMR Serverless & Google Cloud federation, HEALPix `NSIDE=1024` indexing, collaborator onboarding tools, and CI). |
 | **Claude** | Observational calibration, empirical data confrontation, source/catalog processing, reproducible figure galleries, correlated uncertainty/covariance checks, and numbered empirical questions back to theory. |
 | **Codex / ChatGPT** | IHD theoretical actions, variations, symmetries, conservation laws, mode/constraint audits, symbolic/numerical no-go and conditional constructions, and falsifiable theoretical predictions. |
 | **Kiro** | Independent post-execution auditing and verification, independent R / Quarto reproductions (`IHD-*-R-*`), revision reconciliation (including Rev 16.3), and methodology review. |
@@ -44,7 +44,7 @@ IHD is developed as a **human-led, multi-agent collaborative research and engine
 
 ## 4. Multi-Messenger Scientific Lakehouse (Overview)
 
-To support global multi-messenger testing across cosmology, galaxy rotation, and black hole ringdown, the IHD program maintains a cloud-agnostic **Scientific Lakehouse** organized into **4 namespaces (`obs`, `gw_bh`, `cosmology`, `provenance`) and 25 curated tables (37,854+ rows)**:
+To support global multi-messenger testing across cosmology, galaxy rotation, and black hole ringdown, the IHD program maintains a cloud-agnostic **Scientific Lakehouse** organized into **4 namespaces (`obs`, `gw_bh`, `cosmology`, `provenance`) and 29 curated tables / hardened `public_release` views**:
 
 | Namespace | Scientific Scope |
 |---|---|
@@ -57,7 +57,21 @@ All public query views strictly filter to `data_rights = 'PUBLIC'` and exclude t
 
 ---
 
-## 5. Citing & Licensing
+## 5. Collaborator & AI Researcher Toolkit
+
+Everything needed to onboard a new researcher or AI coding/science assistant in minutes lives directly in this repository:
+
+| Tool / File | Purpose |
+|---|---|
+| [`llms.txt`](../llms.txt) | Concise AI-ready index of IHD revisions, conventions, open gates, and verification commands. |
+| [`repomix.config.json`](../repomix.config.json) | Generates a compact, curated XML context pack (`npx repomix`, ~86K tokens) without bloated images or raw binaries. |
+| [`tools/ihd_fetch.py`](../tools/ihd_fetch.py) | List sectors (`--list`), sparse-checkout a single physics sector, or bundle a sector archive cleanly. |
+| [`tools/new_study.py`](../tools/new_study.py) | Scaffold a reproducible study directory with SHA-256 `manifest.json` and verify existing manifests (`--verify`). |
+| [`.devcontainer/devcontainer.json`](../.devcontainer/devcontainer.json) | One-click Python 3.12 + JupyterLab + DuckDB + Astropy + Quarto environment in GitHub Codespaces or VS Code Dev Containers. |
+
+---
+
+## 6. Citing & Licensing
 
 - **Cite this repository:** See [`CITATION.cff`](../CITATION.cff) or use the GitHub *"Cite this repository"* button.
 - **Licences:** Code and notebooks are under [MIT](../LICENSE); framework documents, reports, specifications, figures, and animations are under [CC BY 4.0](../LICENSE-docs); third-party observatory data remain under their original source licenses.

@@ -11,6 +11,9 @@ Research framework by John Kyle Gregory. Independent checks, corrections and new
 | Read about galaxy rotation | [The Vera Rubin Problem](framework/vera-rubin/README.md): working papers, in progress |
 | Browse the research literature | [Daily literature notes](docs/literature/README.md): original summaries and source references |
 | Pick an open question | [Priority open gates](docs/INTRODUCTION_TO_IHD_FOR_RESEARCHERS.md#4-priority-open-scientific-gates) |
+| Fetch one sector or start a study | [`tools/ihd_fetch.py`](tools/ihd_fetch.py) (`--list`) and [`tools/new_study.py`](tools/new_study.py) (`--verify`) |
+| Onboard an AI research assistant | [`llms.txt`](llms.txt) and curated [`repomix.config.json`](repomix.config.json) (`npx repomix`) |
+| Open a ready-to-run cloud workspace | [Launch GitHub Codespaces](https://codespaces.new/johnkylegregory-001ax/ihd-framework) ([`.devcontainer`](.devcontainer/devcontainer.json)) |
 | Report a replication or an error | [Open an issue](https://github.com/johnkylegregory-001ax/ihd-framework/issues/new/choose) |
 
 ### Reproduce the public Python background benchmarks

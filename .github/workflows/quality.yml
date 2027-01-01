@@ -14,14 +14,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      # This repository is in SHA-256 format, which actions/checkout cannot read,
-      # so the files are downloaded as an archive.
-      - name: Get the files
-        env:
-          GH_TOKEN: ${{ github.token }}
-          URL: https://api.github.com/repos/${{ github.repository }}/tarball/${{ github.ref }}
+      - name: Checkout repository (SHA-1)
+        uses: actions/checkout@v4
+
+      - name: Verify Git SHA-1 object format (connector compatibility)
         run: |
-          set -o pipefail
-          mkdir repo && curl -sSfL --max-time 400 -H "Authorization: Bearer $GH_TOKEN" "$URL" | tar xz -C repo --strip-components=1
+          fmt="$(git rev-parse --show-object-format)"
+          echo "Repository object format: ${fmt}"
+          test "${fmt}" = "sha1"
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify researcher onboarding CLI tools
+        run: |
+          python3 -m py_compile tools/ihd_fetch.py tools/new_study.py
+          python3 tools/ihd_fetch.py --list >/dev/null
+          python3 tools/new_study.py --help >/dev/null
+
       - name: Check galleries, links, captions and hashes
-        run: python3 repo/.github/check_public.py
+        run: python3 .github/check_public.py

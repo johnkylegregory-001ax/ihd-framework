@@ -7,7 +7,7 @@
     },
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
-  "postCreateCommand": "python3 -m pip install --upgrade pip && pip install numpy scipy matplotlib pandas sympy astropy mpmath h5py jupyterlab",
+  "postCreateCommand": "python3 -m pip install --upgrade pip && pip install numpy scipy matplotlib pandas duckdb pyarrow sympy astropy mpmath h5py jupyterlab",
   "forwardPorts": [
     8888
   ],
