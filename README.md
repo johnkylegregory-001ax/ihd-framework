@@ -44,9 +44,9 @@ This repository is in four parts:
 
 <!-- feed -->
 <p>
-<a href="figures/posters/feed/2027-01/IHD-OBS-0034_Do_Not_Slow_Down.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0034_Do_Not_Slow_Down.png" width="270" alt="Two fans of 153 lines, speed from halfway out to the edge. The measured fan leans upward, with 25 lines falling. The fan for stars and gas alone has 78 falling lines."></a>
-<a href="figures/posters/feed/2027-01/IHD-OBS-0031_One_Recipe.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0031_One_Recipe.png" width="270" alt="44 bars, one for each cluster of galaxies, from near to far. A short gold foot of stars and gas carries a violet stack of unseen matter, 7 to 13 times as high in all."></a>
-<a href="figures/posters/feed/2027-01/IHD-OBS-0036_Iron_Near_the_Centre.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0036_Iron_Near_the_Centre.png" width="270" alt="Share of iron against distance from the centre for 154 star clusters. Iron-rich ones crowd on the left, inside the Sun&#x27;s distance; far out nearly all are poor in iron."></a>
+<a href="figures/posters/feed/2027-01/IHD-OBS-0041_Braked_Then_Sped_Up.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0041_Braked_Then_Sped_Up.png" width="270" alt="Speed of expansion against time. A blue curve falls from the left to a lowest point 6.2 billion years ago and a gold curve climbs from there to today; six white points lie along the falling part and just past the turn."></a>
+<a href="figures/posters/feed/2027-01/IHD-OBS-0040_Take_Turns.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0040_Take_Turns.png" width="270" alt="Two wavy lines against the size of spots on the sky, each about its own trend. Where the gold line for temperature peaks, the blue line for polarization dips, and the other way round."></a>
+<a href="figures/posters/feed/2027-01/IHD-OBS-0042_Two_Heaps.png"><img src="figures/posters/feed/2027-01/IHD-OBS-0042_Two_Heaps.png" width="270" alt="514 dots stacked by mass from 5 to 128 Suns. One heap stands between 7 and 14 Suns, a larger one between 25 and 45, with a dip near 15."></a>
 </p>
 
 <!-- /feed -->
