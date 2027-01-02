@@ -62,6 +62,7 @@ The information density divided by the Gamma Energy Floor. IHD keeps it between 
 <a href="IHD-CAL-059_fig3.png"><img src="IHD-CAL-059_fig3.png" width="380" alt="Distance at redshift 0.851 from five parts of the DES map, as a share of the IHD distance"></a>
 <a href="IHD-CAL-060_fig1.png"><img src="IHD-CAL-060_fig1.png" width="380" alt="Matter power measured by four kinds of data, divided by the IHD curve"></a>
 <a href="IHD-CAL-060_fig2.png"><img src="IHD-CAL-060_fig2.png" width="380" alt="Strength of matter ripples against the mass they hold, with the IHD curve"></a>
+<a href="IHD-CAL-062_fig1.png"><img src="IHD-CAL-062_fig1.png" width="380" alt="Measured height coefficient of the energy floor for five treatments of the optical depth, from Planck alone and with DESI DR2, against the prediction π²/4"></a>
 </p>
 
 Print versions are in [Posters](../posters/PRINT.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).
