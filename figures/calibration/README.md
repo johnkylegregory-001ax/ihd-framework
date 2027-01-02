@@ -63,6 +63,8 @@ The information density divided by the Gamma Energy Floor. IHD keeps it between 
 <a href="IHD-CAL-060_fig1.png"><img src="IHD-CAL-060_fig1.png" width="380" alt="Matter power measured by four kinds of data, divided by the IHD curve"></a>
 <a href="IHD-CAL-060_fig2.png"><img src="IHD-CAL-060_fig2.png" width="380" alt="Strength of matter ripples against the mass they hold, with the IHD curve"></a>
 <a href="IHD-CAL-062_fig1.png"><img src="IHD-CAL-062_fig1.png" width="380" alt="Measured height coefficient of the energy floor for five treatments of the optical depth, from Planck alone and with DESI DR2, against the prediction π²/4"></a>
+<a href="IHD-CAL-063_fig1.png"><img src="IHD-CAL-063_fig1.png" width="380" alt="Measured height coefficient of the energy floor as ACT DR6, ACT lensing and the large-scale polarization are added to Planck, with and without DESI DR2, against the prediction π²/4"></a>
+<a href="IHD-CAL-063_fig2.png"><img src="IHD-CAL-063_fig2.png" width="380" alt="Optical depth that π²/4 asks for, the one from the same data with a free floor, and the one from Planck&#x27;s large-scale polarization alone"></a>
 </p>
 
 Print versions are in [Posters](../posters/PRINT.md). The documents are in [`framework/calibration`](../../framework/calibration/README.md).
