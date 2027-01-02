@@ -562,6 +562,14 @@ Star streams are the remains of small galaxies that Andromeda pulled in. Their c
 
 Bands cover four star masses and three orbit shapes. The halo is borrowed, not derived from IHD, and ΛCDM gives nearly the same.
 
+## Groups and clusters of galaxies
+
+### How hard do black holes blow gas out of clusters?
+
+<a href="IHD-VRP-048_fig1.png"><img src="IHD-VRP-048_fig1.png" width="780" alt="Gas share inside r500 divided by gas share inside r2500 for 25 groups and 28 clusters, against the range of two simulations of heavy clusters"></a>
+
+Masses come from hot gas assumed to be at rest. The simulations cover only heavy clusters, so the groups cannot be compared with them.
+
 ## Data
 
 - SPARC: Lelli, McGaugh and Schombert 2016, AJ 152, 157, [arXiv:1606.09251](https://arxiv.org/abs/1606.09251)
